@@ -16,7 +16,7 @@ export const KB = {
   fairs: { tr: G + 'ozbekistan-fuarlari/', uz: '/uz/guides/ozbekiston-korgazmalari/', en: '/en/missions/', ru: '/ru/missions/' },
   company: { tr: G + 'ozbekistanda-sirket-kurma-ve-yatirim-rehberi-2026/', x: 'services/local/' }, export: { tr: G + 'ozbekistana-ihracat-rehberi/', x: 'services/trade/' },
   dist: { tr: G + 'ozbekistanda-distributor-nasil-bulunur/', x: 'services/dist/' }, tenders: { tr: G + 'ozbekistan-kamu-ihalelerine-katilim/', x: 'services/tenders/' },
-  build: { tr: G + 'ozbekistan-insaat-sektoru-ve-yeni-taskent-rehberi/', x: 'sectors/construction/' }, news: { x: 'news/' }, reports: { x: 'reports/' }, faq: { x: '#sss' }, sectors: { x: 'sectors/' }, market: { x: 'markets/uz/' }, contact: { x: 'contact/' },
+  build: { tr: G + 'ozbekistan-insaat-sektoru-ve-yeni-taskent-rehberi/', x: 'sectors/construction/' }, news: { x: 'news/' }, reports: { x: 'reports/' }, faq: { x: '#sss' }, sectors: { x: 'sectors/' }, market: { x: '#home-markets' }, contact: { x: 'contact/' },
 };
 export function load(dir) {
   const S = {}; const err = [];

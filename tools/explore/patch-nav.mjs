@@ -5,13 +5,16 @@ import { LANGS, MENU, SUBMENU, CATS, hubUrl, catUrl } from './routes.mjs';
 const li = (l) => CATS.map((c) => `<li><a href="${catUrl(l, c)}">${c[l][1]}</a></li>`).join('');
 export const inner = (l) => `<li class="has-sub sub-explore"><a href="${hubUrl(l)}" aria-haspopup="true" aria-expanded="false">${MENU[l]}</a><ul class="submenu">${li(l)}</ul></li>`;
 export const home = (l) => `<li class="hx-has"><a href="${hubUrl(l)}">${MENU[l]}</a><button type="button" class="hx-subbtn" aria-expanded="false" aria-controls="hx-sub-explore" aria-label="${SUBMENU[l]}"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2"/></svg></button><ul class="hx-sub" id="hx-sub-explore">${li(l)}</ul></li>`;
-// Ana sayfa: 10 oge sigmadigi genislikte mevcut hamburger duzeni kullanilir (dile gore, mevcut <link media> + data-navbp duzeni)
-const BP = { tr: 1260, en: 1260, uz: 1310, ru: 1350 }; const BP0 = 1180, V0 = 28, V1 = 30;
-const bp = (s, l, rm) => { const [a, b, x, y] = rm ? [BP[l], BP0, V1, V0] : [BP0, BP[l], V0, V1];
+// Ana sayfa: masaustu menusu her dilde 1101 px ustunde (26.12.2026: 8 oge, <link media> + data-navbp ayni deger)
+const BP = 1101, BP0 = 1180, V0 = 28, V1 = 32;
+const bp = (s, l, rm) => { const [a, b, x, y] = rm ? [BP, BP0, V1, V0] : [BP0, BP, V0, V1];
   return s.replace(`data-navbp="${a}"`, `data-navbp="${b}"`).replace(`home-v3-nav.css?v=${x}" media="(min-width:${a}px)"`, `home-v3-nav.css?v=${y}" media="(min-width:${b}px)"`); };
+// 26.12.2026: Ticaret Heyetleri ve Ulkeler ust menuden kalkti; eski sablon gelse de geri donmez
+const KALKAN = (l) => new RegExp(`<li(?: class="[^"]*")?><a href="/${l}/(?:missions|markets)/"[^>]*>[^<]*</a>(?:</li>|(?:<button[\\s\\S]*?</button>)?<ul class="(?:submenu|hx-sub)"[\\s\\S]*?</ul></li>)`, 'g');
+const sade = (s, l) => s.replace(/<header[\s\S]*?<\/header>/, (h) => h.replace(KALKAN(l), ''));
 const RX = /<li class="has-sub sub-explore">.*?<\/ul><\/li>|<li class="hx-has"><a href="[^"]*">[^<]*<\/a><button[^>]*aria-controls="hx-sub-explore".*?<\/ul><\/li>/s;
 export function patch(s, l, remove = false) {
-  s = s.replace(RX, ''); if (remove) return bp(s, l, true);
+  s = s.replace(RX, ''); if (remove) return bp(s, l, true); s = sade(s, l);
   const a = s.indexOf(`<li class="has-sub sub-mobile"><a href="/${l}/reports/"`);
   if (a > 0) return s.slice(0, a) + inner(l) + s.slice(a);
   const m = s.match(new RegExp(`<li class="hx-has"><a href="/${l}/reports/"`));
