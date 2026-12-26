@@ -17,3 +17,17 @@
 @media(max-width:480px){.xp-satir{flex-direction:column}.xp-filtre select{width:100%}}
 [data-xp-search] button[type=submit]{justify-content:center;text-align:center}
 .article sup,.phero .lead sup{white-space:nowrap}
+/* Kategori sayfalari: dar ust bant, iki sutunlu metin, kucuk kaynakca */
+body.l3 main.xp-dar .phero.phero{padding:1.4rem 0 1.1rem}
+body.l3 main.xp-dar .phero .crumbs{margin-bottom:.45rem}
+body.l3 main.xp-dar .phero h1{margin:0;max-width:none;font-size:clamp(1.5rem,2.8vw,2.4rem);line-height:1.2}
+.article.xp-genis{max-width:none;font-size:1rem;line-height:1.65}
+.article .xp-b{break-inside:avoid;padding-bottom:1.5rem}
+.article .xp-b h2{margin:0 0 .6rem;font-size:1.4rem}
+.article .xp-b>:last-child{margin-bottom:0}
+.article .xp-kaynak{font-size:10px;line-height:1.4;font-style:italic}
+.article .xp-kaynak h2{margin:.4rem 0 .25rem;font-size:1.4em}
+.article .xp-kaynak ol{margin:0;padding-left:1.6em}
+.article .xp-kaynak li{margin:0;break-inside:avoid}
+.article .xp-kaynak .note{margin:.4rem 0 0;font-size:inherit}
+@media(min-width:761px){.article .xp-iki{columns:2;column-gap:3rem}.article .xp-kaynak{font-size:8px}.article .xp-kaynak ol{columns:2;column-gap:3rem}}

@@ -47,7 +47,7 @@ export function load(dir) {
   for (const g of groups) for (const l of LANGS) { const x = g.t[l]; if (!x) continue;
     for (const k of ['T', 'H', 'D', 'L', 'S']) x[k] = sub(x[k], l, g.id);
     x.body = x.body.flatMap((ln) => { const m = ln.match(/^\{\{([a-z0-9]+)\}\}$/); if (!m) return [ln]; const tb = g.tab?.[m[1]]; if (!tb) { err.push(`${g.id}: tablo yok: ${m[1]}`); return []; }
-      return ['', ...tb.filter((r) => r.trim()).map((r) => r.replace(/(^|\|)\s*(-?\d{1,9}(?:\.\d+)?)\s*(?=\||$)/g, (_, p, v) => `${p} ${num(v, l)} `)), '']; }).map((ln) => sub(ln, l, g.id)); }
+      return ['', ...tb.filter((r) => r.trim()).map((r) => r.replace(/(^|\|)\s*(-?\d{1,9}(?:\.\d+)?)\s*(?=\||$)/g, (_, p, v) => `${p} ${num(v, l)} `)).map((r) => '| ' + r), '']; }).map((ln) => sub(ln, l, g.id)); }
   const byId = Object.fromEntries(groups.map((g) => [g.id, g]));
   for (const g of groups) {
     g.type = g.id === 'hub' ? 'hub' : g.id.length === 3 ? 'category' : 'article'; g.cat = CATS.find((c) => c.id === g.id.slice(0, 3)) || null; g.days = DAYS[g.id] || g.cat?.days || 30;
@@ -78,4 +78,8 @@ export function render(body, l, D, cites, bad) {
     else { if (list.length || tab.length || ol.length) fl(); par.push(ln); }
   } fl(); return out.join('\n');
 }
+// Kategori sayfalarinin kompakt duzeni: giris metni ve geri dugmesi yok, bolumler iki sutun, kaynaklar kucuk italik.
+// Dile gore acilir; tum dillere gecince diller: LANGS yapilir. cikar: gosterilmeyen "##" bolumlerinin sirasi (0'dan) ve hizmet dugmesi.
+export const KOMPAKT = { diller: ['tr'], cikar: { k01: { bolum: [2], hizmet: true } } };
+export const kompakt = (g, l) => { if (g.type !== 'category' || !KOMPAKT.diller.includes(l)) return null; const c = KOMPAKT.cikar[g.id] || {}; let i = -1; return { body: g.t[l].body.filter((ln) => { if (/^## /.test(ln)) i++; return !c.bolum?.includes(i); }), svc: c.hizmet ? [] : g.svc }; };
 export const plain = (h) => h.replace(/<sup>.*?<\/sup>/g, '').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/\s+/g, ' ').trim();
