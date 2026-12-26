@@ -6,7 +6,7 @@ const li = (l) => CATS.map((c) => `<li><a href="${catUrl(l, c)}">${c[l][1]}</a><
 export const inner = (l) => `<li class="has-sub sub-explore"><a href="${hubUrl(l)}" aria-haspopup="true" aria-expanded="false">${MENU[l]}</a><ul class="submenu">${li(l)}</ul></li>`;
 export const home = (l) => `<li class="hx-has"><a href="${hubUrl(l)}">${MENU[l]}</a><button type="button" class="hx-subbtn" aria-expanded="false" aria-controls="hx-sub-explore" aria-label="${SUBMENU[l]}"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2"/></svg></button><ul class="hx-sub" id="hx-sub-explore">${li(l)}</ul></li>`;
 // Ana sayfa: masaustu menusu her dilde 1101 px ustunde (26.12.2026: 8 oge, <link media> + data-navbp ayni deger)
-const BP = 1101, BP0 = 1180, V0 = 28, V1 = 32;
+const BP = 1101, BP0 = 1180, V0 = 28, V1 = 33;
 const bp = (s, l, rm) => { const [a, b, x, y] = rm ? [BP, BP0, V1, V0] : [BP0, BP, V0, V1];
   return s.replace(`data-navbp="${a}"`, `data-navbp="${b}"`).replace(`home-v3-nav.css?v=${x}" media="(min-width:${a}px)"`, `home-v3-nav.css?v=${y}" media="(min-width:${b}px)"`); };
 // 26.12.2026: Ticaret Heyetleri ve Ulkeler ust menuden kalkti; eski sablon gelse de geri donmez
