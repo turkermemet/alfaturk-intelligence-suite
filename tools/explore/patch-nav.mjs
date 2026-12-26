@@ -33,8 +33,8 @@ const UCAK = '<svg class="gz-u" viewBox="0 0 24 24" width="15" height="15" aria-
 // Gezi sayfasinin kendi basvuru dugmesi var: orada ikinci dugme konmaz
 const KENDI = 'trip-navtop';
 export const gezi = (h, l) => h.includes(KENDI) ? h.replace(/<a class="btn btn-gold sm(?: btn-gezi)?"[^>]*>.*?<\/a>/, '') : h.replace(new RegExp(`<a class="(btn btn-gold sm|hx-btn hx-btn-a)(?:" href="/${l}/apply/">[^<]*| btn-gezi" href="[^"]*">.*?)</a>`), (_, c) => `<a class="${c} btn-gezi" href="${GEZI[l][1]}">${UCAK}${GEZI[l][0]}</a>`);
-// 26.12.2026: UzBuild ust menuden kalkti (Fuarlar sayfasinda zaten var); rehber sayfasi durur
-const UZB = /<li><a href="\/\w\w\/guides\/[^"]*uzbuild[^"]*"[^>]*>[^<]*<\/a><\/li>/g;
+// 26.12.2026: UzBuild ust menuden kalkti (Fuarlar sayfasinda zaten var); rehber sayfasi durur. Tum rehberler bagi da kalkti
+const UZB = /<li><a href="\/\w\w\/guides\/(?:[^"]*uzbuild[^"]*)?"[^>]*>[^<]*<\/a><\/li>/g;
 export const sade = (s, l) => s.replace(/<header[\s\S]*?<\/header>/, (h) => gezi(ana(partner(h.replace(KALKAN(l), '').replace(UZB, ''), l), l), l));
 const RX = /<li class="has-sub sub-explore">.*?<\/ul><\/li>|<li class="hx-has"><a href="[^"]*">[^<]*<\/a><button[^>]*aria-controls="hx-sub-explore".*?<\/ul><\/li>/s;
 export function patch(s, l, remove = false) {
