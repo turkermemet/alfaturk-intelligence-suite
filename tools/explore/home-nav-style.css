@@ -7,3 +7,8 @@
  .hx:has(#hx-sub-explore) .hx-tools.hx-tools{gap:8px}
  .hx:has(#hx-sub-explore) .hx-tools.hx-tools .hx-btn{padding-inline:12px;font-size:13.5px}
 }
+/* Rusça ve Özbekçe: 10 öge ve uzun kelimeler için ek sığdırma (26.12.2026) */
+@media(max-width:1860px){
+ .hx:has(#hx-sub-explore):is([data-lang=ru],[data-lang=uz]) .hx-nav.hx-nav>ul>li>a{font-size:clamp(12.5px,calc(.95vw - 1.2px),15px)}
+ .hx:has(#hx-sub-explore):is([data-lang=ru],[data-lang=uz]) .hx-nav.hx-nav>ul{gap:clamp(5px,calc(2vw - 22px),14px)}
+}
