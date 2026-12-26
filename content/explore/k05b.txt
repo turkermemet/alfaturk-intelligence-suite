@@ -14,7 +14,7 @@ S: Buhara ve Nevai
 L: Buhara, Orta Asya’nın ortaçağ şehir dokusunu en bütün hâliyle koruyan yerdir. Komşusu Nevai ise genç bir sanayi şehri, geniş çöller ve ülkenin altın üretimiyle bambaşka bir yüz gösterir.
 ## Kısa bilgi
 {{buh}}
-Nüfus bin kişi, yüzölçümü bin km²’dir.[^stat-pop][^ut-regions] Nevai, ülkenin en geniş ama en seyrek nüfuslu vilayetlerinden biridir.
+Nüfus bin kişi, yüzölçümü bin km²’dir.[^stat-demo][^ut-regions] Nevai, ülkenin en geniş ama en seyrek nüfuslu vilayetlerinden biridir.
 ## Buhara: yürüyerek gezilen şehir
 Buhara’nın tarihî merkezi 1993’ten beri UNESCO Dünya Mirası Listesi’ndedir. Şehir iki bin yıldan eskidir ve 9–16. yüzyıllar arasında 200’den fazla cami ile 100’den fazla medreseye ev sahipliği yapmıştır.[^whc-bukhara]
 - **Poi-Kalan:** minare, cami ve Mir Arap Medresesi
@@ -37,7 +37,7 @@ S: Bukhara and Navoi
 L: Bukhara preserves the fabric of a medieval Central Asian city more completely than any other place. Its neighbour Navoi shows a very different face, with a young industrial city, wide deserts and the country’s gold production.
 ## At a glance
 {{buh}}
-Population is in thousands and area in thousand km².[^stat-pop][^ut-regions] Navoi is one of the largest and least densely populated regions.
+Population is in thousands and area in thousand km².[^stat-demo][^ut-regions] Navoi is one of the largest and least densely populated regions.
 ## Bukhara: a city for walking
 The historic centre of Bukhara has been a UNESCO World Heritage Site since 1993. The city is more than two thousand years old, and between the 9th and 16th centuries it had over 200 mosques and more than 100 madrasahs.[^whc-bukhara]
 - **Poi-Kalyan:** minaret, mosque and Mir-i-Arab Madrasah
@@ -60,7 +60,7 @@ S: Бухара и Навои
 L: Бухара полнее других мест сохранила ткань средневекового города Средней Азии. Соседняя Навои показывает иное лицо: молодой промышленный город, просторы пустыни и добыча золота.
 ## Коротко
 {{buh}}
-Население — в тысячах человек, площадь — в тысячах км².[^stat-pop][^ut-regions] Навоийская область — одна из самых больших и малонаселённых.
+Население — в тысячах человек, площадь — в тысячах км².[^stat-demo][^ut-regions] Навоийская область — одна из самых больших и малонаселённых.
 ## Бухара — город для прогулок
 Исторический центр Бухары с 1993 года входит в список Всемирного наследия ЮНЕСКО. Городу более двух тысяч лет, а в IX–XVI веках в нём было свыше 200 мечетей и более 100 медресе.[^whc-bukhara]
 - **Пои-Калян:** минарет, мечеть и медресе Мири-Араб
@@ -83,7 +83,7 @@ S: Buxoro va Navoiy
 L: Buxoro Markaziy Osiyoning o‘rta asr shahar qiyofasini eng to‘liq saqlagan maskan. Qo‘shnisi Navoiy esa yosh sanoat shahri, bepoyon cho‘llari va oltin koni bilan butunlay boshqa qiyofa ko‘rsatadi.
 ## Qisqacha
 {{buh}}
-Aholi ming kishida, maydon ming km² da.[^stat-pop][^ut-regions] Navoiy — hududi eng katta, aholisi eng siyrak viloyatlardan biri.
+Aholi ming kishida, maydon ming km² da.[^stat-demo][^ut-regions] Navoiy — hududi eng katta, aholisi eng siyrak viloyatlardan biri.
 ## Buxoro: piyoda kezish shahri
 Buxoroning tarixiy markazi 1993-yildan YuNESKO Butunjahon merosi ro‘yxatida. Shahar yoshi ikki ming yildan oshgan, IX–XVI asrlarda bu yerda 200 dan ortiq masjid va 100 dan ziyod madrasa bo‘lgan.[^whc-bukhara]
 - **Poyi Kalon:** minora, masjid va Mir Arab madrasasi
@@ -113,7 +113,7 @@ S: Harezm ve Hive
 L: Hive’ye akşamüstü varan biri, kerpiç surların ve turkuaz minarelerin arasında zamanın durduğu duygusuna kapılır. Şehrin çevresindeki Harezm vahası ise binlerce yıllık sulama kültürünün eseridir.
 ## Kısa bilgi
 {{har}}
-Nüfus bin kişi, yüzölçümü bin km²’dir.[^stat-pop][^ut-regions] Yönetim merkezi Ürgenç, tarihî merkez Hive’dir; iki şehrin arası yaklaşık yarım saatlik yoldur.
+Nüfus bin kişi, yüzölçümü bin km²’dir.[^stat-demo][^ut-regions] Yönetim merkezi Ürgenç, tarihî merkez Hive’dir; iki şehrin arası yaklaşık yarım saatlik yoldur.
 ## İçankale: açık hava müzesi
 İçankale, yaklaşık on metre yüksekliğindeki kerpiç surların içinde 26 hektarlık bir alandır. 1990’da Özbekistan’ın UNESCO listesine giren ilk alanı oldu. İçinde 51 anıtsal yapı ve 250 ev bulunur; insanlar hâlâ burada yaşar.[^whc-khiva]
 - **Kelte Minare:** tamamlanmamış, turkuaz çinili geniş gövde
@@ -136,7 +136,7 @@ S: Khorezm and Khiva
 L: Arrive in Khiva in the late afternoon and time seems to stand still among mud-brick walls and turquoise minarets. The Khorezm oasis around the city is the work of an irrigation culture thousands of years old.
 ## At a glance
 {{har}}
-Population is in thousands and area in thousand km².[^stat-pop][^ut-regions] The administrative centre is Urgench and the historic centre is Khiva, about half an hour apart by road.
+Population is in thousands and area in thousand km².[^stat-demo][^ut-regions] The administrative centre is Urgench and the historic centre is Khiva, about half an hour apart by road.
 ## Itchan Kala: an open-air museum
 Itchan Kala covers 26 hectares inside mud-brick walls about ten metres high. In 1990 it became the first site in Uzbekistan on the UNESCO list. It contains 51 monumental structures and 250 dwellings, and people still live here.[^whc-khiva]
 - **Kalta Minor:** a wide, unfinished minaret covered in turquoise tiles
@@ -159,7 +159,7 @@ S: Хорезм и Хива
 L: Если приехать в Хиву под вечер, кажется, что среди глинобитных стен и бирюзовых минаретов время остановилось. А хорезмский оазис вокруг города создан тысячелетней культурой орошения.
 ## Коротко
 {{har}}
-Население — в тысячах человек, площадь — в тысячах км².[^stat-pop][^ut-regions] Административный центр — Ургенч, исторический — Хива; между ними около получаса езды.
+Население — в тысячах человек, площадь — в тысячах км².[^stat-demo][^ut-regions] Административный центр — Ургенч, исторический — Хива; между ними около получаса езды.
 ## Ичан-Кала — музей под открытым небом
 Ичан-Кала занимает 26 гектаров внутри глинобитных стен высотой около десяти метров. В 1990 году она стала первым объектом Узбекистана в списке ЮНЕСКО. Здесь 51 монументальное сооружение и 250 домов, в которых до сих пор живут люди.[^whc-khiva]
 - **Кальта-Минор:** широкий недостроенный минарет в бирюзовых изразцах
@@ -182,7 +182,7 @@ S: Xorazm va Xiva
 L: Xivaga oqshomga yaqin kirib kelgan odamga paxsa devorlar va feruza minoralar orasida vaqt to‘xtab qolgandek tuyuladi. Shahar atrofidagi Xorazm vohasi esa ming yillik sug‘orish madaniyatining mahsulidir.
 ## Qisqacha
 {{har}}
-Aholi ming kishida, maydon ming km² da.[^stat-pop][^ut-regions] Ma’muriy markaz — Urganch, tarixiy markaz — Xiva; oralari taxminan yarim soatlik yo‘l.
+Aholi ming kishida, maydon ming km² da.[^stat-demo][^ut-regions] Ma’muriy markaz — Urganch, tarixiy markaz — Xiva; oralari taxminan yarim soatlik yo‘l.
 ## Ichan qal’a — ochiq osmon ostidagi muzey
 Ichan qal’a balandligi o‘n metrcha paxsa devorlar ichidagi 26 gektar maydonni egallaydi. 1990-yilda u O‘zbekistonning YuNESKO ro‘yxatiga kirgan birinchi obyekti bo‘ldi. Ichida 51 ta monumental inshoot va 250 ta uy bor, odamlar hamon shu yerda yashaydi.[^whc-khiva]
 - **Kalta Minor:** feruza koshinli, bitmay qolgan keng minora
@@ -213,7 +213,7 @@ S: Fergana Vadisi
 L: Dağlarla çevrili Fergana Vadisi, ülke topraklarının küçük bir bölümünü kaplar ama nüfusunun dörtte birinden fazlasını barındırır. Burası bahçelerin, zanaatın ve kalabalık pazarların ülkesidir.
 ## Kısa bilgi
 {{fer}}
-Nüfus bin kişi, yüzölçümü bin km²’dir.[^stat-pop][^ut-regions] Üç vilayetin toplam nüfusu 11 milyonu geçer; bu oran ülke nüfusunun yaklaşık %29’udur.
+Nüfus bin kişi, yüzölçümü bin km²’dir.[^stat-demo][^ut-regions] Üç vilayetin toplam nüfusu 11 milyonu geçer; bu oran ülke nüfusunun yaklaşık %29’udur.
 ## Fergana vilayeti: seramik ve ipek
 - **Riştan:** mavi seramiğin merkezi; 20’den fazla atölyeyi bir araya getiren zanaatkârlar merkezi ve seramik müzesi bulunur.[^ut-fer]
 - **Margilan:** ikat atlas ve adrasın şehri; dokuma tezgâhları ziyarete açıktır.[^ich-01254]
@@ -235,7 +235,7 @@ S: Fergana Valley
 L: Ringed by mountains, the Fergana Valley covers a small part of the country but holds more than a quarter of its people. This is a land of orchards, crafts and crowded bazaars.
 ## At a glance
 {{fer}}
-Population is in thousands and area in thousand km².[^stat-pop][^ut-regions] Together the three regions have more than 11 million people, about 29% of the national population.
+Population is in thousands and area in thousand km².[^stat-demo][^ut-regions] Together the three regions have more than 11 million people, about 29% of the national population.
 ## Fergana region: ceramics and silk
 - **Rishtan:** the home of blue ceramics, with a craft centre of more than 20 workshops and a ceramics museum.[^ut-fer]
 - **Margilan:** the city of ikat atlas and adras, where weaving workshops welcome visitors.[^ich-01254]
@@ -257,7 +257,7 @@ S: Ферганская долина
 L: Окружённая горами Ферганская долина занимает малую часть страны, но в ней живёт более четверти населения. Это край садов, ремёсел и многолюдных базаров.
 ## Коротко
 {{fer}}
-Население — в тысячах человек, площадь — в тысячах км².[^stat-pop][^ut-regions] Вместе в трёх областях более 11 миллионов человек, около 29% населения страны.
+Население — в тысячах человек, площадь — в тысячах км².[^stat-demo][^ut-regions] Вместе в трёх областях более 11 миллионов человек, около 29% населения страны.
 ## Ферганская область: керамика и шёлк
 - **Риштан:** родина голубой керамики; есть центр ремесленников с более чем 20 мастерскими и музей керамики.[^ut-fer]
 - **Маргилан:** город икатных атласа и адраса, ткацкие мастерские открыты для гостей.[^ich-01254]
@@ -279,7 +279,7 @@ S: Farg‘ona vodiysi
 L: Tog‘lar o‘ragan Farg‘ona vodiysi mamlakat hududining kichik qismini egallaydi, ammo aholining to‘rtdan biridan ko‘prog‘i shu yerda yashaydi. Bu — bog‘lar, hunarlar va gavjum bozorlar o‘lkasi.
 ## Qisqacha
 {{fer}}
-Aholi ming kishida, maydon ming km² da.[^stat-pop][^ut-regions] Uch viloyatda jami 11 milliondan ortiq kishi yashaydi, bu mamlakat aholisining taxminan 29 foizi.
+Aholi ming kishida, maydon ming km² da.[^stat-demo][^ut-regions] Uch viloyatda jami 11 milliondan ortiq kishi yashaydi, bu mamlakat aholisining taxminan 29 foizi.
 ## Farg‘ona viloyati: sopol va ipak
 - **Rishton:** moviy sopol vatani; 20 dan ortiq ustaxonani birlashtirgan hunarmandlar markazi va kulolchilik muzeyi bor.[^ut-fer]
 - **Marg‘ilon:** abr atlas va adras shahri, to‘quv ustaxonalari mehmonlarga ochiq.[^ich-01254]

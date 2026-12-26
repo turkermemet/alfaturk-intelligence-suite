@@ -23,7 +23,7 @@ D: Taşkent, Semerkant, Buhara, Hive, Fergana, Tirmiz ve Nukus: Özbekistan’ı
 L: Özbekistan 14 idari birimden oluşur: 12 vilayet, başkent Taşkent ve Karakalpakistan Cumhuriyeti. Bu bölüm hepsini, birbirine yakın olanları aynı sayfada toplayarak tanıtır.
 ## Bölgeler ve nüfusları
 {{bol}}
-Nüfus bin kişi olarak verilmiştir ve resmî istatistik verisine dayanır.[^stat-pop]
+Nüfus bin kişi olarak verilmiştir ve resmî istatistik verisine dayanır.[^stat-demo]
 ## Sayfalar nasıl düzenlendi
 - [Taşkent şehri ve bölgesi](k05-01): başkent, iş ve ulaşım merkezi
 - [Semerkant ve Cizzak](k05-02): Timurlu mirası ve Zamin dağları
@@ -42,7 +42,7 @@ D: Tashkent, Samarkand, Bukhara, Khiva, Fergana, Termez and Nukus: population, c
 L: Uzbekistan has 14 administrative units: 12 regions, the capital Tashkent and the Republic of Karakalpakstan. This section covers all of them, grouping neighbours on the same page.
 ## Regions and population
 {{bol}}
-Population is given in thousands and comes from official statistics.[^stat-pop]
+Population is given in thousands and comes from official statistics.[^stat-demo]
 ## How the pages are organised
 - [Tashkent city and region](k05-01): capital, business and transport hub
 - [Samarkand and Jizzakh](k05-02): Timurid heritage and the Zaamin mountains
@@ -61,7 +61,7 @@ D: Ташкент, Самарканд, Бухара, Хива, Фергана, �
 L: В Узбекистане 14 административных единиц: 12 областей, столица Ташкент и Республика Каракалпакстан. Раздел рассказывает обо всех, объединяя соседей на одной странице.
 ## Регионы и население
 {{bol}}
-Население указано в тысячах человек по данным официальной статистики.[^stat-pop]
+Население указано в тысячах человек по данным официальной статистики.[^stat-demo]
 ## Как устроены страницы
 - [Ташкент и Ташкентская область](k05-01): столица, деловой и транспортный центр
 - [Самарканд и Джизак](k05-02): наследие Темуридов и горы Заамина
@@ -80,7 +80,7 @@ D: Toshkent, Samarqand, Buxoro, Xiva, Farg‘ona, Termiz va Nukus: O‘zbekiston
 L: O‘zbekiston 14 ma’muriy birlikdan iborat: 12 viloyat, poytaxt Toshkent va Qoraqalpog‘iston Respublikasi. Bu bo‘lim ularning hammasini, qo‘shnilarini bir sahifaga jamlab tanishtiradi.
 ## Hududlar va aholisi
 {{bol}}
-Aholi soni ming kishida, rasmiy statistika asosida berilgan.[^stat-pop]
+Aholi soni ming kishida, rasmiy statistika asosida berilgan.[^stat-demo]
 ## Sahifalar qanday tuzilgan
 - [Toshkent shahri va viloyati](k05-01): poytaxt, biznes va transport markazi
 - [Samarqand va Jizzax](k05-02): temuriylar merosi va Zomin tog‘lari
@@ -107,7 +107,7 @@ S: Taşkent Şehri ve Bölgesi
 L: Taşkent, Özbekistan’ın başkenti ve en büyük kentidir. Geniş bulvarları, süslü metro istasyonları ve eski mahalleleriyle Sovyet planlamasını, modernizmi ve geleneksel şehri bir arada yaşatır.
 ## Kısa bilgi
 {{tas}}
-Nüfus bin kişi, yüzölçümü bin km² olarak verilmiştir.[^stat-pop][^ut-regions] Taşkent şehri ile Taşkent vilayeti iki ayrı idari birimdir. Vilayetin merkezi Nurafşan şehridir.
+Nüfus bin kişi, yüzölçümü bin km² olarak verilmiştir.[^stat-demo][^ut-regions] Taşkent şehri ile Taşkent vilayeti iki ayrı idari birimdir. Vilayetin merkezi Nurafşan şehridir.
 ## Şehrin iki yüzü
 1966 depremi eski dokunun büyük bölümünü yıktı ve şehir yeni bir planla kuruldu. Bu dönemden kalan on yapı ve yapı grubu, 2026’da UNESCO Dünya Mirası Listesi’ne girdi; dokuzu merkezin ana akslarında yer alır.[^whc-tash] Eski Şehir’de ise Çarsu Pazarı, Kukeldaş Medresesi ve dar sokaklı mahalleler korunur.
 ## Görülecek yerler
@@ -129,7 +129,7 @@ S: Tashkent City and Region
 L: Tashkent is the capital and largest city of Uzbekistan. With wide avenues, ornate metro stations and old quarters, it keeps Soviet planning, modernism and the traditional city side by side.
 ## At a glance
 {{tas}}
-Population is in thousands and area in thousand km².[^stat-pop][^ut-regions] Tashkent city and Tashkent region are two separate administrative units, and the centre of the region is the town of Nurafshon.
+Population is in thousands and area in thousand km².[^stat-demo][^ut-regions] Tashkent city and Tashkent region are two separate administrative units, and the centre of the region is the town of Nurafshon.
 ## Two faces of the city
 The earthquake of 1966 destroyed much of the old fabric, and the city was rebuilt to a new plan. Ten buildings and ensembles from this era entered the UNESCO World Heritage List in 2026, nine of them along the main axes of the centre.[^whc-tash] In the Old City, Chorsu Bazaar, the Kukeldash Madrasah and quarters of narrow lanes survive.
 ## Places to see
@@ -151,7 +151,7 @@ S: Ташкент и область
 L: Ташкент — столица и крупнейший город Узбекистана. Широкие проспекты, нарядные станции метро и старые кварталы соединяют здесь советскую планировку, модернизм и традиционный город.
 ## Коротко
 {{tas}}
-Население — в тысячах человек, площадь — в тысячах км².[^stat-pop][^ut-regions] Город Ташкент и Ташкентская область — две отдельные административные единицы; центр области — город Нурафшан.
+Население — в тысячах человек, площадь — в тысячах км².[^stat-demo][^ut-regions] Город Ташкент и Ташкентская область — две отдельные административные единицы; центр области — город Нурафшан.
 ## Два лица города
 Землетрясение 1966 года разрушило большую часть старой застройки, и город отстроили по новому плану. Десять зданий и ансамблей этой эпохи в 2026 году вошли в список Всемирного наследия ЮНЕСКО, девять из них стоят на главных осях центра.[^whc-tash] В Старом городе сохранились базар Чорсу, медресе Кукельдаш и кварталы с узкими улочками.
 ## Что посмотреть
@@ -173,7 +173,7 @@ S: Toshkent shahri va viloyati
 L: Toshkent — O‘zbekiston poytaxti va eng katta shahri. Keng xiyobonlari, naqshinkor metro bekatlari va eski mahallalari bilan u sovet rejalashtiruvi, modernizm va an’anaviy shaharni birga saqlaydi.
 ## Qisqacha
 {{tas}}
-Aholi ming kishida, maydon ming km² da berilgan.[^stat-pop][^ut-regions] Toshkent shahri va Toshkent viloyati — ikkita alohida ma’muriy birlik; viloyat markazi Nurafshon shahri.
+Aholi ming kishida, maydon ming km² da berilgan.[^stat-demo][^ut-regions] Toshkent shahri va Toshkent viloyati — ikkita alohida ma’muriy birlik; viloyat markazi Nurafshon shahri.
 ## Shaharning ikki qiyofasi
 1966-yilgi zilzila eski shaharning katta qismini vayron qildi, shahar yangi reja asosida qayta qurildi. Shu davrning o‘nta binosi va ansambli 2026-yilda YuNESKO Butunjahon merosi ro‘yxatiga kirdi, to‘qqiztasi markazning asosiy ko‘chalarida joylashgan.[^whc-tash] Eski shaharda esa Chorsu bozori, Ko‘kaldosh madrasasi va tor ko‘chali mahallalar saqlangan.
 ## Ko‘rishga arziydigan joylar
@@ -203,7 +203,7 @@ S: Semerkant ve Cizzak
 L: Semerkant tarihiyle, Cizzak dağlarıyla tanınır. İki komşu bölge aynı gezide birleştirildiğinde ülkenin en görkemli mimarisi ile en serin yaylaları birkaç saat arayla görülebilir.
 ## Kısa bilgi
 {{sem}}
-Nüfus bin kişi, yüzölçümü bin km²’dir.[^stat-pop][^ut-regions] Semerkant, ülkenin en kalabalık vilayetidir.
+Nüfus bin kişi, yüzölçümü bin km²’dir.[^stat-demo][^ut-regions] Semerkant, ülkenin en kalabalık vilayetidir.
 ## Semerkant’ta mutlaka görülmesi gerekenler
 Şehir 2001’den beri UNESCO Dünya Mirası Listesi’ndedir. Üç ana bölümü vardır: Afrasiyab’daki arkeolojik alan, Timurlu dönemi şehri ve Rus dönemi yerleşimi.[^whc-samarkand]
 - **Registan:** Uluğ Bey, Şirdar ve Tilla Kari medreselerinin çevrelediği meydan
@@ -226,7 +226,7 @@ S: Samarkand and Jizzakh
 L: Samarkand is known for its history and Jizzakh for its mountains. Combine the two neighbours in one trip and the country’s grandest architecture and its coolest highlands are only a few hours apart.
 ## At a glance
 {{sem}}
-Population is in thousands and area in thousand km².[^stat-pop][^ut-regions] Samarkand is the most populous region in the country.
+Population is in thousands and area in thousand km².[^stat-demo][^ut-regions] Samarkand is the most populous region in the country.
 ## What not to miss in Samarkand
 The city has been on the UNESCO World Heritage List since 2001. It has three main parts: the archaeological site of Afrosiab, the Timurid city and the quarters of the Russian period.[^whc-samarkand]
 - **Registan:** a square framed by the Ulugh Beg, Sher-Dor and Tilla-Kari madrasahs
@@ -249,7 +249,7 @@ S: Самарканд и Джизак
 L: Самарканд известен историей, Джизак — горами. Если объединить двух соседей в одной поездке, самая величественная архитектура страны и её прохладные высокогорья окажутся в нескольких часах друг от друга.
 ## Коротко
 {{sem}}
-Население — в тысячах человек, площадь — в тысячах км².[^stat-pop][^ut-regions] Самаркандская область — самая населённая в стране.
+Население — в тысячах человек, площадь — в тысячах км².[^stat-demo][^ut-regions] Самаркандская область — самая населённая в стране.
 ## Что обязательно увидеть в Самарканде
 С 2001 года город входит в список Всемирного наследия ЮНЕСКО. В нём три части: археологический Афрасиаб, темуридский город и кварталы русского периода.[^whc-samarkand]
 - **Регистан:** площадь между медресе Улугбека, Шердор и Тилля-Кари
@@ -272,7 +272,7 @@ S: Samarqand va Jizzax
 L: Samarqand tarixi bilan, Jizzax tog‘lari bilan mashhur. Ikki qo‘shni viloyatni bir safarda birlashtirsangiz, yurtning eng ulug‘vor me’morchiligi va eng salqin yaylovlari bir necha soatlik yo‘lda bo‘ladi.
 ## Qisqacha
 {{sem}}
-Aholi ming kishida, maydon ming km² da.[^stat-pop][^ut-regions] Samarqand — mamlakatdagi aholisi eng ko‘p viloyat.
+Aholi ming kishida, maydon ming km² da.[^stat-demo][^ut-regions] Samarqand — mamlakatdagi aholisi eng ko‘p viloyat.
 ## Samarqandda albatta ko‘rish kerak
 Shahar 2001-yildan YuNESKO Butunjahon merosi ro‘yxatida. U uch qismdan iborat: Afrosiyob arxeologik hududi, temuriylar shahri va rus davri mahallalari.[^whc-samarkand]
 - **Registon:** Ulug‘bek, Sherdor va Tillakori madrasalari o‘ragan maydon

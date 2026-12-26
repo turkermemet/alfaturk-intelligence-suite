@@ -1,4 +1,4 @@
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('hub','hub',NULL,0,30,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('hub','hub',NULL,0,30,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('hub','tr','/tr/ozbekistani-kesfedin/','Özbekistan’ı Keşfedin','Özbekistan rehberi: tarih, kültür, mutfak, şehirler, günlük yaşam, eğitim, sağlık, seyahat, ekonomi ve devlet sistemi; kaynaklı ve dört dilde.','Semerkant’ın çinilerini mi merak ediyorsunuz, Taşkent’te ev mi arıyorsunuz, yoksa ilk ihracatınızı mı planlıyorsunuz? Bu rehber ülkeyi on iki başlıkta, sade bir dille ve kaynaklarını göstererek anlatır.
 ## Ülke bir bakışta
 Özbekistan, Orta Asya’nın ortasında, denize kıyısı olmayan bir ülkedir. Başkenti Taşkent, para birimi som, devlet dili Özbekçedir. Nüfusu 1 Ocak 2026’da 38,2 milyonu aşmıştı.[^stat-pop] Tarihî şehirlerinden Hive, Buhara, Şehrisebz ve Semerkant UNESCO Dünya Mirası listesindedir.[^whc-uz]
@@ -55,7 +55,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 ## Как мы готовим сведения
 Рядом с цифрами указан источник, а в конце страницы — дата последней проверки. Сначала мы смотрим тексты законов, данные комитета по статистике и таких организаций, как ЮНЕСКО. Если в чём-то не уверены, не пишем об этом или прямо говорим, что вопрос неясен.
 > Страницы о визах, здоровье, налогах и праве дают общие сведения и не заменяют решения по вашему случаю. До любых действий прочтите свежее объявление уполномоченного органа.','6b0d02217a603cde9059e43c22892132') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k01','category','k01',1,365,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k01','category','k01',1,365,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k01','tr','/tr/ozbekistani-kesfedin/ozbekistan-hakkinda/','Özbekistan Hakkında','Özbekistan’ın konumu, iklimi, nüfusu, dilleri, idari bölgeleri ve doğal kaynakları için resmî kaynaklara dayanan başlangıç rehberi.','Özbekistan, Orta Asya’nın merkezinde, bölgedeki diğer dört ülkenin tamamıyla ve Afganistan’la sınırı olan bir ülkedir. Bu bölüm, ülkeyi ilk kez inceleyenlerin en sık aradığı temel bilgileri tek yerde toplar.
 ## Bir bakışta Özbekistan
 Ülkenin resmî yüzölçümü 448,9 bin km², komşularıyla ortak sınırının uzunluğu yaklaşık 7.090 km’dir.[^const-geo] Ulusal İstatistik Komitesi, daimî nüfusu 1 Temmuz 2026 itibarıyla 38.519,5 bin kişi olarak açıkladı; bu rakam 2026 sayımının ön sonuçlarını içermez.[^stat-demo] Sayımın ön sonucu ise 15 Ocak 2026 için 39.047.321 kişidir.[^stat-census] İki sayının farklı olması bir hata değildir: biri idari kayıtlardan, diğeri doğrudan sayımdan gelir.
@@ -109,91 +109,91 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 На каждой странице дата, к которой относятся данные, указана отдельно от даты последней проверки текста. Для быстро меняющихся показателей мы прежде всего берём публикации национальной статистики, а для сравнения — ряды Всемирного банка. Если методики различаются, мы объясняем разницу, а не складываем цифры.
 Если страна интересует вас с деловой точки зрения, переходите к разделу [«Экономика и бизнес»](k10).','4851bf444832760504aa6ab11ce26150') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k01','service','/tr/services/intel/') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k01-01','article','k01',2,365,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k01-01','article','k01',2,365,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k01-01','tr','/tr/ozbekistani-kesfedin/ozbekistan-hakkinda/cografi-konum-ve-komsu-ulkeler/','Özbekistan’ın Coğrafi Konumu ve Komşu Ülkeleri','Özbekistan nerede, hangi ülkelerle komşu ve sınırları kaç kilometre? Resmî verilerle konum, uzaklık ve denize erişim bilgisi.','Özbekistan, Orta Asya’nın iki büyük nehri Amuderya ile Sirderya arasında uzanır. Beş ülkeyle kara sınırı vardır ve bölgedeki diğer dört cumhuriyetin tamamıyla komşu olan tek Orta Asya ülkesidir.
 ## Ülkenin haritadaki yeri
 Resmî verilere göre ülkenin yüzölçümü 448,9 bin km²’dir. Batıdan doğuya en uzun mesafe 1.425 km, kuzeyden güneye 930 km’dir.[^const-geo] Dünya Bankası serisi 2024 için 448.923 km² verir; iki değer birbirini doğrular.[^wb-area] Türkiye Dışişleri Bakanlığı’nın ülke künyesinde görülen 447.400 km² ise daha eski bir ölçüme dayanan, hâlâ yaygın kullanılan değerdir.[^mfa-prof]
 Toprakların biçimi haritada kolayca fark edilir: batıda Ustyurt Platosu ve Aral havzası, ortada Kızılkum Çölü, doğuda ise dağlarla çevrili Fergana Vadisi yer alır. Nüfusun büyük bölümü doğudaki ve güneydeki sulanan vadilerde yaşar.
 ## Komşu ülkeler ve sınır uzunlukları
 
-Komşu ülke | Yön | Sınır uzunluğu (km)
-Kazakistan | Kuzey ve kuzeydoğu | 2.356,31 
-Türkmenistan | Batı | 1.831,49 
-Kırgızistan | Doğu ve güneydoğu | 1.476,12 
-Tacikistan | Doğu ve güneydoğu | 1.283,2 
-Afganistan | Güney | 143 
-Toplam | – | 7.090,12 
+| Komşu ülke | Yön | Sınır uzunluğu (km)
+| Kazakistan | Kuzey ve kuzeydoğu | 2.356,31 
+| Türkmenistan | Batı | 1.831,49 
+| Kırgızistan | Doğu ve güneydoğu | 1.476,12 
+| Tacikistan | Doğu ve güneydoğu | 1.283,2 
+| Afganistan | Güney | 143 
+| Toplam | – | 7.090,12 
 
 Tablodaki uzunluklar Özbekistan’ın resmî anayasa portalından alınmıştır.[^const-geo] Sınır belirleme çalışmaları sürdüğü için farklı kurumların yayımladığı uzunluklar arasında küçük farklar bulunabilir.
 ## Denize kıyısı olmayan bir ülke
 Özbekistan’ın açık denize kıyısı yoktur. Üstelik beş komşusu da açık denize kıyısı olmayan ülkelerdir; bu yüzden bir yük, limana ulaşmak için en az iki ülke sınırı geçmek zorundadır. Hazar Denizi’ne kıyısı olan Kazakistan ve Türkmenistan bu hesapta istisna sayılmaz, çünkü Hazar okyanuslara doğal bağlantısı olmayan kapalı bir havzadır.
 Bu konum günlük hayatta iki sonuç doğurur. Birincisi, dış ticarette demiryolu ve karayolu koridorları belirleyicidir; ayrıntılar [lojistik ve ticaret altyapısı](k10-08) sayfasındadır. İkincisi, ülke tarih boyunca kervan yollarının kesiştiği bir geçiş alanı olmuştur; bunun izleri [İpek Yolu ve ticaret merkezleri](k02-02) sayfasında anlatılır.
 ## Türkiye’ye göre konum
-Özbekistan UTC+5 saat dilimindedir ve Türkiye ile arasında iki saat fark vardır: Ankara’da saat 10.00 iken Taşkent’te 12.00’dir.[^ut-tips] Yaz saati uygulaması iki ülkede de bulunmadığından bu fark yıl boyunca değişmez.','c638589fff884a70f9bf716f1da9210b') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+Özbekistan UTC+5 saat dilimindedir ve Türkiye ile arasında iki saat fark vardır: Ankara’da saat 10.00 iken Taşkent’te 12.00’dir.[^ut-tips] Yaz saati uygulaması iki ülkede de bulunmadığından bu fark yıl boyunca değişmez.','69ebe5ec13d1f9fed3ae318aebf10925') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k01-01','en','/en/discover-uzbekistan/about-uzbekistan/location-and-neighbouring-countries/','Where Uzbekistan Is and Which Countries It Borders','Where Uzbekistan is, which countries it borders and how long each border is, with official figures on area, distance and access to the sea.','Uzbekistan stretches between Central Asia’s two great rivers, the Amu Darya and the Syr Darya. It shares land borders with five countries and is the only Central Asian state that touches all four of the others.
 ## Position on the map
 Official figures give an area of 448.9 thousand km². The greatest distance is 1,425 km from west to east and 930 km from north to south.[^const-geo] The World Bank series shows 448,923 km² for 2024, which is consistent.[^wb-area] The figure of 447,400 km², found for example in the country profile of Türkiye’s foreign ministry, reflects an older measurement that is still widely quoted.[^mfa-prof]
 The shape of the country is easy to recognise. The Ustyurt Plateau and the Aral basin lie in the west, the Kyzylkum Desert fills the centre, and the Fergana Valley, ringed by mountains, forms the eastern end. Most people live in the irrigated valleys of the east and south.
 ## Neighbouring countries and border lengths
 
-Neighbour | Direction | Border length (km)
-Kazakhstan | North and north-east | 2,356.31 
-Turkmenistan | West | 1,831.49 
-Kyrgyzstan | East and south-east | 1,476.12 
-Tajikistan | East and south-east | 1,283.2 
-Afghanistan | South | 143 
-Total | – | 7,090.12 
+| Neighbour | Direction | Border length (km)
+| Kazakhstan | North and north-east | 2,356.31 
+| Turkmenistan | West | 1,831.49 
+| Kyrgyzstan | East and south-east | 1,476.12 
+| Tajikistan | East and south-east | 1,283.2 
+| Afghanistan | South | 143 
+| Total | – | 7,090.12 
 
 The lengths in the table come from Uzbekistan’s official constitution portal.[^const-geo] Demarcation work continues, so figures published by other institutions may differ slightly.
 ## A country without a sea coast
 Uzbekistan has no coast on the open sea, and neither do any of its five neighbours. Cargo must therefore cross at least two national borders to reach an ocean port. Kazakhstan and Turkmenistan do have a shoreline on the Caspian, but the Caspian is an enclosed basin with no natural outlet to the oceans.
 This has two practical consequences. First, rail and road corridors shape foreign trade; see [logistics and trade infrastructure](k10-08). Second, the territory has long been a crossing point for caravan routes, a story told in [the Silk Road and trading centres](k02-02).
 ## Position relative to Türkiye
-Uzbekistan is in the UTC+5 time zone, two hours ahead of Türkiye: when it is 10:00 in Ankara, it is 12:00 in Tashkent.[^ut-tips] Neither country changes its clocks in summer, so the difference stays the same all year.','6145de23af5cd3259abaf3dd6be15894') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+Uzbekistan is in the UTC+5 time zone, two hours ahead of Türkiye: when it is 10:00 in Ankara, it is 12:00 in Tashkent.[^ut-tips] Neither country changes its clocks in summer, so the difference stays the same all year.','47f8abc5940456bf54291337a7469ecd') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k01-01','uz','/uz/ozbekistonni-kashf-eting/ozbekiston-haqida/geografik-joylashuv-va-qoshni-davlatlar/','O‘zbekistonning geografik joylashuvi va qo‘shni davlatlari','O‘zbekiston qayerda joylashgan, qaysi davlatlar bilan chegaradosh va chegaralari qancha? Maydon, masofa va dengizga chiqish haqida rasmiy ma’lumotlar.','O‘zbekiston Markaziy Osiyoning ikki yirik daryosi — Amudaryo va Sirdaryo oralig‘ida joylashgan. U besh davlat bilan quruqlikdagi chegaraga ega va mintaqadagi qolgan to‘rt respublikaning hammasi bilan chegaradosh yagona davlatdir.
 ## Xaritadagi o‘rni
 Rasmiy ma’lumotlarga ko‘ra, mamlakat maydoni 448,9 ming km². G‘arbdan sharqqa eng katta masofa 1425 km, shimoldan janubga 930 km.[^const-geo] Jahon banki qatorida 2024-yil uchun 448 923 km² ko‘rsatilgan, ya’ni ikki qiymat bir-biriga mos.[^wb-area] Turkiya Tashqi ishlar vazirligi ma’lumotnomasidagi 447 400 km² esa avvalgi o‘lchovga asoslangan bo‘lib, hanuz ko‘p uchraydi.[^mfa-prof]
 Mamlakat shaklini xaritada tanib olish oson: g‘arbda Ustyurt platosi va Orol havzasi, markazda Qizilqum cho‘li, sharqda tog‘lar bilan o‘ralgan Farg‘ona vodiysi joylashgan. Aholining katta qismi sharq va janubdagi sug‘oriladigan vodiylarda yashaydi.
 ## Qo‘shni davlatlar va chegara uzunligi
 
-Qo‘shni davlat | Yo‘nalish | Chegara uzunligi (km)
-Qozog‘iston | Shimol va shimoli-sharq | 2 356,31 
-Turkmaniston | G‘arb | 1 831,49 
-Qirg‘iziston | Sharq va janubi-sharq | 1 476,12 
-Tojikiston | Sharq va janubi-sharq | 1 283,2 
-Afg‘oniston | Janub | 143 
-Jami | – | 7 090,12 
+| Qo‘shni davlat | Yo‘nalish | Chegara uzunligi (km)
+| Qozog‘iston | Shimol va shimoli-sharq | 2 356,31 
+| Turkmaniston | G‘arb | 1 831,49 
+| Qirg‘iziston | Sharq va janubi-sharq | 1 476,12 
+| Tojikiston | Sharq va janubi-sharq | 1 283,2 
+| Afg‘oniston | Janub | 143 
+| Jami | – | 7 090,12 
 
 Jadvaldagi uzunliklar O‘zbekiston Konstitutsiyasining rasmiy portalidan olingan.[^const-geo] Chegaralarni belgilash ishlari davom etayotgani uchun turli idoralar e’lon qilgan raqamlar biroz farq qilishi mumkin.
 ## Dengizga chiqish yo‘li yo‘q mamlakat
 O‘zbekistonning ochiq dengizga chiqish yo‘li yo‘q, beshala qo‘shnisining ham. Shu sabab yuk okean portiga yetishi uchun kamida ikki davlat chegarasini kesib o‘tishi kerak. Qozog‘iston va Turkmaniston Kaspiy bo‘yida joylashgan, biroq Kaspiy okeanga tabiiy ulanmagan yopiq havzadir.
 Bundan ikki amaliy xulosa kelib chiqadi. Birinchidan, tashqi savdoda temir yo‘l va avtomobil yo‘laklari hal qiluvchi ahamiyatga ega; batafsil: [logistika va savdo infratuzilmasi](k10-08). Ikkinchidan, bu hudud asrlar davomida karvon yo‘llari kesishgan joy bo‘lgan; bu haqda [Ipak yo‘li va savdo markazlari](k02-02) sahifasida o‘qing.
 ## Turkiyaga nisbatan joylashuvi
-O‘zbekiston UTC+5 vaqt mintaqasida, Turkiyadan ikki soat oldinda: Anqarada soat 10:00 bo‘lganda Toshkentda 12:00 bo‘ladi.[^ut-tips] Ikkala mamlakatda ham yozgi vaqtga o‘tilmaydi, shu bois farq yil davomida o‘zgarmaydi.','0ff7fa8dfb05c1b32bc24a467efa63b9') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+O‘zbekiston UTC+5 vaqt mintaqasida, Turkiyadan ikki soat oldinda: Anqarada soat 10:00 bo‘lganda Toshkentda 12:00 bo‘ladi.[^ut-tips] Ikkala mamlakatda ham yozgi vaqtga o‘tilmaydi, shu bois farq yil davomida o‘zgarmaydi.','23b2c419c891816c277f5fd1e31cefb5') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k01-01','ru','/ru/otkroyte-uzbekistan/ob-uzbekistane/raspolozhenie-i-sosednie-strany/','Где находится Узбекистан и с кем он граничит','Где расположен Узбекистан, с какими странами граничит и какова длина границ: официальные данные о площади, расстояниях и выходе к морю.','Узбекистан лежит между двумя крупнейшими реками Средней Азии — Амударьёй и Сырдарьёй. Он имеет сухопутные границы с пятью странами и единственный в регионе граничит со всеми четырьмя остальными республиками.
 ## Место на карте
 По официальным данным, площадь страны составляет 448,9 тыс. км². Наибольшая протяжённость с запада на восток — 1425 км, с севера на юг — 930 км.[^const-geo] В ряду Всемирного банка за 2024 год указано 448 923 км², то есть значения согласуются.[^wb-area] Цифра 447 400 км², которую приводит, например, МИД Турции, отражает более раннее измерение и до сих пор часто встречается в справочниках.[^mfa-prof]
 Очертания страны легко узнать. На западе находятся плато Устюрт и Приаралье, в центре — пустыня Кызылкум, на востоке — окружённая горами Ферганская долина. Большая часть населения живёт в орошаемых долинах востока и юга.
 ## Соседние страны и длина границ
 
-Соседняя страна | Направление | Длина границы (км)
-Казахстан | Север и северо-восток | 2 356,31 
-Туркменистан | Запад | 1 831,49 
-Кыргызстан | Восток и юго-восток | 1 476,12 
-Таджикистан | Восток и юго-восток | 1 283,2 
-Афганистан | Юг | 143 
-Всего | – | 7 090,12 
+| Соседняя страна | Направление | Длина границы (км)
+| Казахстан | Север и северо-восток | 2 356,31 
+| Туркменистан | Запад | 1 831,49 
+| Кыргызстан | Восток и юго-восток | 1 476,12 
+| Таджикистан | Восток и юго-восток | 1 283,2 
+| Афганистан | Юг | 143 
+| Всего | – | 7 090,12 
 
 Данные таблицы взяты с официального портала Конституции Узбекистана.[^const-geo] Работы по демаркации продолжаются, поэтому цифры разных ведомств могут немного отличаться.
 ## Страна без выхода к морю
 У Узбекистана нет выхода к открытому морю, как нет его и у всех пяти соседей. Поэтому груз на пути к океанскому порту пересекает как минимум две государственные границы. Казахстан и Туркменистан выходят к Каспию, но Каспий — замкнутый водоём без естественной связи с океаном.
 Отсюда два практических следствия. Во-первых, внешняя торговля зависит от железнодорожных и автомобильных коридоров; подробнее — на странице [«Логистика и торговая инфраструктура»](k10-08). Во-вторых, через эту территорию веками проходили караванные пути, о чём рассказывает страница [«Шёлковый путь и торговые центры»](k02-02).
 ## Относительно Турции
-Узбекистан живёт по времени UTC+5, что на два часа больше турецкого: когда в Анкаре 10:00, в Ташкенте 12:00.[^ut-tips] Ни одна из стран не переводит часы на летнее время, поэтому разница одинакова круглый год.','51b26addbc3656ca23fd7eb4abb18aa2') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+Узбекистан живёт по времени UTC+5, что на два часа больше турецкого: когда в Анкаре 10:00, в Ташкенте 12:00.[^ut-tips] Ни одна из стран не переводит часы на летнее время, поэтому разница одинакова круглый год.','707a1005480e83006dafdab8cf50b645') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k01-01','rel','k01-06') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k01-01','rel','k10-08') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k01-01','rel','k05') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k01-02','article','k01',3,365,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k01-02','article','k01',3,365,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k01-02','tr','/tr/ozbekistani-kesfedin/ozbekistan-hakkinda/iklim-ve-dogal-cografya/','Özbekistan’ın İklimi ve Doğal Coğrafyası','Özbekistan’da hava nasıl, hangi mevsimde gidilir? Karasal iklim, yağış miktarı, çöl, vadi ve dağ kuşakları hakkında kaynaklı bilgi.','Özbekistan’da yaz uzun, sıcak ve kurudur; kış ise bölgeye göre ılıman ya da sert geçer. Bu farkı yaratan, denizden uzaklık ve ülkenin çölden yüksek dağlara uzanan yer şekilleridir.
 ## Karasal iklim ne anlama gelir
 Ülkenin iklimi belirgin biçimde karasaldır: gece ile gündüz, yaz ile kış arasındaki sıcaklık farkı yüksektir. Ulusal tanıtım portalına göre en soğuk ayda sıcaklık −6 °C’nin altına inebilir, en sıcak ayda 32 °C’nin üzerine çıkar.[^ut-tips] Dünya Bankası serisinde uzun dönem ortalama yağış yılda 206 mm’dir; bu, ülkenin büyük bölümünün kurak olduğunu gösterir.[^wb-rain]
@@ -249,28 +249,28 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k01-02','rel','k01-07') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k01-02','rel','k09-06') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k01-02','rel','k09-04') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k01-03','article','k01',4,365,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k01-03','article','k01',4,365,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k01-03','tr','/tr/ozbekistani-kesfedin/ozbekistan-hakkinda/nufus-ve-demografik-yapi/','Özbekistan’ın Nüfusu ve Demografik Yapısı','Özbekistan nüfusu 2026’da kaç, hangi bölge en kalabalık, nüfus ne kadar genç? Resmî istatistik ve sayım ön sonuçlarıyla demografik yapı.','Özbekistan, Orta Asya’nın en kalabalık ülkesidir ve nüfusu hâlâ hızlı artar. Resmî kayıtlara göre 1 Temmuz 2026’da ülkede 38.519,5 bin kişi yaşıyordu; bir yıl önceye göre artış %1,7’dir.[^stat-demo]
 ## Kayıt verisi ile sayım arasındaki fark
 2026’nın başında bağımsızlık sonrası ilk nüfus sayımı yapıldı. Ön sonuçlara göre 15 Ocak 2026’daki nüfus 39.047.321’dir.[^stat-census] Aynı ay için idari kayıtlara dayanan tahmin 38.236.704’tü.[^stat-pop] Kesin sayım sonuçlarının 1 Temmuz 2027’ye kadar hazırlanması öngörülüyor; o tarihe kadar iki veri dizisini tek seri gibi kullanmamak gerekir.[^stat-demo]
 ## Bölgelere göre nüfus
 
-İdari birim | Nüfus, 1 Temmuz 2026 (bin) | Yıllık değişim (%)
-Semerkant | 4.413,7 | 1,8 
-Fergana | 4.254,2 | 1,8 
-Kaşkaderya | 3.745,6 | 2,0 
-Andican | 3.545,4 | 1,6 
-Namangan | 3.213,6 | 1,7 
-Taşkent şehri | 3.212,2 | 2,1 
-Taşkent bölgesi | 3.189,5 | 1,8 
-Surhanderya | 3.037,0 | 2,1 
-Buhara | 2.117,2 | 1,3 
-Harezm | 2.079,5 | 1,7 
-Karakalpakistan Cumhuriyeti | 2.061,5 | 1,0 
-Cizzak | 1.579,0 | 1,8 
-Nevai | 1.118,5 | 1,4 
-Sirderya | 952,6 | 1,5 
-Özbekistan | 38.519,5 | 1,7 
+| İdari birim | Nüfus, 1 Temmuz 2026 (bin) | Yıllık değişim (%)
+| Semerkant | 4.413,7 | 1,8 
+| Fergana | 4.254,2 | 1,8 
+| Kaşkaderya | 3.745,6 | 2,0 
+| Andican | 3.545,4 | 1,6 
+| Namangan | 3.213,6 | 1,7 
+| Taşkent şehri | 3.212,2 | 2,1 
+| Taşkent bölgesi | 3.189,5 | 1,8 
+| Surhanderya | 3.037,0 | 2,1 
+| Buhara | 2.117,2 | 1,3 
+| Harezm | 2.079,5 | 1,7 
+| Karakalpakistan Cumhuriyeti | 2.061,5 | 1,0 
+| Cizzak | 1.579,0 | 1,8 
+| Nevai | 1.118,5 | 1,4 
+| Sirderya | 952,6 | 1,5 
+| Özbekistan | 38.519,5 | 1,7 
 
 Tablo idari kayıtlara dayanır.[^stat-demo] Beş kişiden biri Semerkant ya da Fergana’dadır. Yüzölçümü en büyük birim olan Karakalpakistan’da ise nüfus, ülke toplamının yalnızca yaklaşık %5’idir. Ülke genelinde kilometrekareye 85,8 kişi düşer, ama bu ortalama çöl ile Fergana Vadisi arasındaki büyük farkı gizler.[^stat-demo]
 ## Kent ve kır
@@ -278,28 +278,28 @@ Kayıtlara göre nüfusun %50,9’u kentlerde, %49,1’i kırsal kesimdedir.[^st
 ## Genç bir toplum
 Dünya Bankası’na göre 2025’te nüfusun %31,3’ü 0–14 yaşındadır.[^wb-age] Yine de doğum sayısı azalmaktadır: 2026’nın ilk yarısında 373,4 bin bebek doğdu, bu sayı 2025’in aynı döneminden 32,1 bin daha düşüktür. Aynı dönemde 86,9 bin ölüm kaydedildi, doğal artış 286,5 bin oldu.[^stat-demo]
 ## Etnik yapı
-Sayımın ön sonuçlarına göre nüfusun yaklaşık %89’u Özbek’tir. En kalabalık diğer topluluklar Tacikler (1.276.941), Karakalpaklar (841.397), Kazaklar (707.329) ve Ruslardır (606.526).[^stat-census] Karakalpaklar neredeyse tümüyle kendi cumhuriyetlerinde, Rusların yarısı ise Taşkent şehrinde yaşar. Dil dağılımı için [resmî dil ve konuşulan diller](k01-04) sayfasına bakın.','a2b283ecbcd063f1f7476d5a25eee793') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+Sayımın ön sonuçlarına göre nüfusun yaklaşık %89’u Özbek’tir. En kalabalık diğer topluluklar Tacikler (1.276.941), Karakalpaklar (841.397), Kazaklar (707.329) ve Ruslardır (606.526).[^stat-census] Karakalpaklar neredeyse tümüyle kendi cumhuriyetlerinde, Rusların yarısı ise Taşkent şehrinde yaşar. Dil dağılımı için [resmî dil ve konuşulan diller](k01-04) sayfasına bakın.','c00f73dab59f1fb9316b28a926aea035') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k01-03','en','/en/discover-uzbekistan/about-uzbekistan/population-and-demographics/','Population and Demographics of Uzbekistan','How many people live in Uzbekistan in 2026, which regions are largest and how young is the country? Official records and preliminary census data.','Uzbekistan is the most populous country in Central Asia and is still growing quickly. Official records show 38,519.5 thousand residents on 1 July 2026, 1.7% more than a year earlier.[^stat-demo]
 ## Why records and the census differ
 In early 2026 the country held its first census since independence. The preliminary result is 39,047,321 people as of 15 January 2026.[^stat-census] The estimate for the same month based on administrative records was 38,236,704.[^stat-pop] Final census results are due by 1 July 2027, and until then the two datasets should not be read as one series.[^stat-demo]
 ## Population by region
 
-Administrative unit | Population, 1 July 2026 (thousand) | Annual change (%)
-Samarkand | 4,413.7 | 1.8 
-Fergana | 4,254.2 | 1.8 
-Kashkadarya | 3,745.6 | 2.0 
-Andijan | 3,545.4 | 1.6 
-Namangan | 3,213.6 | 1.7 
-Tashkent city | 3,212.2 | 2.1 
-Tashkent region | 3,189.5 | 1.8 
-Surkhandarya | 3,037.0 | 2.1 
-Bukhara | 2,117.2 | 1.3 
-Khorezm | 2,079.5 | 1.7 
-Republic of Karakalpakstan | 2,061.5 | 1.0 
-Jizzakh | 1,579.0 | 1.8 
-Navoi | 1,118.5 | 1.4 
-Syrdarya | 952.6 | 1.5 
-Uzbekistan | 38,519.5 | 1.7 
+| Administrative unit | Population, 1 July 2026 (thousand) | Annual change (%)
+| Samarkand | 4,413.7 | 1.8 
+| Fergana | 4,254.2 | 1.8 
+| Kashkadarya | 3,745.6 | 2.0 
+| Andijan | 3,545.4 | 1.6 
+| Namangan | 3,213.6 | 1.7 
+| Tashkent city | 3,212.2 | 2.1 
+| Tashkent region | 3,189.5 | 1.8 
+| Surkhandarya | 3,037.0 | 2.1 
+| Bukhara | 2,117.2 | 1.3 
+| Khorezm | 2,079.5 | 1.7 
+| Republic of Karakalpakstan | 2,061.5 | 1.0 
+| Jizzakh | 1,579.0 | 1.8 
+| Navoi | 1,118.5 | 1.4 
+| Syrdarya | 952.6 | 1.5 
+| Uzbekistan | 38,519.5 | 1.7 
 
 The table uses administrative records.[^stat-demo] More than one person in five lives in Samarkand or Fergana region. Karakalpakstan, the largest unit by area, holds only about 5% of the national total. Average density is 85.8 people per square kilometre, but that average hides the huge gap between the desert and the Fergana Valley.[^stat-demo]
 ## Town and country
@@ -307,28 +307,28 @@ According to the records, 50.9% of residents live in urban areas and 49.1% in ru
 ## A young society
 World Bank data show that 31.3% of the population was aged 0–14 in 2025.[^wb-age] Births are nevertheless falling: 373.4 thousand children were born in the first half of 2026, 32.1 thousand fewer than in the same months of 2025. With 86.9 thousand deaths, natural growth came to 286.5 thousand.[^stat-demo]
 ## Ethnic composition
-In the preliminary census results about 89% of residents are Uzbeks. The next largest groups are Tajiks (1,276,941), Karakalpaks (841,397), Kazakhs (707,329) and Russians (606,526).[^stat-census] Almost all Karakalpaks live in their own republic, and half of all Russians live in Tashkent city. For language use, see [official and spoken languages](k01-04).','b8aa84491c00a60e7837456a528237f1') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+In the preliminary census results about 89% of residents are Uzbeks. The next largest groups are Tajiks (1,276,941), Karakalpaks (841,397), Kazakhs (707,329) and Russians (606,526).[^stat-census] Almost all Karakalpaks live in their own republic, and half of all Russians live in Tashkent city. For language use, see [official and spoken languages](k01-04).','bd950d8d8d70a2804d1274eb918b90fe') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k01-03','uz','/uz/ozbekistonni-kashf-eting/ozbekiston-haqida/aholi-va-demografik-tuzilma/','O‘zbekiston aholisi va demografik tuzilmasi','2026-yilda O‘zbekiston aholisi qancha, qaysi hudud eng gavjum, aholi qanchalik yosh? Rasmiy statistika va aholini ro‘yxatga olish natijalari.','O‘zbekiston Markaziy Osiyodagi eng ko‘p aholili davlat bo‘lib, aholisi hamon tez o‘smoqda. Rasmiy hisobga ko‘ra, 2026-yil 1-iyulda mamlakatda 38 519,5 ming kishi yashagan, bu bir yil avvalgidan 1,7 % ko‘p.[^stat-demo]
 ## Hisob va ro‘yxatga olish nega farq qiladi
 2026-yil boshida mustaqillik davridagi ilk aholini ro‘yxatga olish o‘tkazildi. Dastlabki natijaga ko‘ra, 2026-yil 15-yanvar holatiga aholi soni 39 047 321 kishi.[^stat-census] Ma’muriy reyestrlar asosida shu oy uchun berilgan baho 38 236 704 edi.[^stat-pop] Yakuniy natijalar 2027-yil 1-iyulgacha tayyorlanishi kerak; ungacha ikki ma’lumot to‘plamini bitta qator deb o‘qimaslik lozim.[^stat-demo]
 ## Hududlar bo‘yicha aholi
 
-Hudud | Aholi, 2026-yil 1-iyul (ming kishi) | Yillik o‘zgarish (%)
-Samarqand | 4 413,7 | 1,8 
-Farg‘ona | 4 254,2 | 1,8 
-Qashqadaryo | 3 745,6 | 2,0 
-Andijon | 3 545,4 | 1,6 
-Namangan | 3 213,6 | 1,7 
-Toshkent shahri | 3 212,2 | 2,1 
-Toshkent viloyati | 3 189,5 | 1,8 
-Surxondaryo | 3 037,0 | 2,1 
-Buxoro | 2 117,2 | 1,3 
-Xorazm | 2 079,5 | 1,7 
-Qoraqalpog‘iston Respublikasi | 2 061,5 | 1,0 
-Jizzax | 1 579,0 | 1,8 
-Navoiy | 1 118,5 | 1,4 
-Sirdaryo | 952,6 | 1,5 
-O‘zbekiston | 38 519,5 | 1,7 
+| Hudud | Aholi, 2026-yil 1-iyul (ming kishi) | Yillik o‘zgarish (%)
+| Samarqand | 4 413,7 | 1,8 
+| Farg‘ona | 4 254,2 | 1,8 
+| Qashqadaryo | 3 745,6 | 2,0 
+| Andijon | 3 545,4 | 1,6 
+| Namangan | 3 213,6 | 1,7 
+| Toshkent shahri | 3 212,2 | 2,1 
+| Toshkent viloyati | 3 189,5 | 1,8 
+| Surxondaryo | 3 037,0 | 2,1 
+| Buxoro | 2 117,2 | 1,3 
+| Xorazm | 2 079,5 | 1,7 
+| Qoraqalpog‘iston Respublikasi | 2 061,5 | 1,0 
+| Jizzax | 1 579,0 | 1,8 
+| Navoiy | 1 118,5 | 1,4 
+| Sirdaryo | 952,6 | 1,5 
+| O‘zbekiston | 38 519,5 | 1,7 
 
 Jadval ma’muriy hisob ma’lumotlariga asoslangan.[^stat-demo] Har besh kishidan bittasidan ko‘prog‘i Samarqand yoki Farg‘ona viloyatida yashaydi. Maydoni eng katta Qoraqalpog‘istonda esa aholining atigi 5 % ga yaqini istiqomat qiladi. O‘rtacha zichlik har km² ga 85,8 kishi, biroq bu raqam cho‘l bilan Farg‘ona vodiysi orasidagi katta farqni ko‘rsatmaydi.[^stat-demo]
 ## Shahar va qishloq
@@ -336,28 +336,28 @@ Hisobga ko‘ra, aholining 50,9 % i shaharlarda, 49,1 % i qishloqlarda yashaydi.
 ## Yosh jamiyat
 Jahon banki ma’lumotiga ko‘ra, 2025-yilda aholining 31,3 % ini 0–14 yoshdagilar tashkil etgan.[^wb-age] Shunga qaramay, tug‘ilish kamaymoqda: 2026-yilning birinchi yarmida 373,4 ming bola tug‘ilgan, bu 2025-yilning shu davridan 32,1 mingga kam. Shu davrda 86,9 ming kishi vafot etgan, tabiiy o‘sish 286,5 mingni tashkil qilgan.[^stat-demo]
 ## Etnik tarkib
-Ro‘yxatga olishning dastlabki natijalariga ko‘ra, aholining 89 % ga yaqini o‘zbeklar. Keyingi yirik guruhlar — tojiklar (1 276 941), qoraqalpoqlar (841 397), qozoqlar (707 329) va ruslar (606 526).[^stat-census] Qoraqalpoqlarning deyarli barchasi o‘z respublikasida, ruslarning yarmi Toshkent shahrida yashaydi. Tillar haqida [davlat tili va so‘zlashuv tillari](k01-04) sahifasida o‘qing.','61223c9e1ed4664154af300d2eb29813') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+Ro‘yxatga olishning dastlabki natijalariga ko‘ra, aholining 89 % ga yaqini o‘zbeklar. Keyingi yirik guruhlar — tojiklar (1 276 941), qoraqalpoqlar (841 397), qozoqlar (707 329) va ruslar (606 526).[^stat-census] Qoraqalpoqlarning deyarli barchasi o‘z respublikasida, ruslarning yarmi Toshkent shahrida yashaydi. Tillar haqida [davlat tili va so‘zlashuv tillari](k01-04) sahifasida o‘qing.','2354d6d622b28f2a466bc5c1afb5debe') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k01-03','ru','/ru/otkroyte-uzbekistan/ob-uzbekistane/naselenie-i-demografiya/','Население и демография Узбекистана','Сколько людей живёт в Узбекистане в 2026 году, какие регионы самые населённые и насколько молода страна: статистика и итоги переписи.','Узбекистан — самая населённая страна Средней Азии, и её население продолжает быстро расти. По официальному учёту, на 1 июля 2026 года здесь жили 38 519,5 тыс. человек, на 1,7 % больше, чем годом ранее.[^stat-demo]
 ## Почему учёт и перепись расходятся
 В начале 2026 года прошла первая перепись за годы независимости. По предварительным итогам, на 15 января 2026 года в стране насчитали 39 047 321 человека.[^stat-census] Оценка по административным реестрам на тот же месяц составляла 38 236 704.[^stat-pop] Окончательные итоги должны подготовить к 1 июля 2027 года; до этого два набора данных нельзя считать одним рядом.[^stat-demo]
 ## Население по регионам
 
-Регион | Население на 1 июля 2026 г. (тыс.) | Изменение за год (%)
-Самаркандская | 4 413,7 | 1,8 
-Ферганская | 4 254,2 | 1,8 
-Кашкадарьинская | 3 745,6 | 2,0 
-Андижанская | 3 545,4 | 1,6 
-Наманганская | 3 213,6 | 1,7 
-город Ташкент | 3 212,2 | 2,1 
-Ташкентская область | 3 189,5 | 1,8 
-Сурхандарьинская | 3 037,0 | 2,1 
-Бухарская | 2 117,2 | 1,3 
-Хорезмская | 2 079,5 | 1,7 
-Республика Каракалпакстан | 2 061,5 | 1,0 
-Джизакская | 1 579,0 | 1,8 
-Навоийская | 1 118,5 | 1,4 
-Сырдарьинская | 952,6 | 1,5 
-Узбекистан | 38 519,5 | 1,7 
+| Регион | Население на 1 июля 2026 г. (тыс.) | Изменение за год (%)
+| Самаркандская | 4 413,7 | 1,8 
+| Ферганская | 4 254,2 | 1,8 
+| Кашкадарьинская | 3 745,6 | 2,0 
+| Андижанская | 3 545,4 | 1,6 
+| Наманганская | 3 213,6 | 1,7 
+| город Ташкент | 3 212,2 | 2,1 
+| Ташкентская область | 3 189,5 | 1,8 
+| Сурхандарьинская | 3 037,0 | 2,1 
+| Бухарская | 2 117,2 | 1,3 
+| Хорезмская | 2 079,5 | 1,7 
+| Республика Каракалпакстан | 2 061,5 | 1,0 
+| Джизакская | 1 579,0 | 1,8 
+| Навоийская | 1 118,5 | 1,4 
+| Сырдарьинская | 952,6 | 1,5 
+| Узбекистан | 38 519,5 | 1,7 
 
 Таблица построена на данных административного учёта.[^stat-demo] Более пятой части жителей приходится на Самаркандскую и Ферганскую области. В Каракалпакстане, крупнейшем по площади регионе, живёт лишь около 5 % населения. Средняя плотность — 85,8 человека на км², но за этой цифрой скрыт огромный разрыв между пустыней и Ферганской долиной.[^stat-demo]
 ## Город и село
@@ -365,25 +365,25 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 ## Молодое общество
 По данным Всемирного банка, в 2025 году дети до 14 лет составляли 31,3 % населения.[^wb-age] Рождаемость при этом снижается: за первое полугодие 2026 года родилось 373,4 тыс. детей, на 32,1 тыс. меньше, чем годом ранее. Умерло 86,9 тыс. человек, естественный прирост составил 286,5 тыс.[^stat-demo]
 ## Этнический состав
-По предварительным итогам переписи, около 89 % жителей — узбеки. Далее следуют таджики (1 276 941), каракалпаки (841 397), казахи (707 329) и русские (606 526).[^stat-census] Почти все каракалпаки живут в своей республике, а половина русских — в Ташкенте. О языках читайте на странице [«Государственный язык и языки общения»](k01-04).','d1e14edf450844fc2b621873f940ffa9') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+По предварительным итогам переписи, около 89 % жителей — узбеки. Далее следуют таджики (1 276 941), каракалпаки (841 397), казахи (707 329) и русские (606 526).[^stat-census] Почти все каракалпаки живут в своей республике, а половина русских — в Ташкенте. О языках читайте на странице [«Государственный язык и языки общения»](k01-04).','ee931437b35fbd222bec1e8deb3fd9ff') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k01-03','rel','k01-04') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k01-03','rel','k01-06') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k01-03','rel','k03-07') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k01-04','article','k01',5,365,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k01-04','article','k01',5,365,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k01-04','tr','/tr/ozbekistani-kesfedin/ozbekistan-hakkinda/resmi-dil-ve-konusulan-diller/','Özbekistan’ın Resmî Dili ve Konuşulan Diller','Özbekistan’da hangi dil konuşulur, Rusça ne kadar yaygın, Türkçe bilen anlaşabilir mi? Sayım verileri ve dil yasasıyla açıklama.','Özbekistan’ın devlet dili Özbekçedir. Rusça şehirlerde ve iş hayatında yaygın bir iletişim dili olarak varlığını sürdürür; bazı bölgelerde Tacikçe, Karakalpakça ve Kazakça da günlük dildir.
 ## Özbekçenin yasal konumu
 Anayasa’nın 4. maddesi devlet dilinin Özbekçe olduğunu belirtir ve ülkede yaşayan bütün halkların dil, gelenek ve göreneklerine saygı gösterileceğini güvence altına alır.[^const] Devlet dili yasası ilk kez 21 Ekim 1989’da, yani bağımsızlıktan önce kabul edilmiş, 21 Aralık 1995’te yeni biçimini almıştır. Yasaya göre şehir, köy, meydan ve sokak adlarının tek bir ulusal biçimi vardır ve bu biçim devlet dilindedir.[^lex-lang]
 ## 2026 sayımında ana diller
 
-Ana dil | Kişi | Pay (%)
-Özbekçe | 35.654.647 | 91,3 
-Karakalpakça | 910.462 | 2,3 
-Tacikçe | 851.326 | 2,2 
-Rusça | 787.493 | 2,0 
-Kazakça | 561.316 | 1,4 
-Türkmence | 114.274 | 0,3 
-Kırgızca | 79.559 | 0,2 
-Diğer | 88.244 | 0,2 
+| Ana dil | Kişi | Pay (%)
+| Özbekçe | 35.654.647 | 91,3 
+| Karakalpakça | 910.462 | 2,3 
+| Tacikçe | 851.326 | 2,2 
+| Rusça | 787.493 | 2,0 
+| Kazakça | 561.316 | 1,4 
+| Türkmence | 114.274 | 0,3 
+| Kırgızca | 79.559 | 0,2 
+| Diğer | 88.244 | 0,2 
 
 Rakamlar, sayımın ön sonuçlarında kişilerin temel iletişim dili olarak bildirdiği dili gösterir; paylar toplam 39.047.321 kişi üzerinden hesaplanmıştır.[^stat-census] Tablo yalnızca ana dili sayar. Rusçayı ikinci dil olarak kullananlar burada görünmediği için, tablo Rusçanın iş hayatındaki gerçek ağırlığını olduğundan düşük gösterir.
 ## Hangi alfabe kullanılır
@@ -393,21 +393,21 @@ Rakamlar, sayımın ön sonuçlarında kişilerin temel iletişim dili olarak bi
 ## Uygulamada dil seçimi
 - **Resmî başvuru:** belgelerin Özbekçe hazırlanması ya da onaylı çevirisi istenebilir.
 - **İş yazışması:** Taşkent’te Rusça ve İngilizce yaygındır; ilk iletişimde karşı tarafın dilini sormak en güvenli yoldur.
-- **Seyahat:** Semerkant ve Buhara’da Tacikçe, Nukus’ta Karakalpakça da duyarsınız.','a64e4f6567eca6ca998a72c57c4c64db') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+- **Seyahat:** Semerkant ve Buhara’da Tacikçe, Nukus’ta Karakalpakça da duyarsınız.','1e80c8281ca97bea6dcc79283d4c2884') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k01-04','en','/en/discover-uzbekistan/about-uzbekistan/official-and-spoken-languages/','Official and Spoken Languages of Uzbekistan','Which languages are spoken in Uzbekistan, how common Russian is and which alphabet is used, based on the language law and 2026 census data.','Uzbek is the state language of Uzbekistan. Russian remains a common working language in cities and business, while Tajik, Karakalpak and Kazakh are everyday languages in some regions.
 ## The legal status of Uzbek
 Article 4 of the Constitution names Uzbek as the state language and commits the state to respect the languages, customs and traditions of all peoples living in the country.[^const] The State Language Law was first adopted on 21 October 1989, before independence, and received its current wording on 21 December 1995. Under the law, towns, villages, squares and streets each have a single national form of their name, given in the state language.[^lex-lang]
 ## Mother tongues in the 2026 census
 
-Mother tongue | People | Share (%)
-Uzbek | 35,654,647 | 91.3 
-Karakalpak | 910,462 | 2.3 
-Tajik | 851,326 | 2.2 
-Russian | 787,493 | 2.0 
-Kazakh | 561,316 | 1.4 
-Turkmen | 114,274 | 0.3 
-Kyrgyz | 79,559 | 0.2 
-Other | 88,244 | 0.2 
+| Mother tongue | People | Share (%)
+| Uzbek | 35,654,647 | 91.3 
+| Karakalpak | 910,462 | 2.3 
+| Tajik | 851,326 | 2.2 
+| Russian | 787,493 | 2.0 
+| Kazakh | 561,316 | 1.4 
+| Turkmen | 114,274 | 0.3 
+| Kyrgyz | 79,559 | 0.2 
+| Other | 88,244 | 0.2 
 
 The figures show the main language of communication reported in the preliminary census results; shares are calculated from the total of 39,047,321 people.[^stat-census] The table counts mother tongue only. People who use Russian as a second language are not visible in it, so it understates the role Russian plays in business.
 ## Which alphabet is used
@@ -417,21 +417,21 @@ Uzbek and Turkish belong to the same family and share many words. Numbers such a
 ## Choosing a language in practice
 - **Official applications:** documents may have to be prepared in Uzbek or submitted with a certified translation.
 - **Business correspondence:** Russian and English are common in Tashkent; asking which language the other side prefers is the safest start.
-- **Travel:** you will also hear Tajik in Samarkand and Bukhara and Karakalpak in Nukus.','9322b787b3dd88c89aee17ee1259f798') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+- **Travel:** you will also hear Tajik in Samarkand and Bukhara and Karakalpak in Nukus.','26b8126c1f1cfacc7e46162b9c18d038') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k01-04','uz','/uz/ozbekistonni-kashf-eting/ozbekiston-haqida/davlat-tili-va-sozlashuv-tillari/','O‘zbekistonning davlat tili va so‘zlashuv tillari','O‘zbekistonda qaysi tillarda so‘zlashiladi, rus tili qanchalik keng tarqalgan, qaysi alifbo ishlatiladi? Til qonuni va 2026-yil ma’lumotlari.','O‘zbekistonning davlat tili — o‘zbek tili. Rus tili shaharlarda va biznesda keng qo‘llanadigan muloqot tili bo‘lib qolmoqda, ayrim hududlarda esa tojik, qoraqalpoq va qozoq tillarida so‘zlashiladi.
 ## O‘zbek tilining huquqiy maqomi
 Konstitutsiyaning 4-moddasiga ko‘ra davlat tili o‘zbek tilidir; davlat mamlakatda yashovchi barcha millat va elatlarning tili, urf-odati va an’analariga hurmatni ta’minlaydi.[^const] Davlat tili haqidagi qonun dastlab 1989-yil 21-oktabrda, ya’ni mustaqillikdan oldin qabul qilingan va 1995-yil 21-dekabrda yangi tahrirda tasdiqlangan. Qonunga ko‘ra, shahar, qishloq, maydon va ko‘chalar yagona milliy nomga ega bo‘lib, davlat tilida ataladi.[^lex-lang]
 ## 2026-yilgi ro‘yxatda ona tillari
 
-Ona tili | Kishi | Ulushi (%)
-O‘zbek | 35 654 647 | 91,3 
-Qoraqalpoq | 910 462 | 2,3 
-Tojik | 851 326 | 2,2 
-Rus | 787 493 | 2,0 
-Qozoq | 561 316 | 1,4 
-Turkman | 114 274 | 0,3 
-Qirg‘iz | 79 559 | 0,2 
-Boshqa | 88 244 | 0,2 
+| Ona tili | Kishi | Ulushi (%)
+| O‘zbek | 35 654 647 | 91,3 
+| Qoraqalpoq | 910 462 | 2,3 
+| Tojik | 851 326 | 2,2 
+| Rus | 787 493 | 2,0 
+| Qozoq | 561 316 | 1,4 
+| Turkman | 114 274 | 0,3 
+| Qirg‘iz | 79 559 | 0,2 
+| Boshqa | 88 244 | 0,2 
 
 Raqamlar ro‘yxatga olishning dastlabki natijalarida odamlar asosiy muloqot tili deb ko‘rsatgan tilni bildiradi; ulushlar jami 39 047 321 kishiga nisbatan hisoblangan.[^stat-census] Jadvalda faqat ona tili hisobga olingan. Rus tilini ikkinchi til sifatida ishlatadiganlar unda ko‘rinmaydi, shuning uchun jadval bu tilning ish hayotidagi haqiqiy o‘rnini to‘liq aks ettirmaydi.
 ## Qaysi alifbo ishlatiladi
@@ -441,21 +441,21 @@ O‘zbek va turk tillari bir oilaga mansub va umumiy so‘zlari ko‘p: “bir�
 ## Amalda qaysi tilni tanlash kerak
 - **Rasmiy murojaat:** hujjatlarni o‘zbek tilida tayyorlash yoki tasdiqlangan tarjimasini ilova qilish talab etilishi mumkin.
 - **Ish yozishmalari:** Toshkentda rus va ingliz tillari keng tarqalgan; hamkordan qaysi til qulayligini so‘rash eng to‘g‘ri yo‘l.
-- **Sayohat:** Samarqand va Buxoroda tojikcha, Nukusda qoraqalpoqcha so‘zlashuvni ham eshitasiz.','b30753c3eb75a3826253ae237ea9e74f') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+- **Sayohat:** Samarqand va Buxoroda tojikcha, Nukusda qoraqalpoqcha so‘zlashuvni ham eshitasiz.','ad34169fd77ee1fa14af1228be81d362') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k01-04','ru','/ru/otkroyte-uzbekistan/ob-uzbekistane/gosudarstvennyy-yazyk-i-yazyki-obshcheniya/','Государственный язык Узбекистана и языки общения','На каких языках говорят в Узбекистане, насколько распространён русский и какой алфавит используется: закон о языке и данные переписи 2026 года.','Государственный язык Узбекистана — узбекский. Русский остаётся распространённым рабочим языком в городах и бизнесе, а в отдельных регионах в быту говорят на таджикском, каракалпакском и казахском.
 ## Правовой статус узбекского
 Статья 4 Конституции закрепляет узбекский как государственный язык и гарантирует уважение к языкам, обычаям и традициям всех народов страны.[^const] Закон о государственном языке впервые приняли 21 октября 1989 года, ещё до независимости, а действующую редакцию он получил 21 декабря 1995 года. По закону у городов, кишлаков, площадей и улиц есть единственное национальное название на государственном языке.[^lex-lang]
 ## Родные языки по переписи 2026 года
 
-Родной язык | Человек | Доля (%)
-Узбекский | 35 654 647 | 91,3 
-Каракалпакский | 910 462 | 2,3 
-Таджикский | 851 326 | 2,2 
-Русский | 787 493 | 2,0 
-Казахский | 561 316 | 1,4 
-Туркменский | 114 274 | 0,3 
-Киргизский | 79 559 | 0,2 
-Другие | 88 244 | 0,2 
+| Родной язык | Человек | Доля (%)
+| Узбекский | 35 654 647 | 91,3 
+| Каракалпакский | 910 462 | 2,3 
+| Таджикский | 851 326 | 2,2 
+| Русский | 787 493 | 2,0 
+| Казахский | 561 316 | 1,4 
+| Туркменский | 114 274 | 0,3 
+| Киргизский | 79 559 | 0,2 
+| Другие | 88 244 | 0,2 
 
 Цифры показывают основной язык общения, который люди указали при переписи (предварительные итоги); доли рассчитаны от общей численности 39 047 321 человек.[^stat-census] В таблице учтён только родной язык. Те, для кого русский — второй язык, в ней не видны, поэтому она занижает его реальную роль в деловой жизни.
 ## Какой алфавит используется
@@ -465,11 +465,11 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 ## Какой язык выбрать на практике
 - **Официальные обращения:** документы могут потребовать на узбекском либо с заверенным переводом.
 - **Деловая переписка:** в Ташкенте распространены русский и английский; надёжнее всего сразу спросить, какой язык удобен партнёру.
-- **Поездки:** в Самарканде и Бухаре вы услышите и таджикский, в Нукусе — каракалпакский.','49d73508681ffb35a67dc8707fc0d3e4') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+- **Поездки:** в Самарканде и Бухаре вы услышите и таджикский, в Нукусе — каракалпакский.','cb8098919d2113e4a277d08bd3ef9f75') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k01-04','rel','k01-03') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k01-04','rel','k07-08') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k01-04','rel','k12-04') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k01-05','article','k01',6,365,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k01-05','article','k01',6,365,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k01-05','tr','/tr/ozbekistani-kesfedin/ozbekistan-hakkinda/bayrak-arma-ve-milli-simgeler/','Özbekistan’ın Bayrağı, Arması ve Millî Simgeleri','Özbekistan bayrağındaki renkler, hilal ve on iki yıldız ne anlama gelir? Arma, marş ve kabul tarihleriyle devlet simgeleri rehberi.','Özbekistan’ın üç devlet simgesi vardır: bayrak, arma ve marş. Üçü de bağımsızlığın ilk iki yılında kabul edildi ve ülkenin tarihine, doğasına ve inanç kültürüne gönderme yapar.
 ## Bayrak
 Devlet bayrağı yasası 18 Kasım 1991’de, Yüksek Konsey’in sekizinci oturumunda kabul edildi.[^const-sym] Bayrak; mavi, beyaz ve yeşil üç yatay şeritten oluşur, şeritleri iki ince kırmızı çizgi ayırır. Sol üstte beyaz bir hilal ve on iki yıldız bulunur.
@@ -545,25 +545,25 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k01-05','rel','k03-02') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k01-05','rel','k02-07') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k01-05','rel','k11-01') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k01-06','article','k01',7,365,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k01-06','article','k01',7,365,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k01-06','tr','/tr/ozbekistani-kesfedin/ozbekistan-hakkinda/idari-yapi-ve-bolgeler/','Özbekistan’ın İdari Yapısı ve Bölgeleri','Özbekistan kaç bölgeden oluşur, merkezleri hangi şehirlerdir? 12 bölge, Karakalpakistan Cumhuriyeti ve Taşkent şehri için tablo ve açıklama.','Özbekistan 14 üst düzey idari birimden oluşur: 12 bölge, Karakalpakistan Cumhuriyeti ve bölge statüsündeki Taşkent şehri. Yerel yönetimle ya da ticari dağıtımla ilgilenen herkes için bu ayrım temel haritadır.
 ## 14 idari birim
 
-İdari birim | Merkez | Yüzölçümü (bin km²)
-Karakalpakistan Cumhuriyeti | Nukus | 166,6 
-Andican | Andican | 4,24 
-Buhara | Buhara | 40,3 
-Cizzak | Cizzak | 21,4 
-Kaşkaderya | Karşı | 28,6 
-Nevai | Nevai | 110,99 
-Namangan | Namangan | 7,44 
-Semerkant | Semerkant | 16,77 
-Surhanderya | Tirmiz | 20,1 
-Sirderya | Gülistan | 4,3 
-Taşkent bölgesi | Nurafşan | 15,6 
-Fergana | Fergana | 6,76 
-Harezm | Ürgenç | 6,05 
-Taşkent şehri | – | 0,33 
+| İdari birim | Merkez | Yüzölçümü (bin km²)
+| Karakalpakistan Cumhuriyeti | Nukus | 166,6 
+| Andican | Andican | 4,24 
+| Buhara | Buhara | 40,3 
+| Cizzak | Cizzak | 21,4 
+| Kaşkaderya | Karşı | 28,6 
+| Nevai | Nevai | 110,99 
+| Namangan | Namangan | 7,44 
+| Semerkant | Semerkant | 16,77 
+| Surhanderya | Tirmiz | 20,1 
+| Sirderya | Gülistan | 4,3 
+| Taşkent bölgesi | Nurafşan | 15,6 
+| Fergana | Fergana | 6,76 
+| Harezm | Ürgenç | 6,05 
+| Taşkent şehri | – | 0,33 
 
 Yüzölçümleri anayasa portalındaki resmî listeden alınmıştır.[^const-geo] Aynı liste Taşkent bölgesinin merkezi olarak hâlâ Taşkent şehrini gösterir; bölge yönetiminin merkezi ise 2017’den beri Nurafşan’dır. Ülkenin turizm portalı da 14 idari birimi doğrular.[^ut-regions]
 En büyük birim olan Karakalpakistan, tek başına ülke topraklarının üçte birinden fazlasını kaplar. Nevai ile birlikte ikisi ülkenin yaklaşık %62’sini oluşturur, ama nüfusun küçük bir bölümünü barındırır. Andican ise en küçük bölgelerden biri olmasına karşın en yoğun nüfuslu yerlerdendir; nüfus tablosu [demografi sayfasındadır](k01-03).
@@ -575,25 +575,25 @@ Bölgeler tuman denilen ilçelere ve şehirlere ayrılır. Bölge, ilçe ve şeh
 - **Taşkent şehri** ile **Taşkent bölgesi** iki ayrı idari birimdir; başvuru yapılacak kurum da farklıdır.
 - **Hive**, Harezm bölgesindedir ama bölge merkezi Ürgenç’tir.
 - **Şehrisebz**, Kaşkaderya bölgesindedir; bölge merkezi Karşı’dır.
-Her bölgenin ekonomisi ve gezilecek yerleri [şehirler ve bölgeler](k05) kategorisinde, hâkimliklerin işleyişi [yerel yönetim](k11-06) sayfasında anlatılır.','5ac72b1627a4c28e37cdc2a7d62fc7ed') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+Her bölgenin ekonomisi ve gezilecek yerleri [şehirler ve bölgeler](k05) kategorisinde, hâkimliklerin işleyişi [yerel yönetim](k11-06) sayfasında anlatılır.','f26779efc0fb83e7437aa652f59faeab') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k01-06','en','/en/discover-uzbekistan/about-uzbekistan/administrative-structure-and-regions/','Administrative Structure and Regions of Uzbekistan','How many regions Uzbekistan has and where their centres are: a table of the 12 regions, the Republic of Karakalpakstan and Tashkent city.','Uzbekistan consists of 14 top-level units: 12 regions, the Republic of Karakalpakstan and Tashkent city, which has the status of a region. It is the basic map for anyone dealing with local government or planning distribution.
 ## The 14 administrative units
 
-Administrative unit | Centre | Area (thousand km²)
-Republic of Karakalpakstan | Nukus | 166.6 
-Andijan | Andijan | 4.24 
-Bukhara | Bukhara | 40.3 
-Jizzakh | Jizzakh | 21.4 
-Kashkadarya | Karshi | 28.6 
-Navoi | Navoi | 110.99 
-Namangan | Namangan | 7.44 
-Samarkand | Samarkand | 16.77 
-Surkhandarya | Termez | 20.1 
-Syrdarya | Gulistan | 4.3 
-Tashkent region | Nurafshon | 15.6 
-Fergana | Fergana | 6.76 
-Khorezm | Urgench | 6.05 
-Tashkent city | – | 0.33 
+| Administrative unit | Centre | Area (thousand km²)
+| Republic of Karakalpakstan | Nukus | 166.6 
+| Andijan | Andijan | 4.24 
+| Bukhara | Bukhara | 40.3 
+| Jizzakh | Jizzakh | 21.4 
+| Kashkadarya | Karshi | 28.6 
+| Navoi | Navoi | 110.99 
+| Namangan | Namangan | 7.44 
+| Samarkand | Samarkand | 16.77 
+| Surkhandarya | Termez | 20.1 
+| Syrdarya | Gulistan | 4.3 
+| Tashkent region | Nurafshon | 15.6 
+| Fergana | Fergana | 6.76 
+| Khorezm | Urgench | 6.05 
+| Tashkent city | – | 0.33 
 
 Areas come from the official list on the constitution portal.[^const-geo] That list still names Tashkent city as the centre of Tashkent region, although the regional administration has been based in Nurafshon since 2017. The national tourism portal confirms the count of 14 units.[^ut-regions]
 Karakalpakstan, the largest unit, covers more than a third of the country on its own. Together with Navoi it makes up about 62% of the territory but holds a small share of the population. Andijan, by contrast, is one of the smallest regions and one of the most densely settled; the population table is on the [demographics page](k01-03).
@@ -605,25 +605,25 @@ Regions are divided into districts, called tuman, and cities. A **khokim** (gove
 - **Tashkent city** and **Tashkent region** are separate units, with separate offices for applications.
 - **Khiva** is in Khorezm region, but the regional centre is Urgench.
 - **Shakhrisabz** is in Kashkadarya region, whose centre is Karshi.
-The economy and sights of each region are covered in [cities and regions](k05), and the work of khokimiyats in [local government](k11-06).','898d90f7746397d789f31380403477bc') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+The economy and sights of each region are covered in [cities and regions](k05), and the work of khokimiyats in [local government](k11-06).','5c642818f534cf5210299cc5c1bc7c41') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k01-06','uz','/uz/ozbekistonni-kashf-eting/ozbekiston-haqida/mamuriy-tuzilma-va-hududlar/','O‘zbekistonning ma’muriy tuzilishi va hududlari','O‘zbekistonda nechta viloyat bor va markazlari qayerda? 12 viloyat, Qoraqalpog‘iston Respublikasi va Toshkent shahri bo‘yicha jadval.','O‘zbekiston yuqori darajadagi 14 ta hududdan iborat: 12 viloyat, Qoraqalpog‘iston Respublikasi va viloyat maqomidagi Toshkent shahri. Mahalliy hokimiyat bilan ishlaydigan yoki savdo tarmog‘ini rejalashtirayotganlar uchun bu asosiy xarita.
 ## 14 ta ma’muriy hudud
 
-Hudud | Markaz | Maydoni (ming km²)
-Qoraqalpog‘iston Respublikasi | Nukus | 166,6 
-Andijon | Andijon | 4,24 
-Buxoro | Buxoro | 40,3 
-Jizzax | Jizzax | 21,4 
-Qashqadaryo | Qarshi | 28,6 
-Navoiy | Navoiy | 110,99 
-Namangan | Namangan | 7,44 
-Samarqand | Samarqand | 16,77 
-Surxondaryo | Termiz | 20,1 
-Sirdaryo | Guliston | 4,3 
-Toshkent viloyati | Nurafshon | 15,6 
-Farg‘ona | Farg‘ona | 6,76 
-Xorazm | Urganch | 6,05 
-Toshkent shahri | – | 0,33 
+| Hudud | Markaz | Maydoni (ming km²)
+| Qoraqalpog‘iston Respublikasi | Nukus | 166,6 
+| Andijon | Andijon | 4,24 
+| Buxoro | Buxoro | 40,3 
+| Jizzax | Jizzax | 21,4 
+| Qashqadaryo | Qarshi | 28,6 
+| Navoiy | Navoiy | 110,99 
+| Namangan | Namangan | 7,44 
+| Samarqand | Samarqand | 16,77 
+| Surxondaryo | Termiz | 20,1 
+| Sirdaryo | Guliston | 4,3 
+| Toshkent viloyati | Nurafshon | 15,6 
+| Farg‘ona | Farg‘ona | 6,76 
+| Xorazm | Urganch | 6,05 
+| Toshkent shahri | – | 0,33 
 
 Maydonlar Konstitutsiya portalidagi rasmiy ro‘yxatdan olingan.[^const-geo] Ro‘yxatda Toshkent viloyati markazi sifatida hanuz Toshkent shahri ko‘rsatilgan, viloyat hokimligi esa 2017-yildan beri Nurafshonda joylashgan. Milliy sayyohlik portali ham 14 ta hudud borligini tasdiqlaydi.[^ut-regions]
 Eng yirik hudud — Qoraqalpog‘istonning o‘zi mamlakatning uchdan bir qismidan ko‘prog‘ini egallaydi. Navoiy viloyati bilan birga ular hududning qariyb 62 % ini tashkil etadi, ammo aholining oz qismi shu yerda yashaydi. Andijon esa eng kichik va eng zich viloyatlardan biri; aholi jadvali [demografiya sahifasida](k01-03).
@@ -635,25 +635,25 @@ Viloyatlar tuman va shaharlarga bo‘linadi. Viloyat, tuman va shaharni **hokim*
 - **Toshkent shahri** va **Toshkent viloyati** — alohida hududlar, murojaat qilinadigan idoralar ham boshqa.
 - **Xiva** Xorazm viloyatida joylashgan, lekin viloyat markazi — Urganch.
 - **Shahrisabz** Qashqadaryo viloyatida, viloyat markazi esa Qarshi.
-Har bir hudud iqtisodiyoti va diqqatga sazovor joylari [shaharlar va hududlar](k05) bo‘limida, hokimliklar faoliyati [mahalliy boshqaruv](k11-06) sahifasida yoritilgan.','954c5f3b734a0eeb037b254d7b398209') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+Har bir hudud iqtisodiyoti va diqqatga sazovor joylari [shaharlar va hududlar](k05) bo‘limida, hokimliklar faoliyati [mahalliy boshqaruv](k11-06) sahifasida yoritilgan.','0d54869ce03325b43a54a534016b46f6') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k01-06','ru','/ru/otkroyte-uzbekistan/ob-uzbekistane/administrativnoe-ustroystvo-i-regiony/','Административное устройство и регионы Узбекистана','Сколько областей в Узбекистане и где их центры: таблица 12 областей, Республики Каракалпакстан и города Ташкента с пояснениями.','Узбекистан состоит из 14 регионов верхнего уровня: 12 областей, Республики Каракалпакстан и города Ташкента, приравненного к области. Это основная карта для всех, кто работает с местной властью или планирует сбыт.
 ## 14 регионов
 
-Регион | Центр | Площадь (тыс. км²)
-Республика Каракалпакстан | Нукус | 166,6 
-Андижанская | Андижан | 4,24 
-Бухарская | Бухара | 40,3 
-Джизакская | Джизак | 21,4 
-Кашкадарьинская | Карши | 28,6 
-Навоийская | Навои | 110,99 
-Наманганская | Наманган | 7,44 
-Самаркандская | Самарканд | 16,77 
-Сурхандарьинская | Термез | 20,1 
-Сырдарьинская | Гулистан | 4,3 
-Ташкентская область | Нурафшан | 15,6 
-Ферганская | Фергана | 6,76 
-Хорезмская | Ургенч | 6,05 
-город Ташкент | – | 0,33 
+| Регион | Центр | Площадь (тыс. км²)
+| Республика Каракалпакстан | Нукус | 166,6 
+| Андижанская | Андижан | 4,24 
+| Бухарская | Бухара | 40,3 
+| Джизакская | Джизак | 21,4 
+| Кашкадарьинская | Карши | 28,6 
+| Навоийская | Навои | 110,99 
+| Наманганская | Наманган | 7,44 
+| Самаркандская | Самарканд | 16,77 
+| Сурхандарьинская | Термез | 20,1 
+| Сырдарьинская | Гулистан | 4,3 
+| Ташкентская область | Нурафшан | 15,6 
+| Ферганская | Фергана | 6,76 
+| Хорезмская | Ургенч | 6,05 
+| город Ташкент | – | 0,33 
 
 Площади взяты из официального списка на портале Конституции.[^const-geo] В нём центром Ташкентской области всё ещё назван Ташкент, хотя областная администрация с 2017 года находится в Нурафшане. Национальный туристический портал также подтверждает число 14.[^ut-regions]
 Каракалпакстан, крупнейший регион, один занимает более трети страны. Вместе с Навоийской областью он составляет около 62 % территории, но живёт там малая часть населения. Андижанская область, напротив, одна из самых маленьких и густонаселённых; таблица населения — на [странице о демографии](k01-03).
@@ -665,21 +665,21 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 - **Город Ташкент** и **Ташкентская область** — разные регионы, и обращаться нужно в разные ведомства.
 - **Хива** находится в Хорезмской области, но областной центр — Ургенч.
 - **Шахрисабз** расположен в Кашкадарьинской области, центр которой — Карши.
-Об экономике и достопримечательностях регионов рассказывает раздел [«Города и регионы»](k05), о работе хокимиятов — страница [«Местное управление»](k11-06).','ca493642a7c7ae5db9da603a6925f57b') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+Об экономике и достопримечательностях регионов рассказывает раздел [«Города и регионы»](k05), о работе хокимиятов — страница [«Местное управление»](k11-06).','9a9512ad4090d8671bfbb269cb32143c') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k01-06','rel','k05') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k01-06','rel','k11-06') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k01-06','rel','k01-03') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k01-07','article','k01',8,365,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k01-07','article','k01',8,365,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k01-07','tr','/tr/ozbekistani-kesfedin/ozbekistan-hakkinda/dogal-kaynaklar-ve-cevre/','Özbekistan’ın Doğal Kaynakları ve Çevre Sorunları','Özbekistan’da hangi madenler var, su neden kıt, Aral Gölü’ne ne oldu? Altın, doğal gaz, su kullanımı ve korunan alanlara dair veriler.','Özbekistan altın, doğal gaz, bakır ve uranyum bakımından zengin, su bakımından ise kırılgan bir ülkedir. Bu iki gerçek hem ekonomiyi hem de çevre politikasını biçimlendirir.
 ## Yer altı kaynakları
 
-Kaynak | Üretim, 2024
-Doğal gaz | 44,6 milyar m³
-Kömür | 8,2 milyon ton
-Petrol | 0,7 milyon ton
-Bakır | 150.000 ton
-Altın | 120 ton
-Uranyum (2023) | 3.800 ton
+| Kaynak | Üretim, 2024
+| Doğal gaz | 44,6 milyar m³
+| Kömür | 8,2 milyon ton
+| Petrol | 0,7 milyon ton
+| Bakır | 150.000 ton
+| Altın | 120 ton
+| Uranyum (2023) | 3.800 ton
 
 Üretim rakamları ABD Uluslararası Ticaret İdaresi’nin ülke rehberindendir; uranyum değeri 2023’e, diğerleri 2024’e aittir.[^ita-min] Aynı kaynak doğal gaz rezervini 1,84 trilyon m³ olarak verir. Buna rağmen artan talep ve azalan üretim yüzünden ülke 2023’te gaz ihracatçısı olmaktan çıkıp ithalatçı konumuna geçmiştir.[^ita-min]
 Anayasa’ya göre toprak, yer altı kaynakları, su, bitki ve hayvan varlığı ulusal servettir ve devletin koruması altındadır.[^lex-const]
@@ -688,17 +688,17 @@ Anayasa’ya göre toprak, yer altı kaynakları, su, bitki ve hayvan varlığı
 ## Aral Gölü
 1960’lardan itibaren iki nehrin suyunun büyük ölçekte sulamaya yönlendirilmesi, Aral Gölü’nün küçülmesine yol açtı. Eski bir balıkçı limanı olan Moynak bugün kıyıdan uzakta, kurumuş göl tabanının kenarındadır. Açığa çıkan tuzlu zemin toz fırtınalarına neden olur; ülke bu alanda saksaul gibi dayanıklı bitkiler dikmektedir. Bölge hakkında [Karakalpakistan](k05-07) sayfasında daha fazla bilgi bulabilirsiniz.
 ## Korunan alanlar ve ormanlar
-1 Ocak 2026’da korunan alanların toplamı 5.359,3 bin hektardı; 2010’a göre 6,5 kat artmıştır. Bunun %69,2’si Karakalpakistan’dadır.[^stat-prot] Orman alanı ise ülke yüzölçümünün yaklaşık %8,8’idir (2024).[^wb-forest] Korunan alan artışı, ormanlaşmadan çok çöl ve bozkır ekosistemlerinin koruma altına alınmasıyla ilgilidir.','3706af6058ce33181dc3ebc922d3e76a') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+1 Ocak 2026’da korunan alanların toplamı 5.359,3 bin hektardı; 2010’a göre 6,5 kat artmıştır. Bunun %69,2’si Karakalpakistan’dadır.[^stat-prot] Orman alanı ise ülke yüzölçümünün yaklaşık %8,8’idir (2024).[^wb-forest] Korunan alan artışı, ormanlaşmadan çok çöl ve bozkır ekosistemlerinin koruma altına alınmasıyla ilgilidir.','52a4f866cddf6923277246ce9deca8c8') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k01-07','en','/en/discover-uzbekistan/about-uzbekistan/natural-resources-and-environment/','Natural Resources and Environment of Uzbekistan','Which minerals Uzbekistan has, why water is scarce and what happened to the Aral Sea, with data on gold, gas, water use and protected areas.','Uzbekistan is rich in gold, natural gas, copper and uranium but vulnerable when it comes to water. Both facts shape its economy and its environmental policy.
 ## Mineral resources
 
-Resource | Output, 2024
-Natural gas | 44.6 billion m³
-Coal | 8.2 million tonnes
-Oil | 0.7 million tonnes
-Copper | 150,000 tonnes
-Gold | 120 tonnes
-Uranium (2023) | 3,800 tonnes
+| Resource | Output, 2024
+| Natural gas | 44.6 billion m³
+| Coal | 8.2 million tonnes
+| Oil | 0.7 million tonnes
+| Copper | 150,000 tonnes
+| Gold | 120 tonnes
+| Uranium (2023) | 3,800 tonnes
 
 Output figures come from the country guide of the U.S. International Trade Administration; the uranium value is for 2023 and the rest are for 2024.[^ita-min] The same source puts natural gas reserves at 1.84 trillion m³. Even so, rising demand and falling output turned the country from a gas exporter into an importer in 2023.[^ita-min]
 Under the Constitution, land, minerals, water, flora and fauna are national wealth and are protected by the state.[^lex-const]
@@ -707,17 +707,17 @@ In 2025 a total of 45.5 billion m³ was withdrawn from water sources, 0.6% more 
 ## The Aral Sea
 From the 1960s, large-scale diversion of the two rivers for irrigation caused the Aral Sea to shrink. Muynak, once a fishing port, now stands at the edge of the dried seabed, far from the shore. The exposed salty ground feeds dust storms, and the country is planting hardy species such as saxaul to hold it in place. More about the area is on the [Karakalpakstan](k05-07) page.
 ## Protected areas and forests
-On 1 January 2026 protected areas covered 5,359.3 thousand hectares, 6.5 times more than in 2010. Karakalpakstan accounts for 69.2% of the total.[^stat-prot] Forests cover about 8.8% of the land area (2024).[^wb-forest] The growth in protected land therefore reflects desert and steppe ecosystems brought under protection more than new forest.','96b0025562a2e5b139a0c1fa5e714bf5') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+On 1 January 2026 protected areas covered 5,359.3 thousand hectares, 6.5 times more than in 2010. Karakalpakstan accounts for 69.2% of the total.[^stat-prot] Forests cover about 8.8% of the land area (2024).[^wb-forest] The growth in protected land therefore reflects desert and steppe ecosystems brought under protection more than new forest.','8b811f6fc73cc944a65cb723059cfce7') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k01-07','uz','/uz/ozbekistonni-kashf-eting/ozbekiston-haqida/tabiiy-boyliklar-va-atrof-muhit/','O‘zbekistonning tabiiy boyliklari va atrof-muhiti','O‘zbekistonda qanday foydali qazilmalar bor, suv nega tanqis, Orol dengiziga nima bo‘ldi? Oltin, gaz, suv va muhofaza hududlari.','O‘zbekiston oltin, tabiiy gaz, mis va uranga boy, suv masalasida esa zaif mamlakat. Bu ikki holat uning iqtisodiyotini ham, ekologik siyosatini ham belgilaydi.
 ## Yer osti boyliklari
 
-Boylik | Qazib olish, 2024-yil
-Tabiiy gaz | 44,6 mlrd m³
-Ko‘mir | 8,2 mln tonna
-Neft | 0,7 mln tonna
-Mis | 150 000 tonna
-Oltin | 120 tonna
-Uran (2023-yil) | 3 800 tonna
+| Boylik | Qazib olish, 2024-yil
+| Tabiiy gaz | 44,6 mlrd m³
+| Ko‘mir | 8,2 mln tonna
+| Neft | 0,7 mln tonna
+| Mis | 150 000 tonna
+| Oltin | 120 tonna
+| Uran (2023-yil) | 3 800 tonna
 
 Qazib olish raqamlari AQSh Xalqaro savdo boshqarmasining mamlakat qo‘llanmasidan olingan; uran bo‘yicha 2023-yil, qolganlari bo‘yicha 2024-yil ma’lumoti berilgan.[^ita-min] Shu manbada tabiiy gaz zaxirasi 1,84 trln m³ deb ko‘rsatilgan. Shunga qaramay, talab oshib, qazib olish kamaygani sababli mamlakat 2023-yilda gaz eksportchisidan importchiga aylandi.[^ita-min]
 Konstitutsiyaga ko‘ra yer, yer osti boyliklari, suv, o‘simlik va hayvonot dunyosi umummilliy boylik bo‘lib, davlat muhofazasidadir.[^lex-const]
@@ -726,17 +726,17 @@ Konstitutsiyaga ko‘ra yer, yer osti boyliklari, suv, o‘simlik va hayvonot du
 ## Orol dengizi
 1960-yillardan boshlab ikki daryo suvining katta miqdorda sug‘orishga yo‘naltirilishi Orol dengizining qurishiga olib keldi. Bir paytlar baliqchilar porti bo‘lgan Mo‘ynoq endi qirg‘oqdan uzoqda, qurigan dengiz tubining chetida turibdi. Ochilib qolgan sho‘r yer chang bo‘ronlarini keltirib chiqaradi; mamlakat uni mustahkamlash uchun saksovul kabi chidamli o‘simliklar ekmoqda. Hudud haqida [Qoraqalpog‘iston](k05-07) sahifasida batafsil o‘qing.
 ## Muhofaza hududlari va o‘rmonlar
-2026-yil 1-yanvar holatiga muhofaza etiladigan hududlar 5359,3 ming gektarni tashkil etgan, bu 2010-yildagidan 6,5 barobar ko‘p. Uning 69,2 % i Qoraqalpog‘istonda.[^stat-prot] O‘rmonlar quruqlik maydonining 8,8 % ga yaqinini egallaydi (2024).[^wb-forest] Demak, o‘sish yangi o‘rmonlardan ko‘ra cho‘l va dasht ekotizimlari muhofazaga olingani bilan bog‘liq.','802c37a9ac8e33ddad21bb624981b7f1') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+2026-yil 1-yanvar holatiga muhofaza etiladigan hududlar 5359,3 ming gektarni tashkil etgan, bu 2010-yildagidan 6,5 barobar ko‘p. Uning 69,2 % i Qoraqalpog‘istonda.[^stat-prot] O‘rmonlar quruqlik maydonining 8,8 % ga yaqinini egallaydi (2024).[^wb-forest] Demak, o‘sish yangi o‘rmonlardan ko‘ra cho‘l va dasht ekotizimlari muhofazaga olingani bilan bog‘liq.','30750f2d31b766f58f8b1d1c9c7abdce') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k01-07','ru','/ru/otkroyte-uzbekistan/ob-uzbekistane/prirodnye-resursy-i-ekologiya/','Природные ресурсы и экология Узбекистана','Какие полезные ископаемые есть в Узбекистане, почему не хватает воды и что случилось с Аральским морем: данные о добыче и охране природы.','Узбекистан богат золотом, природным газом, медью и ураном, но уязвим из-за нехватки воды. Эти два обстоятельства определяют и экономику, и экологическую политику страны.
 ## Полезные ископаемые
 
-Ресурс | Добыча, 2024 г.
-Природный газ | 44,6 млрд м³
-Уголь | 8,2 млн т
-Нефть | 0,7 млн т
-Медь | 150 000 т
-Золото | 120 т
-Уран (2023 г.) | 3 800 т
+| Ресурс | Добыча, 2024 г.
+| Природный газ | 44,6 млрд м³
+| Уголь | 8,2 млн т
+| Нефть | 0,7 млн т
+| Медь | 150 000 т
+| Золото | 120 т
+| Уран (2023 г.) | 3 800 т
 
 Данные о добыче взяты из странового справочника Управления международной торговли США; по урану — за 2023 год, по остальным ресурсам — за 2024-й.[^ita-min] Запасы природного газа там же оцениваются в 1,84 трлн м³. Тем не менее из-за роста спроса и падения добычи страна в 2023 году превратилась из экспортёра газа в импортёра.[^ita-min]
 По Конституции земля, недра, вода, растительный и животный мир являются общенациональным богатством и охраняются государством.[^lex-const]
@@ -745,11 +745,11 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 ## Аральское море
 С 1960-х годов воду двух рек в больших объёмах направляли на орошение, и Арал начал мелеть. Муйнак, бывший рыболовецкий порт, теперь стоит у края высохшего дна, далеко от берега. Обнажившийся солёный грунт поднимается пыльными бурями; чтобы закрепить его, страна высаживает саксаул и другие стойкие растения. Подробнее о регионе — на странице [«Каракалпакстан»](k05-07).
 ## Охраняемые территории и леса
-На 1 января 2026 года охраняемые территории занимали 5359,3 тыс. га — в 6,5 раза больше, чем в 2010 году. На Каракалпакстан приходится 69,2 % этой площади.[^stat-prot] Леса покрывают около 8,8 % суши (2024 год).[^wb-forest] То есть рост охраняемых земель связан прежде всего с пустынными и степными экосистемами, а не с новыми лесами.','615f05add4479d4edac50f31fcac8b90') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+На 1 января 2026 года охраняемые территории занимали 5359,3 тыс. га — в 6,5 раза больше, чем в 2010 году. На Каракалпакстан приходится 69,2 % этой площади.[^stat-prot] Леса покрывают около 8,8 % суши (2024 год).[^wb-forest] То есть рост охраняемых земель связан прежде всего с пустынными и степными экосистемами, а не с новыми лесами.','d2ade42624c46b630f83b56e01821508') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k01-07','rel','k01-02') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k01-07','rel','k05-07') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k01-07','rel','k10-02') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k01-08','article','k01',9,365,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k01-08','article','k01',9,365,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k01-08','tr','/tr/ozbekistani-kesfedin/ozbekistan-hakkinda/ulke-profili-ve-temel-bilgiler/','Özbekistan Ülke Profili: Para Birimi, Saat Dilimi ve Temel Bilgiler','Özbekistan’ın para birimi, saat farkı, telefon kodu, resmî tatilleri ve temel göstergeleri tek tabloda; her satırda kaynak ve tarih var.','Seyahat, yazışma ya da ilk pazar araştırması için gereken temel bilgiler bu sayfada özetlenir. Zamanla değişen her değerin yanında ait olduğu tarih yazar.
 ## Kısa künye
 | Bilgi | Değer |
@@ -869,7 +869,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k01-08','rel','k06-05') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k01-08','rel','k10-01') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k01-08','rel','k09-01') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k02','category','k02',10,365,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k02','category','k02',10,365,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k02','tr','/tr/ozbekistani-kesfedin/tarih-ve-medeniyet/','Özbekistan’da Tarih ve Medeniyet','Soğd kentlerinden Timurlulara, hanlıklardan bağımsızlığa Özbekistan tarihi: dönemler, şehirler, bilginler ve mimari miras için rehber.','Bugünkü Özbekistan toprakları, iki nehir arasında kurulan şehirler, kervan yolları ve art arda gelen devletlerle biçimlendi. Bu bölüm, o uzun geçmişi dönem dönem ve sade bir dille anlatır.
 ## Neden bu kadar katmanlı bir tarih
 Amuderya ile Sirderya arasındaki bölge, Arapça kaynaklarda Maveraünnehir, yani “nehrin ötesi” diye geçer. Sulanabilen vadiler yerleşik hayatı, bozkır ise göçebe toplulukları besledi. Şehirli Soğd ve Harezm kültürü, Türk hanedanları, İslam medeniyeti, Moğol ve Timurlu dönemleri aynı şehirlerde üst üste yaşandı. Semerkant için UNESCO’nun kullandığı “kültürlerin kavşağı” ifadesi bu durumu özetler.[^whc-samarkand]
@@ -930,7 +930,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 Если тема для вас новая, хорошую основу дадут страницы [«Древняя история»](k02-01) и [«Исторические государства»](k02-04). Тем, кто готовится к поездке, пригодится [«Архитектурное наследие»](k02-08): там видно, памятники какой эпохи ждут в каждом городе. Интересующимся тюркской историей — страница [«Связи с тюркским миром»](k02-03).
 ## Как мы указываем даты
 Для ранних эпох источники нередко называют разные годы одного события. Спорные даты мы не выдаём за точные, а о приблизительных говорим прямо. Мы также не переносим нынешние границы в прошлое: земли Согда, Хорезма или Темуридов не совпадают с территорией современного Узбекистана.','01ffd3d024065467a02561a3168a58fc') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k02-01','article','k02',11,365,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k02-01','article','k02',11,365,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k02-01','tr','/tr/ozbekistani-kesfedin/tarih-ve-medeniyet/antik-tarih/','Özbekistan’ın Antik Tarihi','Teşiktaş’taki Neandertal çocuktan Soğd kentlerine ve Kuşan dönemine, Özbekistan topraklarının İslam öncesi tarihi ve önemli kazı yerleri.','Özbekistan topraklarında insan izleri Orta Paleolitik’e kadar iner. Yazılı tarih başladığında bölgede üç kültür alanı belirginleşmişti: Zerefşan boyunca Soğd, aşağı Amuderya’da Harezm ve güneyde Baktriya.
 ## Tarih öncesi: Teşiktaş
 Arkeolog A. P. Okladnikov, 1938’de Surhanderya’daki Teşiktaş Mağarası’nda neredeyse eksiksiz bir çocuk kafatası buldu. Sonraki biçimsel ve moleküler incelemeler çocuğun Neandertal olduğunu gösterdi. Buluntu, Neandertallerin yayıldığı alanın en doğudaki önemli kayıtlarından biridir.[^harv-tesh] Yaşı konusunda kaynaklar farklı değerler verdiği için burada tek bir yıl belirtmiyoruz.
@@ -990,7 +990,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k02-01','rel','k02-02') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k02-01','rel','k02-08') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k02-01','rel','k05-06') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k02-02','article','k02',12,365,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k02-02','article','k02',12,365,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k02-02','tr','/tr/ozbekistani-kesfedin/tarih-ve-medeniyet/ipek-yolu-ve-ticaret-merkezleri/','İpek Yolu ve Özbekistan’daki Ticaret Merkezleri','İpek Yolu Özbekistan’dan nasıl geçiyordu, Soğd tüccarları neden önemliydi? Zerefşan–Karakum Koridoru, kervansaraylar ve ticaret kubbeleri.','İpek Yolu tek bir yol değil, Çin’den Akdeniz’e uzanan yollar ağıydı. Özbekistan’ın vaha şehirleri bu ağda malların, haberlerin ve fikirlerin el değiştirdiği duraklardı.
 ## Zerefşan–Karakum Koridoru
 UNESCO, 2023’te Özbekistan, Tacikistan ve Türkmenistan’ın ortak başvurusu olan “İpek Yolları: Zerefşan–Karakum Koridoru”nu Dünya Mirası Listesi’ne aldı. Koridor 866 km uzunluğundadır; dağları, nehir vadilerini ve çölü birbirine bağlayan 34 bileşenden oluşur. Batı ucu Merv Vahası’dır.[^whc-silk]
@@ -1054,7 +1054,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k02-02','rel','k09-05') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k02-02','rel','k02-01') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k02-02','rel','k05-03') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k02-03','article','k02',13,365,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k02-03','article','k02',13,365,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k02-03','tr','/tr/ozbekistani-kesfedin/tarih-ve-medeniyet/turk-dunyasiyla-tarihi-baglar/','Özbekistan’ın Türk Dünyasıyla Tarihî Bağları','Göktürklerden Karahanlılara, Nevai’den bugüne Özbekistan’ın Türk dünyasıyla ortak tarihi, edebî dili ve kültürel mirası.','Özbekistan, Türk tarihinin yalnızca bir durağı değil, dil ve edebiyatının biçimlendiği merkezlerden biridir. Bu sayfa ortak geçmişi siyasi olaylardan çok kalıcı izleri üzerinden anlatır.
 ## Türk varlığının başlangıcı
 6. yüzyılda Göktürk Kağanlığı batıya doğru genişleyince Soğd şehirleri onun etki alanına girdi. Şehirleri Soğdlar yönetiyor ve ticareti onlar yürütüyordu; askerî ve siyasi üstünlük ise Türk kağanlarındaydı. Bu iş bölümü, yerleşik ve göçebe dünyaların birlikte yaşadığı uzun bir dönemi başlattı.
@@ -1118,7 +1118,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k02-03','rel','k12-04') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k02-03','rel','k02-04') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k02-03','rel','k01-04') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k02-04','article','k02',14,365,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k02-04','article','k02',14,365,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k02-04','tr','/tr/ozbekistani-kesfedin/tarih-ve-medeniyet/tarihi-devletler-ve-hanliklar/','Özbekistan Topraklarındaki Tarihî Devletler ve Hanlıklar','Samanilerden Harezmşahlara, Buhara, Hive ve Hokand hanlıklarına: Özbekistan topraklarında kurulan başlıca devletler ve dönemleri.','Bugünkü Özbekistan’ın sınırları 20. yüzyılda çizildi. Ondan önceki bin yılda aynı şehirler farklı hanedanların başkenti ya da eyaleti oldu; bu sayfa o devletleri sırasıyla tanıtır.
 ## Başlıca devletler
 | Devlet | Dönem (yaklaşık) | Merkez |
@@ -1202,7 +1202,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k02-04','rel','k02-05') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k02-04','rel','k02-07') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k02-04','rel','k05-04') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k02-05','article','k02',15,365,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k02-05','article','k02',15,365,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k02-05','tr','/tr/ozbekistani-kesfedin/tarih-ve-medeniyet/emir-timur-ve-timurlular-donemi/','Emir Timur ve Timurlular Dönemi','Emir Timur kimdi, Timurlular Semerkant’a ve sanata ne kattı? Şehrisebz, Registan, Uluğ Bey ve dönemin mirası için dengeli bir anlatım.','Emir Timur, Özbekistan’ın ulusal hafızasındaki en önemli tarihî kişiliktir. Kurduğu devlet hem büyük yıkımların hem de Orta Asya’nın en parlak sanat ve bilim döneminin adıdır.
 ## Şehrisebz’den Semerkant’a
 Timur, bugünkü Şehrisebz (eski adıyla Keş) yakınlarında dünyaya geldi. 1370’te iktidarı ele aldı ve Semerkant’ı başkent yaptı.[^iran-buk] Doğduğu şehri de ihmal etmedi: 1380’de yapımına başlanan Aksaray’ın dev giriş kapısının kalıntıları bugün hâlâ ayaktadır. UNESCO, Harezm’in fethinden sonra oradan getirilen ustaların bu sarayda çalıştırıldığını aktarır.[^whc-shakh]
@@ -1250,7 +1250,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k02-05','rel','k02-06') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k02-05','rel','k02-08') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k02-05','rel','k05-02') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k02-06','article','k02',16,365,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k02-06','article','k02',16,365,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k02-06','tr','/tr/ozbekistani-kesfedin/tarih-ve-medeniyet/bilim-insanlari-ve-medeniyet-mirasi/','Bilim İnsanları ve Özbekistan’ın Medeniyet Mirası','Harezmî, Biruni, İbn Sina ve Uluğ Bey bugünkü Özbekistan topraklarında doğdu ya da çalıştı. Kim hangi alana ne kattı? Kaynaklı özet.','“Algoritma” sözcüğü, Harezmli bir matematikçinin adından gelir. Bugünkü Özbekistan toprakları 9. ile 15. yüzyıllar arasında matematikten tıbba, astronomiden hadise pek çok alanda iz bırakan bilginler yetiştirdi.
 ## Dört büyük ad
 | Bilgin | Yaşadığı dönem | Alanı | Bölgeyle bağı |
@@ -1330,7 +1330,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k02-06','rel','k02-05') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k02-06','rel','k03-08') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k02-06','rel','k07-03') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k02-07','article','k02',17,365,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k02-07','article','k02',17,365,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k02-07','tr','/tr/ozbekistani-kesfedin/tarih-ve-medeniyet/yakin-donem-tarihi-ve-bagimsizlik/','Özbekistan’ın Yakın Dönem Tarihi ve Bağımsızlığı','1924’te kurulan cumhuriyetten 1991 bağımsızlığına ve 2023 Anayasası’na Özbekistan’ın yakın tarihi; önemli tarihler ve dönüm noktaları.','Özbekistan adını taşıyan ilk devlet yapısı 1924’te Sovyetler Birliği içinde kuruldu. Ülke 1991’de bağımsız oldu. Bugünkü sınırlar, şehirler ve kurumlar büyük ölçüde bu iki tarih arasında şekillendi.
 ## Dönüm noktaları
 | Tarih | Olay |
@@ -1410,7 +1410,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k02-07','rel','k11-01') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k02-07','rel','k12-01') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k02-07','rel','k01-05') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k02-08','article','k02',18,365,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k02-08','article','k02',18,365,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k02-08','tr','/tr/ozbekistani-kesfedin/tarih-ve-medeniyet/mimari-ve-tarihi-miras/','Özbekistan’ın Mimari ve Tarihî Mirası','Özbekistan’daki UNESCO Dünya Mirası alanları, Registan’dan İçankale’ye başlıca yapılar ve medrese, minare, eyvan gibi mimari terimler.','Mavi kubbeler ülkenin en tanınan görüntüsüdür, ama Özbekistan’ın mimarisi bundan ibaret değildir. Kerpiç kaleler, ahşap direkli camiler ve Sovyet dönemi modernizmi de aynı mirasın parçasıdır.
 ## UNESCO Dünya Mirası Listesi’ndeki alanlar
 | Alan | Yıl | Tür |
@@ -1502,7 +1502,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k02-08','rel','k09-07') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k02-08','rel','k02-05') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k02-08','rel','k05-02') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k03','category','k03',19,365,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k03','category','k03',19,365,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k03','tr','/tr/ozbekistani-kesfedin/kultur-ve-gelenekler/','Özbekistan’da Kültür ve Yaşam','Özbekistan kültürünü tanıyın: gelenekler, bayramlar, misafirperverlik, ipek ve seramik, müzik, aile hayatı ve edebiyat için kaynaklı rehber.','Özbek kültürü müzede duran bir geçmiş değildir. Mahalle düğününde, çay sofrasında ve ipek tezgâhında her gün yeniden yaşanır. Bu bölüm o günlük hayatın kurallarını, sanatlarını ve inceliklerini tanıtır.
 ## Yaşayan miras
 UNESCO’nun Somut Olmayan Kültürel Miras listelerinde Özbekistan’la ilişkili 20 unsur vardır.[^ich-uz] Aralarında pilav kültürü, şaşmakom müziği, Harezm’in Lazgi dansı, bahşi destancılığı, seramik ve nakış bulunur. Bir bölümü yalnızca Özbekistan’a, bir bölümü komşu ülkelere ve Türkiye’ye ortaktır.
@@ -1563,7 +1563,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 | От Навои до Кадыри | [Литература](k03-08) |
 ## Региональные различия
 Единого шаблона узбекской культуры нет. В Бухаре и Самарканде сильно таджикское и персидское влияние. Хорезмский диалект близок к огузским языкам, Каракалпакстан хранит степные традиции. Ферганская долина известна ремёслами, Ташкент — многокультурной городской жизнью. Любые обобщения стоит читать с поправкой на эти различия. То, что привычно в одной области, в другой может удивить; надёжнее всего смотреть на хозяев и вежливо спрашивать о непонятном.','ea62e21651d4a2ef8bc6cf57239a6514') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k03-01','article','k03',20,365,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k03-01','article','k03',20,365,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k03-01','tr','/tr/ozbekistani-kesfedin/kultur-ve-gelenekler/gelenek-ve-gorenekler/','Özbekistan’da Gelenek ve Görenekler','Özbekistan’da beşik töreni, sünnet ve nikâh düğünleri, sabah pilavı ve selamlaşma gibi gelenekler nasıl yaşanır, misafirden ne beklenir?','Özbekistan’da hayatın dönüm noktaları yalnızca aile içinde değil, komşularla birlikte karşılanır. Doğum, sünnet, evlilik ve cenaze, mahallenin ortak sorumluluğu sayılır.
 ## Çocukluğun törenleri
 **Beşik töyi**, yeni doğan bebeğin ilk kez beşiğe yatırılmasıyla yapılan kutlamadır. Annenin ailesi beşik, giysi ve tatlı getirir; yaşlı kadınlar bebeği dualarla beşiğe yerleştirir. Erkek çocuklar için **sünnet töyi** düzenlenir. Kalabalık bir sofra kurulur, akrabalar çocuğa armağan verir.
@@ -1627,7 +1627,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k03-01','rel','k03-03') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k03-01','rel','k03-07') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k03-01','rel','k03-02') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k03-02','article','k03',21,365,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k03-02','article','k03',21,365,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k03-02','tr','/tr/ozbekistani-kesfedin/kultur-ve-gelenekler/milli-bayramlar-ve-kutlamalar/','Özbekistan’da Millî Bayramlar ve Kültürel Kutlamalar','Özbekistan’da resmî tatil günleri hangileri? İş Kanunu’ndaki liste, dinî bayramlar, Nevruz gelenekleri ve seyahat planı için ipuçları.','Özbekistan’da çalışılmayan resmî bayram günlerini İş Kanunu’nun 208. maddesi belirler. Bunların yedisi sabit tarihlidir; iki dinî bayramın günü ise her yıl ay takvimine göre değişir.
 ## Resmî tatil günleri
 | Tarih | Bayram |
@@ -1715,7 +1715,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k03-02','rel','k03-01') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k03-02','rel','k04-08') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k03-02','rel','k06-07') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k03-03','article','k03',22,365,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k03-03','article','k03',22,365,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k03-03','tr','/tr/ozbekistani-kesfedin/kultur-ve-gelenekler/misafirperverlik-ve-sofra-adabi/','Özbekistan’da Misafirperverlik ve Sofra Adabı','Bir Özbek evine davet edildiniz mi? Oturma düzeni, çay ikramı, ekmek kuralları, hediye seçimi ve kaçınılacak davranışlar için pratik rehber.','Özbekistan’da misafir, evin bereketi sayılır. Tanımadığınız birinin sizi çaya çağırması sıradan bir nezakettir; daveti kabul edince uymanız gereken birkaç basit kural vardır.
 ## Kapıdan sofraya
 Ayakkabılar girişte çıkarılır. Büyüklere önce selam verilir. Sofra, alçak bir masaya ya da yere serilen örtüye, yani **dasturhan**a kurulur. Kapıdan en uzak yer, “tör”, en saygın köşedir ve genellikle en yaşlı kişiye ya da misafire ayrılır. Ev sahibi göstermeden bu yere oturmayın.
@@ -1779,7 +1779,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k03-03','rel','k04-08') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k03-03','rel','k03-01') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k03-03','rel','k09-08') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k03-04','article','k03',23,365,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k03-04','article','k03',23,365,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k03-04','tr','/tr/ozbekistani-kesfedin/kultur-ve-gelenekler/geleneksel-kiyafetler-ve-tekstil/','Geleneksel Özbek Kıyafetleri ve Tekstil','Atlas ile adras arasındaki fark nedir, ikat nasıl boyanır, doppi neyi anlatır? Özbek ipeği, nakışı ve gerçek el işini ayırt etme ipuçları.','Özbekistan’ın en tanınan kumaşı, desenleri sanki suya düşmüş gibi titreşen ikat ipeğidir. Bugün Margilan’daki tezgâhlardan dünyanın moda evlerine uzanan bu kumaşın kökleri Geç Antik Çağ’a iner.[^ich-01254]
 ## İkat nasıl yapılır
 İkatta kumaş değil, iplik boyanır. Çözgü iplikleri dokumadan önce desene göre bölüm bölüm bağlanır ve her renk için ayrı ayrı boyaya batırılır. Yerel adı **abrbandi**, “bulut bağlama” demektir. Renklerin kenarlarındaki yumuşak geçiş bu yöntemden gelir.
@@ -1843,7 +1843,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k03-04','rel','k03-06') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k03-04','rel','k05-05') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k03-04','rel','k03-05') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k03-05','article','k03',24,365,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k03-05','article','k03',24,365,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k03-05','tr','/tr/ozbekistani-kesfedin/kultur-ve-gelenekler/muzik-dans-ve-sahne-sanatlari/','Özbekistan’da Müzik, Dans ve Sahne Sanatları','Şaşmakom nedir, Lazgi nereden gelir, bahşi kimdir? Özbek müziği, dansları, çalgıları ve sahne sanatları için dinleme ve izleme rehberi.','Özbek müziğini anlamanın kısa yolu iki ucu dinlemektir: saraylarda olgunlaşan ağırbaşlı şaşmakom ve Harezm meydanlarında bütün bedeni harekete geçiren Lazgi.
 ## Klasik gelenek: şaşmakom
 Adı “altı makam” demektir. Çalgısal girişin ardından **nasr** adı verilen ana sözlü bölüm gelir; tek ses ya da topluluk lavtalar, kemençeler, defler ve ney eşliğinde okur.[^ich-00089] Buhara ve Semerkant’ın Özbek ve Tacik toplulukları bu geleneği birlikte taşır. Şiirlerin çoğu Nevai, Hafız ve Bedil gibi ustalardandır. Makamların zamanla usta-çırak yoluyla öğrenilmesi, her icracıya küçük bir yorum alanı bırakır.
@@ -1915,7 +1915,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k03-05','rel','k02-06') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k03-05','rel','k03-08') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k03-05','rel','k05-04') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k03-06','article','k03',25,365,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k03-06','article','k03',25,365,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k03-06','tr','/tr/ozbekistani-kesfedin/kultur-ve-gelenekler/el-sanatlari/','Özbekistan’ın Geleneksel El Sanatları','Riştan seramiği, Çust bıçağı, Buhara bakırı, minyatür ve kâğıt: Özbek el sanatlarının merkezleri, teknikleri ve alışverişte dikkat noktaları.','Özbekistan’da her zanaatın bir şehri vardır. Mavi seramik için Riştan’a, bıçak için Çust’a, ahşap oyma için Hive’ye gidilir; ustalar çoğunlukla mesleği dedesinden öğrenmiştir.
 ## Hangi zanaat nerede
 | Zanaat | Öne çıkan yer | Ayırt edici özellik |
@@ -1991,7 +1991,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k03-06','rel','k03-04') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k03-06','rel','k05-05') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k03-06','rel','k06-06') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k03-07','article','k03',26,365,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k03-07','article','k03',26,365,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k03-07','tr','/tr/ozbekistani-kesfedin/kultur-ve-gelenekler/aile-hayati-ve-toplumsal-yapi/','Özbekistan’da Aile Hayatı ve Toplumsal Yapı','Özbek ailesinde kim nasıl yaşar, mahalle ne iş yapar, büyüklere saygı neden önemlidir? Günlük hayatı rakamlar ve örneklerle tanıyın.','Özbekistan’da kişi kendini önce ailesiyle, sonra mahallesiyle tanıtır. Anayasa da aileyi toplumun temel birimi sayar ve evliliği tarafların özgür rızası ile eşitliğine dayandırır.[^lex-const]
 ## Üç kuşak bir arada
 Kırsal kesimde ve eski şehir mahallelerinde üç kuşağın aynı avluda yaşaması yaygındır. Geleneksel ev, **hovli** denen iç avlunun çevresinde kurulur; yazın avludaki sedir, evin asıl oturma odasıdır. En küçük oğlun ana babasıyla kalması ve evi devralması eski bir âdettir. Büyük kentlerde ise çekirdek aileler apartmanlarda yaşar, hafta sonunu büyüklerin evinde geçirir.
@@ -2051,7 +2051,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k03-07','rel','k03-01') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k03-07','rel','k06-07') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k03-07','rel','k11-06') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k03-08','article','k03',27,365,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k03-08','article','k03',27,365,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k03-08','tr','/tr/ozbekistani-kesfedin/kultur-ve-gelenekler/edebiyat-ve-kulturel-miras/','Özbekistan’da Edebiyat ve Kültürel Miras','Özbek edebiyatı nereden başlar? Alpamış destanı, Ali Şir Nevai, Babür, Abdulla Kadiri ve bugünün yazarları için kısa ve kaynaklı bir rehber.','Özbek edebiyatı iki kaynaktan beslenir: meydanlarda ezberden söylenen destanlar ve saraylarda gelişen divan şiiri. 20. yüzyılda buna roman ve tiyatro eklendi.
 ## Sözlü edebiyat
 Destanlar yüzyıllarca bahşilerin belleğinde yaşadı. Yurt sevgisi, sadakat ve dostluk en sık işlenen konulardır; anlatım dombra ya da kobuzla yapılır.[^ich-01706] En bilinen destan **Alpamış**, benzer biçimleriyle Kazak, Karakalpak ve başka Türk topluluklarında da anlatılır.
@@ -2115,7 +2115,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k03-08','rel','k02-03') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k03-08','rel','k02-06') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k03-08','rel','k03-05') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k04','category','k04',28,365,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k04','category','k04',28,365,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k04','tr','/tr/ozbekistani-kesfedin/gastronomi/','Özbekistan’da Gastronomi','Özbek mutfağının temel yemekleri, bölgesel farkları ve sofra geleneği: pilav, samsa, mantı, şaşlık, çorba, tandır ekmeği, çay ve tatlılar.','Özbek mutfağı ateş, hamur ve sabırla kurulur. Pilav kazanda, ekmek tandırda, şaşlık közde pişer; her şehir kendi usulünün en iyisi olduğuna inanır.
 ## Mutfağın dört temeli
 - **Et:** çoğunlukla koyun ve sığır; at etinden yapılan kazı da sevilir.[^ut-food]
@@ -2188,7 +2188,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 | Пиала и нават | [Чай и сладости](k04-08) |
 ## Что полезно знать заранее
 Еда сытная и жирная, поэтому после полуденного плова принято пить горячий чай. Плов-центры могут закрыться после обеда: казан закладывают раз в день. Тем, кто не ест мяса, подойдут салаты, овощная самса, манты с тыквой, бобовые и фрукты, но супы обычно варят на мясном бульоне — уточняйте при заказе. При аллергии держите при себе записку на местном языке. Из специй чаще всего встречаются зира и кориандр; блюда не такие острые, как в Южной Азии, а острый соус подают отдельно.','96eb162dc8b15a4b64845432eb2a381b') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k04-01','article','k04',29,365,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k04-01','article','k04',29,365,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k04-01','tr','/tr/ozbekistani-kesfedin/gastronomi/ozbek-pilavi-palov/','Özbek Pilavı: Palov','Özbek pilavı nasıl yapılır, zirvak nedir, Semerkant ve Fergana pilavı neden farklıdır? Palov kültürü, malzemesi ve yeme adabı.','Palov, Özbekistan’da bir yemekten fazlasıdır: düğün, bayram, anma ve misafir demektir. UNESCO, palov kültürünü ve geleneğini 2016’da Somut Olmayan Kültürel Miras listesine aldı.[^ich-01166]
 ## Türk pilavından farkı
 Türkiye’de pilav çoğunlukla etin yanında gelir. Özbekistan’da ise et, havuç ve pirinç aynı kazanda pişer ve pilav öğünün kendisidir. Tatlandırıcı olarak tereyağı değil, pamuk çekirdeği ya da ayçiçeği yağı ile kuyruk yağı kullanılır.
@@ -2272,7 +2272,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k04-01','rel','k04-06') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k04-01','rel','k04-08') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k04-01','rel','k04-07') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k04-02','article','k04',30,365,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k04-02','article','k04',30,365,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k04-02','tr','/tr/ozbekistani-kesfedin/gastronomi/samsa-ve-hamur-isleri/','Samsa ve Geleneksel Hamur İşleri','Samsa nedir, tandıra nasıl yapıştırılır, Cizzak ve Karşı samsası neden farklıdır? Özbek hamur işleri ve sokak lezzetleri rehberi.','Samsa, Özbekistan’da kahvaltıdan akşam atıştırmasına kadar her saatte yenen, içi etli kat kat hamur işidir. En iyisi, tandırın duvarından yeni koparılmış olandır.
 ## Hamuru ve içi
 Hamur un, su ve tuzla yoğrulur, incecik açılıp yağlanır ve rulo yapılır. Dilimlenen rulolar yeniden açılınca pişerken yaprak yaprak ayrılır. Geleneksel iç; elle kıyılmış koyun ya da sığır eti, aynı ağırlıkta soğan, biraz kuyruk yağı, kimyon ve karabiberdir. Kıyma makinesi kullanılmaz, çünkü elle kıyılan et suyunu daha iyi tutar.
@@ -2348,7 +2348,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k04-02','rel','k04-03') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k04-02','rel','k04-06') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k04-02','rel','k04-07') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k04-03','article','k04',31,365,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k04-03','article','k04',31,365,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k04-03','tr','/tr/ozbekistani-kesfedin/gastronomi/manti-hanum-ve-buharda-yemekler/','Mantı, Hanum ve Buharda Pişen Yemekler','Özbek mantısı Türk mantısından neden farklıdır, hanum nasıl sarılır, mantıkaskan nedir? Buharda pişen yemekler ve sunum önerileri.','Türkiye’den gelen biri Özbekistan’da mantı istediğinde küçük bir sürprizle karşılaşır: tabağa onlarca minik parça değil, avuç içi büyüklüğünde, buharda pişmiş dört beş iri mantı gelir.
 ## Türk mantısından farkı
 | Özellik | Özbek mantısı | Türk mantısı |
@@ -2416,7 +2416,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k04-03','rel','k04-02') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k04-03','rel','k04-05') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k04-03','rel','k04-08') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k04-04','article','k04',32,365,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k04-04','article','k04',32,365,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k04-04','tr','/tr/ozbekistani-kesfedin/gastronomi/saslik-ve-et-yemekleri/','Şaşlık ve Özbek Et Yemekleri','Özbek şaşlığı nasıl hazırlanır, tandır goşt ve kazan kebabı nedir, at etinden kazı nasıl yenir? Et yemekleri için sipariş rehberi.','Akşamüstü bir Özbek mahallesinde duman yükseliyorsa büyük olasılıkla şaşlık pişiyordur. Et, bu mutfakta hem köz hem kazan hem de toprak fırınla tanışır.
 ## Şaşlık
 Etin marinesi sadedir: soğan, kimyon, kişniş tohumu, tuz ve biraz sirke ya da maden suyu. Parçaların arasına kuyruk yağı dizilir; eriyen yağ eti kurutmaz. Kömür olarak meyve ağacı ya da saksavul odunu makbuldür. Şişler tane ile sipariş edilir ve yanında sirkeli soğanla ekmek gelir.
@@ -2500,7 +2500,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k04-04','rel','k04-01') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k04-04','rel','k04-07') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k04-04','rel','k04-06') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k04-05','article','k04',33,365,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k04-05','article','k04',33,365,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k04-05','tr','/tr/ozbekistani-kesfedin/gastronomi/corbalar-ve-ev-mutfagi/','Özbek Çorbaları ve Ev Mutfağı','Şurpa, mastava, moşhurda, lagman ve dimlama: Özbek evlerinde her gün pişen çorba ve yemeklerin malzemesi, farkları ve mevsimleri.','Turistler pilavı ve şaşlığı tanır, Özbek ailesi ise haftanın çoğunu çorba ve tencere yemekleriyle geçirir. Ülkenin gündelik mutfağını anlamak için kâseye bakmak gerekir.
 ## Çorba mı, yemek mi
 Özbek çorbası koyu ve doyurucudur; ekmekle birlikte tek başına öğün olur. Ekmek çoğu zaman kâseye doğranır.
@@ -2576,7 +2576,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k04-05','rel','k04-03') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k04-05','rel','k04-07') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k04-05','rel','k04-06') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k04-06','article','k04',34,365,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k04-06','article','k04',34,365,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k04-06','tr','/tr/ozbekistani-kesfedin/gastronomi/ekmek-kulturu-ve-tandir/','Özbekistan’da Ekmek Kültürü ve Tandır','Özbek ekmeği neden kutsal sayılır, Semerkant nonu neden bayatlamaz denir, tandır nasıl çalışır? Ekmek türleri, damgalar ve sofra kuralları.','Özbekistan’da **non**, yemeğin yanındaki bir ek değil, sofranın başlangıcıdır. Misafir taze ekmek ve bir kâse sıcak çayla karşılanır.[^ut-tea]
 ## Tandır nasıl çalışır
 Tandır, kil ve yünle karılan kalın duvarlı bir fırındır. İçinde odun yakılır, duvarlar kızınca kor bir kenara çekilir. Fırıncı hamuru yuvarlak bir yastığın üstüne koyar ve kolunu içeri uzatarak duvara yapıştırır. Ekmek birkaç dakikada pişer. UNESCO’nun seramik dosyası da tandırları köy hayatının büyük kil ürünleri arasında sayar.[^ich-01989]
@@ -2658,7 +2658,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k04-06','rel','k04-02') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k04-06','rel','k03-03') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k04-06','rel','k04-08') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k04-07','article','k04',35,365,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k04-07','article','k04',35,365,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k04-07','tr','/tr/ozbekistani-kesfedin/gastronomi/yoresel-mutfaklar/','Özbekistan’da Yöresel Mutfaklar','Harezm’in yumurtalı mantısı, Fergana’nın devzira pilavı, Kaşkaderya’nın tandır kuzusu: Özbekistan’ın bölge bölge yemek haritası.','Aynı yemeği iki şehirde yerseniz iki ayrı yemek yemiş gibi olursunuz. İklim, su ve komşular her bölgenin kazanını başka türlü kaynatır.
 ## Bölge bölge tadılacaklar
 | Bölge | Öne çıkan lezzet |
@@ -2746,7 +2746,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k04-07','rel','k04-01') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k04-07','rel','k05-04') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k04-07','rel','k05-05') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k04-08','article','k04',36,365,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k04-08','article','k04',36,365,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k04-08','tr','/tr/ozbekistani-kesfedin/gastronomi/cay-tatlilar-ve-sofra-kulturu/','Özbekistan’da Çay, Tatlılar ve Sofra Kültürü','Yeşil çay nasıl sunulur, çayhane nedir, navat ve nişalda nasıl yapılır? Özbek çay töreni, tatlıları ve kuruyemiş sofrası rehberi.','Özbekistan’da çay yemekten önce gelir, yemek boyunca sürer ve ayrılırken bir kez daha içilir. Yeşil çay ülkenin en sevilen içeceğidir.[^ut-tea]
 ## Çayın adabı
 Ulusal turizm sitesine göre çay kültürü 19. yüzyılda Çinli tüccarların getirdiği çaylarla yayıldı. Çay, misafire verilmeden önce üç kez kâseye dökülüp demliğe geri konur. Kâseye her seferinde yalnızca bir iki yudumluk çay doldurulur; ne kadar sık tazelenirse misafir o kadar değerlidir.[^ut-tea] Taşkent’te siyah çay da çok içilir, öteki bölgelerde yeşil çay ağır basar.
@@ -2826,27 +2826,27 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k04-08','rel','k03-03') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k04-08','rel','k04-06') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k04-08','rel','k03-02') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k05','category','k05',37,180,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k05','category','k05',37,180,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k05','tr','/tr/ozbekistani-kesfedin/sehirler-ve-bolgeler/','Özbekistan’ın Şehirleri ve Bölgeleri','Taşkent, Semerkant, Buhara, Hive, Fergana, Tirmiz ve Nukus: Özbekistan’ın 14 idari biriminin nüfusu, karakteri ve öne çıkan şehirleri.','Özbekistan 14 idari birimden oluşur: 12 vilayet, başkent Taşkent ve Karakalpakistan Cumhuriyeti. Bu bölüm hepsini, birbirine yakın olanları aynı sayfada toplayarak tanıtır.
 ## Bölgeler ve nüfusları
 
-İdari birim | Merkez | Nüfus, 1 Temmuz 2026 (bin)
-Taşkent şehri | – | 3.212,2 
-Taşkent bölgesi | Nurafşan | 3.189,5 
-Semerkant | Semerkant | 4.413,7 
-Cizzak | Cizzak | 1.579,0 
-Buhara | Buhara | 2.117,2 
-Nevai | Nevai | 1.118,5 
-Harezm | Ürgenç | 2.079,5 
-Andican | Andican | 3.545,4 
-Namangan | Namangan | 3.213,6 
-Fergana | Fergana | 4.254,2 
-Kaşkaderya | Karşı | 3.745,6 
-Surhanderya | Tirmiz | 3.037,0 
-Karakalpakistan Cumhuriyeti | Nukus | 2.061,5 
-Sirderya | Gülistan | 952,6 
+| İdari birim | Merkez | Nüfus, 1 Temmuz 2026 (bin)
+| Taşkent şehri | – | 3.212,2 
+| Taşkent bölgesi | Nurafşan | 3.189,5 
+| Semerkant | Semerkant | 4.413,7 
+| Cizzak | Cizzak | 1.579,0 
+| Buhara | Buhara | 2.117,2 
+| Nevai | Nevai | 1.118,5 
+| Harezm | Ürgenç | 2.079,5 
+| Andican | Andican | 3.545,4 
+| Namangan | Namangan | 3.213,6 
+| Fergana | Fergana | 4.254,2 
+| Kaşkaderya | Karşı | 3.745,6 
+| Surhanderya | Tirmiz | 3.037,0 
+| Karakalpakistan Cumhuriyeti | Nukus | 2.061,5 
+| Sirderya | Gülistan | 952,6 
 
-Nüfus bin kişi olarak verilmiştir ve resmî istatistik verisine dayanır.[^stat-pop]
+Nüfus bin kişi olarak verilmiştir ve resmî istatistik verisine dayanır.[^stat-demo]
 ## Sayfalar nasıl düzenlendi
 - [Taşkent şehri ve bölgesi](k05-01): başkent, iş ve ulaşım merkezi
 - [Semerkant ve Cizzak](k05-02): Timurlu mirası ve Zamin dağları
@@ -2857,27 +2857,27 @@ Nüfus bin kişi olarak verilmiştir ve resmî istatistik verisine dayanır.[^st
 - [Karakalpakistan ve Nukus](k05-07): Aral, çöl ve Savitski Müzesi
 - [Sirderya ve bölgesel bağlantılar](k05-08): yolların kesiştiği ova
 ## İlk gezi için hangisi
-Kısa bir tanıma gezisinde Taşkent, Semerkant, Buhara ve Hive hattı yeterlidir. İkinci gezide Fergana Vadisi’nin zanaatları, Tirmiz’in Budist kalıntıları ya da Nukus’un müzesi ülkenin daha az bilinen yüzünü gösterir. İş için gelenlerin çoğu Taşkent’te kalır; sanayi yatırımları ise vilayetlere yayılmıştır.','e04f4d7865c4cb115b17a3316624a321') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+Kısa bir tanıma gezisinde Taşkent, Semerkant, Buhara ve Hive hattı yeterlidir. İkinci gezide Fergana Vadisi’nin zanaatları, Tirmiz’in Budist kalıntıları ya da Nukus’un müzesi ülkenin daha az bilinen yüzünü gösterir. İş için gelenlerin çoğu Taşkent’te kalır; sanayi yatırımları ise vilayetlere yayılmıştır.','505897b768cd2a109546397935078136') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k05','en','/en/discover-uzbekistan/cities-and-regions/','Cities and Regions of Uzbekistan','Tashkent, Samarkand, Bukhara, Khiva, Fergana, Termez and Nukus: population, character and main cities of Uzbekistan’s 14 administrative units.','Uzbekistan has 14 administrative units: 12 regions, the capital Tashkent and the Republic of Karakalpakstan. This section covers all of them, grouping neighbours on the same page.
 ## Regions and population
 
-Administrative unit | Centre | Population, 1 July 2026 (thousand)
-Tashkent city | – | 3,212.2 
-Tashkent region | Nurafshon | 3,189.5 
-Samarkand | Samarkand | 4,413.7 
-Jizzakh | Jizzakh | 1,579.0 
-Bukhara | Bukhara | 2,117.2 
-Navoi | Navoi | 1,118.5 
-Khorezm | Urgench | 2,079.5 
-Andijan | Andijan | 3,545.4 
-Namangan | Namangan | 3,213.6 
-Fergana | Fergana | 4,254.2 
-Kashkadarya | Karshi | 3,745.6 
-Surkhandarya | Termez | 3,037.0 
-Republic of Karakalpakstan | Nukus | 2,061.5 
-Syrdarya | Gulistan | 952.6 
+| Administrative unit | Centre | Population, 1 July 2026 (thousand)
+| Tashkent city | – | 3,212.2 
+| Tashkent region | Nurafshon | 3,189.5 
+| Samarkand | Samarkand | 4,413.7 
+| Jizzakh | Jizzakh | 1,579.0 
+| Bukhara | Bukhara | 2,117.2 
+| Navoi | Navoi | 1,118.5 
+| Khorezm | Urgench | 2,079.5 
+| Andijan | Andijan | 3,545.4 
+| Namangan | Namangan | 3,213.6 
+| Fergana | Fergana | 4,254.2 
+| Kashkadarya | Karshi | 3,745.6 
+| Surkhandarya | Termez | 3,037.0 
+| Republic of Karakalpakstan | Nukus | 2,061.5 
+| Syrdarya | Gulistan | 952.6 
 
-Population is given in thousands and comes from official statistics.[^stat-pop]
+Population is given in thousands and comes from official statistics.[^stat-demo]
 ## How the pages are organised
 - [Tashkent city and region](k05-01): capital, business and transport hub
 - [Samarkand and Jizzakh](k05-02): Timurid heritage and the Zaamin mountains
@@ -2888,27 +2888,27 @@ Population is given in thousands and comes from official statistics.[^stat-pop]
 - [Karakalpakstan and Nukus](k05-07): the Aral Sea, the desert and the Savitsky Museum
 - [Syrdarya and regional connections](k05-08): the plain where roads meet
 ## Where to go first
-For a short first visit the line Tashkent, Samarkand, Bukhara and Khiva is enough. On a second trip the crafts of the Fergana Valley, the Buddhist remains of Termez or the museum in Nukus show a less familiar side of the country. Most business travellers stay in Tashkent, although industrial investment is spread across the regions.','ed170480a3e98fa6a8c9ffb4c6a0671c') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+For a short first visit the line Tashkent, Samarkand, Bukhara and Khiva is enough. On a second trip the crafts of the Fergana Valley, the Buddhist remains of Termez or the museum in Nukus show a less familiar side of the country. Most business travellers stay in Tashkent, although industrial investment is spread across the regions.','4d978cf39df62b6c3b6755215572f2cf') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k05','uz','/uz/ozbekistonni-kashf-eting/shaharlar-va-hududlar/','O‘zbekistonning shaharlari va hududlari','Toshkent, Samarqand, Buxoro, Xiva, Farg‘ona, Termiz va Nukus: O‘zbekistondagi 14 hududning aholisi, o‘ziga xosligi va asosiy shaharlari.','O‘zbekiston 14 ma’muriy birlikdan iborat: 12 viloyat, poytaxt Toshkent va Qoraqalpog‘iston Respublikasi. Bu bo‘lim ularning hammasini, qo‘shnilarini bir sahifaga jamlab tanishtiradi.
 ## Hududlar va aholisi
 
-Hudud | Markaz | Aholi, 2026-yil 1-iyul (ming kishi)
-Toshkent shahri | – | 3 212,2 
-Toshkent viloyati | Nurafshon | 3 189,5 
-Samarqand | Samarqand | 4 413,7 
-Jizzax | Jizzax | 1 579,0 
-Buxoro | Buxoro | 2 117,2 
-Navoiy | Navoiy | 1 118,5 
-Xorazm | Urganch | 2 079,5 
-Andijon | Andijon | 3 545,4 
-Namangan | Namangan | 3 213,6 
-Farg‘ona | Farg‘ona | 4 254,2 
-Qashqadaryo | Qarshi | 3 745,6 
-Surxondaryo | Termiz | 3 037,0 
-Qoraqalpog‘iston Respublikasi | Nukus | 2 061,5 
-Sirdaryo | Guliston | 952,6 
+| Hudud | Markaz | Aholi, 2026-yil 1-iyul (ming kishi)
+| Toshkent shahri | – | 3 212,2 
+| Toshkent viloyati | Nurafshon | 3 189,5 
+| Samarqand | Samarqand | 4 413,7 
+| Jizzax | Jizzax | 1 579,0 
+| Buxoro | Buxoro | 2 117,2 
+| Navoiy | Navoiy | 1 118,5 
+| Xorazm | Urganch | 2 079,5 
+| Andijon | Andijon | 3 545,4 
+| Namangan | Namangan | 3 213,6 
+| Farg‘ona | Farg‘ona | 4 254,2 
+| Qashqadaryo | Qarshi | 3 745,6 
+| Surxondaryo | Termiz | 3 037,0 
+| Qoraqalpog‘iston Respublikasi | Nukus | 2 061,5 
+| Sirdaryo | Guliston | 952,6 
 
-Aholi soni ming kishida, rasmiy statistika asosida berilgan.[^stat-pop]
+Aholi soni ming kishida, rasmiy statistika asosida berilgan.[^stat-demo]
 ## Sahifalar qanday tuzilgan
 - [Toshkent shahri va viloyati](k05-01): poytaxt, biznes va transport markazi
 - [Samarqand va Jizzax](k05-02): temuriylar merosi va Zomin tog‘lari
@@ -2919,27 +2919,27 @@ Aholi soni ming kishida, rasmiy statistika asosida berilgan.[^stat-pop]
 - [Qoraqalpog‘iston va Nukus](k05-07): Orol, cho‘l va Savitskiy muzeyi
 - [Sirdaryo va hududiy aloqalar](k05-08): yo‘llar tutashgan tekislik
 ## Birinchi safarga qayer
-Qisqa tanishuv uchun Toshkent, Samarqand, Buxoro va Xiva yo‘nalishi yetarli. Ikkinchi safarda Farg‘ona vodiysi hunarlari, Termizning buddaviylik yodgorliklari yoki Nukus muzeyi mamlakatning kamroq tanilgan qiyofasini ko‘rsatadi. Ish bilan keluvchilarning ko‘pi Toshkentda qoladi, sanoat sarmoyalari esa viloyatlarga taqsimlangan.','4b586a56805b2b270f63c940bbbfa4c0') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+Qisqa tanishuv uchun Toshkent, Samarqand, Buxoro va Xiva yo‘nalishi yetarli. Ikkinchi safarda Farg‘ona vodiysi hunarlari, Termizning buddaviylik yodgorliklari yoki Nukus muzeyi mamlakatning kamroq tanilgan qiyofasini ko‘rsatadi. Ish bilan keluvchilarning ko‘pi Toshkentda qoladi, sanoat sarmoyalari esa viloyatlarga taqsimlangan.','480020ca51ebf5ddb27cb1402b0d8278') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k05','ru','/ru/otkroyte-uzbekistan/goroda-i-regiony/','Города и регионы Узбекистана','Ташкент, Самарканд, Бухара, Хива, Фергана, Термез и Нукус: население, характер и главные города 14 территориальных единиц Узбекистана.','В Узбекистане 14 административных единиц: 12 областей, столица Ташкент и Республика Каракалпакстан. Раздел рассказывает обо всех, объединяя соседей на одной странице.
 ## Регионы и население
 
-Регион | Центр | Население на 1 июля 2026 г. (тыс.)
-город Ташкент | – | 3 212,2 
-Ташкентская область | Нурафшан | 3 189,5 
-Самаркандская | Самарканд | 4 413,7 
-Джизакская | Джизак | 1 579,0 
-Бухарская | Бухара | 2 117,2 
-Навоийская | Навои | 1 118,5 
-Хорезмская | Ургенч | 2 079,5 
-Андижанская | Андижан | 3 545,4 
-Наманганская | Наманган | 3 213,6 
-Ферганская | Фергана | 4 254,2 
-Кашкадарьинская | Карши | 3 745,6 
-Сурхандарьинская | Термез | 3 037,0 
-Республика Каракалпакстан | Нукус | 2 061,5 
-Сырдарьинская | Гулистан | 952,6 
+| Регион | Центр | Население на 1 июля 2026 г. (тыс.)
+| город Ташкент | – | 3 212,2 
+| Ташкентская область | Нурафшан | 3 189,5 
+| Самаркандская | Самарканд | 4 413,7 
+| Джизакская | Джизак | 1 579,0 
+| Бухарская | Бухара | 2 117,2 
+| Навоийская | Навои | 1 118,5 
+| Хорезмская | Ургенч | 2 079,5 
+| Андижанская | Андижан | 3 545,4 
+| Наманганская | Наманган | 3 213,6 
+| Ферганская | Фергана | 4 254,2 
+| Кашкадарьинская | Карши | 3 745,6 
+| Сурхандарьинская | Термез | 3 037,0 
+| Республика Каракалпакстан | Нукус | 2 061,5 
+| Сырдарьинская | Гулистан | 952,6 
 
-Население указано в тысячах человек по данным официальной статистики.[^stat-pop]
+Население указано в тысячах человек по данным официальной статистики.[^stat-demo]
 ## Как устроены страницы
 - [Ташкент и Ташкентская область](k05-01): столица, деловой и транспортный центр
 - [Самарканд и Джизак](k05-02): наследие Темуридов и горы Заамина
@@ -2950,16 +2950,16 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 - [Каракалпакстан и Нукус](k05-07): Арал, пустыня и музей Савицкого
 - [Сырдарья и региональные связи](k05-08): равнина на перекрёстке дорог
 ## С чего начать
-Для короткого знакомства хватит линии Ташкент — Самарканд — Бухара — Хива. Во второй приезд менее известную сторону страны покажут ремёсла Ферганской долины, буддийские памятники Термеза или музей Нукуса. Деловые гости чаще остаются в Ташкенте, хотя промышленные инвестиции распределены по областям.','8e346eb083a91188c6fc9df405eac9b5') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k05-01','article','k05',38,180,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+Для короткого знакомства хватит линии Ташкент — Самарканд — Бухара — Хива. Во второй приезд менее известную сторону страны покажут ремёсла Ферганской долины, буддийские памятники Термеза или музей Нукуса. Деловые гости чаще остаются в Ташкенте, хотя промышленные инвестиции распределены по областям.','a6d31a2081e221ff98ef91300f126c56') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k05-01','article','k05',38,180,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k05-01','tr','/tr/ozbekistani-kesfedin/sehirler-ve-bolgeler/taskent-sehri-ve-bolgesi/','Taşkent Şehri ve Taşkent Bölgesi','Taşkent’te nereler görülür, şehir nasıl düzenlenmiştir, bölgede neler var? Başkentin tarihi, semtleri, metrosu ve çevre dağları için rehber.','Taşkent, Özbekistan’ın başkenti ve en büyük kentidir. Geniş bulvarları, süslü metro istasyonları ve eski mahalleleriyle Sovyet planlamasını, modernizmi ve geleneksel şehri bir arada yaşatır.
 ## Kısa bilgi
 
-İdari birim | Merkez | Nüfus, 1 Temmuz 2026 (bin) | Yüzölçümü (bin km²)
-Taşkent şehri | – | 3.212,2 | 0,33 
-Taşkent bölgesi | Nurafşan | 3.189,5 | 15,6 
+| İdari birim | Merkez | Nüfus, 1 Temmuz 2026 (bin) | Yüzölçümü (bin km²)
+| Taşkent şehri | – | 3.212,2 | 0,33 
+| Taşkent bölgesi | Nurafşan | 3.189,5 | 15,6 
 
-Nüfus bin kişi, yüzölçümü bin km² olarak verilmiştir.[^stat-pop][^ut-regions] Taşkent şehri ile Taşkent vilayeti iki ayrı idari birimdir. Vilayetin merkezi Nurafşan şehridir.
+Nüfus bin kişi, yüzölçümü bin km² olarak verilmiştir.[^stat-demo][^ut-regions] Taşkent şehri ile Taşkent vilayeti iki ayrı idari birimdir. Vilayetin merkezi Nurafşan şehridir.
 ## Şehrin iki yüzü
 1966 depremi eski dokunun büyük bölümünü yıktı ve şehir yeni bir planla kuruldu. Bu dönemden kalan on yapı ve yapı grubu, 2026’da UNESCO Dünya Mirası Listesi’ne girdi; dokuzu merkezin ana akslarında yer alır.[^whc-tash] Eski Şehir’de ise Çarsu Pazarı, Kukeldaş Medresesi ve dar sokaklı mahalleler korunur.
 ## Görülecek yerler
@@ -2972,15 +2972,15 @@ Ulusal turizm sitesi şehirdeki bütün yerleri gezmenin birkaç gün süreceği
 ## Taşkent bölgesi
 Başkentin doğusunda Çimgan ve Beldersay dağları yükselir. Kışın kayak, yazın Çarvak Barajı kıyısı şehirlilerin kaçış yeridir. Ovada ise Almalık, Angren, Çirçik ve Bekabad gibi sanayi şehirleri bulunur; bakır, kömür, kimya ve çelik üretimi burada yoğunlaşır.
 ## İş ve ulaşım açısından
-Bakanlıklar, bankaların genel müdürlükleri ve büyükelçilikler Taşkent’tedir. Uluslararası uçuşların en geniş ağı ve hızlı tren hattının başlangıcı da buradadır. Şehir içi ulaşım bilgisi [toplu ulaşım](k06-03) sayfasında yer alır.','11416b71a6e8c0493b3d4471c4b1df10') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+Bakanlıklar, bankaların genel müdürlükleri ve büyükelçilikler Taşkent’tedir. Uluslararası uçuşların en geniş ağı ve hızlı tren hattının başlangıcı da buradadır. Şehir içi ulaşım bilgisi [toplu ulaşım](k06-03) sayfasında yer alır.','f93767c1eeb03f7bca6fa927cd452f49') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k05-01','en','/en/discover-uzbekistan/cities-and-regions/tashkent-city-and-region/','Tashkent City and Tashkent Region','What to see in Tashkent, how the city is laid out and what lies around it: history, districts, museums, the metro and the nearby mountains.','Tashkent is the capital and largest city of Uzbekistan. With wide avenues, ornate metro stations and old quarters, it keeps Soviet planning, modernism and the traditional city side by side.
 ## At a glance
 
-Administrative unit | Centre | Population, 1 July 2026 (thousand) | Area (thousand km²)
-Tashkent city | – | 3,212.2 | 0.33 
-Tashkent region | Nurafshon | 3,189.5 | 15.6 
+| Administrative unit | Centre | Population, 1 July 2026 (thousand) | Area (thousand km²)
+| Tashkent city | – | 3,212.2 | 0.33 
+| Tashkent region | Nurafshon | 3,189.5 | 15.6 
 
-Population is in thousands and area in thousand km².[^stat-pop][^ut-regions] Tashkent city and Tashkent region are two separate administrative units, and the centre of the region is the town of Nurafshon.
+Population is in thousands and area in thousand km².[^stat-demo][^ut-regions] Tashkent city and Tashkent region are two separate administrative units, and the centre of the region is the town of Nurafshon.
 ## Two faces of the city
 The earthquake of 1966 destroyed much of the old fabric, and the city was rebuilt to a new plan. Ten buildings and ensembles from this era entered the UNESCO World Heritage List in 2026, nine of them along the main axes of the centre.[^whc-tash] In the Old City, Chorsu Bazaar, the Kukeldash Madrasah and quarters of narrow lanes survive.
 ## Places to see
@@ -2993,15 +2993,15 @@ The national tourism site notes that visiting all the sights takes several days.
 ## Tashkent region
 East of the capital rise the Chimgan and Beldersay mountains. City dwellers come here to ski in winter and to the shore of the Charvak reservoir in summer. On the plain are industrial towns such as Almalyk, Angren, Chirchik and Bekabad, where copper, coal, chemicals and steel are concentrated.
 ## For business and transport
-Ministries, bank headquarters and embassies are in Tashkent. The city also has the widest network of international flights and is the starting point of the high-speed railway. For getting around, see [public transport](k06-03).','035dedea5ad1753f50ca673b9361c421') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+Ministries, bank headquarters and embassies are in Tashkent. The city also has the widest network of international flights and is the starting point of the high-speed railway. For getting around, see [public transport](k06-03).','c6b277b90812a3014fad1e952985cc15') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k05-01','uz','/uz/ozbekistonni-kashf-eting/shaharlar-va-hududlar/toshkent-shahri-va-viloyati/','Toshkent shahri va Toshkent viloyati','Toshkentda nimalarni ko‘rish mumkin, shahar qanday tuzilgan, atrofida nima bor? Poytaxt tarixi, mahallalari, metrosi va yaqin tog‘lari.','Toshkent — O‘zbekiston poytaxti va eng katta shahri. Keng xiyobonlari, naqshinkor metro bekatlari va eski mahallalari bilan u sovet rejalashtiruvi, modernizm va an’anaviy shaharni birga saqlaydi.
 ## Qisqacha
 
-Hudud | Markaz | Aholi, 2026-yil 1-iyul (ming kishi) | Maydoni (ming km²)
-Toshkent shahri | – | 3 212,2 | 0,33 
-Toshkent viloyati | Nurafshon | 3 189,5 | 15,6 
+| Hudud | Markaz | Aholi, 2026-yil 1-iyul (ming kishi) | Maydoni (ming km²)
+| Toshkent shahri | – | 3 212,2 | 0,33 
+| Toshkent viloyati | Nurafshon | 3 189,5 | 15,6 
 
-Aholi ming kishida, maydon ming km² da berilgan.[^stat-pop][^ut-regions] Toshkent shahri va Toshkent viloyati — ikkita alohida ma’muriy birlik; viloyat markazi Nurafshon shahri.
+Aholi ming kishida, maydon ming km² da berilgan.[^stat-demo][^ut-regions] Toshkent shahri va Toshkent viloyati — ikkita alohida ma’muriy birlik; viloyat markazi Nurafshon shahri.
 ## Shaharning ikki qiyofasi
 1966-yilgi zilzila eski shaharning katta qismini vayron qildi, shahar yangi reja asosida qayta qurildi. Shu davrning o‘nta binosi va ansambli 2026-yilda YuNESKO Butunjahon merosi ro‘yxatiga kirdi, to‘qqiztasi markazning asosiy ko‘chalarida joylashgan.[^whc-tash] Eski shaharda esa Chorsu bozori, Ko‘kaldosh madrasasi va tor ko‘chali mahallalar saqlangan.
 ## Ko‘rishga arziydigan joylar
@@ -3014,15 +3014,15 @@ Milliy turizm portali shaharning barcha diqqatga sazovor joylarini ko‘rishga b
 ## Toshkent viloyati
 Poytaxtdan sharqda Chimyon va Beldersoy tog‘lari ko‘tarilgan: qishda chang‘i uchishadi, yozda Chorvoq suv ombori bo‘yida dam olishadi. Tekislikda Olmaliq, Angren, Chirchiq va Bekobod kabi sanoat shaharlari bor; mis, ko‘mir, kimyo va po‘lat ishlab chiqarish shu yerda jamlangan.
 ## Biznes va transport uchun
-Vazirliklar, banklarning bosh idoralari va elchixonalar Toshkentda. Xalqaro reyslarning eng keng tarmog‘i va tezyurar temir yo‘l boshi ham shu yerda. Shahar ichida yurish haqida [jamoat transporti](k06-03) sahifasida o‘qing.','52a896f74ee0008ef31656a5feba5562') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+Vazirliklar, banklarning bosh idoralari va elchixonalar Toshkentda. Xalqaro reyslarning eng keng tarmog‘i va tezyurar temir yo‘l boshi ham shu yerda. Shahar ichida yurish haqida [jamoat transporti](k06-03) sahifasida o‘qing.','fc8d5509c08d3c49161a4637dc912d94') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k05-01','ru','/ru/otkroyte-uzbekistan/goroda-i-regiony/tashkent-i-tashkentskaya-oblast/','Город Ташкент и Ташкентская область','Что посмотреть в Ташкенте, как устроен город и что находится рядом: история столицы, районы, музеи, метро и ближайшие горы.','Ташкент — столица и крупнейший город Узбекистана. Широкие проспекты, нарядные станции метро и старые кварталы соединяют здесь советскую планировку, модернизм и традиционный город.
 ## Коротко
 
-Регион | Центр | Население на 1 июля 2026 г. (тыс.) | Площадь (тыс. км²)
-город Ташкент | – | 3 212,2 | 0,33 
-Ташкентская область | Нурафшан | 3 189,5 | 15,6 
+| Регион | Центр | Население на 1 июля 2026 г. (тыс.) | Площадь (тыс. км²)
+| город Ташкент | – | 3 212,2 | 0,33 
+| Ташкентская область | Нурафшан | 3 189,5 | 15,6 
 
-Население — в тысячах человек, площадь — в тысячах км².[^stat-pop][^ut-regions] Город Ташкент и Ташкентская область — две отдельные административные единицы; центр области — город Нурафшан.
+Население — в тысячах человек, площадь — в тысячах км².[^stat-demo][^ut-regions] Город Ташкент и Ташкентская область — две отдельные административные единицы; центр области — город Нурафшан.
 ## Два лица города
 Землетрясение 1966 года разрушило большую часть старой застройки, и город отстроили по новому плану. Десять зданий и ансамблей этой эпохи в 2026 году вошли в список Всемирного наследия ЮНЕСКО, девять из них стоят на главных осях центра.[^whc-tash] В Старом городе сохранились базар Чорсу, медресе Кукельдаш и кварталы с узкими улочками.
 ## Что посмотреть
@@ -3035,19 +3035,19 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 ## Ташкентская область
 К востоку от столицы поднимаются горы Чимгана и Бельдерсая: зимой здесь катаются на лыжах, летом отдыхают у Чарвакского водохранилища. На равнине расположены промышленные Алмалык, Ангрен, Чирчик и Бекабад с производством меди, угля, химии и стали.
 ## Для дела и транспорта
-В Ташкенте находятся министерства, головные офисы банков и посольства. Здесь же самая широкая сеть международных рейсов и начало скоростной железной дороги. О поездках по городу — на странице [«Общественный транспорт»](k06-03).','949cde93ebcff20927a2ee2b2f2842c7') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+В Ташкенте находятся министерства, головные офисы банков и посольства. Здесь же самая широкая сеть международных рейсов и начало скоростной железной дороги. О поездках по городу — на странице [«Общественный транспорт»](k06-03).','ba692a071076bee56d2ecdebfe15aecc') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k05-01','rel','k09-02') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k05-01','rel','k06-03') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k05-01','rel','k02-08') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k05-02','article','k05',39,180,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k05-02','article','k05',39,180,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k05-02','tr','/tr/ozbekistani-kesfedin/sehirler-ve-bolgeler/semerkant-ve-cizzak/','Semerkant ve Cizzak Bölgeleri','Semerkant’ta görülecek yerler, Registan ve Şah-ı Zinde, Cizzak’ta Zamin Millî Parkı: iki komşu bölgenin tarihi, doğası ve ekonomisi.','Semerkant tarihiyle, Cizzak dağlarıyla tanınır. İki komşu bölge aynı gezide birleştirildiğinde ülkenin en görkemli mimarisi ile en serin yaylaları birkaç saat arayla görülebilir.
 ## Kısa bilgi
 
-İdari birim | Merkez | Nüfus, 1 Temmuz 2026 (bin) | Yüzölçümü (bin km²)
-Semerkant | Semerkant | 4.413,7 | 16,77 
-Cizzak | Cizzak | 1.579,0 | 21,4 
+| İdari birim | Merkez | Nüfus, 1 Temmuz 2026 (bin) | Yüzölçümü (bin km²)
+| Semerkant | Semerkant | 4.413,7 | 16,77 
+| Cizzak | Cizzak | 1.579,0 | 21,4 
 
-Nüfus bin kişi, yüzölçümü bin km²’dir.[^stat-pop][^ut-regions] Semerkant, ülkenin en kalabalık vilayetidir.
+Nüfus bin kişi, yüzölçümü bin km²’dir.[^stat-demo][^ut-regions] Semerkant, ülkenin en kalabalık vilayetidir.
 ## Semerkant’ta mutlaka görülmesi gerekenler
 Şehir 2001’den beri UNESCO Dünya Mirası Listesi’ndedir. Üç ana bölümü vardır: Afrasiyab’daki arkeolojik alan, Timurlu dönemi şehri ve Rus dönemi yerleşimi.[^whc-samarkand]
 - **Registan:** Uluğ Bey, Şirdar ve Tilla Kari medreselerinin çevrelediği meydan
@@ -3061,15 +3061,15 @@ Konigil köyünde dut kabuğundan kâğıt yapımı izlenebilir. Şehrin havalim
 Cizzak, Taşkent ile Semerkant arasındaki geçiş bölgesidir. Zamin, ulusal turizm sitesinin “Özbekistan’ın İsviçresi” diye tanıttığı dağlık alandır: ardıç ormanları, temiz hava ve bir sağlık tesisi bulunur. Yazın bile gece serin olduğundan yanınıza kalın bir giysi alın.[^ut-zaa]
 Bölgenin kuzeyinde Aydarkul Gölü ve Kızılkum’un başlangıcı uzanır. Yurt kampları, deve gezileri ve balıkçılık burada yoğunlaşır.
 ## Ekonomi
-Semerkant turizm, gıda, tekstil ve otomotiv parçası üretimiyle; Cizzak otomobil montajı, tekstil ve tarımla öne çıkar. Samsasının büyüklüğüyle ünlü Cizzak’ta mola vermek yolculuğun lezzetli tarafıdır. Hafta sonlarında dağ konaklamalarını önceden ayırtın.','6c86b2985b2f211df2bfb08896bb321c') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+Semerkant turizm, gıda, tekstil ve otomotiv parçası üretimiyle; Cizzak otomobil montajı, tekstil ve tarımla öne çıkar. Samsasının büyüklüğüyle ünlü Cizzak’ta mola vermek yolculuğun lezzetli tarafıdır. Hafta sonlarında dağ konaklamalarını önceden ayırtın.','1bd6f2974e5d4e0d7b5bc7dd4a516665') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k05-02','en','/en/discover-uzbekistan/cities-and-regions/samarkand-and-jizzakh/','Samarkand and Jizzakh Regions','What to see in Samarkand, from the Registan to Shah-i-Zinda, and Zaamin National Park in Jizzakh: history, nature and economy of two regions.','Samarkand is known for its history and Jizzakh for its mountains. Combine the two neighbours in one trip and the country’s grandest architecture and its coolest highlands are only a few hours apart.
 ## At a glance
 
-Administrative unit | Centre | Population, 1 July 2026 (thousand) | Area (thousand km²)
-Samarkand | Samarkand | 4,413.7 | 16.77 
-Jizzakh | Jizzakh | 1,579.0 | 21.4 
+| Administrative unit | Centre | Population, 1 July 2026 (thousand) | Area (thousand km²)
+| Samarkand | Samarkand | 4,413.7 | 16.77 
+| Jizzakh | Jizzakh | 1,579.0 | 21.4 
 
-Population is in thousands and area in thousand km².[^stat-pop][^ut-regions] Samarkand is the most populous region in the country.
+Population is in thousands and area in thousand km².[^stat-demo][^ut-regions] Samarkand is the most populous region in the country.
 ## What not to miss in Samarkand
 The city has been on the UNESCO World Heritage List since 2001. It has three main parts: the archaeological site of Afrosiab, the Timurid city and the quarters of the Russian period.[^whc-samarkand]
 - **Registan:** a square framed by the Ulugh Beg, Sher-Dor and Tilla-Kari madrasahs
@@ -3083,15 +3083,15 @@ In the village of Konigil you can watch paper being made from mulberry bark. Sam
 Jizzakh lies between Tashkent and Samarkand. Zaamin, which the national tourism site calls the “Uzbek Switzerland”, is a mountain area with juniper forests, clean air and a health resort. Nights are cool even in summer, so bring something warm.[^ut-zaa]
 In the north of the region lie Lake Aydarkul and the edge of the Kyzylkum. Yurt camps, camel rides and fishing are found here.
 ## Economy
-Samarkand stands out for tourism, food, textiles and vehicle parts, and Jizzakh for car assembly, textiles and farming. A stop in Jizzakh, famous for its huge samsa, is the tasty part of the journey.','bb70fb45de7ef1a8c2518c5a0b2267c0') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+Samarkand stands out for tourism, food, textiles and vehicle parts, and Jizzakh for car assembly, textiles and farming. A stop in Jizzakh, famous for its huge samsa, is the tasty part of the journey.','abd2aa7f5f85c918616a57fd34f539be') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k05-02','uz','/uz/ozbekistonni-kashf-eting/shaharlar-va-hududlar/samarqand-va-jizzax/','Samarqand va Jizzax viloyatlari','Samarqandda Registon va Shohi Zinda, Jizzaxda Zomin milliy bog‘i: ikki qo‘shni viloyatning tarixi, tabiati, iqtisodiyoti va yo‘li.','Samarqand tarixi bilan, Jizzax tog‘lari bilan mashhur. Ikki qo‘shni viloyatni bir safarda birlashtirsangiz, yurtning eng ulug‘vor me’morchiligi va eng salqin yaylovlari bir necha soatlik yo‘lda bo‘ladi.
 ## Qisqacha
 
-Hudud | Markaz | Aholi, 2026-yil 1-iyul (ming kishi) | Maydoni (ming km²)
-Samarqand | Samarqand | 4 413,7 | 16,77 
-Jizzax | Jizzax | 1 579,0 | 21,4 
+| Hudud | Markaz | Aholi, 2026-yil 1-iyul (ming kishi) | Maydoni (ming km²)
+| Samarqand | Samarqand | 4 413,7 | 16,77 
+| Jizzax | Jizzax | 1 579,0 | 21,4 
 
-Aholi ming kishida, maydon ming km² da.[^stat-pop][^ut-regions] Samarqand — mamlakatdagi aholisi eng ko‘p viloyat.
+Aholi ming kishida, maydon ming km² da.[^stat-demo][^ut-regions] Samarqand — mamlakatdagi aholisi eng ko‘p viloyat.
 ## Samarqandda albatta ko‘rish kerak
 Shahar 2001-yildan YuNESKO Butunjahon merosi ro‘yxatida. U uch qismdan iborat: Afrosiyob arxeologik hududi, temuriylar shahri va rus davri mahallalari.[^whc-samarkand]
 - **Registon:** Ulug‘bek, Sherdor va Tillakori madrasalari o‘ragan maydon
@@ -3105,15 +3105,15 @@ Konigil qishlog‘ida tut po‘stlog‘idan qog‘oz tayyorlashni ko‘rish mumk
 Jizzax Toshkent bilan Samarqand oralig‘ida joylashgan. Milliy turizm portali “O‘zbek Shveysariyasi” deb ataydigan Zomin archazorlari, toza havosi va sanatoriysi bor tog‘li o‘lka. Yozda ham kechasi salqin, issiqroq kiyim oling.[^ut-zaa]
 Viloyat shimolida Aydarko‘l va Qizilqum boshlanadi. O‘tov lagerlari, tuyada sayr va baliq ovi shu yerda.
 ## Iqtisodiyot
-Samarqand turizm, oziq-ovqat, to‘qimachilik va avtomobil qismlari bilan, Jizzax avtomobil yig‘ish, to‘qimachilik va dehqonchilik bilan ajralib turadi. Ulkan somsasi bilan nom qozongan Jizzaxda to‘xtab o‘tish — yo‘lning eng mazali qismi. Dam olish kunlari tog‘dagi mehmonxonalar tez band bo‘ladi, shuning uchun joyni oldindan buyurtma qiling va yo‘l holatini tekshiring.','7dc9d0389127ff46f5f4a0d82a2d92ae') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+Samarqand turizm, oziq-ovqat, to‘qimachilik va avtomobil qismlari bilan, Jizzax avtomobil yig‘ish, to‘qimachilik va dehqonchilik bilan ajralib turadi. Ulkan somsasi bilan nom qozongan Jizzaxda to‘xtab o‘tish — yo‘lning eng mazali qismi. Dam olish kunlari tog‘dagi mehmonxonalar tez band bo‘ladi, shuning uchun joyni oldindan buyurtma qiling va yo‘l holatini tekshiring.','98ab28f398def3fa1e3060ae77b053c6') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k05-02','ru','/ru/otkroyte-uzbekistan/goroda-i-regiony/samarkand-i-dzhizak/','Самаркандская и Джизакская области','Что посмотреть в Самарканде, от Регистана до Шахи-Зинды, и национальный парк Заамин в Джизаке: история, природа и экономика областей.','Самарканд известен историей, Джизак — горами. Если объединить двух соседей в одной поездке, самая величественная архитектура страны и её прохладные высокогорья окажутся в нескольких часах друг от друга.
 ## Коротко
 
-Регион | Центр | Население на 1 июля 2026 г. (тыс.) | Площадь (тыс. км²)
-Самаркандская | Самарканд | 4 413,7 | 16,77 
-Джизакская | Джизак | 1 579,0 | 21,4 
+| Регион | Центр | Население на 1 июля 2026 г. (тыс.) | Площадь (тыс. км²)
+| Самаркандская | Самарканд | 4 413,7 | 16,77 
+| Джизакская | Джизак | 1 579,0 | 21,4 
 
-Население — в тысячах человек, площадь — в тысячах км².[^stat-pop][^ut-regions] Самаркандская область — самая населённая в стране.
+Население — в тысячах человек, площадь — в тысячах км².[^stat-demo][^ut-regions] Самаркандская область — самая населённая в стране.
 ## Что обязательно увидеть в Самарканде
 С 2001 года город входит в список Всемирного наследия ЮНЕСКО. В нём три части: археологический Афрасиаб, темуридский город и кварталы русского периода.[^whc-samarkand]
 - **Регистан:** площадь между медресе Улугбека, Шердор и Тилля-Кари
@@ -3127,19 +3127,19 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 Джизакская область лежит между Ташкентом и Самаркандом. Заамин, который национальный туристический портал называет «узбекской Швейцарией», — горный край с арчовыми лесами, чистым воздухом и санаторием. Ночи прохладны даже летом, возьмите тёплую одежду.[^ut-zaa]
 На севере области — озеро Айдаркуль и край Кызылкума с юртовыми лагерями, прогулками на верблюдах и рыбалкой.
 ## Экономика
-Самарканд выделяется туризмом, пищевой и текстильной отраслью, производством автокомпонентов, Джизак — сборкой автомобилей, текстилем и сельским хозяйством. Остановка в Джизаке ради огромной самсы — самая вкусная часть пути.','f3419d93d4ea2168047b95f65127fdd1') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+Самарканд выделяется туризмом, пищевой и текстильной отраслью, производством автокомпонентов, Джизак — сборкой автомобилей, текстилем и сельским хозяйством. Остановка в Джизаке ради огромной самсы — самая вкусная часть пути.','724514d32689c32bfc865ba9c995176f') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k05-02','rel','k02-05') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k05-02','rel','k09-05') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k05-02','rel','k09-06') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k05-03','article','k05',40,180,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k05-03','article','k05',40,180,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k05-03','tr','/tr/ozbekistani-kesfedin/sehirler-ve-bolgeler/buhara-ve-nevai/','Buhara ve Nevai Bölgeleri','Buhara’da görülecek yapılar, Nevai’de Sarmışsay kaya resimleri ve madencilik: iki bölgenin tarihi, doğası, ekonomisi ve gezi önerileri.','Buhara, Orta Asya’nın ortaçağ şehir dokusunu en bütün hâliyle koruyan yerdir. Komşusu Nevai ise genç bir sanayi şehri, geniş çöller ve ülkenin altın üretimiyle bambaşka bir yüz gösterir.
 ## Kısa bilgi
 
-İdari birim | Merkez | Nüfus, 1 Temmuz 2026 (bin) | Yüzölçümü (bin km²)
-Buhara | Buhara | 2.117,2 | 40,3 
-Nevai | Nevai | 1.118,5 | 110,99 
+| İdari birim | Merkez | Nüfus, 1 Temmuz 2026 (bin) | Yüzölçümü (bin km²)
+| Buhara | Buhara | 2.117,2 | 40,3 
+| Nevai | Nevai | 1.118,5 | 110,99 
 
-Nüfus bin kişi, yüzölçümü bin km²’dir.[^stat-pop][^ut-regions] Nevai, ülkenin en geniş ama en seyrek nüfuslu vilayetlerinden biridir.
+Nüfus bin kişi, yüzölçümü bin km²’dir.[^stat-demo][^ut-regions] Nevai, ülkenin en geniş ama en seyrek nüfuslu vilayetlerinden biridir.
 ## Buhara: yürüyerek gezilen şehir
 Buhara’nın tarihî merkezi 1993’ten beri UNESCO Dünya Mirası Listesi’ndedir. Şehir iki bin yıldan eskidir ve 9–16. yüzyıllar arasında 200’den fazla cami ile 100’den fazla medreseye ev sahipliği yapmıştır.[^whc-bukhara]
 - **Poi-Kalan:** minare, cami ve Mir Arap Medresesi
@@ -3153,15 +3153,15 @@ Yapıların çoğu birbirine yürüme mesafesindedir. İki gün hem anıtlara he
 Nevai 20. yüzyılda kurulmuş genç bir şehirdir.[^ut-nav] Bölgede Rabat-ı Melik kervansarayının anıtsal kapısı, Sarmışsay vadisinin binlerce yıllık kaya resimleri ve Nurata’daki kutsal su kaynağı gezilir. Nurata ayrıca suzani nakışıyla tanınır.
 Ekonominin temeli madenciliktir: Muruntav altın yatağı, uranyum işletmeleri ve kimya tesisleri buradadır. Altın, ülkenin dış satımında belirleyici bir kalemdir; ayrıntılar [doğal kaynaklar](k01-07) sayfasındadır.[^ita-min]
 ## Gezi önerisi
-Buhara’dan Nurata’ya giden yolda çöl manzarası, yurt kampı ve Aydarkul Gölü aynı güne sığar. Yaz ortasında öğle sıcağından kaçınmak için nisan–mayıs ve eylül–ekim ayları en rahat dönemdir. İki şehir de Taşkent’e demiryoluyla bağlıdır; Buhara’nın uluslararası havalimanı bulunur.','e5ef93b59c87f88d6bb58ff0829f86e2') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+Buhara’dan Nurata’ya giden yolda çöl manzarası, yurt kampı ve Aydarkul Gölü aynı güne sığar. Yaz ortasında öğle sıcağından kaçınmak için nisan–mayıs ve eylül–ekim ayları en rahat dönemdir. İki şehir de Taşkent’e demiryoluyla bağlıdır; Buhara’nın uluslararası havalimanı bulunur.','fea355740fc7db49e5daac55b957b4f4') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k05-03','en','/en/discover-uzbekistan/cities-and-regions/bukhara-and-navoi/','Bukhara and Navoi Regions','Monuments of Bukhara, the Sarmishsay rock carvings and mining in Navoi: history, nature, economy and travel ideas for two neighbouring regions.','Bukhara preserves the fabric of a medieval Central Asian city more completely than any other place. Its neighbour Navoi shows a very different face, with a young industrial city, wide deserts and the country’s gold production.
 ## At a glance
 
-Administrative unit | Centre | Population, 1 July 2026 (thousand) | Area (thousand km²)
-Bukhara | Bukhara | 2,117.2 | 40.3 
-Navoi | Navoi | 1,118.5 | 110.99 
+| Administrative unit | Centre | Population, 1 July 2026 (thousand) | Area (thousand km²)
+| Bukhara | Bukhara | 2,117.2 | 40.3 
+| Navoi | Navoi | 1,118.5 | 110.99 
 
-Population is in thousands and area in thousand km².[^stat-pop][^ut-regions] Navoi is one of the largest and least densely populated regions.
+Population is in thousands and area in thousand km².[^stat-demo][^ut-regions] Navoi is one of the largest and least densely populated regions.
 ## Bukhara: a city for walking
 The historic centre of Bukhara has been a UNESCO World Heritage Site since 1993. The city is more than two thousand years old, and between the 9th and 16th centuries it had over 200 mosques and more than 100 madrasahs.[^whc-bukhara]
 - **Poi-Kalyan:** minaret, mosque and Mir-i-Arab Madrasah
@@ -3175,15 +3175,15 @@ Most buildings are within walking distance of each other, and two days are enoug
 Navoi is a young city, founded in the 20th century.[^ut-nav] In the region you can see the monumental gate of the Rabati Malik caravanserai, rock carvings thousands of years old in the Sarmishsay valley and the sacred spring of Nurata, a town also known for suzani embroidery.
 Mining is the base of the economy, with the Muruntau gold deposit, uranium operations and chemical plants. Gold is a decisive item in the country’s exports; see [natural resources](k01-07).[^ita-min]
 ## Travel idea
-On the way from Bukhara to Nurata, desert scenery, a yurt camp and Lake Aydarkul fit into one day. To avoid the midday heat of summer, come in April and May or in September and October. Both cities are linked to Tashkent by rail, and Bukhara has an international airport.','6aa6542d7a3795a992cfd03af8410fdc') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+On the way from Bukhara to Nurata, desert scenery, a yurt camp and Lake Aydarkul fit into one day. To avoid the midday heat of summer, come in April and May or in September and October. Both cities are linked to Tashkent by rail, and Bukhara has an international airport.','9ca2a8f8591fa88992c1a0f3467a0ae2') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k05-03','uz','/uz/ozbekistonni-kashf-eting/shaharlar-va-hududlar/buxoro-va-navoiy/','Buxoro va Navoiy viloyatlari','Buxoro obidalari, Sarmishsoy qoyatosh rasmlari va Navoiy konchiligi: ikki viloyatning tarixi, tabiati, iqtisodiyoti va sayohat maslahatlari.','Buxoro Markaziy Osiyoning o‘rta asr shahar qiyofasini eng to‘liq saqlagan maskan. Qo‘shnisi Navoiy esa yosh sanoat shahri, bepoyon cho‘llari va oltin koni bilan butunlay boshqa qiyofa ko‘rsatadi.
 ## Qisqacha
 
-Hudud | Markaz | Aholi, 2026-yil 1-iyul (ming kishi) | Maydoni (ming km²)
-Buxoro | Buxoro | 2 117,2 | 40,3 
-Navoiy | Navoiy | 1 118,5 | 110,99 
+| Hudud | Markaz | Aholi, 2026-yil 1-iyul (ming kishi) | Maydoni (ming km²)
+| Buxoro | Buxoro | 2 117,2 | 40,3 
+| Navoiy | Navoiy | 1 118,5 | 110,99 
 
-Aholi ming kishida, maydon ming km² da.[^stat-pop][^ut-regions] Navoiy — hududi eng katta, aholisi eng siyrak viloyatlardan biri.
+Aholi ming kishida, maydon ming km² da.[^stat-demo][^ut-regions] Navoiy — hududi eng katta, aholisi eng siyrak viloyatlardan biri.
 ## Buxoro: piyoda kezish shahri
 Buxoroning tarixiy markazi 1993-yildan YuNESKO Butunjahon merosi ro‘yxatida. Shahar yoshi ikki ming yildan oshgan, IX–XVI asrlarda bu yerda 200 dan ortiq masjid va 100 dan ziyod madrasa bo‘lgan.[^whc-bukhara]
 - **Poyi Kalon:** minora, masjid va Mir Arab madrasasi
@@ -3197,15 +3197,15 @@ Obidalarning ko‘pi bir-biriga piyoda yaqin, ikki kun yodgorliklarga ham, ustax
 Navoiy XX asrda bunyod etilgan yosh shahar.[^ut-nav] Viloyatda Raboti Malik karvonsaroyining ulkan peshtoqi, Sarmishsoydagi ming yillik qoyatosh rasmlar va Nurotadagi muqaddas chashma bor. Nurota so‘zanasi bilan ham mashhur.
 Iqtisodiyot asosi — konchilik: Muruntov oltin koni, uran korxonalari va kimyo zavodlari. Oltin mamlakat eksportida hal qiluvchi o‘rinda; batafsil [tabiiy boyliklar](k01-07) sahifasida.[^ita-min]
 ## Sayohat uchun fikr
-Buxorodan Nurotaga borishda cho‘l manzarasi, o‘tov lageri va Aydarko‘l bir kunga sig‘adi. Yozgi jaziramadan qochish uchun aprel–may yoki sentabr–oktabr oylarida keling. Ikkala shahar Toshkent bilan temir yo‘l orqali bog‘langan, Buxoroda xalqaro aeroport bor.','c2df44da98e56d19193e2c1374da4780') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+Buxorodan Nurotaga borishda cho‘l manzarasi, o‘tov lageri va Aydarko‘l bir kunga sig‘adi. Yozgi jaziramadan qochish uchun aprel–may yoki sentabr–oktabr oylarida keling. Ikkala shahar Toshkent bilan temir yo‘l orqali bog‘langan, Buxoroda xalqaro aeroport bor.','70bdbc2a6f4ce6fd32fbb37454cf6df5') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k05-03','ru','/ru/otkroyte-uzbekistan/goroda-i-regiony/bukhara-i-navoi/','Бухарская и Навоийская области','Памятники Бухары, петроглифы Сармышсая и горная промышленность Навои: история, природа, экономика и советы по поездке в две области.','Бухара полнее других мест сохранила ткань средневекового города Средней Азии. Соседняя Навои показывает иное лицо: молодой промышленный город, просторы пустыни и добыча золота.
 ## Коротко
 
-Регион | Центр | Население на 1 июля 2026 г. (тыс.) | Площадь (тыс. км²)
-Бухарская | Бухара | 2 117,2 | 40,3 
-Навоийская | Навои | 1 118,5 | 110,99 
+| Регион | Центр | Население на 1 июля 2026 г. (тыс.) | Площадь (тыс. км²)
+| Бухарская | Бухара | 2 117,2 | 40,3 
+| Навоийская | Навои | 1 118,5 | 110,99 
 
-Население — в тысячах человек, площадь — в тысячах км².[^stat-pop][^ut-regions] Навоийская область — одна из самых больших и малонаселённых.
+Население — в тысячах человек, площадь — в тысячах км².[^stat-demo][^ut-regions] Навоийская область — одна из самых больших и малонаселённых.
 ## Бухара — город для прогулок
 Исторический центр Бухары с 1993 года входит в список Всемирного наследия ЮНЕСКО. Городу более двух тысяч лет, а в IX–XVI веках в нём было свыше 200 мечетей и более 100 медресе.[^whc-bukhara]
 - **Пои-Калян:** минарет, мечеть и медресе Мири-Араб
@@ -3219,18 +3219,18 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 Навои — молодой город, основанный в XX веке.[^ut-nav] В области сохранился монументальный портал караван-сарая Рабати-Малик, в ущелье Сармышсай — петроглифы возрастом в тысячи лет, в Нурате — священный источник. Нурата известна и вышивкой сюзане.
 Основа экономики — добыча: золоторудное месторождение Мурунтау, урановые предприятия, химические заводы. Золото — ключевая статья экспорта страны; подробнее — в [«Природных ресурсах»](k01-07).[^ita-min]
 ## Идея для поездки
-По дороге из Бухары в Нурату в один день поместятся пустынные пейзажи, юртовый лагерь и озеро Айдаркуль. Чтобы избежать летнего зноя, приезжайте в апреле — мае или в сентябре — октябре. Оба города связаны с Ташкентом железной дорогой, в Бухаре есть международный аэропорт.','388a950f13370244893ddef783e02670') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+По дороге из Бухары в Нурату в один день поместятся пустынные пейзажи, юртовый лагерь и озеро Айдаркуль. Чтобы избежать летнего зноя, приезжайте в апреле — мае или в сентябре — октябре. Оба города связаны с Ташкентом железной дорогой, в Бухаре есть международный аэропорт.','520f7b663c7ce5dfe4b1254e5457b5d8') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k05-03','rel','k02-02') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k05-03','rel','k02-08') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k05-03','rel','k01-07') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k05-04','article','k05',41,180,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k05-04','article','k05',41,180,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k05-04','tr','/tr/ozbekistani-kesfedin/sehirler-ve-bolgeler/harezm-ve-hive/','Harezm Bölgesi ve Hive','Hive’nin surlarla çevrili İçankale’si, Harezm’in kaleleri, Lazgi dansı ve mutfağı: ne görülür, ne zaman gidilir, nasıl ulaşılır?','Hive’ye akşamüstü varan biri, kerpiç surların ve turkuaz minarelerin arasında zamanın durduğu duygusuna kapılır. Şehrin çevresindeki Harezm vahası ise binlerce yıllık sulama kültürünün eseridir.
 ## Kısa bilgi
 
-İdari birim | Merkez | Nüfus, 1 Temmuz 2026 (bin) | Yüzölçümü (bin km²)
-Harezm | Ürgenç | 2.079,5 | 6,05 
+| İdari birim | Merkez | Nüfus, 1 Temmuz 2026 (bin) | Yüzölçümü (bin km²)
+| Harezm | Ürgenç | 2.079,5 | 6,05 
 
-Nüfus bin kişi, yüzölçümü bin km²’dir.[^stat-pop][^ut-regions] Yönetim merkezi Ürgenç, tarihî merkez Hive’dir; iki şehrin arası yaklaşık yarım saatlik yoldur.
+Nüfus bin kişi, yüzölçümü bin km²’dir.[^stat-demo][^ut-regions] Yönetim merkezi Ürgenç, tarihî merkez Hive’dir; iki şehrin arası yaklaşık yarım saatlik yoldur.
 ## İçankale: açık hava müzesi
 İçankale, yaklaşık on metre yüksekliğindeki kerpiç surların içinde 26 hektarlık bir alandır. 1990’da Özbekistan’ın UNESCO listesine giren ilk alanı oldu. İçinde 51 anıtsal yapı ve 250 ev bulunur; insanlar hâlâ burada yaşar.[^whc-khiva]
 - **Kelte Minare:** tamamlanmamış, turkuaz çinili geniş gövde
@@ -3244,14 +3244,14 @@ Kuzeyde, Karakalpakistan sınırları içinde Ayaz Kale ve Toprak Kale gibi anti
 ## Kültür ve mutfak
 Harezm lehçesi Oğuz Türkçesine yakın olduğundan Türkiye’den gelenler sözcükleri kolay seçer. Bölgenin hızlı dansı Lazgi UNESCO listesindedir.[^ich-01364] Sofrada yumurtalı tuhum barak ve dereotulu yeşil erişte şivit oşi mutlaka denenmelidir.[^ut-khi]
 ## Ulaşım ve zaman
-Ürgenç Havalimanı’na Taşkent’ten uçuş, Hive’ye de Taşkent ve Buhara üzerinden tren vardır. Yazın sıcaklık çok yükselir, kışın sıfırın altına sık iner. Gündüz kalabalığı dağıldıktan sonraki akşam saatleri için surların içinde bir gece geçirmek iyi bir seçimdir.','c9475417569731ec9e4c7fa56c7698f5') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+Ürgenç Havalimanı’na Taşkent’ten uçuş, Hive’ye de Taşkent ve Buhara üzerinden tren vardır. Yazın sıcaklık çok yükselir, kışın sıfırın altına sık iner. Gündüz kalabalığı dağıldıktan sonraki akşam saatleri için surların içinde bir gece geçirmek iyi bir seçimdir.','850761037e2712cfdcc0e6ac3cd44599') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k05-04','en','/en/discover-uzbekistan/cities-and-regions/khorezm-and-khiva/','Khorezm Region and Khiva','The walled Itchan Kala of Khiva, the desert fortresses, Lazgi dance and local food: what to see in Khorezm, when to go and how to get there.','Arrive in Khiva in the late afternoon and time seems to stand still among mud-brick walls and turquoise minarets. The Khorezm oasis around the city is the work of an irrigation culture thousands of years old.
 ## At a glance
 
-Administrative unit | Centre | Population, 1 July 2026 (thousand) | Area (thousand km²)
-Khorezm | Urgench | 2,079.5 | 6.05 
+| Administrative unit | Centre | Population, 1 July 2026 (thousand) | Area (thousand km²)
+| Khorezm | Urgench | 2,079.5 | 6.05 
 
-Population is in thousands and area in thousand km².[^stat-pop][^ut-regions] The administrative centre is Urgench and the historic centre is Khiva, about half an hour apart by road.
+Population is in thousands and area in thousand km².[^stat-demo][^ut-regions] The administrative centre is Urgench and the historic centre is Khiva, about half an hour apart by road.
 ## Itchan Kala: an open-air museum
 Itchan Kala covers 26 hectares inside mud-brick walls about ten metres high. In 1990 it became the first site in Uzbekistan on the UNESCO list. It contains 51 monumental structures and 250 dwellings, and people still live here.[^whc-khiva]
 - **Kalta Minor:** a wide, unfinished minaret covered in turquoise tiles
@@ -3265,14 +3265,14 @@ To the north, within Karakalpakstan, stand ancient fortresses such as Ayaz-Qala 
 ## Culture and food
 The Khorezm dialect is close to Oghuz Turkic, so visitors from Türkiye recognise many words. The region’s fast dance, Lazgi, is on the UNESCO list.[^ich-01364] At the table try tukhum barak, dumplings filled with egg, and shivit oshi, green noodles with dill.[^ut-khi]
 ## Getting there and when
-There are flights from Tashkent to Urgench airport and trains to Khiva via Tashkent and Bukhara. Summers are very hot, and winter temperatures often fall below zero. Spending a night inside the walls is a good choice, because the evening hours after the day crowds have left are the best.','6d67f6d941f6a06cf28d4d5646fafa8a') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+There are flights from Tashkent to Urgench airport and trains to Khiva via Tashkent and Bukhara. Summers are very hot, and winter temperatures often fall below zero. Spending a night inside the walls is a good choice, because the evening hours after the day crowds have left are the best.','ccba9fc92f6d3d6ddb23026d44c34a5c') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k05-04','uz','/uz/ozbekistonni-kashf-eting/shaharlar-va-hududlar/xorazm-va-xiva/','Xorazm viloyati va Xiva','Xivaning devor bilan o‘ralgan Ichan qal’asi, Xorazm qal’alari, lazgi va taomlari: nimani ko‘rish, qachon borish, qanday yetib olish?','Xivaga oqshomga yaqin kirib kelgan odamga paxsa devorlar va feruza minoralar orasida vaqt to‘xtab qolgandek tuyuladi. Shahar atrofidagi Xorazm vohasi esa ming yillik sug‘orish madaniyatining mahsulidir.
 ## Qisqacha
 
-Hudud | Markaz | Aholi, 2026-yil 1-iyul (ming kishi) | Maydoni (ming km²)
-Xorazm | Urganch | 2 079,5 | 6,05 
+| Hudud | Markaz | Aholi, 2026-yil 1-iyul (ming kishi) | Maydoni (ming km²)
+| Xorazm | Urganch | 2 079,5 | 6,05 
 
-Aholi ming kishida, maydon ming km² da.[^stat-pop][^ut-regions] Ma’muriy markaz — Urganch, tarixiy markaz — Xiva; oralari taxminan yarim soatlik yo‘l.
+Aholi ming kishida, maydon ming km² da.[^stat-demo][^ut-regions] Ma’muriy markaz — Urganch, tarixiy markaz — Xiva; oralari taxminan yarim soatlik yo‘l.
 ## Ichan qal’a — ochiq osmon ostidagi muzey
 Ichan qal’a balandligi o‘n metrcha paxsa devorlar ichidagi 26 gektar maydonni egallaydi. 1990-yilda u O‘zbekistonning YuNESKO ro‘yxatiga kirgan birinchi obyekti bo‘ldi. Ichida 51 ta monumental inshoot va 250 ta uy bor, odamlar hamon shu yerda yashaydi.[^whc-khiva]
 - **Kalta Minor:** feruza koshinli, bitmay qolgan keng minora
@@ -3286,14 +3286,14 @@ Shimolda, Qoraqalpog‘iston hududida Ayozqal’a va Tuproqqal’a kabi qadimiy 
 ## Madaniyat va oshxona
 Xorazm shevasi o‘g‘uz tillariga yaqin, shuning uchun turkiyalik mehmonlar ko‘p so‘zni taniydi. Shiddatli lazgi raqsi YuNESKO ro‘yxatida.[^ich-01364] Dasturxonda tuxum barak va shivitli yashil shivit oshini albatta tatib ko‘ring.[^ut-khi]
 ## Yo‘l va mavsum
-Toshkentdan Urganch aeroportiga reyslar, Xivaga Toshkent va Buxoro orqali poyezdlar bor. Yozda juda issiq, qishda harorat ko‘p marta noldan tushadi. Kunduzgi olomon tarqagach, oqshom ayniqsa go‘zal, shuning uchun devor ichida bir kecha qolish ma’qul.','05675a982f10853b828346e1441a8bcc') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+Toshkentdan Urganch aeroportiga reyslar, Xivaga Toshkent va Buxoro orqali poyezdlar bor. Yozda juda issiq, qishda harorat ko‘p marta noldan tushadi. Kunduzgi olomon tarqagach, oqshom ayniqsa go‘zal, shuning uchun devor ichida bir kecha qolish ma’qul.','411a01971b4f614b5e962b1b3073757e') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k05-04','ru','/ru/otkroyte-uzbekistan/goroda-i-regiony/khorezm-i-khiva/','Хорезмская область и Хива','Ичан-Кала за крепостными стенами, древние крепости, танец лазги и местная кухня: что посмотреть в Хорезме, когда ехать и как добраться.','Если приехать в Хиву под вечер, кажется, что среди глинобитных стен и бирюзовых минаретов время остановилось. А хорезмский оазис вокруг города создан тысячелетней культурой орошения.
 ## Коротко
 
-Регион | Центр | Население на 1 июля 2026 г. (тыс.) | Площадь (тыс. км²)
-Хорезмская | Ургенч | 2 079,5 | 6,05 
+| Регион | Центр | Население на 1 июля 2026 г. (тыс.) | Площадь (тыс. км²)
+| Хорезмская | Ургенч | 2 079,5 | 6,05 
 
-Население — в тысячах человек, площадь — в тысячах км².[^stat-pop][^ut-regions] Административный центр — Ургенч, исторический — Хива; между ними около получаса езды.
+Население — в тысячах человек, площадь — в тысячах км².[^stat-demo][^ut-regions] Административный центр — Ургенч, исторический — Хива; между ними около получаса езды.
 ## Ичан-Кала — музей под открытым небом
 Ичан-Кала занимает 26 гектаров внутри глинобитных стен высотой около десяти метров. В 1990 году она стала первым объектом Узбекистана в списке ЮНЕСКО. Здесь 51 монументальное сооружение и 250 домов, в которых до сих пор живут люди.[^whc-khiva]
 - **Кальта-Минор:** широкий недостроенный минарет в бирюзовых изразцах
@@ -3307,20 +3307,20 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 ## Культура и кухня
 Хорезмский диалект близок к огузским языкам, поэтому гости из Турции узнают многие слова. Быстрый танец лазги внесён в список ЮНЕСКО.[^ich-01364] За столом попробуйте тухум-барак с яичной начинкой и зелёную лапшу шивит-оши с укропом.[^ut-khi]
 ## Дорога и сезон
-Из Ташкента летают в аэропорт Ургенча, в Хиву ходят поезда через Ташкент и Бухару. Летом очень жарко, зимой часто ниже нуля. Стоит провести ночь внутри стен: вечерние часы, когда дневные гости уже уехали, — лучшие.','b6fcd5b4137e942ab00899ca6638c56a') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+Из Ташкента летают в аэропорт Ургенча, в Хиву ходят поезда через Ташкент и Бухару. Летом очень жарко, зимой часто ниже нуля. Стоит провести ночь внутри стен: вечерние часы, когда дневные гости уже уехали, — лучшие.','903588a1e5c8a82a300185fe8630d488') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k05-04','rel','k02-04') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k05-04','rel','k03-05') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k05-04','rel','k04-07') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k05-05','article','k05',42,180,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k05-05','article','k05',42,180,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k05-05','tr','/tr/ozbekistani-kesfedin/sehirler-ve-bolgeler/fergana-vadisi/','Fergana Vadisi: Andican, Namangan ve Fergana','Fergana Vadisi’nde ne görülür? Riştan seramiği, Margilan ipeği, Hokand Sarayı, Andican sanayisi ve Namangan bahçeleri için bölge rehberi.','Dağlarla çevrili Fergana Vadisi, ülke topraklarının küçük bir bölümünü kaplar ama nüfusunun dörtte birinden fazlasını barındırır. Burası bahçelerin, zanaatın ve kalabalık pazarların ülkesidir.
 ## Kısa bilgi
 
-İdari birim | Merkez | Nüfus, 1 Temmuz 2026 (bin) | Yüzölçümü (bin km²)
-Fergana | Fergana | 4.254,2 | 6,76 
-Andican | Andican | 3.545,4 | 4,24 
-Namangan | Namangan | 3.213,6 | 7,44 
+| İdari birim | Merkez | Nüfus, 1 Temmuz 2026 (bin) | Yüzölçümü (bin km²)
+| Fergana | Fergana | 4.254,2 | 6,76 
+| Andican | Andican | 3.545,4 | 4,24 
+| Namangan | Namangan | 3.213,6 | 7,44 
 
-Nüfus bin kişi, yüzölçümü bin km²’dir.[^stat-pop][^ut-regions] Üç vilayetin toplam nüfusu 11 milyonu geçer; bu oran ülke nüfusunun yaklaşık %29’udur.
+Nüfus bin kişi, yüzölçümü bin km²’dir.[^stat-demo][^ut-regions] Üç vilayetin toplam nüfusu 11 milyonu geçer; bu oran ülke nüfusunun yaklaşık %29’udur.
 ## Fergana vilayeti: seramik ve ipek
 - **Riştan:** mavi seramiğin merkezi; 20’den fazla atölyeyi bir araya getiren zanaatkârlar merkezi ve seramik müzesi bulunur.[^ut-fer]
 - **Margilan:** ikat atlas ve adrasın şehri; dokuma tezgâhları ziyarete açıktır.[^ich-01254]
@@ -3333,16 +3333,16 @@ Namangan, her yıl düzenlenen çiçek şenliği ve bahçeleriyle bilinir. Molla
 ## Ulaşım
 Taşkent’ten vadiye karayolu Kamçık Geçidi’nden geçer; 2016’da açılan Angren–Pap demiryolu tüneli dağları aşmayı kolaylaştırdı. Fergana, Andican ve Namangan’da havalimanı vardır. Vadinin Kırgızistan ve Tacikistan’la sınırı girintilidir, bu yüzden araçla gezerken güzergâhınızı önceden belirleyin.
 ## Ne zaman gitmeli
-İlkbahar çiçekler, yaz sonu ve sonbahar meyve ile üzüm zamanıdır. Riştan ve Margilan atölyeleri hafta içi daha canlıdır. Yaz ortasında açık pazarları sabah erken gezmek daha rahattır.','a562a986325aa345bd804953aefe5f2f') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+İlkbahar çiçekler, yaz sonu ve sonbahar meyve ile üzüm zamanıdır. Riştan ve Margilan atölyeleri hafta içi daha canlıdır. Yaz ortasında açık pazarları sabah erken gezmek daha rahattır.','116e11e255a389966cd5cf09bd4712df') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k05-05','en','/en/discover-uzbekistan/cities-and-regions/fergana-valley/','The Fergana Valley: Andijan, Namangan and Fergana','What to see in the Fergana Valley: Rishtan ceramics, Margilan silk, the palace of Kokand, industrial Andijan and the gardens of Namangan.','Ringed by mountains, the Fergana Valley covers a small part of the country but holds more than a quarter of its people. This is a land of orchards, crafts and crowded bazaars.
 ## At a glance
 
-Administrative unit | Centre | Population, 1 July 2026 (thousand) | Area (thousand km²)
-Fergana | Fergana | 4,254.2 | 6.76 
-Andijan | Andijan | 3,545.4 | 4.24 
-Namangan | Namangan | 3,213.6 | 7.44 
+| Administrative unit | Centre | Population, 1 July 2026 (thousand) | Area (thousand km²)
+| Fergana | Fergana | 4,254.2 | 6.76 
+| Andijan | Andijan | 3,545.4 | 4.24 
+| Namangan | Namangan | 3,213.6 | 7.44 
 
-Population is in thousands and area in thousand km².[^stat-pop][^ut-regions] Together the three regions have more than 11 million people, about 29% of the national population.
+Population is in thousands and area in thousand km².[^stat-demo][^ut-regions] Together the three regions have more than 11 million people, about 29% of the national population.
 ## Fergana region: ceramics and silk
 - **Rishtan:** the home of blue ceramics, with a craft centre of more than 20 workshops and a ceramics museum.[^ut-fer]
 - **Margilan:** the city of ikat atlas and adras, where weaving workshops welcome visitors.[^ich-01254]
@@ -3355,16 +3355,16 @@ Namangan is known for its annual flower festival and its gardens. Sights include
 ## Getting there
 The road from Tashkent crosses the Kamchik Pass, and the Angren–Pap railway tunnel, opened in 2016, made it easier to cross the mountains. Fergana, Andijan and Namangan have airports. The valley’s border with Kyrgyzstan and Tajikistan is winding, so plan your route in advance if you travel by car.
 ## When to go
-Spring brings blossom, while late summer and autumn are the time for fruit and grapes. Workshops in Rishtan and Margilan are livelier on weekdays.','3748b69034633f4048779a8a0337f0a6') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+Spring brings blossom, while late summer and autumn are the time for fruit and grapes. Workshops in Rishtan and Margilan are livelier on weekdays.','b157c67ee31813fcf380650a55bf000c') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k05-05','uz','/uz/ozbekistonni-kashf-eting/shaharlar-va-hududlar/fargona-vodiysi/','Farg‘ona vodiysi: Andijon, Namangan va Farg‘ona','Farg‘ona vodiysida nimalarni ko‘rish mumkin: Rishton sopoli, Marg‘ilon ipagi, Qo‘qon saroyi, Andijon sanoati va Namangan bog‘lari.','Tog‘lar o‘ragan Farg‘ona vodiysi mamlakat hududining kichik qismini egallaydi, ammo aholining to‘rtdan biridan ko‘prog‘i shu yerda yashaydi. Bu — bog‘lar, hunarlar va gavjum bozorlar o‘lkasi.
 ## Qisqacha
 
-Hudud | Markaz | Aholi, 2026-yil 1-iyul (ming kishi) | Maydoni (ming km²)
-Farg‘ona | Farg‘ona | 4 254,2 | 6,76 
-Andijon | Andijon | 3 545,4 | 4,24 
-Namangan | Namangan | 3 213,6 | 7,44 
+| Hudud | Markaz | Aholi, 2026-yil 1-iyul (ming kishi) | Maydoni (ming km²)
+| Farg‘ona | Farg‘ona | 4 254,2 | 6,76 
+| Andijon | Andijon | 3 545,4 | 4,24 
+| Namangan | Namangan | 3 213,6 | 7,44 
 
-Aholi ming kishida, maydon ming km² da.[^stat-pop][^ut-regions] Uch viloyatda jami 11 milliondan ortiq kishi yashaydi, bu mamlakat aholisining taxminan 29 foizi.
+Aholi ming kishida, maydon ming km² da.[^stat-demo][^ut-regions] Uch viloyatda jami 11 milliondan ortiq kishi yashaydi, bu mamlakat aholisining taxminan 29 foizi.
 ## Farg‘ona viloyati: sopol va ipak
 - **Rishton:** moviy sopol vatani; 20 dan ortiq ustaxonani birlashtirgan hunarmandlar markazi va kulolchilik muzeyi bor.[^ut-fer]
 - **Marg‘ilon:** abr atlas va adras shahri, to‘quv ustaxonalari mehmonlarga ochiq.[^ich-01254]
@@ -3377,16 +3377,16 @@ Namangan har yilgi gullar festivali va bog‘lari bilan mashhur. Mulla Qirg‘iz
 ## Qanday borish mumkin
 Toshkentdan avtomobil yo‘li Qamchiq dovonidan o‘tadi, 2016-yilda ochilgan Angren–Pop temir yo‘l tunneli esa tog‘dan oshishni yengillashtirdi. Farg‘ona, Andijon va Namanganda aeroport bor. Vodiyning Qirg‘iziston va Tojikiston bilan chegarasi egri-bugri, mashinada yursangiz yo‘nalishni oldindan belgilang.
 ## Qachon borish kerak
-Bahorda bog‘lar gullaydi, yoz oxiri va kuz — meva va uzum fasli. Rishton va Marg‘ilon ustaxonalari ish kunlari gavjumroq bo‘ladi.','ad22cfc12e11d92b68af892ea54561ff') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+Bahorda bog‘lar gullaydi, yoz oxiri va kuz — meva va uzum fasli. Rishton va Marg‘ilon ustaxonalari ish kunlari gavjumroq bo‘ladi.','4a78449e04e15a104f4296e0d3039ef0') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k05-05','ru','/ru/otkroyte-uzbekistan/goroda-i-regiony/ferganskaya-dolina/','Ферганская долина: Андижан, Наманган и Фергана','Что посмотреть в Ферганской долине: керамика Риштана, шёлк Маргилана, дворец в Коканде, промышленный Андижан и сады Намангана.','Окружённая горами Ферганская долина занимает малую часть страны, но в ней живёт более четверти населения. Это край садов, ремёсел и многолюдных базаров.
 ## Коротко
 
-Регион | Центр | Население на 1 июля 2026 г. (тыс.) | Площадь (тыс. км²)
-Ферганская | Фергана | 4 254,2 | 6,76 
-Андижанская | Андижан | 3 545,4 | 4,24 
-Наманганская | Наманган | 3 213,6 | 7,44 
+| Регион | Центр | Население на 1 июля 2026 г. (тыс.) | Площадь (тыс. км²)
+| Ферганская | Фергана | 4 254,2 | 6,76 
+| Андижанская | Андижан | 3 545,4 | 4,24 
+| Наманганская | Наманган | 3 213,6 | 7,44 
 
-Население — в тысячах человек, площадь — в тысячах км².[^stat-pop][^ut-regions] Вместе в трёх областях более 11 миллионов человек, около 29% населения страны.
+Население — в тысячах человек, площадь — в тысячах км².[^stat-demo][^ut-regions] Вместе в трёх областях более 11 миллионов человек, около 29% населения страны.
 ## Ферганская область: керамика и шёлк
 - **Риштан:** родина голубой керамики; есть центр ремесленников с более чем 20 мастерскими и музей керамики.[^ut-fer]
 - **Маргилан:** город икатных атласа и адраса, ткацкие мастерские открыты для гостей.[^ich-01254]
@@ -3399,19 +3399,19 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 ## Как добраться
 Дорога из Ташкента идёт через перевал Камчик, а железнодорожный тоннель Ангрен — Пап, открытый в 2016 году, упростил путь через горы. В Фергане, Андижане и Намангане есть аэропорты. Граница долины с Киргизией и Таджикистаном извилиста, поэтому маршрут на машине продумайте заранее.
 ## Когда ехать
-Весной здесь цветут сады, конец лета и осень — время фруктов и винограда. Мастерские Риштана и Маргилана оживлённее в будни.','7dcc172c484eb7fa3832193a1119d165') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+Весной здесь цветут сады, конец лета и осень — время фруктов и винограда. Мастерские Риштана и Маргилана оживлённее в будни.','e1ae4d3e71cf5cfa70a09b55df0a6366') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k05-05','rel','k03-04') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k05-05','rel','k03-06') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k05-05','rel','k04-07') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k05-06','article','k05',43,180,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k05-06','article','k05',43,180,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k05-06','tr','/tr/ozbekistani-kesfedin/sehirler-ve-bolgeler/kaskaderya-ve-surhanderya/','Kaşkaderya ve Surhanderya Bölgeleri','Özbekistan’ın güneyi: Emir Timur’un şehri Şehrisebz, Karşı, Tirmiz’in Budist kalıntıları, Boysun dağları, doğal gaz ve gezi önerileri.','Turistlerin çoğunun atladığı güney, ülkenin en eski katmanlarını saklar. Bir yanda Emir Timur’un doğduğu Şehrisebz, öte yanda Budist manastırlarının ayakta kaldığı Tirmiz vardır.
 ## Kısa bilgi
 
-İdari birim | Merkez | Nüfus, 1 Temmuz 2026 (bin) | Yüzölçümü (bin km²)
-Kaşkaderya | Karşı | 3.745,6 | 28,6 
-Surhanderya | Tirmiz | 3.037,0 | 20,1 
+| İdari birim | Merkez | Nüfus, 1 Temmuz 2026 (bin) | Yüzölçümü (bin km²)
+| Kaşkaderya | Karşı | 3.745,6 | 28,6 
+| Surhanderya | Tirmiz | 3.037,0 | 20,1 
 
-Nüfus bin kişi, yüzölçümü bin km²’dir.[^stat-pop][^ut-regions]
+Nüfus bin kişi, yüzölçümü bin km²’dir.[^stat-demo][^ut-regions]
 ## Kaşkaderya: Karşı ve Şehrisebz
 **Şehrisebz**’in tarihî merkezi 2000’de UNESCO Dünya Mirası Listesi’ne girdi. Emir Timur’un Aksaray’ından kalan dev kapı kuleleri, Kök Gümbez Camisi ve Dorus Saodat türbeleri başlıca eserlerdir.[^whc-shakh] Semerkant’tan dağ geçidi üzerinden günübirlik gidilebilir.
 Bölge merkezi **Karşı**, 2006’da kuruluşunun 2.700. yılını UNESCO’nun himayesinde kutladı.[^ut-kar] Eski köprüsü, sarnıcı ve medreseleri gezilir. Vilayet, ülkenin doğal gaz üretiminin önemli bölümünü sağlar; Şurtan ve Mübarek tesisleri burada çalışır.
@@ -3425,15 +3425,15 @@ Kuzeydeki **Boysun** ilçesinin kültür ortamı UNESCO’nun somut olmayan mira
 ## Lojistik önemi
 Tirmiz, Afganistan’a açılan köprüsü ve demiryoluyla güneye giden ticaretin kapısıdır. Şehirdeki uluslararası ticaret merkezi sınır ötesi alışverişi kolaylaştırmak için kurulmuştur. Sınır bölgesinde bazı alanlar özel izin gerektirebilir; Karatepe gibi yerler için rehberle hareket edin.
 ## Ne zaman gitmeli
-Güney yazın ülkenin en sıcak bölgesidir. Mart, nisan ve ekim en uygun aylardır; ilkbaharda Boysun yamaçları çiçekle kaplanır. Tandır goşt için Kaşkaderya’da mola vermeyi unutmayın.','efb219e8c5d3af25790ec9ec073d08f2') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+Güney yazın ülkenin en sıcak bölgesidir. Mart, nisan ve ekim en uygun aylardır; ilkbaharda Boysun yamaçları çiçekle kaplanır. Tandır goşt için Kaşkaderya’da mola vermeyi unutmayın.','9a447f574434edd3b7368c07874bc2c9') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k05-06','en','/en/discover-uzbekistan/cities-and-regions/kashkadarya-and-surkhandarya/','Kashkadarya and Surkhandarya Regions','The south of Uzbekistan: Amir Temur’s Shakhrisabz, Karshi, the Buddhist remains of Termez, the Boysun mountains, natural gas and travel tips.','Most tourists skip the south, yet it keeps the country’s oldest layers. On one side is Shakhrisabz, birthplace of Amir Temur, and on the other Termez, where Buddhist monasteries still stand.
 ## At a glance
 
-Administrative unit | Centre | Population, 1 July 2026 (thousand) | Area (thousand km²)
-Kashkadarya | Karshi | 3,745.6 | 28.6 
-Surkhandarya | Termez | 3,037.0 | 20.1 
+| Administrative unit | Centre | Population, 1 July 2026 (thousand) | Area (thousand km²)
+| Kashkadarya | Karshi | 3,745.6 | 28.6 
+| Surkhandarya | Termez | 3,037.0 | 20.1 
 
-Population is in thousands and area in thousand km².[^stat-pop][^ut-regions]
+Population is in thousands and area in thousand km².[^stat-demo][^ut-regions]
 ## Kashkadarya: Karshi and Shakhrisabz
 The historic centre of **Shakhrisabz** joined the UNESCO World Heritage List in 2000. The great gate towers of Amir Temur’s Ak-Saray Palace, the Kok-Gumbaz Mosque and the Dorus Saodat tombs are the main monuments.[^whc-shakh] A day trip from Samarkand over the mountain pass is possible.
 The regional centre, **Karshi**, celebrated its 2,700th anniversary in 2006 under the auspices of UNESCO.[^ut-kar] Its old bridge, cistern and madrasahs are worth a visit. The region supplies a large part of the country’s natural gas, with processing plants at Shurtan and Mubarek.
@@ -3447,15 +3447,15 @@ The cultural space of the **Boysun** district, further north, is on UNESCO’s l
 ## Logistics
 With its bridge and railway to Afghanistan, Termez is a gateway for trade with the south. An international trade centre in the city was set up to make cross-border commerce easier. Some areas near the border may require a permit, so visit places such as Kara-Tepe with a guide.
 ## When to go
-The south is the hottest part of the country in summer. March, April and October are best, and in spring the slopes of Boysun are covered with flowers. Do not forget to stop in Kashkadarya for tandir gosht.','abedd2d41527155f4b3a19e17a5bbdf0') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+The south is the hottest part of the country in summer. March, April and October are best, and in spring the slopes of Boysun are covered with flowers. Do not forget to stop in Kashkadarya for tandir gosht.','54693158fe39dbe00b68c60476b4178c') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k05-06','uz','/uz/ozbekistonni-kashf-eting/shaharlar-va-hududlar/qashqadaryo-va-surxondaryo/','Qashqadaryo va Surxondaryo viloyatlari','O‘zbekiston janubi: Amir Temur yurti Shahrisabz, Qarshi, Termizdagi buddaviylik yodgorliklari, Boysun tog‘lari, tabiiy gaz va maslahatlar.','Ko‘p sayyohlar janubni chetlab o‘tadi, holbuki mamlakatning eng qadimiy qatlamlari shu yerda. Bir tomonda Amir Temur tug‘ilgan Shahrisabz, boshqa tomonda buddaviylik ibodatxonalari saqlangan Termiz.
 ## Qisqacha
 
-Hudud | Markaz | Aholi, 2026-yil 1-iyul (ming kishi) | Maydoni (ming km²)
-Qashqadaryo | Qarshi | 3 745,6 | 28,6 
-Surxondaryo | Termiz | 3 037,0 | 20,1 
+| Hudud | Markaz | Aholi, 2026-yil 1-iyul (ming kishi) | Maydoni (ming km²)
+| Qashqadaryo | Qarshi | 3 745,6 | 28,6 
+| Surxondaryo | Termiz | 3 037,0 | 20,1 
 
-Aholi ming kishida, maydon ming km² da.[^stat-pop][^ut-regions]
+Aholi ming kishida, maydon ming km² da.[^stat-demo][^ut-regions]
 ## Qashqadaryo: Qarshi va Shahrisabz
 **Shahrisabz**ning tarixiy markazi 2000-yilda YuNESKO Butunjahon merosi ro‘yxatiga kirdi. Amir Temur Oqsaroyining ulkan peshtoq minoralari, Ko‘k gumbaz masjidi va Dorus Saodat maqbaralari asosiy obidalardir.[^whc-shakh] Samarqanddan tog‘ dovoni orqali bir kunda borib kelish mumkin.
 Viloyat markazi **Qarshi** 2006-yilda YuNESKO homiyligida 2700 yilligini nishonladi.[^ut-kar] Eski ko‘prigi, sardobasi va madrasalari ko‘rishga arziydi. Viloyat mamlakat tabiiy gazining katta qismini beradi, Sho‘rtan va Muborak zavodlari shu yerda ishlaydi.
@@ -3469,15 +3469,15 @@ Shimoldagi **Boysun** tumanining madaniy muhiti YuNESKOning nomoddiy meros ro‘
 ## Logistika ahamiyati
 Afg‘onistonga olib boradigan ko‘prigi va temir yo‘li bilan Termiz janubga savdo darvozasidir. Shahardagi xalqaro savdo markazi chegara savdosini yengillashtirish uchun tashkil etilgan. Chegara yaqinidagi ayrim joylarga ruxsatnoma talab qilinishi mumkin, Qoratepa kabi maskanlarga gid bilan boring.
 ## Qachon borish kerak
-Yozda janub mamlakatning eng issiq qismi. Mart, aprel va oktabr eng qulay oylar; bahorda Boysun yonbag‘irlari gulga burkanadi. Qashqadaryoda tandir go‘sht uchun to‘xtashni unutmang.','47ec792d734b4874ecdb8b48e719b29f') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+Yozda janub mamlakatning eng issiq qismi. Mart, aprel va oktabr eng qulay oylar; bahorda Boysun yonbag‘irlari gulga burkanadi. Qashqadaryoda tandir go‘sht uchun to‘xtashni unutmang.','e72b947a10f6312bd37ce5c4f6dc0556') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k05-06','ru','/ru/otkroyte-uzbekistan/goroda-i-regiony/kashkadarya-i-surkhandarya/','Кашкадарьинская и Сурхандарьинская области','Юг Узбекистана: Шахрисабз Амира Темура, Карши, буддийские памятники Термеза, горы Байсуна, природный газ и советы путешественнику.','Большинство туристов пропускает юг, хотя он хранит древнейшие слои страны. С одной стороны — Шахрисабз, родина Амира Темура, с другой — Термез, где сохранились буддийские монастыри.
 ## Коротко
 
-Регион | Центр | Население на 1 июля 2026 г. (тыс.) | Площадь (тыс. км²)
-Кашкадарьинская | Карши | 3 745,6 | 28,6 
-Сурхандарьинская | Термез | 3 037,0 | 20,1 
+| Регион | Центр | Население на 1 июля 2026 г. (тыс.) | Площадь (тыс. км²)
+| Кашкадарьинская | Карши | 3 745,6 | 28,6 
+| Сурхандарьинская | Термез | 3 037,0 | 20,1 
 
-Население — в тысячах человек, площадь — в тысячах км².[^stat-pop][^ut-regions]
+Население — в тысячах человек, площадь — в тысячах км².[^stat-demo][^ut-regions]
 ## Кашкадарья: Карши и Шахрисабз
 Исторический центр **Шахрисабза** вошёл в список Всемирного наследия ЮНЕСКО в 2000 году. Главные памятники — огромные башни портала дворца Ак-Сарай, мечеть Кок-Гумбаз и усыпальницы Дорус-Саодат.[^whc-shakh] Из Самарканда сюда можно съездить на день через горный перевал.
 Центр области **Карши** в 2006 году отметил 2700-летие под эгидой ЮНЕСКО.[^ut-kar] Здесь стоит посмотреть старый мост, сардобу и медресе. Область даёт значительную часть природного газа страны, работают заводы в Шуртане и Мубареке.
@@ -3491,18 +3491,18 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 ## Значение для логистики
 Благодаря мосту и железной дороге в Афганистан Термез служит воротами торговли с югом. Международный торговый центр в городе создан, чтобы упростить приграничную торговлю. Для некоторых мест у границы нужен пропуск, поэтому в Кара-тепе и подобные места поезжайте с гидом.
 ## Когда ехать
-Летом юг — самая жаркая часть страны. Лучшие месяцы — март, апрель и октябрь; весной склоны Байсуна покрыты цветами. В Кашкадарье не забудьте остановиться ради тандыр-гошта.','4c0baedc572a21528a2fac5a483bc0f7') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+Летом юг — самая жаркая часть страны. Лучшие месяцы — март, апрель и октябрь; весной склоны Байсуна покрыты цветами. В Кашкадарье не забудьте остановиться ради тандыр-гошта.','b5f387094f486330a02485c4171ffd80') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k05-06','rel','k02-05') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k05-06','rel','k02-01') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k05-06','rel','k04-04') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k05-07','article','k05',44,180,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k05-07','article','k05',44,180,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k05-07','tr','/tr/ozbekistani-kesfedin/sehirler-ve-bolgeler/karakalpakistan-ve-nukus/','Karakalpakistan Cumhuriyeti ve Nukus','Karakalpakistan’ın özerk statüsü, Nukus’taki Savitski Müzesi, Moynak’taki gemi mezarlığı, Ustyurt Platosu ve Aral Denizi’ne yolculuk.','Ülke topraklarının üçte birinden fazlasını kaplayan Karakalpakistan, çöl, delta ve kuruyan bir denizin hikâyesini anlatır. Zorlu doğasının ortasında dünyanın en şaşırtıcı sanat müzelerinden biri durur.
 ## Kısa bilgi
 
-İdari birim | Merkez | Nüfus, 1 Temmuz 2026 (bin) | Yüzölçümü (bin km²)
-Karakalpakistan Cumhuriyeti | Nukus | 2.061,5 | 166,6 
+| İdari birim | Merkez | Nüfus, 1 Temmuz 2026 (bin) | Yüzölçümü (bin km²)
+| Karakalpakistan Cumhuriyeti | Nukus | 2.061,5 | 166,6 
 
-Nüfus bin kişi, yüzölçümü bin km²’dir.[^stat-pop][^ut-regions] Karakalpakistan, Özbekistan’ın içinde egemen cumhuriyet statüsündedir; kendi anayasası, bayrağı ve parlamentosu vardır.[^lex-const] Karakalpakça, Özbekçeyle birlikte resmî işlerde kullanılır ve Kazakçaya yakındır.
+Nüfus bin kişi, yüzölçümü bin km²’dir.[^stat-demo][^ut-regions] Karakalpakistan, Özbekistan’ın içinde egemen cumhuriyet statüsündedir; kendi anayasası, bayrağı ve parlamentosu vardır.[^lex-const] Karakalpakça, Özbekçeyle birlikte resmî işlerde kullanılır ve Kazakçaya yakındır.
 ## Nukus ve Savitski Müzesi
 Başkent Nukus geniş caddeli, sakin bir şehirdir. İgor Savitski’nin adını taşıyan sanat müzesi, Sovyet döneminde yasaklanan avangart ressamların eserlerini bir araya getirir; Karakalpak takıları, dokumaları ve arkeoloji buluntuları da sergilenir. Berdak Millî Müzesi bölgenin doğasını ve tarihini tamamlar.[^ut-nuk]
 ## Aral Denizi ve Moynak
@@ -3514,14 +3514,14 @@ Amuderya ve Sirderya’nın sularının sulamaya verilmesi denizi küçülttü. 
 - **Mizdahkan:** Nukus yakınındaki antik nekropol
 - **Yurt yapımı:** ustaların yanında izlenebilen UNESCO mirası[^ich-02284]
 ## Yola çıkmadan
-Nukus’a Taşkent’ten uçak ve tren vardır; Hive’den araçla birkaç saatte ulaşılır. Aral turunu deneyimli yerel bir şirketle yapın, çünkü yol işareti ve telefon sinyali çoğu yerde yoktur. Bahar ve sonbahar en uygun mevsimdir; kışın rüzgâr çok serttir. Yanınıza su, güneş koruyucu ve sıcak tutan bir giysi alın.','def14ad1d9813c81f863dd9b020d3fd3') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+Nukus’a Taşkent’ten uçak ve tren vardır; Hive’den araçla birkaç saatte ulaşılır. Aral turunu deneyimli yerel bir şirketle yapın, çünkü yol işareti ve telefon sinyali çoğu yerde yoktur. Bahar ve sonbahar en uygun mevsimdir; kışın rüzgâr çok serttir. Yanınıza su, güneş koruyucu ve sıcak tutan bir giysi alın.','46d4b40b0803923d028f646bbf911c2c') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k05-07','en','/en/discover-uzbekistan/cities-and-regions/karakalpakstan-and-nukus/','The Republic of Karakalpakstan and Nukus','The autonomous status of Karakalpakstan, the Savitsky Museum in Nukus, the ship graveyard at Muynak, the Ustyurt Plateau and Aral Sea trips.','Karakalpakstan covers more than a third of the country and tells the story of a desert, a delta and a vanishing sea. In the middle of this harsh land stands one of the most surprising art museums in the world.
 ## At a glance
 
-Administrative unit | Centre | Population, 1 July 2026 (thousand) | Area (thousand km²)
-Republic of Karakalpakstan | Nukus | 2,061.5 | 166.6 
+| Administrative unit | Centre | Population, 1 July 2026 (thousand) | Area (thousand km²)
+| Republic of Karakalpakstan | Nukus | 2,061.5 | 166.6 
 
-Population is in thousands and area in thousand km².[^stat-pop][^ut-regions] Karakalpakstan is a sovereign republic within Uzbekistan with its own constitution, flag and parliament.[^lex-const] Karakalpak is used in official business alongside Uzbek and is close to Kazakh.
+Population is in thousands and area in thousand km².[^stat-demo][^ut-regions] Karakalpakstan is a sovereign republic within Uzbekistan with its own constitution, flag and parliament.[^lex-const] Karakalpak is used in official business alongside Uzbek and is close to Kazakh.
 ## Nukus and the Savitsky Museum
 The capital, Nukus, is a quiet city with wide avenues. The art museum named after Igor Savitsky brings together avant-garde painters who were banned in Soviet times, together with Karakalpak jewellery, textiles and archaeological finds. The Berdakh National Museum adds the nature and history of the region.[^ut-nuk]
 ## The Aral Sea and Muynak
@@ -3533,14 +3533,14 @@ Diverting the Amu Darya and Syr Darya for irrigation made the sea shrink. Muynak
 - **Mizdakhan:** an ancient necropolis near Nukus
 - **Yurt making:** UNESCO-listed heritage you can watch at the workshops[^ich-02284]
 ## Before you set out
-Nukus has flights and trains from Tashkent and is a few hours by road from Khiva. Visit the Aral Sea with an experienced local company, because road signs and phone signal are missing in most places. Spring and autumn are the best seasons, and winter winds are fierce. Bring water, sun protection and warm clothing.','ea9e858a307969a2b318de0ed45cfd7e') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+Nukus has flights and trains from Tashkent and is a few hours by road from Khiva. Visit the Aral Sea with an experienced local company, because road signs and phone signal are missing in most places. Spring and autumn are the best seasons, and winter winds are fierce. Bring water, sun protection and warm clothing.','7aaa8a3880d8de34545b9c4fc169a59a') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k05-07','uz','/uz/ozbekistonni-kashf-eting/shaharlar-va-hududlar/qoraqalpogiston-va-nukus/','Qoraqalpog‘iston Respublikasi va Nukus','Qoraqalpog‘iston maqomi, Nukusdagi Savitskiy muzeyi, Mo‘ynoqdagi kemalar qabristoni, Ustyurt platosi va Orol dengiziga sayohat.','Mamlakat hududining uchdan biridan ko‘prog‘ini egallagan Qoraqalpog‘iston cho‘l, delta va qurib borayotgan dengiz qissasini so‘zlaydi. Shu qattiq tabiat bag‘rida dunyodagi eng hayratli san’at muzeylaridan biri turadi.
 ## Qisqacha
 
-Hudud | Markaz | Aholi, 2026-yil 1-iyul (ming kishi) | Maydoni (ming km²)
-Qoraqalpog‘iston Respublikasi | Nukus | 2 061,5 | 166,6 
+| Hudud | Markaz | Aholi, 2026-yil 1-iyul (ming kishi) | Maydoni (ming km²)
+| Qoraqalpog‘iston Respublikasi | Nukus | 2 061,5 | 166,6 
 
-Aholi ming kishida, maydon ming km² da.[^stat-pop][^ut-regions] Qoraqalpog‘iston — O‘zbekiston tarkibidagi suveren respublika, o‘z konstitutsiyasi, bayrog‘i va parlamentiga ega.[^lex-const] Qoraqalpoq tili rasmiy ishlarda o‘zbek tili bilan birga qo‘llanadi va qozoq tiliga yaqin.
+Aholi ming kishida, maydon ming km² da.[^stat-demo][^ut-regions] Qoraqalpog‘iston — O‘zbekiston tarkibidagi suveren respublika, o‘z konstitutsiyasi, bayrog‘i va parlamentiga ega.[^lex-const] Qoraqalpoq tili rasmiy ishlarda o‘zbek tili bilan birga qo‘llanadi va qozoq tiliga yaqin.
 ## Nukus va Savitskiy muzeyi
 Poytaxt Nukus — keng ko‘chali, osoyishta shahar. Igor Savitskiy nomidagi san’at muzeyi sovet davrida taqiqlangan avangard rassomlar asarlarini, shuningdek qoraqalpoq taqinchoqlari, to‘qimalari va arxeologik topilmalarni jamlagan. Berdaq nomidagi milliy muzey o‘lka tabiati va tarixini to‘ldiradi.[^ut-nuk]
 ## Orol dengizi va Mo‘ynoq
@@ -3552,14 +3552,14 @@ Amudaryo va Sirdaryo suvining sug‘orishga olinishi dengizni quritdi. Bir vaqtl
 - **Mizdaxqon:** Nukus yaqinidagi qadimiy qabriston
 - **O‘tov yasash:** ustalar yonida ko‘rish mumkin bo‘lgan YuNESKO merosi[^ich-02284]
 ## Yo‘lga chiqishdan oldin
-Nukusga Toshkentdan samolyot va poyezd bor, Xivadan mashinada bir necha soatda yetiladi. Orolga tajribali mahalliy kompaniya bilan boring, chunki yo‘l belgilari va aloqa ko‘p joyda yo‘q. Bahor va kuz eng qulay fasl, qishda shamol juda kuchli. Suv, quyoshdan himoya vositasi va issiq kiyim oling.','6fcf0272536455ae6150820379734425') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+Nukusga Toshkentdan samolyot va poyezd bor, Xivadan mashinada bir necha soatda yetiladi. Orolga tajribali mahalliy kompaniya bilan boring, chunki yo‘l belgilari va aloqa ko‘p joyda yo‘q. Bahor va kuz eng qulay fasl, qishda shamol juda kuchli. Suv, quyoshdan himoya vositasi va issiq kiyim oling.','d49d564b62309e2a0da462031d027d45') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k05-07','ru','/ru/otkroyte-uzbekistan/goroda-i-regiony/karakalpakstan-i-nukus/','Республика Каракалпакстан и Нукус','Статус Каракалпакстана, музей Савицкого в Нукусе, кладбище кораблей в Муйнаке, плато Устюрт и поездка к Аральскому морю.','Каракалпакстан занимает более трети страны и рассказывает историю пустыни, дельты и уходящего моря. А посреди этой суровой земли стоит один из самых удивительных художественных музеев мира.
 ## Коротко
 
-Регион | Центр | Население на 1 июля 2026 г. (тыс.) | Площадь (тыс. км²)
-Республика Каракалпакстан | Нукус | 2 061,5 | 166,6 
+| Регион | Центр | Население на 1 июля 2026 г. (тыс.) | Площадь (тыс. км²)
+| Республика Каракалпакстан | Нукус | 2 061,5 | 166,6 
 
-Население — в тысячах человек, площадь — в тысячах км².[^stat-pop][^ut-regions] Каракалпакстан — суверенная республика в составе Узбекистана со своей конституцией, флагом и парламентом.[^lex-const] Каракалпакский язык используется в официальных делах наряду с узбекским и близок к казахскому.
+Население — в тысячах человек, площадь — в тысячах км².[^stat-demo][^ut-regions] Каракалпакстан — суверенная республика в составе Узбекистана со своей конституцией, флагом и парламентом.[^lex-const] Каракалпакский язык используется в официальных делах наряду с узбекским и близок к казахскому.
 ## Нукус и музей Савицкого
 Столица Нукус — спокойный город с широкими проспектами. Музей искусств имени Игоря Савицкого собрал работы художников-авангардистов, запрещённых в советское время, а также каракалпакские украшения, ткани и археологические находки. Национальный музей имени Бердаха дополняет рассказ о природе и истории края.[^ut-nuk]
 ## Арал и Муйнак
@@ -3571,18 +3571,18 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 - **Миздахкан:** древний некрополь под Нукусом
 - **Изготовление юрт:** наследие ЮНЕСКО, которое можно увидеть у мастеров[^ich-02284]
 ## Перед дорогой
-В Нукус летают самолёты и ходят поезда из Ташкента, из Хивы несколько часов на машине. К Аралу отправляйтесь с опытной местной компанией: указателей и связи почти нигде нет. Лучшие сезоны — весна и осень, зимой ветры очень сильны. Возьмите воду, защиту от солнца и тёплую одежду.','614ba72288b2cd5f9b480608a1f381ac') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+В Нукус летают самолёты и ходят поезда из Ташкента, из Хивы несколько часов на машине. К Аралу отправляйтесь с опытной местной компанией: указателей и связи почти нигде нет. Лучшие сезоны — весна и осень, зимой ветры очень сильны. Возьмите воду, защиту от солнца и тёплую одежду.','5233d4deed814a1157a1e7c48ac41998') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k05-07','rel','k01-07') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k05-07','rel','k09-06') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k05-07','rel','k01-06') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k05-08','article','k05',45,180,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k05-08','article','k05',45,180,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k05-08','tr','/tr/ozbekistani-kesfedin/sehirler-ve-bolgeler/sirderya-ve-bolgesel-baglantilar/','Sirderya Bölgesi ve Bölgesel Bağlantılar','Gülistan ve Sirderya’nın ekonomisi, Taşkent’i Semerkant’a ve Fergana Vadisi’ne bağlayan yollar, demiryolu ve bölge planlama ipuçları.','Sirderya, ülkenin en az nüfuslu vilayetidir ama hemen herkes oradan geçer. Başkenti güneye ve batıya bağlayan ana yollar bu ovayı keser.
 ## Kısa bilgi
 
-İdari birim | Merkez | Nüfus, 1 Temmuz 2026 (bin) | Yüzölçümü (bin km²)
-Sirderya | Gülistan | 952,6 | 4,3 
+| İdari birim | Merkez | Nüfus, 1 Temmuz 2026 (bin) | Yüzölçümü (bin km²)
+| Sirderya | Gülistan | 952,6 | 4,3 
 
-Nüfus bin kişi, yüzölçümü bin km²’dir.[^stat-pop][^ut-regions] Merkezi **Gülistan** küçük, yeşil bir şehirdir; meydanı, parkı ve yerel tarih müzesi bulunur.[^ut-gul]
+Nüfus bin kişi, yüzölçümü bin km²’dir.[^stat-demo][^ut-regions] Merkezi **Gülistan** küçük, yeşil bir şehirdir; meydanı, parkı ve yerel tarih müzesi bulunur.[^ut-gul]
 ## Bozkırdan tarlaya
 Bölgenin büyük bölümü “Mirzaçöl” denen kurak bozkırdı. 20. yüzyılda açılan kanallarla pamuk, buğday, kavun ve sebze ovasına dönüştü. Ulusal turizm sitesi burada yılın 247 günü güneşli geçtiğini yazar.[^ut-gul] Tuzlu toprak ve su tasarrufu hâlâ başlıca tarım sorunudur.
 Ekonomide elektrik üretimi, tekstil, gıda ve yapı malzemesi ağırlıktadır. Vilayet, sağlık sigortası reformunun ilk uygulandığı bölge olarak da dikkat çeker; ayrıntılar [sağlık finansmanı](k08-05) sayfasındadır.
@@ -3596,14 +3596,14 @@ Güney ve batı hatlarının ilk kısmı Sirderya’dan geçer. Bu yüzden bölg
 ## Bölge seçerken
 Gezi planlayanlar için Sirderya çoğunlukla bir geçiş noktasıdır. İş kuracaklar ise şu soruları sormalıdır: Pazar nerede? Hammadde nereden gelecek? İşgücü hangi bölgede? Taşkent’e yakınlık, kira ve enerji bağlantısı birlikte değerlendirilmelidir. Yük taşımacılığı ve gümrük altyapısı için [lojistik](k10-08), yolcu trenleri için [demiryolu](k09-03) sayfasına bakabilirsiniz.
 ## Gezginler için
-Yol kenarındaki lokantalarda balık ve kavun ünlüdür. Yaz sonunda Mirzaçöl kavunu almak için durmak, bu yolun küçük geleneğidir.','5b3158a369ab6f6ed09862f57da403e9') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+Yol kenarındaki lokantalarda balık ve kavun ünlüdür. Yaz sonunda Mirzaçöl kavunu almak için durmak, bu yolun küçük geleneğidir.','83faa5d585f705c458c4cc8fe5c040e1') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k05-08','en','/en/discover-uzbekistan/cities-and-regions/syrdarya-and-regional-connections/','Syrdarya Region and Regional Connections','Gulistan and the economy of Syrdarya, the roads and railways linking Tashkent with Samarkand and the Fergana Valley, and planning tips.','Syrdarya has the smallest population of all the regions, yet almost everyone passes through it. The main routes that link the capital with the south and west cross this plain.
 ## At a glance
 
-Administrative unit | Centre | Population, 1 July 2026 (thousand) | Area (thousand km²)
-Syrdarya | Gulistan | 952.6 | 4.3 
+| Administrative unit | Centre | Population, 1 July 2026 (thousand) | Area (thousand km²)
+| Syrdarya | Gulistan | 952.6 | 4.3 
 
-Population is in thousands and area in thousand km².[^stat-pop][^ut-regions] Its centre, **Gulistan**, is a small green city with a main square, a park and a museum of local history.[^ut-gul]
+Population is in thousands and area in thousand km².[^stat-demo][^ut-regions] Its centre, **Gulistan**, is a small green city with a main square, a park and a museum of local history.[^ut-gul]
 ## From steppe to fields
 Most of the region used to be a dry steppe called Mirzacho‘l, the Hungry Steppe. Canals dug in the 20th century turned it into a plain of cotton, wheat, melons and vegetables. The national tourism site says the sun shines here 247 days a year.[^ut-gul] Salty soil and saving water remain the main farming problems.
 Electricity generation, textiles, food and building materials lead the economy. The region also stands out as the first place where the health insurance reform was applied; see [health financing](k08-05).
@@ -3617,14 +3617,14 @@ The first section of the southern and western lines runs through Syrdarya, which
 ## Choosing a region
 For travellers Syrdarya is mostly a place of transit. Those planning a business should ask where the market is, where raw materials will come from and which region has the workforce. Distance to Tashkent, rent and the energy connection need to be weighed together. For freight and customs infrastructure see [logistics](k10-08), and for passenger trains see [railways](k09-03).
 ## For travellers
-Roadside restaurants are known for fish and melons. Stopping at the end of summer to buy a Mirzacho‘l melon is a small tradition of this road.','16136e8fbb891c93247a385f5c31ed02') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+Roadside restaurants are known for fish and melons. Stopping at the end of summer to buy a Mirzacho‘l melon is a small tradition of this road.','9df7fe524659a60079f91400687c195a') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k05-08','uz','/uz/ozbekistonni-kashf-eting/shaharlar-va-hududlar/sirdaryo-va-hududiy-aloqalar/','Sirdaryo viloyati va hududiy aloqalar','Guliston va Sirdaryo iqtisodiyoti, Toshkentni Samarqand va Farg‘ona vodiysi bilan bog‘lovchi yo‘llar, temir yo‘l va hudud tanlash.','Sirdaryo — aholisi eng kam viloyat, lekin deyarli hamma u orqali o‘tadi. Poytaxtni janub va g‘arb bilan bog‘laydigan asosiy yo‘llar shu tekislikdan kesib o‘tadi.
 ## Qisqacha
 
-Hudud | Markaz | Aholi, 2026-yil 1-iyul (ming kishi) | Maydoni (ming km²)
-Sirdaryo | Guliston | 952,6 | 4,3 
+| Hudud | Markaz | Aholi, 2026-yil 1-iyul (ming kishi) | Maydoni (ming km²)
+| Sirdaryo | Guliston | 952,6 | 4,3 
 
-Aholi ming kishida, maydon ming km² da.[^stat-pop][^ut-regions] Markazi **Guliston** — kichik, yam-yashil shahar; markaziy maydoni, bog‘i va o‘lkashunoslik muzeyi bor.[^ut-gul]
+Aholi ming kishida, maydon ming km² da.[^stat-demo][^ut-regions] Markazi **Guliston** — kichik, yam-yashil shahar; markaziy maydoni, bog‘i va o‘lkashunoslik muzeyi bor.[^ut-gul]
 ## Dashtdan dalaga
 Viloyatning katta qismi ilgari Mirzacho‘l degan quruq dasht bo‘lgan. XX asrda qazilgan kanallar uni paxta, bug‘doy, qovun va sabzavot dalalariga aylantirdi. Milliy turizm portali bu yerda yiliga 247 kun quyoshli bo‘lishini yozadi.[^ut-gul] Tuproq sho‘rlanishi va suvni tejash hamon dehqonchilikning asosiy muammosi.
 Iqtisodiyotda elektr energiyasi, to‘qimachilik, oziq-ovqat va qurilish materiallari yetakchi. Viloyat tibbiy sug‘urta islohoti ilk joriy etilgan hudud sifatida ham ajralib turadi; batafsil [sog‘liqni saqlashni moliyalashtirish](k08-05) sahifasida.
@@ -3638,14 +3638,14 @@ Janubiy va g‘arbiy yo‘nalishlarning boshlanishi Sirdaryodan o‘tadi, bu omb
 ## Hudud tanlashda
 Sayohatchi uchun Sirdaryo ko‘pincha o‘tish joyi. Ish ochmoqchi bo‘lganlar esa bozor qayerda, xomashyo qayerdan keladi, ishchi kuchi qaysi hududda — shularni so‘rashi kerak. Toshkentga yaqinlik, ijara va energiya ulanishi birga baholanadi. Yuk va bojxona infratuzilmasi haqida [logistika](k10-08), yo‘lovchi poyezdlari haqida [temir yo‘l](k09-03) sahifasida o‘qing.
 ## Sayohatchilarga
-Yo‘l bo‘yidagi oshxonalar baliq va qovun bilan mashhur. Yoz oxirida Mirzacho‘l qovuni uchun to‘xtash — shu yo‘lning kichik an’anasi.','783475c6b5f4defae8de201111e9e52a') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+Yo‘l bo‘yidagi oshxonalar baliq va qovun bilan mashhur. Yoz oxirida Mirzacho‘l qovuni uchun to‘xtash — shu yo‘lning kichik an’anasi.','c6612b6fe56dd08cebec831699b3b878') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k05-08','ru','/ru/otkroyte-uzbekistan/goroda-i-regiony/syrdarya-i-regionalnye-svyazi/','Сырдарьинская область и региональные связи','Гулистан и экономика Сырдарьи, дороги и железные пути из Ташкента в Самарканд и Ферганскую долину, советы по выбору региона.','Сырдарья — самая малонаселённая область, но через неё проезжает почти каждый: главные дороги из столицы на юг и запад пересекают эту равнину.
 ## Коротко
 
-Регион | Центр | Население на 1 июля 2026 г. (тыс.) | Площадь (тыс. км²)
-Сырдарьинская | Гулистан | 952,6 | 4,3 
+| Регион | Центр | Население на 1 июля 2026 г. (тыс.) | Площадь (тыс. км²)
+| Сырдарьинская | Гулистан | 952,6 | 4,3 
 
-Население — в тысячах человек, площадь — в тысячах км².[^stat-pop][^ut-regions] Центр области **Гулистан** — небольшой зелёный город с площадью, парком и краеведческим музеем.[^ut-gul]
+Население — в тысячах человек, площадь — в тысячах км².[^stat-demo][^ut-regions] Центр области **Гулистан** — небольшой зелёный город с площадью, парком и краеведческим музеем.[^ut-gul]
 ## Из степи в поля
 Большую часть области занимала сухая степь Мирзачуль — Голодная степь. Каналы, прорытые в XX веке, превратили её в равнину хлопка, пшеницы, дынь и овощей. По данным национального туристического портала, солнце светит здесь 247 дней в году.[^ut-gul] Засоление почв и экономия воды остаются главными проблемами земледелия.
 В экономике ведущие места занимают выработка электроэнергии, текстиль, пищевая отрасль и стройматериалы. Область известна и тем, что здесь первой начали реформу медицинского страхования; подробнее — на странице [«Финансирование здравоохранения»](k08-05).
@@ -3659,11 +3659,11 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 ## Как выбрать регион
 Для путешественника Сырдарья — чаще всего транзит. Тем, кто открывает дело, стоит спросить: где рынок, откуда придёт сырьё, где есть рабочие руки? Расстояние до Ташкента, аренду и подключение к энергии оценивают вместе. О грузах и таможне — в [«Логистике»](k10-08), о пассажирских поездах — в [«Железных дорогах»](k09-03).
 ## Путешественникам
-Придорожные кафе славятся рыбой и дынями. Остановиться в конце лета за мирзачульской дыней — маленькая традиция этой дороги.','b182b44df913bda50e6d44d3a28833c4') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
+Придорожные кафе славятся рыбой и дынями. Остановиться в конце лета за мирзачульской дыней — маленькая традиция этой дороги.','a7b52fcb578ba58b72ab957791048f63') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k05-08','rel','k09-03') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k05-08','rel','k10-08') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k05-08','rel','k01-06') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k06','category','k06',46,90,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k06','category','k06',46,90,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k06','tr','/tr/ozbekistani-kesfedin/gunluk-yasam/','Özbekistan’da Günlük Yaşam','Özbekistan’da yaşamak nasıl? Maaşlar, kiralar, toplu ulaşım, telefon, banka, alışveriş, komşuluk ve yabancıların kayıt işlemleri bir arada.','Bir ülkeyi gezmek ile orada yaşamak farklı şeylerdir. Bu bölüm, birkaç haftadan uzun kalacaklar için ev, ulaşım, telefon, para ve komşuluk ilişkilerini güncel verilerle anlatır.
 ## Dört rakamla günlük hayat
 | Gösterge | Değer |
@@ -3736,7 +3736,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 - [Практические сведения о переезде](k06-08): регистрация и список на первую неделю
 ## Первое впечатление и реальность
 Цифровые платежи и приложения такси делают Ташкент удобным с первого дня. Главное отличие — в отношениях: доверие соседа, хозяина квартиры или продавца нередко решает дело раньше любой анкеты. В небольших городах очень помогут русский язык или несколько фраз по-узбекски. Цифры меняются, поэтому обращайте внимание на дату на каждой странице и сверяйте аренду со свежими объявлениями. В вопросах регистрации последнее слово за государственным органом.','fdc10b56e79d4b15f2491b1ce29114b8') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k06-01','article','k06',47,90,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k06-01','article','k06',47,90,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k06-01','tr','/tr/ozbekistani-kesfedin/gunluk-yasam/yasam-maliyeti/','Özbekistan’da Yaşam Maliyeti','Taşkent’te yaşamak ne kadar tutar? Resmî ücret ve enflasyon verileri, kira düzeyi, ulaşım ücreti ve kendi bütçenizi hesaplama yöntemi.','Özbekistan’da yaşam maliyeti hangi şehirde, nasıl yaşadığınıza göre keskin biçimde değişir. Taşkent’in merkezinde kira bütçenin en büyük kalemidir; vilayetlerde aynı parayla belirgin biçimde rahat yaşanır.
 ## Gelir düzeyi: ortalama ve medyan
 Ocak–Eylül 2026’da ortalama aylık ücret 7.274,1 bin somdur ve bir yılda %18 artmıştır. Bu rakam tarım işletmelerini ve küçük işletmeleri kapsamaz.[^stat-wage]
@@ -3832,7 +3832,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k06-01','rel','k06-02') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k06-01','rel','k06-05') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k06-01','rel','k06-03') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k06-02','article','k06',48,90,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k06-02','article','k06',48,90,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k06-02','tr','/tr/ozbekistani-kesfedin/gunluk-yasam/konut-ve-kiralama/','Özbekistan’da Konut ve Kiralama','Taşkent’te ev nasıl kiralanır, sözleşmede neler olmalı, kira vergi dairesine nasıl kaydedilir? Medeni Kanun’a göre hak ve yükümlülükler.','Taşkent’te birkaç günde ev bulunabilir; zor olan, sözleşmeyi doğru yapmaktır. Yazılı ve vergi dairesinde kayıtlı bir sözleşme hem kira hakkınızı hem de ikamet kaydınızı korur.
 ## Ev türleri
 - **Sovyet dönemi blokları:** ağaçlı avlular, uygun kira, küçük mutfaklar
@@ -3940,7 +3940,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k06-02','rel','k06-01') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k06-02','rel','k06-08') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k06-02','rel','k06-07') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k06-03','article','k06',49,90,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k06-03','article','k06',49,90,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k06-03','tr','/tr/ozbekistani-kesfedin/gunluk-yasam/toplu-ulasim/','Toplu Ulaşım: Metro, Otobüs ve Taksi','Taşkent metrosu kaça kadar çalışır, bilet kaç som, taksi nasıl çağrılır? Şehir içi ulaşım, ödeme ve diğer şehirlerde dolaşma rehberi.','Taşkent’te metro hem en hızlı ulaşım aracı hem de şehrin en güzel galerilerinden biridir. Otobüs ağı onu tamamlar, taksi uygulamaları ise geç saatlerde ve bagajla kolaylık sağlar.
 ## Taşkent metrosu
 Taşkent, Orta Asya’nın ilk metrosuna sahiptir ve dört hattı şehrin farklı bölgelerini bağlar.[^ita-bus] Seferler her gün 06.00 ile 00.00 arasındadır.[^ut-tips] Mermer, mozaik ve avizelerle süslenen durakların her biri ayrı bir tema taşır. Fotoğraf çekmek serbesttir; yine de görevlinin uyarısına uymak gerekir.
@@ -4016,7 +4016,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k06-03','rel','k09-03') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k06-03','rel','k05-01') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k06-03','rel','k06-01') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k06-04','article','k06',50,90,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k06-04','article','k06',50,90,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k06-04','tr','/tr/ozbekistani-kesfedin/gunluk-yasam/telefon-internet-ve-dijital-hizmetler/','Telefon, İnternet ve Dijital Hizmetler','Özbekistan’da SIM kart nasıl alınır, yabancı telefon kaydı gerekir mi, internet ne kadar hızlı? Operatörler, hız verileri ve uygulamalar.','Özbekistan’da hayat telefondan yürür: taksi, yemek, fatura ve randevu için uygulama kullanılır. İlk gün yerel hat almak, birçok kapıyı açan en küçük adımdır.
 ## Bağlantı düzeyi
 Nüfusun %89,5’i internet kullanıyor (2024).[^wb-net] ABD Ticaret Bakanlığı’nın rehberine göre mobil internette ortalama indirme hızı 54,62 Mbps, sabit genişbantta 88,09 Mbps’tir; şehirlerde evden çalışmaya yeterlidir.[^ita-bus] Dağlık bölgelerde ve çölde kapsama zayıflar, çevrimdışı harita indirin.
@@ -4104,7 +4104,7 @@ Telegram здесь не только для общения: магазины п
 INSERT INTO xp_links(group_id,kind,target) VALUES('k06-04','rel','k11-07') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k06-04','rel','k06-05') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k06-04','rel','k06-08') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k06-05','article','k06',51,90,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k06-05','article','k06',51,90,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k06-05','tr','/tr/ozbekistani-kesfedin/gunluk-yasam/para-bankacilik-ve-odeme/','Para, Bankacılık ve Ödeme','Özbekistan’ın para birimi som, dolar kabul edilir mi, Visa kart geçer mi, dövizi nerede bozdurmalı? Banka, kart ve QR ödeme verileri.','Özbekistan’ın para birimi somdur ve ödemeler yasa gereği somla yapılır. Nakit hâlâ gereklidir, fakat kart ve QR kod beklenenden çok daha yaygındır.
 ## Som ve kur
 Merkez Bankası’nın 26 Aralık 2026 için ilan ettiği kur 1 ABD doları = 12.186,46 som, 1 euro = 13.038,29 somdur.[^cbu-rate] En büyük banknot 200.000 somdur.[^ita-bus] Kur her iş günü değişir; fiyat karşılaştırırken Merkez Bankası sayfasına bakın.
@@ -4172,7 +4172,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k06-05','rel','k06-01') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k06-05','rel','k06-06') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k06-05','rel','k09-01') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k06-06','article','k06',52,90,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k06-06','article','k06',52,90,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k06-06','tr','/tr/ozbekistani-kesfedin/gunluk-yasam/alisveris-pazarlar-ve-perakende/','Alışveriş, Pazarlar ve Perakende','Özbekistan’da pazarlık nasıl yapılır, hangi pazara gidilir, marketler kaçta açılır? Pazar, süpermarket, hediyelik ve gümrük sınırları.','Özbekistan’da alışverişin kalbi hâlâ pazarda atar. Süpermarketler ve alışveriş merkezleri hızla çoğalsa da taze ürün, baharat ve komşu sohbeti için herkes tezgâhların arasına döner.
 ## Pazarda bir sabah
 Pazarlar erken açılır; en iyi seçim sabah saatlerindedir. Ürünler türüne göre sıralanır: bir bölümde kuru meyve, ötekinde peynir ve yoğurt, başka bir köşede ekmek. Tatmak olağandır. Satıcı size bir dilim kavun ya da bir tutam üzüm uzatırsa bu, satın alma zorunluluğu doğurmaz.
@@ -4264,7 +4264,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k06-06','rel','k04-05') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k06-06','rel','k06-05') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k06-06','rel','k03-04') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k06-07','article','k06',53,90,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k06-07','article','k06',53,90,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k06-07','tr','/tr/ozbekistani-kesfedin/gunluk-yasam/sosyal-yasam-ve-yerel-iletisim/','Sosyal Yaşam ve Yerel İletişim','Özbek evine giderken ne götürülür, nasıl selam verilir, mahalle nasıl işler? Yeni gelenler için sosyal yaşam ve iletişim rehberi.','Özbekistan’da yalnız kalmak kolay değildir. İlk hafta kapınızı çalan komşu size bir tabak palov uzatabilir; o tabağı boş geri vermemek, burada sosyal hayata girişin ilk dersidir.
 ## Selamlaşma
 Erkekler tokalaşır ve sağ elini kalbinin üstüne koyar. Kadınlara önce baş selamı verin, elini uzatırsa tokalaşın. Yaşlıya önce selam verilir. “Yaxshimisiz?” sorusu geçiştirilmez; aile, iş ve sağlık kısaca konuşulur. Yaşça büyüklere adın yanına **aka** (ağabey) ya da **opa** (abla) eklenir.
@@ -4356,7 +4356,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k06-07','rel','k03-02') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k06-07','rel','k03-01') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k06-07','rel','k10-05') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k06-08','article','k06',54,7,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k06-08','article','k06',54,7,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k06-08','tr','/tr/ozbekistani-kesfedin/gunluk-yasam/yerlesim-icin-pratik-bilgiler/','Yerleşim İçin Pratik Bilgiler','Yabancılar Özbekistan’da kaç gün içinde kayıt yaptırmalı, kaydı kim yapar, kimler muaftır? 2 Aralık 2026 kuralları ve ilk hafta listesi.','Özbekistan’a birkaç günden uzun süreliğine gelen yabancının ilk resmî işi, kaldığı adrese kayıt olmaktır. Kurallar 2 Aralık 2026’da yenilendi; eski gezi sayfalarındaki bilgiler artık eksik olabilir.
 ## Kayıt: temel kural
 1 Aralık 2026 tarihli PF-255 sayılı kararnameye göre ülkede geçici kalan yabancılar, girişten sonra **üç iş günü** içinde bulundukları yere kaydedilir. Süre, sınırdan girişin ertesi günü 00.01’de başlar.[^lex-reg]
@@ -4440,7 +4440,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k06-08','rel','k06-02') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k06-08','rel','k11-08') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k06-08','rel','k09-01') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k07','category','k07',55,90,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k07','category','k07',55,90,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k07','tr','/tr/ozbekistani-kesfedin/egitim-ve-akademik-yasam/','Özbekistan’da Eğitim ve Üniversiteler','Özbekistan’da eğitim sistemi nasıl işler, kaç üniversite var, yabancı öğrenci nasıl başvurur, diploma Türkiye’de geçerli mi? Güncel verilerle.','Özbekistan genç bir ülkedir ve okullar hızla büyüyor. Bu bölüm anaokulundan doktoraya sistemi, yabancı öğrencilerin yolunu ve Türkiye’deki diploma denkliğini açıklar.
 ## Rakamlarla eğitim
 | Kademe | 2025/2026 verisi |
@@ -4517,7 +4517,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 - [Студенческая жизнь](k07-08): язык, жильё, быт
 ## Что означает рост
 Число студентов за четыре года выросло почти вдвое. Мест стало больше, но увеличилась и разница в качестве. Выбирая вуз, смотрите не на название, а на аккредитацию, язык обучения и судьбу выпускников. Иностранцам стоит заранее подготовить два документа: диплом с апостилем и заверенный перевод. Семьям с детьми удобнее сначала выбрать школу, а потом жильё: так дорога короче. На следующих страницах отдельно описаны правила каждой ступени, свежие цифры и вопросы, которые нужно задать. Правовые сведения взяты из закона «Об образовании».[^lex-edu] В октябре 2026 года министерства школ и вузов объединили в Министерство образования и науки; старые названия ещё встречаются.[^lex-minedu]','82cfb4fe5ede47281d4120e4b9b67b62') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k07-01','article','k07',56,90,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k07-01','article','k07',56,90,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k07-01','tr','/tr/ozbekistani-kesfedin/egitim-ve-akademik-yasam/egitim-sistemi/','Özbekistan’da Eğitim Sistemi','Özbekistan’da zorunlu eğitim kaç yıl, okula kaç yaşında başlanır, lise ve kolej nasıl ayrılır? Eğitim Yasası’na göre kademeler tablosu.','Özbekistan’da eğitim laik, kesintisiz ve on bir yıl zorunludur. Çocuk yedi yaşında okula başlar, dokuzuncu sınıftan sonra ise yolu akademik ya da mesleki eğitime ayrılabilir.
 ## Yasal çerçeve
 2020’de kabul edilen ZRU-637 sayılı Eğitim Yasası sistemin temelidir. Yasa eğitimde ayrımcılığı yasaklar, laikliği ve herkese erişimi ilke olarak sayar. Genel ortaöğretim, ortaöğretim düzeyindeki akademik lise ve başlangıç mesleki eğitimi ücretsizdir.[^lex-edu]
@@ -4601,7 +4601,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k07-01','rel','k07-02') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k07-01','rel','k07-03') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k07-01','rel','k07-07') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k07-02','article','k07',57,90,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k07-02','article','k07',57,90,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k07-02','tr','/tr/ozbekistani-kesfedin/egitim-ve-akademik-yasam/okul-oncesi-ilk-ve-ortaogretim/','Okul Öncesi, İlk ve Ortaöğretim','Özbekistan’da kaç okul var, özel okullar hangi şehirlerde, hangi dilde eğitim verilir? Anaokulu ve okul seçecek aileler için güncel veriler.','Bir aile Özbekistan’a taşındığında ilk soru genellikle okuldur. Ülkede okul bulmak kolay, doğru dilde ve doğru programda okul bulmak ise biraz araştırma ister.
 ## Anaokulu: hızla yayılan bir hizmet
 2025 sonunda 39.283 okul öncesi kurum vardı; bunların 29.196’sı evde açılan aile tipi özel anaokullarıdır. 3–6 yaş çocukların %74,0’ü bir kuruma gidiyordu.[^stat-pre] Taşkent’te bu oranın dağılımı farklıdır: aile tipi kurum az, büyük bahçeli anaokulu çoktur. Yemek, uyku ve dil düzenini görmek için kuruma gündüz habersiz uğramak iyi bir yöntemdir.
@@ -4685,7 +4685,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k07-02','rel','k07-01') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k07-02','rel','k06-08') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k07-02','rel','k07-08') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k07-03','article','k07',58,90,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k07-03','article','k07',58,90,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k07-03','tr','/tr/ozbekistani-kesfedin/egitim-ve-akademik-yasam/yuksekogretim-sistemi/','Özbekistan’da Yükseköğretim Sistemi','Özbekistan’da lisans kaç yıl sürer, PhD ile DSc arasındaki fark nedir, üniversiteler en çok hangi şehirlerde? 2025/2026 resmî verileriyle.','Özbekistan’da üniversite artık küçük bir kesimin ayrıcalığı değil. Dört yılda öğrenci sayısı 808 binden 1,5 milyonun üzerine çıktı ve yükseköğretim gençler için olağan bir seçenek hâline geldi.
 ## Üç basamak
 Yasa yükseköğretimi iki aşamaya ayırır. Lisans en az üç yıl, yüksek lisans en az bir yıldır.[^lex-edu] Ardından gelen lisansüstü araştırma eğitimi kendi içinde ikiye bölünür: önce felsefe doktoru (PhD), sonra bilim doktoru (DSc). Türkiye’den bakan biri için DSc, doktoranın üzerindeki ikinci bir bilimsel derecedir.
@@ -4749,7 +4749,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k07-03','rel','k07-04') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k07-03','rel','k07-05') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k07-03','rel','k07-06') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k07-04','article','k07',59,90,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k07-04','article','k07',59,90,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k07-04','tr','/tr/ozbekistani-kesfedin/egitim-ve-akademik-yasam/universite-turleri-ve-programlar/','Üniversite Türleri ve Programlar','Özbekistan’da kaç devlet, özel ve yabancı üniversite var, hangi bölgede kaç kurum bulunur, akreditasyon nasıl kontrol edilir? Güncel tablo.','Özbekistan’da üniversite adını taşıyan kurumlar birbirinden çok farklıdır. Yaklaşık yüz yıllık geçmişi olan bir devlet üniversitesi de, birkaç yıl önce açılmış özel bir kurum da aynı listede yer alır.
 ## Üç ana tür
 - **Devlet kurumları:** burslu ve ücretli kontenjan bulunur; tıp, mühendislik, öğretmenlik ve tarım gibi alanlarda gelenek güçlüdür.
@@ -4845,7 +4845,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k07-04','rel','k07-03') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k07-04','rel','k07-05') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k07-04','rel','k12-05') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k07-05','article','k07',60,90,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k07-05','article','k07',60,90,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k07-05','tr','/tr/ozbekistani-kesfedin/egitim-ve-akademik-yasam/uluslararasi-ogrenciler/','Özbekistan’da Uluslararası Öğrenciler','Yabancılar Özbekistan’da üniversiteye nasıl başvurur, ücret nasıl belirlenir, hangi belgeler gerekir, ikamet kaydını kim yapar? Adım adım.','Özbekistan’daki yabancı öğrenciler arasında Pakistan, Hindistan ve Rusya’dan gelenler öne çıkar. Uygun yaşam gideri ve İngilizce tıp programları bu ilginin başlıca nedenleridir, ama iyi bir karar için kuralları baştan bilmek gerekir.
 ## Kabulün temel kuralı
 Eğitim Yasası’na göre yabancılar devlet kurumlarına **ücretli sözleşme** ile alınır; devlet bursu verilen durumlar istisnadır.[^lex-edu] Özel ve yabancı üniversiteler kendi şartlarını koyar. Nisan 2026’daki kararnameye göre yabancı adaylar için “Study in Uzbekistan” adlı ortak platform 2026/2027’den itibaren devreye alınacaktı.[^spot-study]
@@ -4913,7 +4913,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k07-05','rel','k07-06') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k07-05','rel','k07-08') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k07-05','rel','k06-08') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k07-06','article','k07',61,90,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k07-06','article','k07',61,90,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k07-06','tr','/tr/ozbekistani-kesfedin/egitim-ve-akademik-yasam/turkiye-ile-diploma-denkligi/','Türkiye ile Diploma Denkliği','Özbekistan’da alınan diploma Türkiye’de nasıl denk sayılır, tanıma ile denklik farkı nedir, Türk diploması Özbekistan’da nasıl tanınır?','Özbekistan’da okumayı düşünen Türk öğrencinin en önemli sorusu diplomanın dönüşte işe yarayıp yaramayacağıdır. Yanıt “evet” ya da “hayır” değil, “hangi üniversite, hangi bölüm, hangi yıl” sorularına bağlıdır.
 ## Tanıma ve denklik aynı şey değildir
 Tanıma, YÖK’ün bir üniversiteyi yükseköğretim kurumu olarak kabul etmesidir. Denklik ise kişinin diplomasının Türkiye’deki bir programa eş sayılmasıdır ve mezuniyetten sonra kişi bazında incelenir. Tanınan bir üniversiteden mezun olmak denkliği kendiliğinden getirmez.
@@ -4969,7 +4969,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k07-06','rel','k07-04') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k07-06','rel','k07-05') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k07-06','rel','k12-05') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k07-07','article','k07',62,90,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k07-07','article','k07',62,90,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k07-07','tr','/tr/ozbekistani-kesfedin/egitim-ve-akademik-yasam/mesleki-ve-teknik-egitim/','Mesleki ve Teknik Eğitim','Özbekistan’da teknikum nedir, mesleki eğitim kaç yıl sürer, ikili (dual) model nasıl işler, yabancılar ne zaman başvurur? 2026 kuralları.','Sanayisi büyüyen bir ülkede iyi bir kaynakçı, elektrikçi ya da aşçı en az mühendis kadar aranır. Özbekistan bu yüzden mesleki eğitimi baştan düzenledi ve 29 Eylül 2026’da sistemin yeni yönetmeliklerini onayladı.
 ## Teknikum: tek çatı
 Yeni düzenlemede temel kurum **teknikum**dur. Teknikumlar başlangıç, orta ve orta özel mesleki eğitim programlarını yürütebilir; yabancı kurumlarla iki ülkede de tanınan ortak programlar açabilir.[^lex-prof]
@@ -5029,7 +5029,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k07-07','rel','k07-01') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k07-07','rel','k10-02') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k07-07','rel','k07-03') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k07-08','article','k07',63,90,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k07-08','article','k07',63,90,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k07-08','tr','/tr/ozbekistani-kesfedin/egitim-ve-akademik-yasam/ogrenci-yasami-ve-egitim-dili/','Öğrenci Yaşamı ve Eğitim Dili','Özbekistan’da dersler hangi dilde, yurt mu kiralık oda mı, öğrenciler nerede vakit geçirir? Yeni öğrenciler için gerçekçi bir rehber.','Taşkent’te sabah metrosu öğrenci doludur: kulaklıkla kelime ezberleyen, notlarını karıştıran, arkadaşına yer ayıran gençler. Öğrenci hayatı burada kalabalık, hareketli ve başka birçok başkente göre hesaplıdır.
 ## Dersler hangi dilde
 Dil yasası yükseköğretimde devlet dili Özbekçenin yanında Rusça eğitimi güvence altına alır; koşullar uygunsa başka diller de kullanılabilir.[^lex-lang] Pratikte tablo şöyledir:
@@ -5113,7 +5113,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k07-08','rel','k07-05') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k07-08','rel','k06-02') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k07-08','rel','k06-07') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k08','category','k08',64,90,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k08','category','k08',64,90,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k08','tr','/tr/ozbekistani-kesfedin/saglik-sistemi/','Özbekistan’da Sağlık Sistemi','Özbekistan’da hastaneye nasıl gidilir, yabancılar neyi öder, sigorta kimleri kapsar, yanınızda ne kadar ilaç taşıyabilirsiniz? Güncel rehber.','Özbekistan sağlık sistemini 2024’ten beri kökten yeniliyor. Bu bölüm sistemin nasıl çalıştığını, bir yabancının ne bekleyebileceğini ve acil durumda ne yapılacağını sade bir dille anlatır.
 ## Sistem bir bakışta
 | Gösterge, 2025 sonu | Değer |
@@ -5194,7 +5194,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 - [Экстренная помощь и права пациента](k08-08): номера и жалобы
 ## Как пользоваться разделом
 Сведения здесь общие и не заменяют диагноз или назначение врача. Если вы заболели, обратитесь к врачу; при угрозе жизни звоните 103.[^ut-tips] До поездки проверьте, покрывает ли страховка Узбекистан и медицинскую перевозку, и запишите действующие вещества постоянных лекарств. При хронической болезни краткая выписка на английском или русском заметно ускорит приём.','1b4add1a2cc5d2a2a6c2d3f83fe6fa87') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k08-01','article','k08',65,90,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k08-01','article','k08',65,90,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k08-01','tr','/tr/ozbekistani-kesfedin/saglik-sistemi/saglik-sisteminin-genel-yapisi/','Özbekistan Sağlık Sisteminin Genel Yapısı','Özbekistan’da sağlık hizmetini kim yönetir, hastane ve poliklinik kademeleri nasıl işler, kaç doktor var, reform neyi değiştirdi? Özet tablo.','Özbekistan’da sağlık, mahalledeki aile hekimiyle başlar ve Taşkent’teki uzmanlık merkezlerine kadar uzanan bir merdiven gibi işler. Merdivenin hangi basamağına nasıl çıkılacağını bilmek, hem zaman hem para kazandırır.
 ## Kim yönetiyor
 Kamu sistemi Sağlık Bakanlığı’na, Karakalpakistan Sağlık Bakanlığı’na ve bölge sağlık yönetimlerine bağlıdır. Özel klinikler, eczaneler ve ilaç üreticileri yasada ayrı bir sistem olarak tanımlanır.[^lex-health] Buna son yıllarda üçüncü bir aktör eklendi: hizmeti hastanelerden satın alan **Devlet Sağlık Sigortası Fonu**.
@@ -5270,7 +5270,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k08-01','rel','k08-05') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k08-01','rel','k08-02') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k08-01','rel','k08-04') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k08-02','article','k08',66,90,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k08-02','article','k08',66,90,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k08-02','tr','/tr/ozbekistani-kesfedin/saglik-sistemi/kamu-hastaneleri/','Kamu Hastaneleri','Özbekistan’da devlet hastanesine sevksiz gidilir mi, elektronik sıra nasıl çalışır, ücretsiz yatış kimin hakkı, yanınıza ne almalısınız?','Özbekistan’da hastanelerin yaklaşık üçte biri kamuya aittir, ama karmaşık ameliyatlar ve ağır acil vakalar söz konusu olduğunda ilk akla gelen adres çoğu kez onlardır.
 ## Hastane türleri
 Kamu hastaneleri ilçe ve şehir hastaneleri, bölge hastaneleri ve cumhuriyet uzmanlık merkezleri olarak sıralanır. Sonuncular kalp, göz, onkoloji, çocuk sağlığı gibi tek bir alana odaklanır ve ülkenin her yerinden hasta alır. Bölgelerde bunların şubeleri vardır.
@@ -5350,7 +5350,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k08-02','rel','k08-05') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k08-02','rel','k08-03') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k08-02','rel','k08-01') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k08-03','article','k08',67,90,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k08-03','article','k08',67,90,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k08-03','tr','/tr/ozbekistani-kesfedin/saglik-sistemi/ozel-hastaneler/','Özel Hastaneler','Özbekistan’da kaç özel hastane var, hangi şehirlerde yoğunlar, doğru klinik nasıl seçilir, fiyat ve ödeme için nelere dikkat edilmeli?','Özbekistan’da her on hastaneden yedisi artık özeldir. Yirmi yataklı bir göz kliniği de, tam donanımlı bir şehir hastanesi de bu sayının içindedir; bu nedenle “özel” sözcüğü tek başına büyüklük ya da kalite anlatmaz.
 ## Hızlı büyüme
 | Yıl sonu | Özel hastane | Tüm hastaneler |
@@ -5418,7 +5418,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k08-03','rel','k08-06') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k08-03','rel','k08-02') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k08-03','rel','k08-07') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k08-04','article','k08',68,90,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k08-04','article','k08',68,90,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k08-04','tr','/tr/ozbekistani-kesfedin/saglik-sistemi/birinci-basamak-saglik-hizmetleri/','Birinci Basamak Sağlık Hizmetleri','Özbekistan’da aile hekimine nasıl kaydolunur, poliklinikte hangi hizmet ücretsizdir, yabancılar kaydolabilir mi, sevk nasıl alınır?','Boğaz ağrısı, tansiyon, aşı, çocuk kontrolü: Özbekistan’da bu konuların ilk adresi hastane değil, oturduğunuz bölgenin polikliniği ya da aile hekimliği noktasıdır. Buradaki ekip sizi tanır ve gerektiğinde üst kademeye gönderir.
 ## Yasa ne diyor
 Sağlık yasası, kamu kurumlarının verdiği birinci basamak hizmetini **temel, erişilebilir ve ücretsiz** hizmet olarak tanımlar. Yaygın hastalıkların, yaralanma ve zehirlenmelerin tedavisi, salgınlara karşı önlemler ve anne-çocuk sağlığı bunun içindedir.[^lex-health]
@@ -5482,7 +5482,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k08-04','rel','k08-01') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k08-04','rel','k08-05') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k08-04','rel','k08-08') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k08-05','article','k08',69,90,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k08-05','article','k08',69,90,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k08-05','tr','/tr/ozbekistani-kesfedin/saglik-sistemi/saglik-sigortasi-ve-finansman/','Sağlık Sigortası ve Finansman','Özbekistan’da devlet sağlık sigortası hangi bölgede ne zaman başladı, ek prim var mı, garantili paket neyi kapsar, cepten ödeme ne kadar?','Özbekistan’da sağlık harcamasının büyük bölümü uzun süre doğrudan hastanın cebinden çıktı. Devlet sağlık sigortası bu yükü azaltmak için kuruldu ve planlanan takvime göre 2026 sonunda bütün bölgelere ulaştı.
 ## Sigorta nasıl çalışıyor
 Sistem vergiyle finanse edilir; halktan **ek sigorta primi alınmaz**. Fon, garantili pakette yer alan hizmet ve ilaçları kamu ya da özel sağlık kurumlarından satın alır. Hizmetin ücretsiz olması için aile hekimine başvurmak ve düzenli kontrollere katılmak gerekir; bu yola uyulmazsa hizmet ücretlidir. Acil yardım bu kuralın dışındadır.[^lex-smi]
@@ -5562,7 +5562,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k08-05','rel','k08-01') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k08-05','rel','k08-06') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k08-05','rel','k08-02') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k08-06','article','k08',70,90,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k08-06','article','k08',70,90,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k08-06','tr','/tr/ozbekistani-kesfedin/saglik-sistemi/yabanci-ziyaretciler-icin-saglik/','Yabancı Ziyaretçilerin Sağlık Hizmetine Erişimi','Özbekistan’da hastalanan turist nereye gider, acil yardım için ne gerekir, sigorta nasıl kullanılır, hangi belgeler saklanmalı? Pratik rehber.','Seyahatte hastalanmak kimsenin planında yoktur, ama hazırlıklı olan panik yaşamaz. Özbekistan’da ziyaretçi için kural basittir: hayati tehlikede 103, diğer durumlarda özel klinik ve her ikisinde de saklanmış belgeler.
 ## Yasal hak
 Sağlık yasası, ülkede bulunan yabancılara sağlığın korunması hakkını **uluslararası anlaşmalar çerçevesinde** tanır. Hizmetin nasıl verileceğini Sağlık Bakanlığı belirler.[^lex-health] Uygulamada kısa süreli ziyaretçi planlı muayene ve tedavinin ücretini öder. Vergi mükellefi olarak yaşayan yabancılar ise aile hekimine kaydolabilir.[^lex-smi]
@@ -5622,7 +5622,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k08-06','rel','k08-03') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k08-06','rel','k08-07') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k08-06','rel','k06-08') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k08-07','article','k08',71,90,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k08-07','article','k08',71,90,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k08-07','tr','/tr/ozbekistani-kesfedin/saglik-sistemi/eczaneler-ve-ilac/','Eczaneler ve İlaca Erişim','Özbekistan’a yanınızda kaç kutu ilaç götürebilirsiniz, hangi ilaç için rapor gerekir, eczaneden reçetesiz ne alınır? Resmî gümrük sınırları.','Özbekistan’da eczane bulmak kolaydır; yeşil haçlı tabelalar neredeyse her caddede vardır. Zor olan, kendi ilacınızın aynısını bulmaktır. Bu yüzden düzenli ilaç kullananlar gümrük sınırlarını yola çıkmadan öğrenmelidir.
 ## Yanınızda ne kadar ilaç getirebilirsiniz
 Kişisel kullanım için, hekim belgesi göstermeden şu miktarlar serbesttir:[^lex-med]
@@ -5694,7 +5694,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k08-07','rel','k08-06') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k08-07','rel','k09-01') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k08-07','rel','k08-08') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k08-08','article','k08',72,90,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k08-08','article','k08',72,90,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k08-08','tr','/tr/ozbekistani-kesfedin/saglik-sistemi/acil-hizmetler-ve-hasta-haklari/','Acil Sağlık Hizmetleri ve Hasta Hakları','Özbekistan’da ambulans numarası kaç, telefonda ne söylenir, hastane acil hastayı geri çevirebilir mi, hastanın yasal hakları ve şikâyet yolu nedir?','Acil bir durumda ilk beş dakika en değerli dakikalardır. Özbekistan’da ambulans numarası **103**’tür. Bu sayfayı yolculuktan önce okuyup numaraları telefonunuza kaydetmeniz, sonradan aramaktan iyidir.
 ## Numaralar
 | Hizmet | Numara |
@@ -5778,7 +5778,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k08-08','rel','k08-06') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k08-08','rel','k08-02') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k08-08','rel','k09-08') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k09','category','k09',73,180,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k09','category','k09',73,180,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k09','tr','/tr/ozbekistani-kesfedin/turizm-ve-seyahat/','Özbekistan’da Turizm ve Seyahat','Özbekistan’a giriş kuralları, uçuş ve tren, konaklama, İpek Yolu şehirleri, dağ ve çöl gezileri, ziyaret adabı: resmî kaynaklı rehber.','Özbekistan 2026’nın ilk on ayında 11,6 milyon turist ağırladı; bu, bir önceki yılın aynı dönemine göre %19,4 artış demek.[^stat-tour] Bu bölüm yolculuğunuzu kapıdan kapıya planlamanıza yardım eder.
 ## Kim geliyor
 | Ülke, Ocak–Ekim 2026 | Turist (bin) |
@@ -5863,7 +5863,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 - [Безопасность и этикет](k09-08): правила и вежливость
 ## Когда ехать
 В 2026 году больше всего гостей было в августе, меньше всего — в феврале.[^stat-tourm] Гулять пешком удобнее всего весной и осенью; в разгар лета на равнинах очень жарко.','26b68caadaf589415872992f1e67a584') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k09-01','article','k09',74,7,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k09-01','article','k09',74,7,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k09-01','tr','/tr/ozbekistani-kesfedin/turizm-ve-seyahat/ozbekistana-giris-kurallari/','Özbekistan’a Seyahat ve Giriş Prosedürleri','Türk vatandaşları için Özbekistan vizesi gerekli mi, kaç gün kalınır, üç günlük kayıt nedir, yanınızda ne kadar para ve eşya taşınır?','Özbekistan’a giriş koşulları pasaportunuza göre değişir. Bu sayfa genel çerçeveyi verir; kesin karar sınırda verilir, bu yüzden yola çıkmadan önce ülkenizin dışişleri sayfasına ya da Özbekistan temsilciliğine bakın.
 ## Kim vizesiz girebilir
 | Pasaport | Kural |
@@ -5935,7 +5935,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k09-01','rel','k06-08') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k09-01','rel','k08-07') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k09-01','rel','k09-04') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k09-02','article','k09',75,90,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k09-02','article','k09',75,90,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k09-02','tr','/tr/ozbekistani-kesfedin/turizm-ve-seyahat/ucuslar-ve-havalimanlari/','Uluslararası Uçuşlar ve Havalimanları','İstanbul’dan Özbekistan’a uçuş, Taşkent mi Semerkant mı, havalimanından şehre ulaşım ve açık uçlu bilet önerileri: pratik uçuş rehberi.','Çoğu yolcu Taşkent’e iner, ama tek kapı orası değildir. Rotanız Semerkant, Buhara ya da Hiva ağırlıklıysa bir şehre inip başka bir şehirden dönmek size en az bir gün kazandırabilir.
 ## Rakamlarla hava yolu
 2026’nın ilk dokuz ayında Özbekistan’da hava yoluyla 6,9 milyon yolcu taşındı.[^stat-air] Ülkede 11 uluslararası havalimanı vardır. Semerkant’ın yeni terminali Mart 2022’de açıldı; şehir o yıldan beri “açık semalar” düzeninde çalışıyor.[^ita-tour]
@@ -6011,7 +6011,7 @@ Uzbekistan Airways связывает Ташкент с Москвой, Лонд
 INSERT INTO xp_links(group_id,kind,target) VALUES('k09-02','rel','k09-01') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k09-02','rel','k09-03') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k09-02','rel','k12-06') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k09-03','article','k09',76,90,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k09-03','article','k09',76,90,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k09-03','tr','/tr/ozbekistani-kesfedin/turizm-ve-seyahat/demiryolu-ve-sehirler-arasi-ulasim/','Demiryolu ve Şehirler Arası Ulaşım','Taşkent’ten Semerkant ve Buhara’ya hızlı tren, bilet ne zaman alınmalı, Hiva’ya nasıl gidilir, otobüs ve paylaşımlı taksi ne işe yarar?','Özbekistan’ı gezmenin en keyifli yolu trendir. Taşkent, Semerkant ve Buhara aynı hat üzerindedir; pencereden bozkır akarken çayınızı içersiniz ve şehir merkezine dinlenmiş inersiniz.
 ## Demiryolu bugün
 Ulusal işletme Uzbekiston Temir Yollari 2026’nın ilk dokuz ayında 9 milyon yolcu taşıdı; bu, bir önceki yıla göre 0,9 milyon fazladır.[^stat-rail] Hızlı tren **Afrosiyob** 2012’den beri çalışıyor.[^ita-bus]
@@ -6079,7 +6079,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k09-03','rel','k06-03') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k09-03','rel','k09-05') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k09-03','rel','k10-08') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k09-04','article','k09',77,180,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k09-04','article','k09',77,180,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k09-04','tr','/tr/ozbekistani-kesfedin/turizm-ve-seyahat/konaklama-ve-hazirlik/','Konaklama Seçenekleri ve Seyahat Hazırlığı','Özbekistan’da otel, konukevi, hostel ve yurt kampı arasındaki farklar, rezervasyon ipuçları, bavul listesi ve yanınızda bulunması gerekenler.','Buhara’da yüz yıllık bir tüccar evinin avlusunda kahvaltı etmekle Taşkent’te bir iş oteline yerleşmek çok farklı iki yolculuktur. Hangisini istediğinize önceden karar verirseniz bütçe ve rota kendiliğinden oturur.
 ## Dört seçenek
 | Tür | Nasıl bir deneyim | Kime uygun |
@@ -6155,7 +6155,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k09-04','rel','k09-01') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k09-04','rel','k09-03') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k09-04','rel','k02-07') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k09-05','article','k09',78,180,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k09-05','article','k09',78,180,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k09-05','tr','/tr/ozbekistani-kesfedin/turizm-ve-seyahat/ipek-yolu-kultur-turizmi/','İpek Yolu Kültür Turizmi','Taşkent, Semerkant, Buhara ve Hiva’yı kaç günde gezmeli? Özbekistan İpek Yolu için üç örnek rota, tempo önerisi ve dünya mirası listesi.','Kervanların aylarca süren yolunu bugün bir haftada izleyebilirsiniz. Bu sayfadaki rotalar şehirleri saymak için değil, her birinde nefes alacak kadar kalmak için hazırlandı.
 ## Dünya mirası şehirleri
 Özbekistan’ın dört tarihî şehri UNESCO listesindedir: Hiva’nın iç kalesi [İçan Kale](k05-04), [Buhara’nın tarihî merkezi](k05-03), [Şehrisebz](k05-07) ve [Semerkant](k05-02).[^whc-uz] 2023’te Tacikistan ve Türkmenistan ile ortak **Zerefşan–Karakum Koridoru** da listeye girdi; İpek Yolu’nun bu bölümü dağlardan çöle uzanır.[^whc-silk]
@@ -6223,7 +6223,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k09-05','rel','k05-02') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k09-05','rel','k05-03') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k09-05','rel','k05-04') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k09-06','article','k09',79,180,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k09-06','article','k09',79,180,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k09-06','tr','/tr/ozbekistani-kesfedin/turizm-ve-seyahat/doga-dag-ve-kirsal-turizm/','Doğa, Dağ ve Kırsal Turizm','Çimgan ve Amirsoy’da kayak, Zaamin’in ardıç ormanları, Aydarkul’da yurt kampı ve Muynak’ta Aral Denizi: Özbekistan’ın doğa rotaları.','Medreselerden sonra başka bir Özbekistan başlar: ardıç kokan yamaçlar, tuzlu göller, çadırın üstünde Samanyolu. Taşkent’ten çıkıp iki saat içinde kendinizi dağda bulabilirsiniz.
 ## Korunan doğa
 1 Ocak 2026’da korunan alanların toplamı 5.359,3 bin hektardı; bunun yaklaşık %69’u Karakalpakistan’dadır.[^stat-prot] Ziyaretçiler için öne çıkan yerler arasında Ugam–Çatkal Millî Parkı, Amuderya deltasının nehir ormanları, Nurata dağları ve Aydarkul gölü bulunur.[^ut-eco]
@@ -6283,7 +6283,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k09-06','rel','k01-04') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k09-06','rel','k01-05') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k09-06','rel','k05-08') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k09-07','article','k09',80,180,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k09-07','article','k09',80,180,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k09-07','tr','/tr/ozbekistani-kesfedin/turizm-ve-seyahat/muzeler-ve-kulturel-rotalar/','Müze, Tarihî Yapı ve Kültürel Rotalar','Özbekistan’ın görülmeye değer müzeleri hangileri, Savitsky koleksiyonu neden önemli, konuya göre üç kültür rotası ve ziyaret ipuçları.','Özbekistan’da 400’den fazla müze ve 7.000’den fazla kültürel miras nesnesi vardır.[^ut-cult] Hepsini görmek mümkün değil, zaten gerekmez. İlgi alanınızı seçin, rota kendini gösterir.
 ## Başlıca müzeler
 | Müze | Şehir | Ne için gidilir |
@@ -6355,7 +6355,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k09-07','rel','k05-01') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k09-07','rel','k02-08') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k09-07','rel','k09-05') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k09-08','article','k09',81,180,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k09-08','article','k09',81,180,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k09-08','tr','/tr/ozbekistani-kesfedin/turizm-ve-seyahat/guvenlik-kurallar-ve-ziyaret-adabi/','Seyahat Güvenliği, Yerel Kurallar ve Ziyaret Adabı','Özbekistan güvenli mi, neler yasak, camide nasıl giyinilir, fotoğraf çekmek serbest mi, dolandırıcılıktan nasıl korunulur? Kısa ve pratik rehber.','Özbekistan’da akşam yürüyüşü yapmak çoğu ziyaretçi için şaşırtıcı ölçüde rahattır. Yine de birkaç kuralı bilmek sizi cezadan, birkaç nezaket sözü de mahcubiyetten korur.
 ## Kurallar
 | Konu | Kural |
@@ -6439,7 +6439,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k09-08','rel','k08-08') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k09-08','rel','k02-07') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k09-08','rel','k09-01') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k10','category','k10',82,30,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k10','category','k10',82,30,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k10','tr','/tr/ozbekistani-kesfedin/ekonomi-ve-is-dunyasi/','Özbekistan’da Ekonomi ve İş Dünyası','Özbekistan ekonomisi, öne çıkan sektörler, dış ticaret, yatırım koşulları, şirket kurma, dağıtım ve lojistik: resmî verilere dayalı rehber.','Özbekistan’da Aralık 2026 başında 678,3 bin işletme ve kuruluş çalışıyordu; bu, bir yıl öncesinden %20,9 fazladır.[^stat-ent] Bu bölüm o hareketliliğin arkasındaki kuralları ve sayıları anlatır.
 ## Bir bakışta
 | Gösterge | Değer |
@@ -6521,7 +6521,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 ## Как пользоваться
 Цифры относятся к дате публикации и могут уточняться. Это общие сведения: прежде чем подписывать документы, проверьте действующие нормы с юристом и бухгалтером.','8c00ca28adbd341eceef226032ebac51') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k10','service','/tr/services/local/') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k10-01','article','k10',83,30,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k10-01','article','k10',83,30,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k10-01','tr','/tr/ozbekistani-kesfedin/ekonomi-ve-is-dunyasi/ekonominin-genel-yapisi/','Özbekistan Ekonomisinin Genel Yapısı','Özbekistan ekonomisi ne kadar büyük, neyle büyüyor, enflasyon ve faiz kaç, bölgeler arasında gelir farkı ne düzeyde? Güncel resmî veriler.','Özbekistan ekonomisi yıllarca altın, pamuk ve doğal gazla anıldı. Bugün büyümeyi hizmetler, imalat sanayi, inşaat ve yurt dışında çalışanların gönderdiği para birlikte taşıyor.
 ## Büyüklük ve hız
 İstatistik komitesi 2026’da geçmiş yılların GSYH verisini revize etti: 2025 için rakam 2.126,8 trilyon som, reel büyüme %7,8 oldu.[^stat-gdp] 2026’nın ilk dokuz ayında kişi başına GSYH 44,7 milyon somdu ve reel olarak %6,4 arttı.[^stat-gdpc] Eski raporlardaki rakamlar daha düşüktür; karşılaştırırken hangi seriyi kullandığınıza bakın.
@@ -6602,7 +6602,7 @@ INSERT INTO xp_links(group_id,kind,target) VALUES('k10-01','rel','k10-02') ON CO
 INSERT INTO xp_links(group_id,kind,target) VALUES('k10-01','rel','k10-03') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k10-01','rel','k06-05') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k10-01','service','/tr/services/intel/') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k10-02','article','k10',84,30,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k10-02','article','k10',84,30,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k10-02','tr','/tr/ozbekistani-kesfedin/ekonomi-ve-is-dunyasi/baslica-sektorler-ve-sanayi/','Başlıca Sektörler ve Sanayi','Özbekistan’ın önde gelen sektörleri hangileri, tekstil ve otomotiv üretimi ne kadar, metalurji nerede toplanıyor, bilişim ihracatı kaç dolar?','Özbekistan’da bir fabrika haritası çizseniz dört renk öne çıkar: Nevai’de metal, Fergana Vadisi’nde tekstil, Asaka’da otomobil ve Taşkent’te hizmetler. Gıda işletmeleri ise her yerdedir.
 ## Sanayinin boyutu
 Ocak–Ekim 2026’da 1.221,4 trilyon somluk sanayi ürünü üretildi; reel artış %8 oldu. Ülkede 71,1 bin sanayi işletmesi var.[^stat-ind]
@@ -6687,7 +6687,7 @@ INSERT INTO xp_links(group_id,kind,target) VALUES('k10-02','rel','k10-01') ON CO
 INSERT INTO xp_links(group_id,kind,target) VALUES('k10-02','rel','k10-03') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k10-02','rel','k01-07') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k10-02','service','/tr/services/intel/') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k10-03','article','k10',85,30,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k10-03','article','k10',85,30,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k10-03','tr','/tr/ozbekistani-kesfedin/ekonomi-ve-is-dunyasi/dis-ticaret-ve-ihracat/','Dış Ticaret ve İhracat Yapısı','Özbekistan en çok hangi ülkelerle ticaret yapıyor, ne satıyor, ne alıyor, altın neden rakamları değiştiriyor? Ocak–Eylül 2026 verileri.','Özbekistan’ın ihracat rakamını tek bir satır değiştirebilir: altın. 2026’nın ilk dokuz ayında toplam ihracat geriledi, ama altın çıkarıldığında mal ihracatı üçte birden biraz az arttı. İki rakamı birlikte okumak gerekir.
 ## Dokuz ayın tablosu
 | Ocak–Eylül 2026 | Milyar dolar | Değişim (%) |
@@ -6780,7 +6780,7 @@ INSERT INTO xp_links(group_id,kind,target) VALUES('k10-03','rel','k10-02') ON CO
 INSERT INTO xp_links(group_id,kind,target) VALUES('k10-03','rel','k10-08') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k10-03','rel','k12-02') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k10-03','service','/tr/services/trade/') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k10-04','article','k10',86,7,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k10-04','article','k10',86,7,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k10-04','tr','/tr/ozbekistani-kesfedin/ekonomi-ve-is-dunyasi/yatirim-ortami-ve-ozel-ekonomik-bolgeler/','Yatırım Ortamı ve Özel Ekonomik Bölgeler','Özbekistan’da yabancı yatırımcının yasal güvenceleri, 32 özel ekonomik bölgenin gümrük ve KDV kolaylıkları, dikkat edilmesi gereken riskler.','Özbekistan’da Aralık 2026 başında 24.670 yabancı sermayeli işletme vardı ve sayıları bir yılda %37,8 arttı.[^stat-for24] Yatırımcıyı çeken şey yalnız büyüyen pazar değil, yasaya yazılmış birkaç güvencedir.
 ## Yasadaki güvenceler
 - **Para transferi:** Vergisini ödeyen yatırımcı kârını, satış gelirini ve sermayesini dövizle serbestçe çıkarabilir.
@@ -6857,7 +6857,7 @@ INSERT INTO xp_links(group_id,kind,target) VALUES('k10-04','rel','k10-06') ON CO
 INSERT INTO xp_links(group_id,kind,target) VALUES('k10-04','rel','k10-02') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k10-04','rel','k12-03') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k10-04','service','/tr/services/invest/') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k10-05','article','k10',87,30,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k10-05','article','k10',87,30,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k10-05','tr','/tr/ozbekistani-kesfedin/ekonomi-ve-is-dunyasi/is-kulturu-ve-ticari-iliskiler/','İş Kültürü ve Ticari İlişkiler','Özbekistan’da iş toplantısına nasıl hazırlanılır, kime nasıl hitap edilir, hediye verilir mi, söz ne zaman sözleşmeye dönüşür? Pratik rehber.','Özbekistan’da iyi bir teklif kapıyı aralar, ama içeri girmenizi sağlayan ilişkidir. İlk görüşmede fiyat listesinden önce çay gelir; bunu vakit kaybı değil, işin başlangıcı sayın.
 ## İlk toplantı
 Mesai çoğunlukla 9 ile 18 arasındadır. Kartvizit önemlidir; bir yüzünün Özbekçe ya da Rusça olması iyi karşılanır. Hitapta unvan ve saygılı söz kullanılır, tokalaşma yaygındır.[^ita-bus] Erkekseniz bir kadına elinizi uzatmadan önce onun uzatmasını bekleyin.
@@ -6922,7 +6922,7 @@ INSERT INTO xp_links(group_id,kind,target) VALUES('k10-05','rel','k02-07') ON CO
 INSERT INTO xp_links(group_id,kind,target) VALUES('k10-05','rel','k10-06') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k10-05','rel','k10-07') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k10-05','service','/tr/services/local/') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k10-06','article','k10',88,7,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k10-06','article','k10',88,7,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k10-06','tr','/tr/ozbekistani-kesfedin/ekonomi-ve-is-dunyasi/sirket-kurmanin-genel-cercevesi/','Özbekistan’da Şirket Kurmanın Genel Çerçevesi','Özbekistan’da şirket kurmak için neler gerekli: şirket türü, 400 milyon som asgari sermaye, elektronik imza, kayıt süresi ve temel vergiler.','Özbekistan’da şirket kaydı kâğıt üzerinde yarım saatte biter. Asıl zamanı belgelerin çevirisi, elektronik imza, banka hesabı ve iş izinleri alır. Bu sayfa sırayı ve temel koşulları gösterir.
 ## Hangi şirket türü
 Yabancıların en çok seçtiği biçim **limited şirkettir** (Özbekçe kısaltması MChJ). Ülkedeki ticari kuruluşların yüzde sekseni bu türdedir.[^stat-llc] Tek kişi kurabilir, ortak sayısı elliyi geçemez.[^lex-llc] Yalnız tanıtım ve temas için temsilcilik de açılabilir; bunun için Yatırım, Sanayi ve Ticaret Bakanlığı akreditasyonu gerekir.[^ita-dis]
@@ -7031,7 +7031,7 @@ INSERT INTO xp_links(group_id,kind,target) VALUES('k10-06','rel','k10-04') ON CO
 INSERT INTO xp_links(group_id,kind,target) VALUES('k10-06','rel','k10-05') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k10-06','rel','k11-07') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k10-06','service','/tr/services/local/') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k10-07','article','k10',89,30,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k10-07','article','k10',89,30,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k10-07','tr','/tr/ozbekistani-kesfedin/ekonomi-ve-is-dunyasi/distributorluk-perakende-ve-pazara-giris/','Distribütörlük, Perakende ve Pazara Giriş Yapısı','Özbekistan pazarına hangi kanaldan girilir, distribütör nasıl seçilir, etiket kuralı nedir, e-ticaret ne kadar büyük? Karşılaştırmalı rehber.','Bir ürünü Özbekistan’a göndermek kolaydır; onu rafa koyup orada tutmak ayrı bir iştir. İlk karar fiyat değil kanaldır: kim taşıyacak, kim satacak, kim servis verecek?
 ## Pazar nerede
 Nüfusun neredeyse yarısı Taşkent ve Fergana Vadisi’nde yaşar; en yüksek alım gücü Taşkent’tedir.[^ita-dis] 2026’nın ilk on ayındaki 267,7 trilyon somluk ticaret hizmetinin 106,3 trilyonu başkentte gerçekleşti.[^stat-ret]
@@ -7096,7 +7096,7 @@ INSERT INTO xp_links(group_id,kind,target) VALUES('k10-07','rel','k10-05') ON CO
 INSERT INTO xp_links(group_id,kind,target) VALUES('k10-07','rel','k10-08') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k10-07','rel','k10-06') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k10-07','service','/tr/services/dist/') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k10-08','article','k10',90,30,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k10-08','article','k10',90,30,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k10-08','tr','/tr/ozbekistani-kesfedin/ekonomi-ve-is-dunyasi/lojistik-ve-ticaret-altyapisi/','Lojistik ve Ticaret Altyapısı','Denize kapalı Özbekistan’a mal hangi yoldan gider, Orta Koridor nedir, Çin–Kırgızistan–Özbekistan demiryolu ne durumda, teslim planı nasıl yapılır?','Özbekistan’dan denize ulaşmak için en az iki ülke geçmek gerekir. Bu yüzden lojistik burada maliyetin bir satırı değil, işin kendisidir: güzergâhı seçen, fiyatı ve teslim tarihini de seçer.
 ## Ülke içinde taşıma
 Ulaşım hizmetleri Ocak–Ekim 2026’da 181,9 trilyon soma ulaştı ve reel olarak %15,5 arttı.[^stat-tra]
@@ -7177,7 +7177,7 @@ INSERT INTO xp_links(group_id,kind,target) VALUES('k10-08','rel','k10-03') ON CO
 INSERT INTO xp_links(group_id,kind,target) VALUES('k10-08','rel','k10-07') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k10-08','rel','k01-02') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k10-08','service','/tr/services/trade/') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k11','category','k11',91,30,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k11','category','k11',91,30,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k11','tr','/tr/ozbekistani-kesfedin/devlet-ve-kamu-sistemi/','Özbekistan’da Devlet ve Kamu Sistemi','Özbekistan nasıl yönetilir: cumhurbaşkanı, parlamento, mahkemeler, bakanlıklar, hokimlikler, elektronik devlet ve yabancılar için başvuru yolları.','Bir belge alacaksanız, bir izin bekliyorsanız ya da yalnızca haberleri anlamak istiyorsanız, önce kimin neye karar verdiğini bilmek gerekir. Bu bölüm devleti tepeden mahalleye kadar sade bir dille anlatır.
 ## Kim ne yapar
 | Kurum | Temel görev |
@@ -7258,7 +7258,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 - [Куда обращаться иностранцам](k11-08)
 ## Границы этих сведений
 Названия ведомств и руководители меняются часто. Здесь описаны правила, а не люди, и нет политических оценок. Прежде чем начинать процедуру, прочтите действующий текст на официальном сайте ведомства. Большинство обычных дел решают не в министерстве, а в центре государственных услуг или на едином портале.','7208372c14d8824d97c4e3ebc8f3231e') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k11-01','article','k11',92,30,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k11-01','article','k11',92,30,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k11-01','tr','/tr/ozbekistani-kesfedin/devlet-ve-kamu-sistemi/devlet-yapisi-ve-anayasal-cerceve/','Devlet Yapısı ve Anayasal Çerçeve','Özbekistan nasıl bir devlet, Anayasa hangi ilkeleri koyar, güçler nasıl ayrılır, Karakalpakistan’ın statüsü nedir? Kısa ve kaynaklı anlatım.','Özbekistan Anayasası 1992’de kabul edildi, 30 Nisan 2023 referandumuyla yeni metnine kavuştu. Birinci madde devleti beş sözcükle tanımlar: egemen, demokratik, hukuk devleti, sosyal ve laik.[^lex-const]
 ## Temel ilkeler
 - **Güçler ayrılığı:** Yasama, yürütme ve yargı ayrı organlardadır (madde 11).
@@ -7310,7 +7310,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k11-01','rel','k11-02') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k11-01','rel','k11-03') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k11-01','rel','k11-04') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k11-02','article','k11',93,30,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k11-02','article','k11',93,30,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k11-02','tr','/tr/ozbekistani-kesfedin/devlet-ve-kamu-sistemi/cumhurbaskanligi-ve-yurutme/','Cumhurbaşkanlığı ve Yürütme','Özbekistan’da cumhurbaşkanı nasıl seçilir, görev süresi kaç yıl, hangi yetkileri var, başbakan ve Bakanlar Kurulu nasıl göreve gelir?','Özbekistan’da siyasi ağırlık merkezi cumhurbaşkanlığıdır. Önemli reformların çoğu yasa ile değil, cumhurbaşkanı kararnamesiyle başlar; bu nedenle iş dünyası da kararnameleri yakından izler.
 ## Seçim ve görev süresi
 | Konu | Kural |
@@ -7390,7 +7390,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k11-02','rel','k11-01') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k11-02','rel','k11-03') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k11-02','rel','k11-05') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k11-03','article','k11',94,30,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k11-03','article','k11',94,30,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k11-03','tr','/tr/ozbekistani-kesfedin/devlet-ve-kamu-sistemi/parlamento-ve-yasama-sureci/','Parlamento ve Yasama Süreci','Oliy Meclis kaç üyeden oluşur, Yasama Meclisi ve Senato ne yapar, bir yasa hangi adımlardan geçer, vatandaş yasa önerebilir mi?','Özbekistan parlamentosunun adı **Oliy Meclis**, yani “Yüksek Meclis”tir. İki kanadı vardır: halkın doğrudan seçtiği Yasama Meclisi ve bölgeleri temsil eden Senato.
 ## İki meclis
 | Özellik | Yasama Meclisi | Senato |
@@ -7466,7 +7466,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k11-03','rel','k11-02') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k11-03','rel','k11-04') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k11-03','rel','k11-06') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k11-04','article','k11',95,30,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k11-04','article','k11',95,30,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k11-04','tr','/tr/ozbekistani-kesfedin/devlet-ve-kamu-sistemi/yargi-sistemi-ve-hukuki-kurumlar/','Yargı Sistemi ve Hukuki Kurumlar','Özbekistan’da hangi mahkeme hangi davaya bakar, Anayasa Mahkemesi ne yapar, yabancı kendi dilinde yargılanabilir mi, avukat ve noter kimdir?','Mahkemeye gitmek kimsenin planı değildir, ama ticari bir alacakta ya da idari bir kararda hangi kapıyı çalacağınızı bilmek zaman kazandırır. Özbekistan’da mahkemeler konuya göre ayrılır.
 ## Hangi mahkeme neye bakar
 | Mahkeme | Konu |
@@ -7550,7 +7550,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k11-04','rel','k11-01') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k11-04','rel','k11-03') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k11-04','rel','k11-08') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k11-05','article','k11',96,30,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k11-05','article','k11',96,30,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k11-05','tr','/tr/ozbekistani-kesfedin/devlet-ve-kamu-sistemi/bakanliklar-ve-kamu-kurumlari/','Bakanlıklar ve Kamu Kurumları','Özbekistan’da yatırım, vergi, gümrük, sağlık, eğitim ve ulaştırma işlerine hangi bakanlık bakar, Ekim 2026’da hangi kurumlar birleştirildi?','Özbekistan’da bir kurumun adını iki yıl önceki belgeden kopyalamak hataya yol açabilir. 2023’teki büyük yeniden yapılanmada bakanlıklar birleştirildi, 2026’da bir birleşme daha yaşandı.
 ## İş dünyasının en çok karşılaştığı kurumlar
 | Konu | Kurum |
@@ -7638,7 +7638,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k11-05','rel','k11-02') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k11-05','rel','k11-06') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k11-05','rel','k10-06') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k11-06','article','k11',97,30,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k11-06','article','k11',97,30,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k11-06','tr','/tr/ozbekistani-kesfedin/devlet-ve-kamu-sistemi/yerel-yonetim-ve-idari-kurumlar/','Yerel Yönetim ve İdari Kurumlar','Hokim kimdir ve nasıl atanır, halk vekilleri Kengaşı ne yapar, mahalle hangi işlere bakar, arsa ya da izin için hangi kapıya gidilir?','Taşkent’te alınan karar, bir ilçede hokimin masasında somut hâle gelir. Arsa, yol, pazar yeri ya da yerel izin söz konusuysa yolunuz yerel yönetimden geçer.
 ## Üç katman
 | Katman | Yönetici | Seçilmiş organ |
@@ -7702,7 +7702,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k11-06','rel','k11-05') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k11-06','rel','k11-07') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k11-06','rel','k01-06') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k11-07','article','k11',98,30,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k11-07','article','k11',98,30,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k11-07','tr','/tr/ozbekistani-kesfedin/devlet-ve-kamu-sistemi/elektronik-devlet-ve-kamu-hizmetleri/','Elektronik Devlet ve Kamu Hizmetleri','Özbekistan’da çevrim içi kamu hizmetleri nasıl çalışır, tek portal ve devlet hizmetleri merkezi ne işe yarar, elektronik imza ne zaman gerekir?','Özbekistan’da birçok işlem artık kuyruk yerine ekranda başlıyor. Yine de yabancı için çevrim içi yol her zaman açık değildir: kimlik numarası, yerel telefon hattı ya da elektronik imza istenebilir.
 ## Yasadaki dört ilke
 - **Tek pencere:** Kurum, başka bir kurumda bulunan belgeyi sizden istemez, kendisi alır.
@@ -7770,7 +7770,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k11-07','rel','k11-08') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k11-07','rel','k10-06') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k11-07','rel','k06-04') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k11-08','article','k11',99,7,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k11-08','article','k11',99,7,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k11-08','tr','/tr/ozbekistani-kesfedin/devlet-ve-kamu-sistemi/yabancilar-icin-basvuru-kanallari/','Yabancıların Kamu İşlemleri İçin Genel Başvuru Kanalları','Özbekistan’da yabancı hangi işlem için nereye başvurur, dilekçe hangi dilde yazılır, kurum kaç günde yanıt verir, yanıt gelmezse ne yapılır?','Özbekistan yasası yabancıya açık bir hak tanır: devlet kurumlarına dilekçe, öneri ve şikâyetle başvurabilir, kamu hizmetlerinden yararlanabilir.[^lex-for] Asıl mesele doğru kapıyı bulmaktır.
 ## Hangi iş, hangi kapı
 | İşlem | İlk başvuru yeri |
@@ -7859,7 +7859,7 @@ INSERT INTO xp_links(group_id,kind,target) VALUES('k11-08','rel','k11-07') ON CO
 INSERT INTO xp_links(group_id,kind,target) VALUES('k11-08','rel','k06-08') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k11-08','rel','k09-01') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k11-08','service','/tr/services/local/') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k12','category','k12',100,30,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k12','category','k12',100,30,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k12','tr','/tr/ozbekistani-kesfedin/turkiye-ozbekistan-iliskileri/','Türkiye ile Özbekistan Arasındaki İlişkiler','Türkiye ile Özbekistan arasındaki diplomasi, ticaret, yatırım, kültür, eğitim, turizm ve iş dünyası mekanizmaları; tarih ve kaynaklarıyla.','Türkiye, Özbekistan’ın bağımsızlığını tanıyan ilk ülkedir.[^mfa-siy] Aradan geçen otuz beş yılda ilişki, protokol ziyaretlerinden fabrikalara, tarifeli uçuşlara ve ortak kültür dosyalarına uzandı.
 ## Rakamlarla ilişki
 | Gösterge | Değer |
@@ -7932,7 +7932,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 - [Деловые связи](k12-08)
 ## Почему данные расходятся
 Статистика двух стран измеряет одну торговлю разными методами. Здесь приведены официальные данные Узбекистана с датой; сравнивая их с турецкими, сверяйте период и метод. Цифры обновляются с выходом новых бюллетеней; дата последней проверки стоит внизу каждой страницы. Практические сведения для компаний собраны в [разделе об экономике](k10-03).','ff62fda7bc6655b6e695a22670b039b3') ON CONFLICT(group_id,locale) DO UPDATE SET url=excluded.url,title=excluded.title,description=excluded.description,body=excluded.body,hash=excluded.hash WHERE xp_translations.revision=1;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k12-01','article','k12',101,30,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k12-01','article','k12',101,30,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k12-01','tr','/tr/ozbekistani-kesfedin/turkiye-ozbekistan-iliskileri/diplomatik-iliskilerin-gelisimi/','Diplomatik İlişkilerin Tarihî Gelişimi','Türkiye ile Özbekistan arasında 1991’deki tanımadan 2026’daki yeni iş dünyası konseyine kadar diplomatik ilişkilerin tarihleri ve dönüm noktaları.','16 Aralık 1991’de Türkiye, bağımsız Özbekistan’ı tanıyan ilk ülke oldu. Diplomatik ilişki ise birkaç ay sonra, 4 Mart 1992’de kuruldu.[^mfa-siy] Aşağıdaki çizelge o günden bugüne ana durakları gösterir.
 ## Zaman çizelgesi
 | Tarih | Gelişme |
@@ -7996,7 +7996,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k12-01','rel','k12-07') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k12-01','rel','k12-04') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k12-01','rel','k02-07') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k12-02','article','k12',102,30,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k12-02','article','k12',102,30,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k12-02','tr','/tr/ozbekistani-kesfedin/turkiye-ozbekistan-iliskileri/ekonomik-ve-ticari-iliskiler/','İkili Ekonomik ve Ticari İlişkiler','Türkiye–Özbekistan ticaret hacmi 2026’da ne kadar, kim ne kadar satıyor, tercihli ticaret anlaşması ne getiriyor, 10 milyar dolar hedefi nedir?','Türkiye, 2026’nın ilk dokuz ayında Özbekistan’ın dördüncü büyük ticaret ortağıydı; önünde yalnız Çin, Rusya ve Kazakistan vardı.[^stat-ft] Hedef ise bugünkü hacmin birkaç katı.
 ## Sayılar ne diyor
 | Ocak–Eylül 2026, Özbekistan verisi | Milyon dolar |
@@ -8069,7 +8069,7 @@ INSERT INTO xp_links(group_id,kind,target) VALUES('k12-02','rel','k10-03') ON CO
 INSERT INTO xp_links(group_id,kind,target) VALUES('k12-02','rel','k12-03') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k12-02','rel','k12-07') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k12-02','service','/tr/services/trade/') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k12-03','article','k12',103,30,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k12-03','article','k12',103,30,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k12-03','tr','/tr/ozbekistani-kesfedin/turkiye-ozbekistan-iliskileri/karsilikli-yatirimlar/','Karşılıklı Yatırımlar','Özbekistan’da kaç Türk sermayeli şirket var, Türkiye yabancı yatırımcılar arasında kaçıncı sırada, yatırımdan önce hangi anlaşmalar incelenmeli?','1 Aralık 2026’da Özbekistan’da Türk sermayeli 2.547 işletme çalışıyordu. Yabancı sermayeli her on işletmeden biri Türkiye bağlantılıdır ve Türkiye, Çin ile Rusya’nın ardından üçüncü sıradadır.[^stat-for24]
 ## Ülkelere göre yabancı işletmeler
 | Ülke | İşletme sayısı, 1 Aralık 2026 |
@@ -8154,7 +8154,7 @@ INSERT INTO xp_links(group_id,kind,target) VALUES('k12-03','rel','k10-04') ON CO
 INSERT INTO xp_links(group_id,kind,target) VALUES('k12-03','rel','k10-06') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k12-03','rel','k12-02') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k12-03','service','/tr/services/invest/') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k12-04','article','k12',104,30,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k12-04','article','k12',104,30,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k12-04','tr','/tr/ozbekistani-kesfedin/turkiye-ozbekistan-iliskileri/kulturel-baglar-ve-turk-dunyasi/','Kültürel Bağlar ve Türk Dünyası','Türkiye ile Özbekistan’ı hangi dil, edebiyat, mutfak ve gelenekler birleştirir, UNESCO listesinde hangi ortak miras vardır, farklar nerede?','Taşkent’te bir Türk, “bir, ikki, uch” diye sayan esnafı ilk günde anlar. Yakınlık gerçektir; ama Özbekçe ayrı bir dildir ve aynı sanılan sözcükler bazen şaşırtır.
 ## Aynı kökten iki dil
 Türkçe Oğuz, Özbekçe Karluk kolundandır. Sayılar, akrabalık adları ve gündelik fiiller büyük ölçüde benzer; ses yapısı ve bazı anlamlar ayrılır. Ali Şir Nevai’nin yazdığı Çağatay Türkçesini Osmanlı şairleri de denemiş, bu dille şiir yazmıştır.[^iran-cag]
@@ -8218,7 +8218,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k12-04','rel','k02-03') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k12-04','rel','k03-08') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k12-04','rel','k05-01') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k12-05','article','k12',105,30,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k12-05','article','k12',105,30,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k12-05','tr','/tr/ozbekistani-kesfedin/turkiye-ozbekistan-iliskileri/egitim-ve-akademik-is-birligi/','Eğitim ve Akademik İş Birliği','Özbekistan ile Türkiye arasında öğrenci hareketliliği ne kadar, diploma nasıl tanınır, ortak programa kayıttan önce hangi belgeler kontrol edilir?','Bir diploma iki ülkede de geçerli olsun istiyorsanız, soruyu mezun olduktan sonra değil kayıttan önce sormalısınız. Bu sayfa hareketliliği, tanıma yollarını ve ortak programlarda bakılacak noktaları özetler.
 ## Öğrenci hareketi
 Ocak–Ekim 2026’da 1.966 Özbekistan vatandaşı eğitim amacıyla Türkiye’ye gitti.[^stat-tr257] Bu sayı sınır geçişlerini gösterir; Türkiye’deki toplam Özbek öğrenci sayısı değildir.
@@ -8290,7 +8290,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k12-05','rel','k07-06') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k12-05','rel','k07-07') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k12-05','rel','k12-04') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k12-06','article','k12',106,30,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k12-06','article','k12',106,30,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k12-06','tr','/tr/ozbekistani-kesfedin/turkiye-ozbekistan-iliskileri/turizm-ve-ulasim/','Turizm ve Ulaşım','Türkiye’den Özbekistan’a nasıl gidilir, vize gerekir mi, iki ülke arasında kaç kişi seyahat ediyor, yük taşımada hangi güzergâhlar kullanılır?','İstanbul’dan akşam binip Taşkent’te sabah çayı içmek mümkün. İki ülke arasında trafik canlıdır, ama yönler eşit değildir: Özbekistan’dan Türkiye’ye giden sayısı, gelenden fazladır.
 ## Kaç kişi, hangi amaçla
 Ocak–Ekim 2026’da Türkiye’den Özbekistan’a 169.553 turist geldi.[^stat-tour] Aynı dönemde 257.904 Özbekistan vatandaşı Türkiye’ye gitti:
@@ -8358,7 +8358,7 @@ Uzbekistan Airways летает в Стамбул, а Turkish Airlines связ�
 INSERT INTO xp_links(group_id,kind,target) VALUES('k12-06','rel','k09-01') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k12-06','rel','k09-02') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k12-06','rel','k10-08') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k12-07','article','k12',107,30,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k12-07','article','k12',107,30,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k12-07','tr','/tr/ozbekistani-kesfedin/turkiye-ozbekistan-iliskileri/kurumsal-is-birligi-mekanizmalari/','Kurumsal İş Birliği Mekanizmaları','YDSK, Karma Ekonomik Komisyon, OSPG, İş Konseyi ve 2026’da kurulan yeni konsey nedir, hangisi ne işe yarar, şirketler bunlardan nasıl yararlanır?','İki ülke arasında birkaç “konsey” ve “komisyon” var; adları benzediği için sık karışır. Bu sayfa her birinin kim tarafından yürütüldüğünü ve bir şirketin hangisine sesini duyurabileceğini anlatır.
 ## Kim, neyi yürütür
 | Mekanizma | Düzey | Konu |
@@ -8438,7 +8438,7 @@ INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VAL
 INSERT INTO xp_links(group_id,kind,target) VALUES('k12-07','rel','k12-01') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k12-07','rel','k12-02') ON CONFLICT DO NOTHING;
 INSERT INTO xp_links(group_id,kind,target) VALUES('k12-07','rel','k12-08') ON CONFLICT DO NOTHING;
-INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k12-08','article','k12',108,30,'draft','2026-12-25','2026-12-26T08:35:02.107Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
+INSERT INTO xp_groups(id,type,category_id,sort,review_days,status,checked_at,updated_at) VALUES('k12-08','article','k12',108,30,'draft','2026-12-25','2026-12-26T09:21:03.798Z') ON CONFLICT(id) DO UPDATE SET review_days=excluded.review_days,sort=excluded.sort;
 INSERT INTO xp_translations(group_id,locale,url,title,description,body,hash) VALUES('k12-08','tr','/tr/ozbekistani-kesfedin/turkiye-ozbekistan-iliskileri/is-dunyasi-baglantilari/','Türkiye Merkezli Firmalar İçin İş Dünyası Bağlantıları','Türk firması Özbekistan’da alıcı, distribütör ya da ortak nasıl bulur, hangi resmî kanallara başvurur, ilk görüşmeden sözleşmeye hangi adımlar vardır?','Özbekistan’da iyi bir bağlantı çoğu zaman tanıdık birinin tanıştırmasıyla başlar; fakat güven, belge kontrolünün yerini tutmaz. Bu sayfa resmî kanalları ve ilk altı haftada atılacak adımları sıralar.
 ## Resmî kanallar
 | Kanal | Ne sağlar |
@@ -8535,15 +8535,6 @@ INSERT INTO xp_links(group_id,kind,target) VALUES('k12-08','service','/tr/servic
 INSERT INTO xp_sources(id,url,publisher,title,lang,period,claim,checked_at,status) VALUES('stat-pop','https://stat.uz/en/press-center/news-of-committee/66574-zbekiston-a-olisi-38-2-mlndan-oshdi-4','National Statistics Committee of the Republic of Uzbekistan','The population of Uzbekistan has exceeded 38.2 million','en','1 Jan 2026','1 Ocak 2026 nufusu','2026-12-25','verified') ON CONFLICT(id) DO UPDATE SET url=excluded.url,title=excluded.title,period=excluded.period,claim=excluded.claim;
 INSERT INTO xp_group_sources(group_id,source_id) VALUES('hub','stat-pop') ON CONFLICT DO NOTHING;
 INSERT INTO xp_group_sources(group_id,source_id) VALUES('k01-03','stat-pop') ON CONFLICT DO NOTHING;
-INSERT INTO xp_group_sources(group_id,source_id) VALUES('k05','stat-pop') ON CONFLICT DO NOTHING;
-INSERT INTO xp_group_sources(group_id,source_id) VALUES('k05-01','stat-pop') ON CONFLICT DO NOTHING;
-INSERT INTO xp_group_sources(group_id,source_id) VALUES('k05-02','stat-pop') ON CONFLICT DO NOTHING;
-INSERT INTO xp_group_sources(group_id,source_id) VALUES('k05-03','stat-pop') ON CONFLICT DO NOTHING;
-INSERT INTO xp_group_sources(group_id,source_id) VALUES('k05-04','stat-pop') ON CONFLICT DO NOTHING;
-INSERT INTO xp_group_sources(group_id,source_id) VALUES('k05-05','stat-pop') ON CONFLICT DO NOTHING;
-INSERT INTO xp_group_sources(group_id,source_id) VALUES('k05-06','stat-pop') ON CONFLICT DO NOTHING;
-INSERT INTO xp_group_sources(group_id,source_id) VALUES('k05-07','stat-pop') ON CONFLICT DO NOTHING;
-INSERT INTO xp_group_sources(group_id,source_id) VALUES('k05-08','stat-pop') ON CONFLICT DO NOTHING;
 INSERT INTO xp_sources(id,url,publisher,title,lang,period,claim,checked_at,status) VALUES('whc-uz','https://whc.unesco.org/en/statesparties/uz','UNESCO World Heritage Centre','Uzbekistan: properties inscribed on the World Heritage List','en','2026','8 miras alani, 30 gecici liste','2026-12-25','verified') ON CONFLICT(id) DO UPDATE SET url=excluded.url,title=excluded.title,period=excluded.period,claim=excluded.claim;
 INSERT INTO xp_group_sources(group_id,source_id) VALUES('hub','whc-uz') ON CONFLICT DO NOTHING;
 INSERT INTO xp_group_sources(group_id,source_id) VALUES('k02-08','whc-uz') ON CONFLICT DO NOTHING;
@@ -8558,6 +8549,15 @@ INSERT INTO xp_group_sources(group_id,source_id) VALUES('k01','stat-demo') ON CO
 INSERT INTO xp_group_sources(group_id,source_id) VALUES('k01-03','stat-demo') ON CONFLICT DO NOTHING;
 INSERT INTO xp_group_sources(group_id,source_id) VALUES('k01-08','stat-demo') ON CONFLICT DO NOTHING;
 INSERT INTO xp_group_sources(group_id,source_id) VALUES('k03-07','stat-demo') ON CONFLICT DO NOTHING;
+INSERT INTO xp_group_sources(group_id,source_id) VALUES('k05','stat-demo') ON CONFLICT DO NOTHING;
+INSERT INTO xp_group_sources(group_id,source_id) VALUES('k05-01','stat-demo') ON CONFLICT DO NOTHING;
+INSERT INTO xp_group_sources(group_id,source_id) VALUES('k05-02','stat-demo') ON CONFLICT DO NOTHING;
+INSERT INTO xp_group_sources(group_id,source_id) VALUES('k05-03','stat-demo') ON CONFLICT DO NOTHING;
+INSERT INTO xp_group_sources(group_id,source_id) VALUES('k05-04','stat-demo') ON CONFLICT DO NOTHING;
+INSERT INTO xp_group_sources(group_id,source_id) VALUES('k05-05','stat-demo') ON CONFLICT DO NOTHING;
+INSERT INTO xp_group_sources(group_id,source_id) VALUES('k05-06','stat-demo') ON CONFLICT DO NOTHING;
+INSERT INTO xp_group_sources(group_id,source_id) VALUES('k05-07','stat-demo') ON CONFLICT DO NOTHING;
+INSERT INTO xp_group_sources(group_id,source_id) VALUES('k05-08','stat-demo') ON CONFLICT DO NOTHING;
 INSERT INTO xp_sources(id,url,publisher,title,lang,period,claim,checked_at,status) VALUES('stat-census','https://stat.uz/img/news/english_natija_merged-2_p42445.pdf','National Statistics Committee of the Republic of Uzbekistan','Preliminary Results of the Population and Agriculture Census, 2026','en','15 Jan 2026','sayim on sonuclari: nufus, kent-kir, etnik yapi, ana dil','2026-12-25','verified') ON CONFLICT(id) DO UPDATE SET url=excluded.url,title=excluded.title,period=excluded.period,claim=excluded.claim;
 INSERT INTO xp_group_sources(group_id,source_id) VALUES('k01','stat-census') ON CONFLICT DO NOTHING;
 INSERT INTO xp_group_sources(group_id,source_id) VALUES('k01-03','stat-census') ON CONFLICT DO NOTHING;

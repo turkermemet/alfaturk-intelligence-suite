@@ -13,7 +13,7 @@ S: Kaşkaderya ve Surhanderya
 L: Turistlerin çoğunun atladığı güney, ülkenin en eski katmanlarını saklar. Bir yanda Emir Timur’un doğduğu Şehrisebz, öte yanda Budist manastırlarının ayakta kaldığı Tirmiz vardır.
 ## Kısa bilgi
 {{gun}}
-Nüfus bin kişi, yüzölçümü bin km²’dir.[^stat-pop][^ut-regions]
+Nüfus bin kişi, yüzölçümü bin km²’dir.[^stat-demo][^ut-regions]
 ## Kaşkaderya: Karşı ve Şehrisebz
 **Şehrisebz**’in tarihî merkezi 2000’de UNESCO Dünya Mirası Listesi’ne girdi. Emir Timur’un Aksaray’ından kalan dev kapı kuleleri, Kök Gümbez Camisi ve Dorus Saodat türbeleri başlıca eserlerdir.[^whc-shakh] Semerkant’tan dağ geçidi üzerinden günübirlik gidilebilir.
 Bölge merkezi **Karşı**, 2006’da kuruluşunun 2.700. yılını UNESCO’nun himayesinde kutladı.[^ut-kar] Eski köprüsü, sarnıcı ve medreseleri gezilir. Vilayet, ülkenin doğal gaz üretiminin önemli bölümünü sağlar; Şurtan ve Mübarek tesisleri burada çalışır.
@@ -36,7 +36,7 @@ S: Kashkadarya and Surkhandarya
 L: Most tourists skip the south, yet it keeps the country’s oldest layers. On one side is Shakhrisabz, birthplace of Amir Temur, and on the other Termez, where Buddhist monasteries still stand.
 ## At a glance
 {{gun}}
-Population is in thousands and area in thousand km².[^stat-pop][^ut-regions]
+Population is in thousands and area in thousand km².[^stat-demo][^ut-regions]
 ## Kashkadarya: Karshi and Shakhrisabz
 The historic centre of **Shakhrisabz** joined the UNESCO World Heritage List in 2000. The great gate towers of Amir Temur’s Ak-Saray Palace, the Kok-Gumbaz Mosque and the Dorus Saodat tombs are the main monuments.[^whc-shakh] A day trip from Samarkand over the mountain pass is possible.
 The regional centre, **Karshi**, celebrated its 2,700th anniversary in 2006 under the auspices of UNESCO.[^ut-kar] Its old bridge, cistern and madrasahs are worth a visit. The region supplies a large part of the country’s natural gas, with processing plants at Shurtan and Mubarek.
@@ -59,7 +59,7 @@ S: Кашкадарья и Сурхандарья
 L: Большинство туристов пропускает юг, хотя он хранит древнейшие слои страны. С одной стороны — Шахрисабз, родина Амира Темура, с другой — Термез, где сохранились буддийские монастыри.
 ## Коротко
 {{gun}}
-Население — в тысячах человек, площадь — в тысячах км².[^stat-pop][^ut-regions]
+Население — в тысячах человек, площадь — в тысячах км².[^stat-demo][^ut-regions]
 ## Кашкадарья: Карши и Шахрисабз
 Исторический центр **Шахрисабза** вошёл в список Всемирного наследия ЮНЕСКО в 2000 году. Главные памятники — огромные башни портала дворца Ак-Сарай, мечеть Кок-Гумбаз и усыпальницы Дорус-Саодат.[^whc-shakh] Из Самарканда сюда можно съездить на день через горный перевал.
 Центр области **Карши** в 2006 году отметил 2700-летие под эгидой ЮНЕСКО.[^ut-kar] Здесь стоит посмотреть старый мост, сардобу и медресе. Область даёт значительную часть природного газа страны, работают заводы в Шуртане и Мубареке.
@@ -82,7 +82,7 @@ S: Qashqadaryo va Surxondaryo
 L: Ko‘p sayyohlar janubni chetlab o‘tadi, holbuki mamlakatning eng qadimiy qatlamlari shu yerda. Bir tomonda Amir Temur tug‘ilgan Shahrisabz, boshqa tomonda buddaviylik ibodatxonalari saqlangan Termiz.
 ## Qisqacha
 {{gun}}
-Aholi ming kishida, maydon ming km² da.[^stat-pop][^ut-regions]
+Aholi ming kishida, maydon ming km² da.[^stat-demo][^ut-regions]
 ## Qashqadaryo: Qarshi va Shahrisabz
 **Shahrisabz**ning tarixiy markazi 2000-yilda YuNESKO Butunjahon merosi ro‘yxatiga kirdi. Amir Temur Oqsaroyining ulkan peshtoq minoralari, Ko‘k gumbaz masjidi va Dorus Saodat maqbaralari asosiy obidalardir.[^whc-shakh] Samarqanddan tog‘ dovoni orqali bir kunda borib kelish mumkin.
 Viloyat markazi **Qarshi** 2006-yilda YuNESKO homiyligida 2700 yilligini nishonladi.[^ut-kar] Eski ko‘prigi, sardobasi va madrasalari ko‘rishga arziydi. Viloyat mamlakat tabiiy gazining katta qismini beradi, Sho‘rtan va Muborak zavodlari shu yerda ishlaydi.
@@ -111,7 +111,7 @@ S: Karakalpakistan ve Nukus
 L: Ülke topraklarının üçte birinden fazlasını kaplayan Karakalpakistan, çöl, delta ve kuruyan bir denizin hikâyesini anlatır. Zorlu doğasının ortasında dünyanın en şaşırtıcı sanat müzelerinden biri durur.
 ## Kısa bilgi
 {{qor}}
-Nüfus bin kişi, yüzölçümü bin km²’dir.[^stat-pop][^ut-regions] Karakalpakistan, Özbekistan’ın içinde egemen cumhuriyet statüsündedir; kendi anayasası, bayrağı ve parlamentosu vardır.[^lex-const] Karakalpakça, Özbekçeyle birlikte resmî işlerde kullanılır ve Kazakçaya yakındır.
+Nüfus bin kişi, yüzölçümü bin km²’dir.[^stat-demo][^ut-regions] Karakalpakistan, Özbekistan’ın içinde egemen cumhuriyet statüsündedir; kendi anayasası, bayrağı ve parlamentosu vardır.[^lex-const] Karakalpakça, Özbekçeyle birlikte resmî işlerde kullanılır ve Kazakçaya yakındır.
 ## Nukus ve Savitski Müzesi
 Başkent Nukus geniş caddeli, sakin bir şehirdir. İgor Savitski’nin adını taşıyan sanat müzesi, Sovyet döneminde yasaklanan avangart ressamların eserlerini bir araya getirir; Karakalpak takıları, dokumaları ve arkeoloji buluntuları da sergilenir. Berdak Millî Müzesi bölgenin doğasını ve tarihini tamamlar.[^ut-nuk]
 ## Aral Denizi ve Moynak
@@ -132,7 +132,7 @@ S: Karakalpakstan and Nukus
 L: Karakalpakstan covers more than a third of the country and tells the story of a desert, a delta and a vanishing sea. In the middle of this harsh land stands one of the most surprising art museums in the world.
 ## At a glance
 {{qor}}
-Population is in thousands and area in thousand km².[^stat-pop][^ut-regions] Karakalpakstan is a sovereign republic within Uzbekistan with its own constitution, flag and parliament.[^lex-const] Karakalpak is used in official business alongside Uzbek and is close to Kazakh.
+Population is in thousands and area in thousand km².[^stat-demo][^ut-regions] Karakalpakstan is a sovereign republic within Uzbekistan with its own constitution, flag and parliament.[^lex-const] Karakalpak is used in official business alongside Uzbek and is close to Kazakh.
 ## Nukus and the Savitsky Museum
 The capital, Nukus, is a quiet city with wide avenues. The art museum named after Igor Savitsky brings together avant-garde painters who were banned in Soviet times, together with Karakalpak jewellery, textiles and archaeological finds. The Berdakh National Museum adds the nature and history of the region.[^ut-nuk]
 ## The Aral Sea and Muynak
@@ -153,7 +153,7 @@ S: Каракалпакстан и Нукус
 L: Каракалпакстан занимает более трети страны и рассказывает историю пустыни, дельты и уходящего моря. А посреди этой суровой земли стоит один из самых удивительных художественных музеев мира.
 ## Коротко
 {{qor}}
-Население — в тысячах человек, площадь — в тысячах км².[^stat-pop][^ut-regions] Каракалпакстан — суверенная республика в составе Узбекистана со своей конституцией, флагом и парламентом.[^lex-const] Каракалпакский язык используется в официальных делах наряду с узбекским и близок к казахскому.
+Население — в тысячах человек, площадь — в тысячах км².[^stat-demo][^ut-regions] Каракалпакстан — суверенная республика в составе Узбекистана со своей конституцией, флагом и парламентом.[^lex-const] Каракалпакский язык используется в официальных делах наряду с узбекским и близок к казахскому.
 ## Нукус и музей Савицкого
 Столица Нукус — спокойный город с широкими проспектами. Музей искусств имени Игоря Савицкого собрал работы художников-авангардистов, запрещённых в советское время, а также каракалпакские украшения, ткани и археологические находки. Национальный музей имени Бердаха дополняет рассказ о природе и истории края.[^ut-nuk]
 ## Арал и Муйнак
@@ -174,7 +174,7 @@ S: Qoraqalpog‘iston va Nukus
 L: Mamlakat hududining uchdan biridan ko‘prog‘ini egallagan Qoraqalpog‘iston cho‘l, delta va qurib borayotgan dengiz qissasini so‘zlaydi. Shu qattiq tabiat bag‘rida dunyodagi eng hayratli san’at muzeylaridan biri turadi.
 ## Qisqacha
 {{qor}}
-Aholi ming kishida, maydon ming km² da.[^stat-pop][^ut-regions] Qoraqalpog‘iston — O‘zbekiston tarkibidagi suveren respublika, o‘z konstitutsiyasi, bayrog‘i va parlamentiga ega.[^lex-const] Qoraqalpoq tili rasmiy ishlarda o‘zbek tili bilan birga qo‘llanadi va qozoq tiliga yaqin.
+Aholi ming kishida, maydon ming km² da.[^stat-demo][^ut-regions] Qoraqalpog‘iston — O‘zbekiston tarkibidagi suveren respublika, o‘z konstitutsiyasi, bayrog‘i va parlamentiga ega.[^lex-const] Qoraqalpoq tili rasmiy ishlarda o‘zbek tili bilan birga qo‘llanadi va qozoq tiliga yaqin.
 ## Nukus va Savitskiy muzeyi
 Poytaxt Nukus — keng ko‘chali, osoyishta shahar. Igor Savitskiy nomidagi san’at muzeyi sovet davrida taqiqlangan avangard rassomlar asarlarini, shuningdek qoraqalpoq taqinchoqlari, to‘qimalari va arxeologik topilmalarni jamlagan. Berdaq nomidagi milliy muzey o‘lka tabiati va tarixini to‘ldiradi.[^ut-nuk]
 ## Orol dengizi va Mo‘ynoq
@@ -201,7 +201,7 @@ S: Sirderya ve Bağlantılar
 L: Sirderya, ülkenin en az nüfuslu vilayetidir ama hemen herkes oradan geçer. Başkenti güneye ve batıya bağlayan ana yollar bu ovayı keser.
 ## Kısa bilgi
 {{sir}}
-Nüfus bin kişi, yüzölçümü bin km²’dir.[^stat-pop][^ut-regions] Merkezi **Gülistan** küçük, yeşil bir şehirdir; meydanı, parkı ve yerel tarih müzesi bulunur.[^ut-gul]
+Nüfus bin kişi, yüzölçümü bin km²’dir.[^stat-demo][^ut-regions] Merkezi **Gülistan** küçük, yeşil bir şehirdir; meydanı, parkı ve yerel tarih müzesi bulunur.[^ut-gul]
 ## Bozkırdan tarlaya
 Bölgenin büyük bölümü “Mirzaçöl” denen kurak bozkırdı. 20. yüzyılda açılan kanallarla pamuk, buğday, kavun ve sebze ovasına dönüştü. Ulusal turizm sitesi burada yılın 247 günü güneşli geçtiğini yazar.[^ut-gul] Tuzlu toprak ve su tasarrufu hâlâ başlıca tarım sorunudur.
 Ekonomide elektrik üretimi, tekstil, gıda ve yapı malzemesi ağırlıktadır. Vilayet, sağlık sigortası reformunun ilk uygulandığı bölge olarak da dikkat çeker; ayrıntılar [sağlık finansmanı](k08-05) sayfasındadır.
@@ -224,7 +224,7 @@ S: Syrdarya and Connections
 L: Syrdarya has the smallest population of all the regions, yet almost everyone passes through it. The main routes that link the capital with the south and west cross this plain.
 ## At a glance
 {{sir}}
-Population is in thousands and area in thousand km².[^stat-pop][^ut-regions] Its centre, **Gulistan**, is a small green city with a main square, a park and a museum of local history.[^ut-gul]
+Population is in thousands and area in thousand km².[^stat-demo][^ut-regions] Its centre, **Gulistan**, is a small green city with a main square, a park and a museum of local history.[^ut-gul]
 ## From steppe to fields
 Most of the region used to be a dry steppe called Mirzacho‘l, the Hungry Steppe. Canals dug in the 20th century turned it into a plain of cotton, wheat, melons and vegetables. The national tourism site says the sun shines here 247 days a year.[^ut-gul] Salty soil and saving water remain the main farming problems.
 Electricity generation, textiles, food and building materials lead the economy. The region also stands out as the first place where the health insurance reform was applied; see [health financing](k08-05).
@@ -247,7 +247,7 @@ S: Сырдарья и связи
 L: Сырдарья — самая малонаселённая область, но через неё проезжает почти каждый: главные дороги из столицы на юг и запад пересекают эту равнину.
 ## Коротко
 {{sir}}
-Население — в тысячах человек, площадь — в тысячах км².[^stat-pop][^ut-regions] Центр области **Гулистан** — небольшой зелёный город с площадью, парком и краеведческим музеем.[^ut-gul]
+Население — в тысячах человек, площадь — в тысячах км².[^stat-demo][^ut-regions] Центр области **Гулистан** — небольшой зелёный город с площадью, парком и краеведческим музеем.[^ut-gul]
 ## Из степи в поля
 Большую часть области занимала сухая степь Мирзачуль — Голодная степь. Каналы, прорытые в XX веке, превратили её в равнину хлопка, пшеницы, дынь и овощей. По данным национального туристического портала, солнце светит здесь 247 дней в году.[^ut-gul] Засоление почв и экономия воды остаются главными проблемами земледелия.
 В экономике ведущие места занимают выработка электроэнергии, текстиль, пищевая отрасль и стройматериалы. Область известна и тем, что здесь первой начали реформу медицинского страхования; подробнее — на странице [«Финансирование здравоохранения»](k08-05).
@@ -270,7 +270,7 @@ S: Sirdaryo va aloqalar
 L: Sirdaryo — aholisi eng kam viloyat, lekin deyarli hamma u orqali o‘tadi. Poytaxtni janub va g‘arb bilan bog‘laydigan asosiy yo‘llar shu tekislikdan kesib o‘tadi.
 ## Qisqacha
 {{sir}}
-Aholi ming kishida, maydon ming km² da.[^stat-pop][^ut-regions] Markazi **Guliston** — kichik, yam-yashil shahar; markaziy maydoni, bog‘i va o‘lkashunoslik muzeyi bor.[^ut-gul]
+Aholi ming kishida, maydon ming km² da.[^stat-demo][^ut-regions] Markazi **Guliston** — kichik, yam-yashil shahar; markaziy maydoni, bog‘i va o‘lkashunoslik muzeyi bor.[^ut-gul]
 ## Dashtdan dalaga
 Viloyatning katta qismi ilgari Mirzacho‘l degan quruq dasht bo‘lgan. XX asrda qazilgan kanallar uni paxta, bug‘doy, qovun va sabzavot dalalariga aylantirdi. Milliy turizm portali bu yerda yiliga 247 kun quyoshli bo‘lishini yozadi.[^ut-gul] Tuproq sho‘rlanishi va suvni tejash hamon dehqonchilikning asosiy muammosi.
 Iqtisodiyotda elektr energiyasi, to‘qimachilik, oziq-ovqat va qurilish materiallari yetakchi. Viloyat tibbiy sug‘urta islohoti ilk joriy etilgan hudud sifatida ham ajralib turadi; batafsil [sog‘liqni saqlashni moliyalashtirish](k08-05) sahifasida.
