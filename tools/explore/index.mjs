@@ -7,7 +7,7 @@ const clean = (s) => s.replace(/\[\^[^\]]+\]/g, '').replace(/\[([^\]]+)\]\([^)]+
 const walk = (d) => fs.existsSync(d) ? fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => e.isDirectory() ? walk(path.join(d, e.name)) : e.name === 'index.html' ? [path.join(d, e.name)] : []) : [];
 fs.mkdirSync(path.join(out, 'data/explore'), { recursive: true });
 for (const l of LANGS) {
-  const docs = D.groups.filter((g) => g.t[l]).map((g) => { const t = g.t[l], K = kompakt(g, l); return { g: g.id, u: t.url, t: t.H, d: t.D, c: g.cat?.id || '', k: 'explore', b: clean((K ? [t.T, t.S, ...K.body] : [t.T, t.S, t.L, ...t.body]).join(' ')) }; });
+  const docs = D.groups.filter((g) => g.t[l]).map((g) => { const t = g.t[l], K = kompakt(g, l); return { g: g.id, u: t.url, t: t.H, d: t.D, c: g.cat?.id || '', k: 'explore', b: clean((K ? [t.T, t.S, K.giris || '', ...K.body] : [t.T, t.S, t.L, ...t.body]).join(' ')) }; });
   for (const [sec, k] of [['guides', 'kb'], ['missions', 'kb'], ['sectors', 'kb'], ['markets', 'kb'], ['reports', 'kb'], ['services', 'service']]) for (const f of walk(path.join(root, l, sec))) {
     const h = fs.readFileSync(f, 'utf8'); if (/<meta name="robots" content="[^"]*noindex/.test(h)) continue; const t = h.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1], d = h.match(/<meta name="description" content="([^"]*)"/)?.[1]; const m = h.match(/<main[\s\S]*?<\/main>/)?.[0]; if (!t || !d || !m) { console.warn('atlandi:', f); continue; }
     docs.push({ g: '', u: '/' + path.relative(root, path.dirname(f)).split(path.sep).join('/') + '/', t: plain(t), d: plain(d), c: '', k, b: plain(m.replace(/<(script|style)[\s\S]*?<\/\1>/g, ' ')).slice(0, 6000) }); }

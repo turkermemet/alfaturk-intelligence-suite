@@ -22,6 +22,9 @@ body.l3 main.xp-dar .phero.phero{padding:1.4rem 0 1.1rem}
 body.l3 main.xp-dar .phero .crumbs{margin-bottom:.45rem}
 body.l3 main.xp-dar .phero h1{margin:0;max-width:none;font-size:clamp(1.5rem,2.8vw,2.4rem);line-height:1.2}
 .article.xp-genis{max-width:none;font-size:1rem;line-height:1.65}
+.xp-dar .article+h2{margin:1.8rem 0 .8rem;font-size:1.4rem}
+.article .xp-giris{margin:0 0 1.2rem;font-size:1.06rem}
+.article .xp-iki figure{margin:0 0 1.5rem;break-inside:avoid}
 .article .xp-b{break-inside:avoid;padding-bottom:1.5rem}
 .article .xp-b h2{margin:0 0 .6rem;font-size:1.4rem}
 .article .xp-b>:last-child{margin-bottom:0}

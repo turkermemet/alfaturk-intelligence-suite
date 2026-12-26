@@ -1,7 +1,7 @@
 // 436 sayfayi mevcut site sablonundan uretir. node tools/explore/build.mjs [site koku] [cikti koku] [--dil=tr] (--dil: yalniz bu dillerin sayfalari yazilir)
 import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
 import { LANGS, SITE, CATS, MENU, hubUrl, catUrl } from './routes.mjs'; import { patch } from './patch-nav.mjs';
-import { load, render, UI, esc, fmt, target, plain, kompakt } from './lib.mjs';
+import { load, render, UI, esc, fmt, target, plain, kompakt, KOMPAKT } from './lib.mjs';
 const here = path.dirname(fileURLToPath(import.meta.url)); const root = path.resolve(process.argv[2] || path.join(here, '../..')); const out = path.resolve(process.argv[3] || root);
 const dil = process.argv.find((x) => x.startsWith('--dil='))?.slice(6).split(','); const D = load(path.join(here, '../../content/explore')); const bad = [...D.err]; const N = '’';
 const svcName = {}; const shell = {};
@@ -19,7 +19,7 @@ const img = (g, l) => { const a = D.A[g.img]; if (!a) { if (g.img) bad.push(`${g
 let n = 0; const manifest = [];
 for (const g of D.groups) for (const l of LANGS) {
   const t = g.t[l]; if (!t) { bad.push(`${g.id}: ${l} yok`); continue; } const u = UI[l]; const cites = []; const e = []; const K = kompakt(g, l);
-  const lead = K ? '' : render([t.L], l, D, cites, e).replace(/^<p>|<\/p>$/g, ''), html = render(K ? K.body : t.body, l, D, cites, e); e.forEach((x) => bad.push(`${g.id}/${l}: ${x}`));
+  const lead = K ? '' : render([t.L], l, D, cites, e).replace(/^<p>|<\/p>$/g, ''), giris = K?.giris ? render([K.giris], l, D, cites, e).replace('<p>', '<p class="xp-giris">') : '', html = render(K ? K.body : t.body, l, D, cites, e); e.forEach((x) => bad.push(`${g.id}/${l}: ${x}`));
   const crumbs = [[u.home, `/${l}/`], [MENU[l], hubUrl(l)]]; if (g.cat) crumbs.push([g.cat[l][1], catUrl(l, g.cat)]); if (g.type === 'article') crumbs.push([t.S, t.url]);
   const kids = g.type === 'category' ? D.groups.filter((x) => x.type === 'article' && x.cat === g.cat && x.t[l]) : g.type === 'hub' ? D.groups.filter((x) => x.type === 'category' && x.t[l]) : g.rel.map((r) => D.byId[r]).filter((x) => x?.t[l]);
   if (g.type === 'article' && kids.length !== g.rel.length) bad.push(`${g.id}: ilgili konu eksik`);
@@ -27,9 +27,9 @@ for (const g of D.groups) for (const l of LANGS) {
   const svc = (K ? K.svc : g.svc).map((s) => { const nm = svcName[`${l}:${s}`]; if (!nm) bad.push(`${g.id}: hizmet yok ${s}/${l}`); return `<a class="btn btn-line" data-xp-cta="${g.id}" href="/${l}/services/${s}/">${esc(nm || s)}</a>`; }).join(' ');
   const checked = g.checked; if (!checked) bad.push(`${g.id}: kontrol tarihi yok`);
   const note = `<p class="note">${u.chk}: <time datetime="${checked}">${fmt(checked || '2026-12-26', l)}</time> · ${u.per}: ${g.days} ${u.day} · ${u.ed}. ${u.dis}</p>`;
-  const grid = kids.length ? `<h2${K ? ' class="xp-gizli"' : ''}>${g.type === 'article' ? u.rel : g.type === 'category' ? u.all : u.cats}</h2><div class="grid3 news-grid">${kids.map((x) => card(x, l, x.type === 'category' ? MENU[l] : x.cat[l][1])).join('')}</div>` : '';
-  const back = g.type === 'article' ? [catUrl(l, g.cat), g.cat[l][1]] : g.type === 'category' && !K ? [hubUrl(l), MENU[l]] : null;
-  const art = K ? `<article class="article xp-genis"><div class="xp-iki">${html.split(/(?=<h2>)/).map((x) => `<section class="xp-b">${x.trim()}</section>`).join('')}</div>${svc ? `<p>${svc}</p>` : ''}<div class="xp-kaynak">${src}${note}</div></article>` : `<article class="article">${img(g, l)}\n${html}\n${svc ? `<p>${svc}</p>\n` : ''}${src}${note}</article>`;
+  const grid = kids.length ? `<h2${K && g.type === 'category' ? ' class="xp-gizli"' : ''}>${g.type === 'article' ? u.rel : g.type === 'category' ? u.all : u.cats}</h2><div class="grid3 news-grid">${kids.map((x) => card(x, l, x.type === 'category' ? MENU[l] : x.cat[l][1])).join('')}</div>` : '';
+  const back = K ? null : g.type === 'article' ? [catUrl(l, g.cat), g.cat[l][1]] : g.type === 'category' ? [hubUrl(l), MENU[l]] : null;
+  const art = K ? `<article class="article xp-genis">${giris}<div class="xp-iki">${img(g, l)}${html.split(/(?=<h2>)/).map((x) => `<section class="xp-b">${x.trim()}</section>`).join('')}</div>${svc ? `<p>${svc}</p>` : ''}<div class="xp-kaynak">${src}${note}</div></article>` : `<article class="article">${img(g, l)}\n${html}\n${svc ? `<p>${svc}</p>\n` : ''}${KOMPAKT.diller.includes(l) ? `<div class="xp-kaynak">${src}${note}</div>` : src + note}</article>`;
   const main = `<main id="main"${K ? ' class="xp-dar"' : ''} data-group="${g.id}"><section class="phero"><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb">${crumbs.map(([a, b], i) => i === crumbs.length - 1 ? `<span aria-current="page">${esc(a)}</span>` : `<a href="${b}">${esc(a)}</a><i>/</i>`).join('')}</nav><h1${t.H.length > 44 ? ' class="long-title"' : ''}>${esc(t.H)}</h1>${K ? '' : `<p class="lead">${lead}</p>`}</div></section><section class="sec-body"><div class="wrap">${g.type === 'article' ? art + grid : searchBox(l, g.type === 'hub' ? '' : g.id) + grid + art}${back ? `<p class="article-back"><a class="btn btn-line" href="${back[0]}">${u.back}${esc(back[1])}</a></p>` : ''}</div></section></main>`;
   const url = SITE + t.url; const og = D.A[g.img] ? `${SITE}/assets/explore/${g.img}-960.webp` : `${SITE}/assets/og-card.png`; const title = `${t.T} | AlfaTürk Group`;
   const org = { '@type': 'Organization', name: 'AlfaTürk Group', url: SITE + '/' };

@@ -78,8 +78,8 @@ export function render(body, l, D, cites, bad) {
     else { if (list.length || tab.length || ol.length) fl(); par.push(ln); }
   } fl(); return out.join('\n');
 }
-// Kategori sayfalarinin kompakt duzeni: giris metni ve geri dugmesi yok, bolumler iki sutun, kaynaklar kucuk italik.
+// Kategori ve konu sayfalarinin kompakt duzeni: geri dugmesi yok, giris metni kategoride yok, konuda govdenin basinda; bolumler iki sutun, kaynaklar kucuk italik.
 // Dile gore acilir; tum dillere gecince diller: LANGS yapilir. cikar: gosterilmeyen "##" bolumlerinin sirasi (0'dan) ve hizmet dugmesi.
 export const KOMPAKT = { diller: ['tr'], cikar: { k01: { bolum: [2], hizmet: true } } };
-export const kompakt = (g, l) => { if (g.type !== 'category' || !KOMPAKT.diller.includes(l)) return null; const c = KOMPAKT.cikar[g.id] || {}; let i = -1; return { body: g.t[l].body.filter((ln) => { if (/^## /.test(ln)) i++; return !c.bolum?.includes(i); }), svc: c.hizmet ? [] : g.svc }; };
+export const kompakt = (g, l) => { if (g.type === 'hub' || !KOMPAKT.diller.includes(l)) return null; if (g.type === 'article') return { body: g.t[l].body, svc: g.svc, giris: g.t[l].L }; const c = KOMPAKT.cikar[g.id] || {}; let i = -1; return { body: g.t[l].body.filter((ln) => { if (/^## /.test(ln)) i++; return !c.bolum?.includes(i); }), svc: c.hizmet ? [] : g.svc }; };
 export const plain = (h) => h.replace(/<sup>.*?<\/sup>/g, '').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/\s+/g, ' ').trim();
