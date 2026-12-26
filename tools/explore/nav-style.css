@@ -1,13 +1,13 @@
 
 /* Özbekistan’ı Keşfedin: 10. menü ögesi için masaüstü sığdırma (yalnız aralık ve yazı boyu) */
 @media(min-width:1101px){
- .bar .brand{flex:none;min-width:max-content}
- .bar .tools{min-width:max-content}
- nav.main>ul{gap:.1rem .4rem!important}
- body:is([data-lang=ru],[data-lang=uz],[data-lang=en]) nav.main>ul{gap:.1rem .25rem!important}
- body:is([data-lang=ru],[data-lang=uz]) nav.main>ul>li>a{font-size:.72rem!important;letter-spacing:0}
+ .bar:has(.sub-explore) .brand{flex:none;min-width:max-content}
+ .bar:has(.sub-explore) .tools{min-width:max-content}
+ nav.main:has(.sub-explore)>ul{gap:.1rem .4rem!important}
+ body:is([data-lang=ru],[data-lang=uz],[data-lang=en]) nav.main:has(.sub-explore)>ul{gap:.1rem .25rem!important}
+ body:is([data-lang=ru],[data-lang=uz]) nav.main:has(.sub-explore)>ul>li>a{font-size:.72rem!important;letter-spacing:0}
 }
 @media(min-width:1101px) and (max-width:1240px){
- body:is([data-lang=ru],[data-lang=uz]) nav.main>ul{gap:.1rem .1rem!important}
- body:is([data-lang=ru],[data-lang=uz]) nav.main>ul>li>a{font-size:.67rem!important}
+ body:is([data-lang=ru],[data-lang=uz]) nav.main:has(.sub-explore)>ul{gap:.1rem .1rem!important}
+ body:is([data-lang=ru],[data-lang=uz]) nav.main:has(.sub-explore)>ul>li>a{font-size:.67rem!important}
 }

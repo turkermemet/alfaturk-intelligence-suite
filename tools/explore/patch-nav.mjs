@@ -1,5 +1,5 @@
 // Mevcut sayfalarin ortak menusune tek bir oge ekler. Tekrar calistirilabilir; --remove geri alir.
-// Kullanim: node patch-nav.mjs <kaynak kok> [hedef kok] [--remove]
+// Kullanim: node patch-nav.mjs <kaynak kok> [hedef kok] [--remove] [--dil=tr,en]
 import fs from 'node:fs'; import path from 'node:path';
 import { LANGS, MENU, SUBMENU, CATS, hubUrl, catUrl } from './routes.mjs';
 const li = (l) => CATS.map((c) => `<li><a href="${catUrl(l, c)}">${c[l][1]}</a></li>`).join('');
@@ -18,9 +18,9 @@ export function patch(s, l, remove = false) {
   return m ? bp(s.slice(0, m.index) + home(l) + s.slice(m.index), l, false) : s;
 }
 if (process.argv[1]?.endsWith('patch-nav.mjs')) {
-  const [src, dst = src] = process.argv.slice(2).filter((x) => !x.startsWith('--')); const rm = process.argv.includes('--remove');
+  const [src, dst = src] = process.argv.slice(2).filter((x) => !x.startsWith('--')); const rm = process.argv.includes('--remove'); const dil = process.argv.find((x) => x.startsWith('--dil='))?.slice(6).split(','); const diller = dil ? LANGS.filter((l) => dil.includes(l)) : LANGS;
   let n = 0; const miss = [];
-  for (const l of LANGS) for (const f of fs.readdirSync(path.join(src, l), { recursive: true })) {
+  for (const l of diller) for (const f of fs.readdirSync(path.join(src, l), { recursive: true })) {
     if (!String(f).endsWith('.html')) continue; const p = path.join(l, String(f)); const s = fs.readFileSync(path.join(src, p), 'utf8');
     const o = patch(s, l, rm); if (o === s && !rm) { miss.push(p); continue; }
     fs.mkdirSync(path.dirname(path.join(dst, p)), { recursive: true }); fs.writeFileSync(path.join(dst, p), o); n++;

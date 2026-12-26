@@ -1,5 +1,5 @@
 // Calisma kopyasina kurar ve YALNIZ yerel onizlemeyi baslatir. Yayina alma komutu icermez.
-// node tools/explore/kur.mjs <site calisma kopyasi> [--baslat | --geri-al]
+// node tools/explore/kur.mjs <site calisma kopyasi> [--dil=tr] [--baslat | --geri-al]   (--dil: menu ogesi yalniz bu dillerin mevcut sayfalarina eklenir)
 import fs from 'node:fs'; import path from 'node:path'; import crypto from 'node:crypto'; import { spawn, spawnSync } from 'node:child_process'; import { fileURLToPath } from 'node:url';
 const here = path.dirname(fileURLToPath(import.meta.url)); const arg = process.argv.slice(2); const kaynak = path.join(here, '../..'); const verilen = arg.find((x) => !x.startsWith('--')); if (!verilen) { console.error('Kullanim: node tools/explore/kur.mjs <site calisma kopyasi> [--baslat | --geri-al]'); process.exit(1); } const hedef = path.resolve(verilen); const PORT = process.env.XP_PORT || '8787'; const URL0 = `http://127.0.0.1:${PORT}`;
 const dur = (m) => { console.error('\nDURDU: ' + m); process.exit(1); }; const oku = (f) => fs.readFileSync(path.join(hedef, f), 'utf8');
@@ -12,7 +12,7 @@ const YENI = ['tools/explore', 'content/explore', 'assets/explore', 'data/explor
 if (arg.includes('--geri-al')) { console.log(node('tools/explore/patch-nav.mjs', '.', '--remove')); console.log(node('tools/explore/integrate.mjs', '.', '--remove')); for (const f of YENI) fs.rmSync(path.join(hedef, f), { recursive: true, force: true }); console.log('geri alindi (yerel test veritabani .wrangler klasorunde kalir)'); process.exit(0); }
 if (!arg.includes('--baslat')) {
   console.log('1/5 dosyalar'); for (const f of YENI) if (fs.existsSync(path.join(kaynak, f))) fs.cpSync(path.join(kaynak, f), path.join(hedef, f), { recursive: true });
-  console.log('2/5 menu ve baglantilar'); console.log('   ' + node('tools/explore/patch-nav.mjs', '.')); console.log('   ' + node('tools/explore/integrate.mjs', '.'));
+  console.log('2/5 menu ve baglantilar'); console.log('   ' + node('tools/explore/patch-nav.mjs', '.', ...arg.filter((x) => x.startsWith('--dil=')))); console.log('   ' + node('tools/explore/integrate.mjs', '.'));
   console.log('3/5 sayfalar'); console.log('   ' + node('tools/explore/build.mjs', '.', '.')); console.log('   ' + node('tools/explore/seed.mjs'));
   const dv = path.join(hedef, '.dev.vars'); if (!fs.existsSync(dv)) { const k = () => 'yerel-' + crypto.randomBytes(9).toString('hex'); fs.writeFileSync(dv, `# Yalniz bu bilgisayardaki onizleme icin uretilen test anahtarlari\nXP_PREVIEW=1\nADMIN_TOKEN=${k()}\nEDITOR_TOKEN=${k()}\nREPORT_SECRET=${k()}\n`); }
   else if (!/^XP_PREVIEW=1/m.test(fs.readFileSync(dv, 'utf8'))) dur('.dev.vars zaten var ve XP_PREVIEW=1 icermiyor; dosyaya dokunulmadi');
