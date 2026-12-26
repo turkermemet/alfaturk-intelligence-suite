@@ -6,7 +6,7 @@ const li = (l) => CATS.map((c) => `<li><a href="${catUrl(l, c)}">${c[l][1]}</a><
 export const inner = (l) => `<li class="has-sub sub-explore"><a href="${hubUrl(l)}" aria-haspopup="true" aria-expanded="false">${MENU[l]}</a><ul class="submenu">${li(l)}</ul></li>`;
 export const home = (l) => `<li class="hx-has"><a href="${hubUrl(l)}">${MENU[l]}</a><button type="button" class="hx-subbtn" aria-expanded="false" aria-controls="hx-sub-explore" aria-label="${SUBMENU[l]}"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2"/></svg></button><ul class="hx-sub" id="hx-sub-explore">${li(l)}</ul></li>`;
 // Ana sayfa: masaustu menusu her dilde 1101 px ustunde (26.12.2026: 8 oge, <link media> + data-navbp ayni deger)
-const BP = 1101, BP0 = 1180, V0 = 28, V1 = 33;
+const BP = 1101, BP0 = 1180, V0 = 28, V1 = 36;
 const bp = (s, l, rm) => { const [a, b, x, y] = rm ? [BP, BP0, V1, V0] : [BP0, BP, V0, V1];
   return s.replace(`data-navbp="${a}"`, `data-navbp="${b}"`).replace(`home-v3-nav.css?v=${x}" media="(min-width:${a}px)"`, `home-v3-nav.css?v=${y}" media="(min-width:${b}px)"`); };
 // 26.12.2026: Ticaret Heyetleri ve Ulkeler ust menuden kalkti; eski sablon gelse de geri donmez
@@ -23,7 +23,15 @@ const partnerLi = (l) => PKOD.map((k, i) => `<li><a href="/${l}/partners/#${k}">
 export const partner = (h, l) => h.replace(new RegExp(`<li><a href="/${l}/partners/"( aria-current="page")?>[^<]*</a></li>`), (_, c = '') => h.includes('hx-nav')
   ? `<li class="hx-has"><a href="/${l}/partners/">${PARTNER[l][0]}</a><button type="button" class="hx-subbtn" aria-expanded="false" aria-controls="hx-sub-partners" aria-label="${PARTNER[l][1]}"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2"/></svg></button><ul class="hx-sub" id="hx-sub-partners">${partnerLi(l)}</ul></li>`
   : `<li class="has-sub"><a href="/${l}/partners/"${c} aria-haspopup="true" aria-expanded="false">${PARTNER[l][0]}</a><ul class="submenu">${partnerLi(l)}</ul></li>`);
-export const sade = (s, l) => s.replace(/<header[\s\S]*?<\/header>/, (h) => partner(h.replace(KALKAN(l), ''), l));
+// 26.12.2026: menunun basinda ana sayfa simgesi (masaustunde yalniz simge, telefonda simge + yazi)
+const ANA = { tr: 'Ana Sayfa', en: 'Home', ru: 'Главная', uz: 'Bosh sahifa' };
+const anaLi = (l, hx) => `<li class="nav-home"><a href="/${l}/"${hx ? ' aria-current="page"' : ''} aria-label="${ANA[l]}" title="${ANA[l]}"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5M5.5 9.8V20h4.7v-5.6h3.6V20h4.7V9.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>${ANA[l]}</span></a></li>`;
+export const ana = (h, l) => h.includes('class="nav-home"') ? h : h.replace(/(<nav class="(main|hx-nav)"[^>]*><ul>)/, (_, a, c) => a + anaLi(l, c === 'hx-nav'));
+// 26.12.2026: sag ustteki buton is gezisi basvurusu; gezi sayfasi ve formu yalniz Turkce, oteki dillerde B2B programi formu
+const GEZI = { tr: ['İş Gezisi Başvurusu', '/tr/missions/ozbekistan-is-gezisi-2027/#basvuru'], en: ['Business Trip Application', '/en/apply/#b2b'], ru: ['Заявка на деловую поездку', '/ru/apply/#b2b'], uz: ['Biznes safariga ariza', '/uz/apply/#b2b'] };
+const UCAK = '<svg class="gz-u" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M21.5 15.5v-1.8l-8-5V3.2a1.5 1.5 0 0 0-3 0v5.5l-8 5v1.8l8-2.5v5.3l-2 1.5v1.5l3.5-1 3.5 1v-1.5l-2-1.5V13z"/></svg>';
+export const gezi = (h, l) => h.replace(new RegExp(`<a class="(btn btn-gold sm|hx-btn hx-btn-a)" href="/${l}/apply/">[^<]*</a>|<a class="btn sm trip-navbtn trip-navtop"[^>]*>.*?</a>`), (_, c = 'btn btn-gold sm') => `<a class="${c} btn-gezi" href="${GEZI[l][1]}">${UCAK}${GEZI[l][0]}</a>`);
+export const sade = (s, l) => s.replace(/<header[\s\S]*?<\/header>/, (h) => gezi(ana(partner(h.replace(KALKAN(l), ''), l), l), l));
 const RX = /<li class="has-sub sub-explore">.*?<\/ul><\/li>|<li class="hx-has"><a href="[^"]*">[^<]*<\/a><button[^>]*aria-controls="hx-sub-explore".*?<\/ul><\/li>/s;
 export function patch(s, l, remove = false) {
   s = s.replace(RX, ''); if (remove) return bp(s, l, true); s = sade(s, l);
