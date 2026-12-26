@@ -1,0 +1,285 @@
+#k07-03
+checked: 2026-12-25
+rel: k07-04, k07-05, k07-06
+@tr yuksekogretim-sistemi
+T: Özbekistan’da Yükseköğretim: Lisans, Yüksek Lisans, Doktora
+H: Özbekistan’da Yükseköğretim Sistemi
+D: Özbekistan’da lisans kaç yıl sürer, PhD ile DSc arasındaki fark nedir, üniversiteler en çok hangi şehirlerde? 2025/2026 resmî verileriyle.
+S: Yükseköğretim Sistemi
+L: Özbekistan’da üniversite artık küçük bir kesimin ayrıcalığı değil. Dört yılda öğrenci sayısı 808 binden 1,5 milyonun üzerine çıktı ve yükseköğretim gençler için olağan bir seçenek hâline geldi.
+## Üç basamak
+Yasa yükseköğretimi iki aşamaya ayırır. Lisans en az üç yıl, yüksek lisans en az bir yıldır.[^lex-edu] Ardından gelen lisansüstü araştırma eğitimi kendi içinde ikiye bölünür: önce felsefe doktoru (PhD), sonra bilim doktoru (DSc). Türkiye’den bakan biri için DSc, doktoranın üzerindeki ikinci bir bilimsel derecedir.
+## Büyüme
+| Öğretim yılı | Kurum | Lisans öğrencisi, bin | Yüksek lisans öğrencisi, bin |
+| 2021/2022 | 154 | {n:775.0} | {n:33.4} |
+| 2023/2024 | 219 | {n:1288.9} | {n:25.6} |
+| 2025/2026 | 215 | {n:1478.7} | {n:56.3} |
+Öğrencilerin %{n:51.0}’i kadındır. 2025/2026’da kabul edilen öğrenci sayısı {n:409.7} bindi; kadınların payı yeni kayıtlarda %{n:55.4}’e ulaştı.[^stat-he]
+## Şehirlere dağılım
+Kurumların 98’i Taşkent’tedir ve öğrencilerin %{n:37.7}’si burada okur. Onu Buhara, Kaşkaderya ve Taşkent bölgesi izler.[^stat-he] Başkent dışındaki üniversiteler daha küçük sınıf ve daha düşük yaşam gideri sunar; Taşkent ise staj ve iş olanaklarında öndedir.
+## Eğitim biçimleri
+Tam zamanlı eğitimin yanında akşam, açık ve uzaktan programlar bulunur. Programın biçimi diplomanın yurt dışında tanınmasını etkileyebilir; [Türkiye’de denklik](k07-06) düşünenler bunu kayıt öncesinde sormalıdır.
+## Kabul
+Devlet üniversitelerine giriş, devlet bursu ya da ücretli sözleşme esasına göredir. Özel kurumlar kendi kabul kurallarını yasal çerçeve içinde belirler. Yasa, kurumun başvuran adaya lisansını ve akreditasyon belgesini göstermesini zorunlu kılar.[^lex-edu] Bu belgeleri istemekten çekinmeyin. Karar verirken bölümün mezuniyet oranını, öğretim kadrosunu ve kütüphane olanaklarını da sorun. Kısa bir kampüs ziyareti, tanıtım kitapçığından daha çok şey anlatır; mümkünse son sınıftaki bir öğrenciyle konuşun.
+@en higher-education-system
+T: Higher Education in Uzbekistan: Bachelor’s, Master’s, PhD
+H: The Higher Education System of Uzbekistan
+D: How long a bachelor’s degree takes in Uzbekistan, how a PhD differs from a DSc and where the universities are, with official 2025/2026 data.
+S: Higher Education System
+L: University in Uzbekistan is no longer the privilege of a small group. In four years the number of students rose from 808 thousand to more than 1.5 million, and higher education has become a normal choice for young people.
+## Three steps
+The law divides higher education into two stages: a bachelor’s degree of at least three years and a master’s degree of at least one year.[^lex-edu] Postgraduate research training follows and is itself split in two: first the Doctor of Philosophy (PhD), then the Doctor of Science (DSc). The DSc is a second research degree above the PhD and has no direct counterpart in many countries.
+## Growth
+| Academic year | Institutions | Bachelor’s students, thousand | Master’s students, thousand |
+| 2021/2022 | 154 | {n:775.0} | {n:33.4} |
+| 2023/2024 | 219 | {n:1288.9} | {n:25.6} |
+| 2025/2026 | 215 | {n:1478.7} | {n:56.3} |
+Women make up {n:51.0}% of students. In 2025/2026 universities admitted {n:409.7} thousand people, and women accounted for {n:55.4}% of the new entrants.[^stat-he]
+## Where the universities are
+Tashkent has 98 of the institutions and {n:37.7}% of the students. Bukhara, Kashkadarya and Tashkent region follow.[^stat-he] Universities outside the capital offer smaller classes and lower living costs, while Tashkent leads in internships and jobs.
+## Forms of study
+Besides full-time study there are evening, external and distance programmes. The form can affect recognition abroad, so anyone thinking about [recognition in Türkiye](k07-06) should ask before enrolling.
+## Admission
+Entry to state universities is based on a state grant or a paid contract. Private institutions set their own admission rules within the legal framework. The law obliges an institution to show applicants its licence and accreditation certificate.[^lex-edu] Do not hesitate to ask for them. When you decide, ask about the completion rate, the teaching staff and the library too. A short visit to the campus says more than a brochure; if possible, talk to a final-year student about the workload.
+@ru sistema-vysshego-obrazovaniya
+T: Высшее образование в Узбекистане: от бакалавра до доктора
+H: Система высшего образования Узбекистана
+D: Сколько длится бакалавриат в Узбекистане, чем PhD отличается от DSc и в каких городах больше всего вузов: официальные данные 2025/2026 года.
+S: Высшее образование
+L: Университет в Узбекистане перестал быть привилегией немногих. За четыре года число студентов выросло с 808 тысяч до более чем 1,5 миллиона, и высшее образование стало для молодёжи обычным выбором.
+## Три ступени
+Закон делит высшее образование на два этапа: бакалавриат не менее трёх лет и магистратура не менее одного года.[^lex-edu] Затем идёт подготовка учёных, тоже в два шага: сначала доктор философии (PhD), потом доктор наук (DSc). Вторая степень стоит выше PhD и во многих странах прямого аналога не имеет.
+## Рост
+| Учебный год | Вузы | Бакалавриат, тыс. | Магистратура, тыс. |
+| 2021/2022 | 154 | {n:775.0} | {n:33.4} |
+| 2023/2024 | 219 | {n:1288.9} | {n:25.6} |
+| 2025/2026 | 215 | {n:1478.7} | {n:56.3} |
+Женщины составляют {n:51.0}% студентов. В 2025/2026 году приняли {n:409.7} тыс. человек, среди новичков женщин было {n:55.4}%.[^stat-he]
+## Где находятся вузы
+В Ташкенте работают 98 вузов и учатся {n:37.7}% студентов. Далее идут Бухара, Кашкадарья и Ташкентская область.[^stat-he] За пределами столицы группы меньше и жизнь дешевле, зато в Ташкенте проще найти стажировку и работу.
+## Формы обучения
+Кроме очной формы есть вечерняя, заочная и дистанционная. Форма может повлиять на признание диплома за рубежом, поэтому тем, кому важно [признание в Турции](k07-06), стоит спросить об этом до зачисления.
+## Приём
+В государственные вузы поступают по государственному гранту или платному контракту. Частные вузы устанавливают свои правила приёма в рамках закона. Закон обязывает показать абитуриенту лицензию и свидетельство об аккредитации.[^lex-edu] Не стесняйтесь их попросить. Спросите и о доле выпускников, преподавателях, библиотеке. Короткая поездка в кампус расскажет больше, чем буклет; если получится, поговорите со старшекурсником о нагрузке.
+@uz oliy-talim-tizimi
+T: O‘zbekistonda oliy ta’lim: bakalavr, magistr, doktorantura
+H: O‘zbekistonning oliy ta’lim tizimi
+D: O‘zbekistonda bakalavriat necha yil, PhD va DSc farqi nimada, universitetlar qaysi shaharlarda ko‘p? 2025/2026-yil rasmiy ma’lumotlari.
+S: Oliy ta’lim tizimi
+L: O‘zbekistonda universitet endi ozchilikning imtiyozi emas. To‘rt yilda talabalar soni 808 mingdan 1,5 milliondan oshdi, oliy ta’lim yoshlar uchun odatiy tanlovga aylandi.
+## Uch pog‘ona
+Qonun oliy ta’limni ikki bosqichga ajratadi: bakalavriat kamida uch yil, magistratura kamida bir yil.[^lex-edu] Undan keyingi ilmiy tayyorgarlik ham ikki qismdan iborat: avval falsafa doktori (PhD), so‘ng fan doktori (DSc). DSc doktorlikdan yuqori ikkinchi ilmiy daraja bo‘lib, ko‘p mamlakatlarda aynan o‘xshashi yo‘q.
+## O‘sish
+| O‘quv yili | Tashkilotlar | Bakalavriat, ming | Magistratura, ming |
+| 2021/2022 | 154 | {n:775.0} | {n:33.4} |
+| 2023/2024 | 219 | {n:1288.9} | {n:25.6} |
+| 2025/2026 | 215 | {n:1478.7} | {n:56.3} |
+Talabalarning {n:51.0} foizi ayollar. 2025/2026-yilda {n:409.7} ming kishi qabul qilindi, yangi kirganlar orasida ayollar ulushi {n:55.4} foizga yetdi.[^stat-he]
+## Universitetlar qayerda
+Tashkilotlarning 98 tasi Toshkentda, talabalarning {n:37.7} foizi shu yerda o‘qiydi. Keyingi o‘rinlarda Buxoro, Qashqadaryo va Toshkent viloyati turadi.[^stat-he] Poytaxtdan tashqarida guruhlar kichikroq, yashash arzonroq; Toshkentda esa amaliyot va ish topish osonroq.
+## Ta’lim shakllari
+Kunduzgi ta’limdan tashqari kechki, sirtqi va masofaviy dasturlar bor. Shakl diplomning chet elda tan olinishiga ta’sir qilishi mumkin; [Turkiyada tan olinishini](k07-06) o‘ylayotganlar buni oldindan so‘rasin.
+## Qabul
+Davlat universitetlariga davlat granti yoki to‘lov-shartnoma asosida kiriladi. Xususiy tashkilotlar qabul qoidalarini qonun doirasida o‘zi belgilaydi. Qonunga ko‘ra, tashkilot abituriyentga litsenziyasi va akkreditatsiya guvohnomasini ko‘rsatishi shart.[^lex-edu] Bu hujjatlarni bemalol so‘rang. Qaror qilishda bitiruvchilar ulushi, o‘qituvchilar tarkibi va kutubxona haqida ham so‘rang. Kampusga qisqa tashrif reklama kitobchasidan ko‘ra ko‘proq narsani aytadi. Iloji bo‘lsa, oxirgi kurs talabasi bilan suhbatlashing: u dars yuklamasi, imtihonlar va yotoqxona haqida ochiq gapirib beradi.
+#k07-04
+checked: 2026-12-25
+rel: k07-03, k07-05, k12-05
+@tr universite-turleri-ve-programlar
+T: Özbekistan Üniversiteleri: Devlet, Özel, Yabancı Kampüsler
+H: Üniversite Türleri ve Programlar
+D: Özbekistan’da kaç devlet, özel ve yabancı üniversite var, hangi bölgede kaç kurum bulunur, akreditasyon nasıl kontrol edilir? Güncel tablo.
+S: Üniversite Türleri
+L: Özbekistan’da üniversite adını taşıyan kurumlar birbirinden çok farklıdır. Yaklaşık yüz yıllık geçmişi olan bir devlet üniversitesi de, birkaç yıl önce açılmış özel bir kurum da aynı listede yer alır.
+## Üç ana tür
+- **Devlet kurumları:** burslu ve ücretli kontenjan bulunur; tıp, mühendislik, öğretmenlik ve tarım gibi alanlarda gelenek güçlüdür.
+- **Özel kurumlar:** kendi kabul kurallarını koyar, çoğu iktisat, dil ve bilişim alanında yoğunlaşır.
+- **Yabancı üniversiteler ve şubeleri:** programı ve diplomayı ana üniversite belirler, öğretim dili çoğunlukla İngilizce ya da Rusçadır.
+## Sayılarla
+| Gösterge | 2025/2026 |
+| Toplam kurum | 215[^stat-he] |
+| Devlete ait olmayan | 97[^stat-he] |
+| Yabancı kurum | 30[^stat-for] |
+| Taşkent şehrinde | 98[^stat-he] |
+| Semerkant bölgesinde | 14[^stat-he] |
+Yabancı kurumların sayısı on yılda 7’den 30’a çıktı.[^stat-for] Özel kurumlarda ise artış durdu: bir yılda iki kurum eksildi.[^stat-he] Bu, denetimin sıkılaştığı bir döneme girildiğini gösterir; kaydolmadan önce kurumun güncel durumunu kontrol etmek bu yüzden önemlidir.
+## Ortak programlar
+Bazı programlarda eğitimin bir bölümü Özbekistan’da, bir bölümü yurt dışında geçer. “2+2” gibi modellerde öğrenci iki yılı yerel, iki yılı ortak üniversitede okur. Kaydolmadan önce iki sorunun yanıtını yazılı alın: diplomayı kim verecek, ikinci aşamaya geçişin şartı nedir?
+## Seçim için kontrol listesi
+- Lisans ve devlet akreditasyonu güncel mi?
+- Program hangi dilde ve hangi öğretim biçiminde?
+- Mezunların diploması hedef ülkede tanınıyor mu?
+- Yıllık ücret sözleşmede sabit mi, artabilir mi?
+- Staj, laboratuvar ve yurt var mı?
+- Okuldan ayrılırsanız ücret iadesi nasıl yapılır?
+Yanıtları yazılı isteyin ve iki kurumu yan yana koyup karşılaştırın; en pahalı program her zaman en iyisi değildir.
+@en types-of-university
+T: Universities in Uzbekistan: State, Private, Foreign Campuses
+H: Types of University and Programmes
+D: How many state, private and foreign universities operate in Uzbekistan, where they are and how to check accreditation: a current overview.
+S: Types of University
+L: Institutions that carry the name “university” in Uzbekistan differ greatly. A state university with a history of about a century and a private institution opened a few years ago appear in the same list.
+## Three main types
+- **State institutions:** they have grant and paid places and strong traditions in medicine, engineering, teaching and agriculture.
+- **Private institutions:** they set their own admission rules, and many concentrate on economics, languages and computing.
+- **Foreign universities and branches:** the parent university defines the programme and the diploma, and teaching is mostly in English or Russian.
+## In figures
+| Indicator | 2025/2026 |
+| All institutions | 215[^stat-he] |
+| Non-state | 97[^stat-he] |
+| Foreign | 30[^stat-for] |
+| In Tashkent city | 98[^stat-he] |
+| In Samarkand region | 14[^stat-he] |
+The number of foreign institutions rose from 7 to 30 in ten years.[^stat-for] Growth among private ones has stopped: their number fell by two in a year.[^stat-he] It is therefore worth checking the current status of an institution before you enrol, and not relying on an old list.
+## Joint programmes
+In some programmes part of the study takes place in Uzbekistan and part abroad. In models such as “2+2” a student spends two years locally and two at the partner university. Before enrolling, get written answers to two questions: who issues the diploma, and what are the conditions for moving to the second stage?
+## Checklist for choosing
+- Are the licence and state accreditation valid?
+- In which language and in which form is the programme taught?
+- Is the diploma recognised in the country where you plan to work?
+- Is the yearly fee fixed in the contract, or can it rise?
+- Are there internships, laboratories and a dormitory?
+- How are fees refunded if you leave?
+Ask for the answers in writing and compare two institutions side by side; the most expensive programme is not always the best one.
+@ru vidy-universitetov
+T: Университеты Узбекистана: государственные, частные, филиалы
+H: Виды университетов и программы
+D: Сколько в Узбекистане государственных, частных и зарубежных вузов, где они находятся и как проверить аккредитацию: актуальный обзор.
+S: Виды университетов
+L: Вузы Узбекистана очень разные. В одном списке стоят государственный университет с примерно вековой историей и частный институт, открытый несколько лет назад.
+## Три основных вида
+- **Государственные вузы:** есть грантовые и платные места, сильны медицина, инженерия, педагогика и сельское хозяйство.
+- **Частные вузы:** сами устанавливают правила приёма, многие сосредоточены на экономике, языках и IT.
+- **Зарубежные университеты и филиалы:** программу и диплом определяет головной вуз, учат чаще на английском или русском.
+## В цифрах
+| Показатель | 2025/2026 |
+| Всего вузов | 215[^stat-he] |
+| Негосударственные | 97[^stat-he] |
+| Зарубежные | 30[^stat-for] |
+| В городе Ташкенте | 98[^stat-he] |
+| В Самаркандской области | 14[^stat-he] |
+Число зарубежных вузов за десять лет выросло с 7 до 30.[^stat-for] Рост частных остановился: за год их стало на два меньше.[^stat-he] Поэтому перед поступлением проверьте нынешний статус вуза и не полагайтесь на старые списки.
+## Совместные программы
+В некоторых программах часть обучения проходит в Узбекистане, часть за границей. По модели «2+2» студент два года учится на месте и два у партнёра. До зачисления получите письменный ответ на два вопроса: кто выдаёт диплом и каковы условия перехода на второй этап?
+## Что проверить при выборе
+- Действуют ли лицензия и государственная аккредитация?
+- На каком языке и в какой форме идёт программа?
+- Признают ли диплом в стране, где вы хотите работать?
+- Закреплена ли годовая плата в договоре или может вырасти?
+- Есть ли практика, лаборатории и общежитие?
+- Как возвращают деньги при отчислении?
+Просите письменные ответы и сравнивайте два вуза рядом: самая дорогая программа не всегда лучшая. Важнее преподаватели и практика.
+@uz universitet-turlari
+T: O‘zbekiston universitetlari: davlat, xususiy, xorijiy filial
+H: Universitet turlari va dasturlar
+D: O‘zbekistonda nechta davlat, xususiy va xorijiy universitet bor, ular qayerda joylashgan, akkreditatsiya qanday tekshiriladi? Yangi sharh.
+S: Universitet turlari
+L: O‘zbekistonda universitet nomini olgan tashkilotlar bir-biridan juda farq qiladi. Taxminan bir asrlik tarixga ega davlat universiteti ham, bir necha yil oldin ochilgan xususiy institut ham bitta ro‘yxatda turadi.
+## Uch asosiy tur
+- **Davlat tashkilotlari:** grant va shartnoma o‘rinlari bor; tibbiyot, muhandislik, pedagogika va qishloq xo‘jaligida an’ana kuchli.
+- **Xususiy tashkilotlar:** qabul qoidasini o‘zi belgilaydi, ko‘pi iqtisodiyot, til va axborot texnologiyalariga yo‘nalgan.
+- **Xorijiy universitetlar va filiallar:** dastur va diplomni bosh universitet belgilaydi, o‘qitish asosan ingliz yoki rus tilida.
+## Raqamlarda
+| Ko‘rsatkich | 2025/2026 |
+| Jami tashkilot | 215[^stat-he] |
+| Nodavlat | 97[^stat-he] |
+| Xorijiy | 30[^stat-for] |
+| Toshkent shahrida | 98[^stat-he] |
+| Samarqand viloyatida | 14[^stat-he] |
+Xorijiy tashkilotlar soni o‘n yilda 7 tadan 30 taga ko‘paydi.[^stat-for] Xususiylarida o‘sish to‘xtadi: bir yilda ikkitaga kamaydi.[^stat-he] Shuning uchun hujjat topshirishdan oldin tashkilotning hozirgi holatini tekshiring, eski ro‘yxatlarga ishonmang.
+## Qo‘shma dasturlar
+Ayrim dasturlarda o‘qishning bir qismi O‘zbekistonda, bir qismi chet elda o‘tadi. “2+2” modelida talaba ikki yil shu yerda, ikki yil hamkor universitetda o‘qiydi. Oldindan ikki savolga yozma javob oling: diplomni kim beradi, ikkinchi bosqichga o‘tish sharti qanday?
+## Tanlash uchun tekshiruv ro‘yxati
+- Litsenziya va davlat akkreditatsiyasi amaldami?
+- Dastur qaysi tilda va qaysi shaklda o‘qitiladi?
+- Diplom siz ishlamoqchi bo‘lgan davlatda tan olinadimi?
+- Yillik to‘lov shartnomada qat’iymi yoki oshishi mumkinmi?
+- Amaliyot, laboratoriya va yotoqxona bormi?
+- O‘qishni to‘xtatsangiz, pul qanday qaytariladi?
+Javoblarni yozma so‘rang va ikki tashkilotni yonma-yon qo‘yib solishtiring. Eng qimmat dastur har doim ham eng yaxshisi emas: o‘qituvchilar saviyasi, amaliyot joylari va bitiruvchilarning ishga joylashishi muhimroq. Shoshilmasdan tanlang, birinchi yildan keyin boshqa universitetga o‘tish ancha qiyin bo‘ladi.
+#k07-05
+checked: 2026-12-25
+rel: k07-06, k07-08, k06-08
+@tr uluslararasi-ogrenciler
+T: Özbekistan’da Yabancı Öğrenci Olmak: Başvuru ve Kayıt
+H: Özbekistan’da Uluslararası Öğrenciler
+D: Yabancılar Özbekistan’da üniversiteye nasıl başvurur, ücret nasıl belirlenir, hangi belgeler gerekir, ikamet kaydını kim yapar? Adım adım.
+S: Uluslararası Öğrenciler
+L: Özbekistan’daki yabancı öğrenciler arasında Pakistan, Hindistan ve Rusya’dan gelenler öne çıkar. Uygun yaşam gideri ve İngilizce tıp programları bu ilginin başlıca nedenleridir, ama iyi bir karar için kuralları baştan bilmek gerekir.
+## Kabulün temel kuralı
+Eğitim Yasası’na göre yabancılar devlet kurumlarına **ücretli sözleşme** ile alınır; devlet bursu verilen durumlar istisnadır.[^lex-edu] Özel ve yabancı üniversiteler kendi şartlarını koyar. Nisan 2026’daki kararnameye göre yabancı adaylar için “Study in Uzbekistan” adlı ortak platform 2026/2027’den itibaren devreye alınacaktı.[^spot-study]
+## Kimler geliyor
+2022/2023 öğretim yılında ülkede yaklaşık {n:5.3} bin yabancı öğrenci vardı. O yıl yeni kabul edilenler arasında ilk sıraları Pakistan (536), Hindistan (337) ve Rusya (260) aldı.[^stat-he22] Bu, bulabildiğimiz en son ayrıntılı resmî dağılımdır.
+## Başvuru adımları
+- Programı, öğretim dilini ve üniversitenin akreditasyonunu doğrulayın.
+- Diploma ve transkripti apostilletin, gereken dile yeminli çevirtin.
+- Pasaport, sağlık raporu ve fotoğrafları hazırlayın.
+- Dil belgesi ya da mülakat isteniyorsa tarihini öğrenin.
+- Kabul mektubundan sonra vize türünü konsoloslukla netleştirin.
+- Sözleşmede ücret, para birimi ve iade koşulunu okuyun.
+## Geldikten sonra: kayıt
+2 Aralık 2026’da yürürlüğe giren kurala göre yabancı öğrencinin geçici kaydı için başvuruyu **eğitim kurumu** yapar. Kayıt, yurt ya da vergi kaydı olan kira sözleşmesinin süresine göre en çok bir yıl için verilir ve harca tabidir.[^lex-reg] Girişte geçerli olan üç iş günlük genel süreyi [yerleşim sayfasında](k06-08) bulabilirsiniz.
+## Aracılara dikkat
+“Garantili kayıt” ya da “garantili denklik” sözü verenlere temkinli yaklaşın. Ödemeyi kişiye değil üniversitenin resmî hesabına yapın ve kabul mektubunu üniversiteden doğrulayın. Tüm yazışmaları ve makbuzları mezuniyete kadar saklayın.
+@en international-students
+T: Studying in Uzbekistan as a Foreigner: How to Apply
+H: International Students in Uzbekistan
+D: How foreigners apply to university in Uzbekistan, how fees are set, which documents are needed and who handles registration: step by step.
+S: International Students
+L: Among foreign students in Uzbekistan, those from Pakistan, India and Russia stand out. Moderate living costs and medical programmes in English are the main attractions, but a good decision starts with knowing the rules.
+## The basic rule of admission
+Under the Law “On Education”, foreigners enter state institutions on a **paid contract**, except where a state grant is awarded.[^lex-edu] Private and foreign universities set their own terms. Under a decree of April 2026 a common platform for foreign applicants, “Study in Uzbekistan”, was to start from 2026/2027.[^spot-study]
+## Who comes
+In the 2022/2023 academic year there were about {n:5.3} thousand foreign students. Among those newly admitted that year, Pakistan (536), India (337) and Russia (260) came first.[^stat-he22] This is the latest detailed official breakdown we could find.
+## Steps to apply
+- Verify the programme, the language of teaching and the accreditation.
+- Have your diploma and transcript apostilled and officially translated.
+- Prepare your passport, medical certificate and photographs.
+- Find out the date of any language test or interview.
+- After the admission letter, confirm the visa type with the consulate.
+- Read the contract for the fee, the currency and the refund terms.
+## After arrival: registration
+Under the rules in force since 2 December 2026, the **educational institution** applies for the temporary registration of a foreign student. Registration follows the term of the dormitory contract or of a rental contract recorded with the tax office, for one year at most, and a state fee is charged.[^lex-reg] The general period of three working days after entry is explained under [settling in](k06-08).
+## Be careful with agents
+Treat promises of “guaranteed admission” or “guaranteed recognition” with caution. Pay into the official account of the university, never to a private person, and confirm the admission letter with the university itself. Keep all correspondence and receipts until you graduate.
+@ru inostrannym-studentam
+T: Учёба в Узбекистане для иностранцев: как поступить
+H: Иностранные студенты в Узбекистане
+D: Как иностранцу поступить в вуз Узбекистана, на каких условиях учатся, какие нужны документы и кто оформляет регистрацию: по шагам.
+S: Иностранным студентам
+L: Среди иностранных студентов в Узбекистане заметнее всего выходцы из Пакистана, Индии и России. Привлекают умеренные расходы и медицинские программы на английском, но хорошее решение начинается со знания правил.
+## Главное правило приёма
+По закону «Об образовании» иностранцы поступают в государственные вузы по **платному контракту**, кроме случаев, когда выделен государственный грант.[^lex-edu] Частные и зарубежные вузы устанавливают свои условия. По указу, принятому в апреле 2026 года, единую платформу для иностранных абитуриентов «Study in Uzbekistan» должны были запустить с 2026/2027 года.[^spot-study]
+## Кто приезжает
+В 2022/2023 учебном году в стране училось около {n:5.3} тыс. иностранцев. Среди принятых в тот год первыми были Пакистан (536), Индия (337) и Россия (260).[^stat-he22] Более свежей подробной официальной разбивки мы не нашли.
+## Шаги поступления
+- Проверьте программу, язык обучения и аккредитацию.
+- Поставьте апостиль на диплом и приложение, сделайте заверенный перевод.
+- Подготовьте паспорт, медицинскую справку и фотографии.
+- Узнайте дату языкового теста или собеседования.
+- После письма о зачислении уточните в консульстве вид визы.
+- Прочитайте в договоре сумму, валюту и условия возврата.
+## После приезда: регистрация
+По правилам, действующим со 2 декабря 2026 года, временную регистрацию иностранного студента оформляет **учебное заведение**. Её дают на срок договора с общежитием или договора аренды, учтённого в налоговой, но не больше чем на год; взимается госпошлина.[^lex-reg] Общий срок в три рабочих дня после въезда описан на странице [о переезде](k06-08).
+## Осторожно с посредниками
+Не доверяйте обещаниям «гарантированного зачисления» и «гарантированного признания». Платите на официальный счёт вуза, а не частному лицу, и подтверждайте письмо о зачислении в самом университете. Храните переписку и квитанции до окончания учёбы.
+@uz xalqaro-talabalar
+T: O‘zbekistonda chet ellik talaba bo‘lish: hujjat va ro‘yxat
+H: O‘zbekistonda xalqaro talabalar
+D: Chet ellik O‘zbekiston universitetiga qanday kiradi, to‘lov qanday belgilanadi, qaysi hujjatlar kerak, ro‘yxatga kim qo‘yadi? Bosqichma-bosqich.
+S: Xalqaro talabalar
+L: O‘zbekistondagi chet ellik talabalar orasida Pokiston, Hindiston va Rossiyadan kelganlar ko‘zga tashlanadi. O‘rtacha yashash xarajati va ingliz tilidagi tibbiyot dasturlari jalb qiladi, ammo to‘g‘ri qaror qoidalarni bilishdan boshlanadi.
+## Qabulning asosiy qoidasi
+“Ta’lim to‘g‘risida”gi Qonunga ko‘ra, chet elliklar davlat tashkilotlariga **to‘lov-shartnoma** asosida kiradi, davlat granti berilgan hollar bundan mustasno.[^lex-edu] Xususiy va xorijiy universitetlar o‘z shartini belgilaydi. 2026-yil apreldagi farmonga ko‘ra, chet ellik abituriyentlar uchun yagona “Study in Uzbekistan” platformasi 2026/2027-yildan ishga tushirilishi kerak edi.[^spot-study]
+## Kimlar keladi
+2022/2023 o‘quv yilida mamlakatda {n:5.3} mingga yaqin chet ellik talaba o‘qigan. O‘sha yili qabul qilinganlar orasida Pokiston (536), Hindiston (337) va Rossiya (260) oldinda bo‘lgan.[^stat-he22] Bundan yangiroq batafsil rasmiy taqsimotni topa olmadik.
+## Hujjat topshirish bosqichlari
+- Dastur, o‘qitish tili va akkreditatsiyani tekshiring.
+- Diplom va ilovasiga apostil qo‘ydiring, tasdiqlangan tarjima qildiring.
+- Pasport, tibbiy ma’lumotnoma va suratlarni tayyorlang.
+- Til sinovi yoki suhbat sanasini bilib oling.
+- Qabul xatidan keyin konsullikdan viza turini aniqlang.
+- Shartnomada to‘lov, valyuta va qaytarish shartini o‘qing.
+## Kelgandan keyin: ro‘yxat
+2026-yil 2-dekabrdan amaldagi qoidaga ko‘ra, chet ellik talabaning vaqtincha ro‘yxati uchun **ta’lim tashkiloti** murojaat qiladi. Ro‘yxat yotoqxona yoki soliqda hisobga olingan ijara shartnomasi muddatiga, ko‘pi bilan bir yilga beriladi va davlat boji olinadi.[^lex-reg] Kirgandan keyingi uch ish kunlik umumiy muddat [ko‘chib kelganlar sahifasida](k06-08) yozilgan.
+## Vositachilardan ehtiyot bo‘ling
+“Kafolatli qabul” yoki “kafolatli tan olish” va’dasiga ishonmang. To‘lovni shaxsga emas, universitetning rasmiy hisobiga o‘tkazing va qabul xatini universitetning o‘zidan tasdiqlating. Barcha yozishma va kvitansiyalarni o‘qishni bitirguningizcha saqlang: ular viza uzaytirishda ham, nizo chiqqanda ham kerak bo‘ladi.

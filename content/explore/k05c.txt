@@ -1,0 +1,287 @@
+#k05-06
+checked: 2026-12-25
+rel: k02-05, k02-01, k04-04
+@t gun
+{region} | {center} | {pop26} | {area}
+{qash} | {c-qars} | 3745.6 | 28.6
+{surx} | {c-term} | 3037.0 | 20.1
+@tr kaskaderya-ve-surhanderya
+T: Kaşkaderya ve Surhanderya: Karşı, Şehrisebz ve Tirmiz
+H: Kaşkaderya ve Surhanderya Bölgeleri
+D: Özbekistan’ın güneyi: Emir Timur’un şehri Şehrisebz, Karşı, Tirmiz’in Budist kalıntıları, Boysun dağları, doğal gaz ve gezi önerileri.
+S: Kaşkaderya ve Surhanderya
+L: Turistlerin çoğunun atladığı güney, ülkenin en eski katmanlarını saklar. Bir yanda Emir Timur’un doğduğu Şehrisebz, öte yanda Budist manastırlarının ayakta kaldığı Tirmiz vardır.
+## Kısa bilgi
+{{gun}}
+Nüfus bin kişi, yüzölçümü bin km²’dir.[^stat-pop][^ut-regions]
+## Kaşkaderya: Karşı ve Şehrisebz
+**Şehrisebz**’in tarihî merkezi 2000’de UNESCO Dünya Mirası Listesi’ne girdi. Emir Timur’un Aksaray’ından kalan dev kapı kuleleri, Kök Gümbez Camisi ve Dorus Saodat türbeleri başlıca eserlerdir.[^whc-shakh] Semerkant’tan dağ geçidi üzerinden günübirlik gidilebilir.
+Bölge merkezi **Karşı**, 2006’da kuruluşunun 2.700. yılını UNESCO’nun himayesinde kutladı.[^ut-kar] Eski köprüsü, sarnıcı ve medreseleri gezilir. Vilayet, ülkenin doğal gaz üretiminin önemli bölümünü sağlar; Şurtan ve Mübarek tesisleri burada çalışır.
+## Surhanderya: Tirmiz ve Boysun
+**Tirmiz**, Amuderya kıyısında, Afganistan sınırındadır. Ulusal turizm sitesi şehrin 2.500 yılı aşan geçmişinde Budist, Zerdüşti ve İslam mirasının birleştiğini belirtir.[^ut-ter]
+- **Tirmiz Arkeoloji Müzesi:** bölgeyi anlamanın en iyi başlangıcı
+- **Fayaztepe ve Karatepe:** Kuşan dönemi Budist manastırları
+- **Sultan Saodat külliyesi:** Tirmiz seyitlerinin türbeleri
+- **Carkurgan Minaresi:** 12. yüzyıldan kalma yivli tuğla gövde
+Kuzeydeki **Boysun** ilçesinin kültür ortamı UNESCO’nun somut olmayan miras listesindedir.[^ich-00019] Teşiktaş Mağarası da bu dağlardadır.
+## Lojistik önemi
+Tirmiz, Afganistan’a açılan köprüsü ve demiryoluyla güneye giden ticaretin kapısıdır. Şehirdeki uluslararası ticaret merkezi sınır ötesi alışverişi kolaylaştırmak için kurulmuştur. Sınır bölgesinde bazı alanlar özel izin gerektirebilir; Karatepe gibi yerler için rehberle hareket edin.
+## Ne zaman gitmeli
+Güney yazın ülkenin en sıcak bölgesidir. Mart, nisan ve ekim en uygun aylardır; ilkbaharda Boysun yamaçları çiçekle kaplanır. Tandır goşt için Kaşkaderya’da mola vermeyi unutmayın.
+@en kashkadarya-and-surkhandarya
+T: Kashkadarya and Surkhandarya: Shakhrisabz and Termez
+H: Kashkadarya and Surkhandarya Regions
+D: The south of Uzbekistan: Amir Temur’s Shakhrisabz, Karshi, the Buddhist remains of Termez, the Boysun mountains, natural gas and travel tips.
+S: Kashkadarya and Surkhandarya
+L: Most tourists skip the south, yet it keeps the country’s oldest layers. On one side is Shakhrisabz, birthplace of Amir Temur, and on the other Termez, where Buddhist monasteries still stand.
+## At a glance
+{{gun}}
+Population is in thousands and area in thousand km².[^stat-pop][^ut-regions]
+## Kashkadarya: Karshi and Shakhrisabz
+The historic centre of **Shakhrisabz** joined the UNESCO World Heritage List in 2000. The great gate towers of Amir Temur’s Ak-Saray Palace, the Kok-Gumbaz Mosque and the Dorus Saodat tombs are the main monuments.[^whc-shakh] A day trip from Samarkand over the mountain pass is possible.
+The regional centre, **Karshi**, celebrated its 2,700th anniversary in 2006 under the auspices of UNESCO.[^ut-kar] Its old bridge, cistern and madrasahs are worth a visit. The region supplies a large part of the country’s natural gas, with processing plants at Shurtan and Mubarek.
+## Surkhandarya: Termez and Boysun
+**Termez** lies on the Amu Darya at the border with Afghanistan. The national tourism site says that Buddhist, Zoroastrian and Islamic heritage meet in the city’s history of more than 2,500 years.[^ut-ter]
+- **Termez Archaeological Museum:** the best place to start
+- **Fayaz-Tepe and Kara-Tepe:** Buddhist monasteries of the Kushan period
+- **Sultan Saodat complex:** tombs of the sayyids of Termez
+- **Jarkurgan Minaret:** a fluted brick tower of the 12th century
+The cultural space of the **Boysun** district, further north, is on UNESCO’s list of intangible heritage.[^ich-00019] Teshik-Tash Cave is in the same mountains.
+## Logistics
+With its bridge and railway to Afghanistan, Termez is a gateway for trade with the south. An international trade centre in the city was set up to make cross-border commerce easier. Some areas near the border may require a permit, so visit places such as Kara-Tepe with a guide.
+## When to go
+The south is the hottest part of the country in summer. March, April and October are best, and in spring the slopes of Boysun are covered with flowers. Do not forget to stop in Kashkadarya for tandir gosht.
+@ru kashkadarya-i-surkhandarya
+T: Кашкадарья и Сурхандарья: Карши, Шахрисабз и Термез
+H: Кашкадарьинская и Сурхандарьинская области
+D: Юг Узбекистана: Шахрисабз Амира Темура, Карши, буддийские памятники Термеза, горы Байсуна, природный газ и советы путешественнику.
+S: Кашкадарья и Сурхандарья
+L: Большинство туристов пропускает юг, хотя он хранит древнейшие слои страны. С одной стороны — Шахрисабз, родина Амира Темура, с другой — Термез, где сохранились буддийские монастыри.
+## Коротко
+{{gun}}
+Население — в тысячах человек, площадь — в тысячах км².[^stat-pop][^ut-regions]
+## Кашкадарья: Карши и Шахрисабз
+Исторический центр **Шахрисабза** вошёл в список Всемирного наследия ЮНЕСКО в 2000 году. Главные памятники — огромные башни портала дворца Ак-Сарай, мечеть Кок-Гумбаз и усыпальницы Дорус-Саодат.[^whc-shakh] Из Самарканда сюда можно съездить на день через горный перевал.
+Центр области **Карши** в 2006 году отметил 2700-летие под эгидой ЮНЕСКО.[^ut-kar] Здесь стоит посмотреть старый мост, сардобу и медресе. Область даёт значительную часть природного газа страны, работают заводы в Шуртане и Мубареке.
+## Сурхандарья: Термез и Байсун
+**Термез** стоит на Амударье, у границы с Афганистаном. Национальный туристический портал отмечает, что в истории города длиной более 2500 лет соединились буддийское, зороастрийское и исламское наследие.[^ut-ter]
+- **Археологический музей Термеза:** лучшее место для начала
+- **Фаяз-тепе и Кара-тепе:** буддийские монастыри кушанского времени
+- **Комплекс Султан-Саодат:** усыпальницы термезских сейидов
+- **Джаркурганский минарет:** рифлёный кирпичный ствол XII века
+Культурное пространство района **Байсун** внесено в список нематериального наследия ЮНЕСКО.[^ich-00019] В этих же горах находится пещера Тешик-Таш.
+## Значение для логистики
+Благодаря мосту и железной дороге в Афганистан Термез служит воротами торговли с югом. Международный торговый центр в городе создан, чтобы упростить приграничную торговлю. Для некоторых мест у границы нужен пропуск, поэтому в Кара-тепе и подобные места поезжайте с гидом.
+## Когда ехать
+Летом юг — самая жаркая часть страны. Лучшие месяцы — март, апрель и октябрь; весной склоны Байсуна покрыты цветами. В Кашкадарье не забудьте остановиться ради тандыр-гошта.
+@uz qashqadaryo-va-surxondaryo
+T: Qashqadaryo va Surxondaryo: Qarshi, Shahrisabz va Termiz
+H: Qashqadaryo va Surxondaryo viloyatlari
+D: O‘zbekiston janubi: Amir Temur yurti Shahrisabz, Qarshi, Termizdagi buddaviylik yodgorliklari, Boysun tog‘lari, tabiiy gaz va maslahatlar.
+S: Qashqadaryo va Surxondaryo
+L: Ko‘p sayyohlar janubni chetlab o‘tadi, holbuki mamlakatning eng qadimiy qatlamlari shu yerda. Bir tomonda Amir Temur tug‘ilgan Shahrisabz, boshqa tomonda buddaviylik ibodatxonalari saqlangan Termiz.
+## Qisqacha
+{{gun}}
+Aholi ming kishida, maydon ming km² da.[^stat-pop][^ut-regions]
+## Qashqadaryo: Qarshi va Shahrisabz
+**Shahrisabz**ning tarixiy markazi 2000-yilda YuNESKO Butunjahon merosi ro‘yxatiga kirdi. Amir Temur Oqsaroyining ulkan peshtoq minoralari, Ko‘k gumbaz masjidi va Dorus Saodat maqbaralari asosiy obidalardir.[^whc-shakh] Samarqanddan tog‘ dovoni orqali bir kunda borib kelish mumkin.
+Viloyat markazi **Qarshi** 2006-yilda YuNESKO homiyligida 2700 yilligini nishonladi.[^ut-kar] Eski ko‘prigi, sardobasi va madrasalari ko‘rishga arziydi. Viloyat mamlakat tabiiy gazining katta qismini beradi, Sho‘rtan va Muborak zavodlari shu yerda ishlaydi.
+## Surxondaryo: Termiz va Boysun
+**Termiz** Amudaryo bo‘yida, Afg‘oniston chegarasida joylashgan. Milliy turizm portaliga ko‘ra, shaharning 2500 yildan ortiq tarixida buddaviylik, zardushtiylik va islom merosi uyg‘unlashgan.[^ut-ter]
+- **Termiz arxeologiya muzeyi:** o‘lkani tushunish uchun eng yaxshi boshlanish
+- **Fayoztepa va Qoratepa:** Kushonlar davri buddaviylik ibodatxonalari
+- **Sulton Saodat majmuasi:** termizlik sayyidlar maqbaralari
+- **Jarqo‘rg‘on minorasi:** XII asrga oid qirrali g‘isht minora
+Shimoldagi **Boysun** tumanining madaniy muhiti YuNESKOning nomoddiy meros ro‘yxatida.[^ich-00019] Teshiktosh g‘ori ham shu tog‘larda.
+## Logistika ahamiyati
+Afg‘onistonga olib boradigan ko‘prigi va temir yo‘li bilan Termiz janubga savdo darvozasidir. Shahardagi xalqaro savdo markazi chegara savdosini yengillashtirish uchun tashkil etilgan. Chegara yaqinidagi ayrim joylarga ruxsatnoma talab qilinishi mumkin, Qoratepa kabi maskanlarga gid bilan boring.
+## Qachon borish kerak
+Yozda janub mamlakatning eng issiq qismi. Mart, aprel va oktabr eng qulay oylar; bahorda Boysun yonbag‘irlari gulga burkanadi. Qashqadaryoda tandir go‘sht uchun to‘xtashni unutmang.
+#k05-07
+checked: 2026-12-25
+rel: k01-07, k09-06, k01-06
+@t qor
+{region} | {center} | {pop26} | {area}
+{qqr} | {c-nukus} | 2061.5 | 166.6
+@tr karakalpakistan-ve-nukus
+T: Karakalpakistan ve Nukus: Aral Denizi ve Savitski Müzesi
+H: Karakalpakistan Cumhuriyeti ve Nukus
+D: Karakalpakistan’ın özerk statüsü, Nukus’taki Savitski Müzesi, Moynak’taki gemi mezarlığı, Ustyurt Platosu ve Aral Denizi’ne yolculuk.
+S: Karakalpakistan ve Nukus
+L: Ülke topraklarının üçte birinden fazlasını kaplayan Karakalpakistan, çöl, delta ve kuruyan bir denizin hikâyesini anlatır. Zorlu doğasının ortasında dünyanın en şaşırtıcı sanat müzelerinden biri durur.
+## Kısa bilgi
+{{qor}}
+Nüfus bin kişi, yüzölçümü bin km²’dir.[^stat-pop][^ut-regions] Karakalpakistan, Özbekistan’ın içinde egemen cumhuriyet statüsündedir; kendi anayasası, bayrağı ve parlamentosu vardır.[^lex-const] Karakalpakça, Özbekçeyle birlikte resmî işlerde kullanılır ve Kazakçaya yakındır.
+## Nukus ve Savitski Müzesi
+Başkent Nukus geniş caddeli, sakin bir şehirdir. İgor Savitski’nin adını taşıyan sanat müzesi, Sovyet döneminde yasaklanan avangart ressamların eserlerini bir araya getirir; Karakalpak takıları, dokumaları ve arkeoloji buluntuları da sergilenir. Berdak Millî Müzesi bölgenin doğasını ve tarihini tamamlar.[^ut-nuk]
+## Aral Denizi ve Moynak
+Amuderya ve Sirderya’nın sularının sulamaya verilmesi denizi küçülttü. Bir zamanlar bölgenin büyük balıkçı şehirlerinden olan Moynak artık kıyıdan çok uzaktadır.[^ut-muy] Kumların üstünde kalan paslı teknelerin oluşturduğu gemi mezarlığı, çevre felaketinin en güçlü simgesidir. Kuruyan tabanda oluşan Aralkum Çölü’nde tuzlu tozu azaltmak için saksavul dikilir.
+## Gezi olanakları
+- **Ustyurt Platosu:** dik kayalıklar ve ıssız ufuklar
+- **Aral kıyısı:** arazi aracıyla, yurt kampında konaklamalı iki günlük tur
+- **Harezm kaleleri:** Ayaz Kale ve Toprak Kale
+- **Mizdahkan:** Nukus yakınındaki antik nekropol
+- **Yurt yapımı:** ustaların yanında izlenebilen UNESCO mirası[^ich-02284]
+## Yola çıkmadan
+Nukus’a Taşkent’ten uçak ve tren vardır; Hive’den araçla birkaç saatte ulaşılır. Aral turunu deneyimli yerel bir şirketle yapın, çünkü yol işareti ve telefon sinyali çoğu yerde yoktur. Bahar ve sonbahar en uygun mevsimdir; kışın rüzgâr çok serttir. Yanınıza su, güneş koruyucu ve sıcak tutan bir giysi alın.
+@en karakalpakstan-and-nukus
+T: Karakalpakstan and Nukus: Aral Sea and Savitsky Museum
+H: The Republic of Karakalpakstan and Nukus
+D: The autonomous status of Karakalpakstan, the Savitsky Museum in Nukus, the ship graveyard at Muynak, the Ustyurt Plateau and Aral Sea trips.
+S: Karakalpakstan and Nukus
+L: Karakalpakstan covers more than a third of the country and tells the story of a desert, a delta and a vanishing sea. In the middle of this harsh land stands one of the most surprising art museums in the world.
+## At a glance
+{{qor}}
+Population is in thousands and area in thousand km².[^stat-pop][^ut-regions] Karakalpakstan is a sovereign republic within Uzbekistan with its own constitution, flag and parliament.[^lex-const] Karakalpak is used in official business alongside Uzbek and is close to Kazakh.
+## Nukus and the Savitsky Museum
+The capital, Nukus, is a quiet city with wide avenues. The art museum named after Igor Savitsky brings together avant-garde painters who were banned in Soviet times, together with Karakalpak jewellery, textiles and archaeological finds. The Berdakh National Museum adds the nature and history of the region.[^ut-nuk]
+## The Aral Sea and Muynak
+Diverting the Amu Darya and Syr Darya for irrigation made the sea shrink. Muynak, once one of the large fishing towns of the region, now lies far from the shore.[^ut-muy] The ship graveyard, with rusting boats left on the sand, is the strongest symbol of the environmental disaster. In the Aralkum Desert, formed on the dry seabed, saxaul is planted to hold down the salty dust.
+## What to do
+- **Ustyurt Plateau:** steep cliffs and empty horizons
+- **Aral shore:** a two-day trip by off-road vehicle with a night in a yurt camp
+- **Khorezm fortresses:** Ayaz-Qala and Tuproqqala
+- **Mizdakhan:** an ancient necropolis near Nukus
+- **Yurt making:** UNESCO-listed heritage you can watch at the workshops[^ich-02284]
+## Before you set out
+Nukus has flights and trains from Tashkent and is a few hours by road from Khiva. Visit the Aral Sea with an experienced local company, because road signs and phone signal are missing in most places. Spring and autumn are the best seasons, and winter winds are fierce. Bring water, sun protection and warm clothing.
+@ru karakalpakstan-i-nukus
+T: Каракалпакстан и Нукус: Аральское море и музей Савицкого
+H: Республика Каракалпакстан и Нукус
+D: Статус Каракалпакстана, музей Савицкого в Нукусе, кладбище кораблей в Муйнаке, плато Устюрт и поездка к Аральскому морю.
+S: Каракалпакстан и Нукус
+L: Каракалпакстан занимает более трети страны и рассказывает историю пустыни, дельты и уходящего моря. А посреди этой суровой земли стоит один из самых удивительных художественных музеев мира.
+## Коротко
+{{qor}}
+Население — в тысячах человек, площадь — в тысячах км².[^stat-pop][^ut-regions] Каракалпакстан — суверенная республика в составе Узбекистана со своей конституцией, флагом и парламентом.[^lex-const] Каракалпакский язык используется в официальных делах наряду с узбекским и близок к казахскому.
+## Нукус и музей Савицкого
+Столица Нукус — спокойный город с широкими проспектами. Музей искусств имени Игоря Савицкого собрал работы художников-авангардистов, запрещённых в советское время, а также каракалпакские украшения, ткани и археологические находки. Национальный музей имени Бердаха дополняет рассказ о природе и истории края.[^ut-nuk]
+## Арал и Муйнак
+Воды Амударьи и Сырдарьи ушли на орошение, и море обмелело. Муйнак, когда-то один из крупных рыбацких городов региона, теперь далеко от берега.[^ut-muy] Кладбище кораблей — ржавые суда на песке — самый сильный символ экологической катастрофы. На высохшем дне образовалась пустыня Аралкум, где сажают саксаул, чтобы удержать солёную пыль.
+## Чем заняться
+- **Плато Устюрт:** крутые обрывы и безлюдный горизонт
+- **Берег Арала:** двухдневная поездка на внедорожнике с ночёвкой в юртовом лагере
+- **Крепости Хорезма:** Аяз-кала и Топрак-кала
+- **Миздахкан:** древний некрополь под Нукусом
+- **Изготовление юрт:** наследие ЮНЕСКО, которое можно увидеть у мастеров[^ich-02284]
+## Перед дорогой
+В Нукус летают самолёты и ходят поезда из Ташкента, из Хивы несколько часов на машине. К Аралу отправляйтесь с опытной местной компанией: указателей и связи почти нигде нет. Лучшие сезоны — весна и осень, зимой ветры очень сильны. Возьмите воду, защиту от солнца и тёплую одежду.
+@uz qoraqalpogiston-va-nukus
+T: Qoraqalpog‘iston va Nukus: Orol dengizi, Savitskiy muzeyi
+H: Qoraqalpog‘iston Respublikasi va Nukus
+D: Qoraqalpog‘iston maqomi, Nukusdagi Savitskiy muzeyi, Mo‘ynoqdagi kemalar qabristoni, Ustyurt platosi va Orol dengiziga sayohat.
+S: Qoraqalpog‘iston va Nukus
+L: Mamlakat hududining uchdan biridan ko‘prog‘ini egallagan Qoraqalpog‘iston cho‘l, delta va qurib borayotgan dengiz qissasini so‘zlaydi. Shu qattiq tabiat bag‘rida dunyodagi eng hayratli san’at muzeylaridan biri turadi.
+## Qisqacha
+{{qor}}
+Aholi ming kishida, maydon ming km² da.[^stat-pop][^ut-regions] Qoraqalpog‘iston — O‘zbekiston tarkibidagi suveren respublika, o‘z konstitutsiyasi, bayrog‘i va parlamentiga ega.[^lex-const] Qoraqalpoq tili rasmiy ishlarda o‘zbek tili bilan birga qo‘llanadi va qozoq tiliga yaqin.
+## Nukus va Savitskiy muzeyi
+Poytaxt Nukus — keng ko‘chali, osoyishta shahar. Igor Savitskiy nomidagi san’at muzeyi sovet davrida taqiqlangan avangard rassomlar asarlarini, shuningdek qoraqalpoq taqinchoqlari, to‘qimalari va arxeologik topilmalarni jamlagan. Berdaq nomidagi milliy muzey o‘lka tabiati va tarixini to‘ldiradi.[^ut-nuk]
+## Orol dengizi va Mo‘ynoq
+Amudaryo va Sirdaryo suvining sug‘orishga olinishi dengizni quritdi. Bir vaqtlar mintaqaning yirik baliqchilar shahri bo‘lgan Mo‘ynoq endi qirg‘oqdan juda uzoqda.[^ut-muy] Qum ustida zanglab yotgan kemalar qabristoni ekologik falokatning eng ta’sirli ramzidir. Qurigan tubda paydo bo‘lgan Orolqum cho‘lida tuzli changni kamaytirish uchun saksovul ekiladi.
+## Nimalar qilish mumkin
+- **Ustyurt platosi:** tik jarliklar va kimsasiz ufq
+- **Orol qirg‘og‘i:** yo‘ltanlamasda, o‘tov lagerida tunaladigan ikki kunlik safar
+- **Xorazm qal’alari:** Ayozqal’a va Tuproqqal’a
+- **Mizdaxqon:** Nukus yaqinidagi qadimiy qabriston
+- **O‘tov yasash:** ustalar yonida ko‘rish mumkin bo‘lgan YuNESKO merosi[^ich-02284]
+## Yo‘lga chiqishdan oldin
+Nukusga Toshkentdan samolyot va poyezd bor, Xivadan mashinada bir necha soatda yetiladi. Orolga tajribali mahalliy kompaniya bilan boring, chunki yo‘l belgilari va aloqa ko‘p joyda yo‘q. Bahor va kuz eng qulay fasl, qishda shamol juda kuchli. Suv, quyoshdan himoya vositasi va issiq kiyim oling.
+#k05-08
+checked: 2026-12-25
+rel: k09-03, k10-08, k01-06
+@t sir
+{region} | {center} | {pop26} | {area}
+{sird} | {c-guli} | 952.6 | 4.3
+@tr sirderya-ve-bolgesel-baglantilar
+T: Sirderya Bölgesi ve Özbekistan’da Şehirler Arası Bağlantı
+H: Sirderya Bölgesi ve Bölgesel Bağlantılar
+D: Gülistan ve Sirderya’nın ekonomisi, Taşkent’i Semerkant’a ve Fergana Vadisi’ne bağlayan yollar, demiryolu ve bölge planlama ipuçları.
+S: Sirderya ve Bağlantılar
+L: Sirderya, ülkenin en az nüfuslu vilayetidir ama hemen herkes oradan geçer. Başkenti güneye ve batıya bağlayan ana yollar bu ovayı keser.
+## Kısa bilgi
+{{sir}}
+Nüfus bin kişi, yüzölçümü bin km²’dir.[^stat-pop][^ut-regions] Merkezi **Gülistan** küçük, yeşil bir şehirdir; meydanı, parkı ve yerel tarih müzesi bulunur.[^ut-gul]
+## Bozkırdan tarlaya
+Bölgenin büyük bölümü “Mirzaçöl” denen kurak bozkırdı. 20. yüzyılda açılan kanallarla pamuk, buğday, kavun ve sebze ovasına dönüştü. Ulusal turizm sitesi burada yılın 247 günü güneşli geçtiğini yazar.[^ut-gul] Tuzlu toprak ve su tasarrufu hâlâ başlıca tarım sorunudur.
+Ekonomide elektrik üretimi, tekstil, gıda ve yapı malzemesi ağırlıktadır. Vilayet, sağlık sigortası reformunun ilk uygulandığı bölge olarak da dikkat çeker; ayrıntılar [sağlık finansmanı](k08-05) sayfasındadır.
+## Ülkenin ulaşım omurgası
+| Hat | Ne sağlar |
+| Taşkent – Semerkant – Buhara | Hızlı tren ve ana karayolu |
+| Buhara – Ürgenç – Nukus | Çölü geçen tren ve yol |
+| Taşkent – Angren – Pap – Vadi | Dağ geçidi ve demiryolu tüneli |
+| Semerkant – Karşı – Tirmiz | Güney hattı, Afganistan yönü |
+Güney ve batı hatlarının ilk kısmı Sirderya’dan geçer. Bu yüzden bölge, depo ve gıda işleme yatırımları için konumundan yararlanır.
+## Bölge seçerken
+Gezi planlayanlar için Sirderya çoğunlukla bir geçiş noktasıdır. İş kuracaklar ise şu soruları sormalıdır: Pazar nerede? Hammadde nereden gelecek? İşgücü hangi bölgede? Taşkent’e yakınlık, kira ve enerji bağlantısı birlikte değerlendirilmelidir. Yük taşımacılığı ve gümrük altyapısı için [lojistik](k10-08), yolcu trenleri için [demiryolu](k09-03) sayfasına bakabilirsiniz.
+## Gezginler için
+Yol kenarındaki lokantalarda balık ve kavun ünlüdür. Yaz sonunda Mirzaçöl kavunu almak için durmak, bu yolun küçük geleneğidir.
+@en syrdarya-and-regional-connections
+T: Syrdarya Region and Transport Links across Uzbekistan
+H: Syrdarya Region and Regional Connections
+D: Gulistan and the economy of Syrdarya, the roads and railways linking Tashkent with Samarkand and the Fergana Valley, and planning tips.
+S: Syrdarya and Connections
+L: Syrdarya has the smallest population of all the regions, yet almost everyone passes through it. The main routes that link the capital with the south and west cross this plain.
+## At a glance
+{{sir}}
+Population is in thousands and area in thousand km².[^stat-pop][^ut-regions] Its centre, **Gulistan**, is a small green city with a main square, a park and a museum of local history.[^ut-gul]
+## From steppe to fields
+Most of the region used to be a dry steppe called Mirzacho‘l, the Hungry Steppe. Canals dug in the 20th century turned it into a plain of cotton, wheat, melons and vegetables. The national tourism site says the sun shines here 247 days a year.[^ut-gul] Salty soil and saving water remain the main farming problems.
+Electricity generation, textiles, food and building materials lead the economy. The region also stands out as the first place where the health insurance reform was applied; see [health financing](k08-05).
+## The transport backbone of the country
+| Line | What it offers |
+| Tashkent – Samarkand – Bukhara | High-speed train and main highway |
+| Bukhara – Urgench – Nukus | Railway and road across the desert |
+| Tashkent – Angren – Pap – Valley | Mountain pass and railway tunnel |
+| Samarkand – Karshi – Termez | Southern line towards Afghanistan |
+The first section of the southern and western lines runs through Syrdarya, which gives the region an advantage for warehouses and food processing.
+## Choosing a region
+For travellers Syrdarya is mostly a place of transit. Those planning a business should ask where the market is, where raw materials will come from and which region has the workforce. Distance to Tashkent, rent and the energy connection need to be weighed together. For freight and customs infrastructure see [logistics](k10-08), and for passenger trains see [railways](k09-03).
+## For travellers
+Roadside restaurants are known for fish and melons. Stopping at the end of summer to buy a Mirzacho‘l melon is a small tradition of this road.
+@ru syrdarya-i-regionalnye-svyazi
+T: Сырдарьинская область и транспортные связи Узбекистана
+H: Сырдарьинская область и региональные связи
+D: Гулистан и экономика Сырдарьи, дороги и железные пути из Ташкента в Самарканд и Ферганскую долину, советы по выбору региона.
+S: Сырдарья и связи
+L: Сырдарья — самая малонаселённая область, но через неё проезжает почти каждый: главные дороги из столицы на юг и запад пересекают эту равнину.
+## Коротко
+{{sir}}
+Население — в тысячах человек, площадь — в тысячах км².[^stat-pop][^ut-regions] Центр области **Гулистан** — небольшой зелёный город с площадью, парком и краеведческим музеем.[^ut-gul]
+## Из степи в поля
+Большую часть области занимала сухая степь Мирзачуль — Голодная степь. Каналы, прорытые в XX веке, превратили её в равнину хлопка, пшеницы, дынь и овощей. По данным национального туристического портала, солнце светит здесь 247 дней в году.[^ut-gul] Засоление почв и экономия воды остаются главными проблемами земледелия.
+В экономике ведущие места занимают выработка электроэнергии, текстиль, пищевая отрасль и стройматериалы. Область известна и тем, что здесь первой начали реформу медицинского страхования; подробнее — на странице [«Финансирование здравоохранения»](k08-05).
+## Транспортный каркас страны
+| Линия | Что даёт |
+| Ташкент – Самарканд – Бухара | Скоростной поезд и главная трасса |
+| Бухара – Ургенч – Нукус | Железная и автомобильная дорога через пустыню |
+| Ташкент – Ангрен – Пап – долина | Перевал и железнодорожный тоннель |
+| Самарканд – Карши – Термез | Южная линия в сторону Афганистана |
+Начальный участок южной и западной линий проходит через Сырдарью, что выгодно для складов и переработки продуктов.
+## Как выбрать регион
+Для путешественника Сырдарья — чаще всего транзит. Тем, кто открывает дело, стоит спросить: где рынок, откуда придёт сырьё, где есть рабочие руки? Расстояние до Ташкента, аренду и подключение к энергии оценивают вместе. О грузах и таможне — в [«Логистике»](k10-08), о пассажирских поездах — в [«Железных дорогах»](k09-03).
+## Путешественникам
+Придорожные кафе славятся рыбой и дынями. Остановиться в конце лета за мирзачульской дыней — маленькая традиция этой дороги.
+@uz sirdaryo-va-hududiy-aloqalar
+T: Sirdaryo viloyati va O‘zbekistonda hududlararo aloqalar
+H: Sirdaryo viloyati va hududiy aloqalar
+D: Guliston va Sirdaryo iqtisodiyoti, Toshkentni Samarqand va Farg‘ona vodiysi bilan bog‘lovchi yo‘llar, temir yo‘l va hudud tanlash.
+S: Sirdaryo va aloqalar
+L: Sirdaryo — aholisi eng kam viloyat, lekin deyarli hamma u orqali o‘tadi. Poytaxtni janub va g‘arb bilan bog‘laydigan asosiy yo‘llar shu tekislikdan kesib o‘tadi.
+## Qisqacha
+{{sir}}
+Aholi ming kishida, maydon ming km² da.[^stat-pop][^ut-regions] Markazi **Guliston** — kichik, yam-yashil shahar; markaziy maydoni, bog‘i va o‘lkashunoslik muzeyi bor.[^ut-gul]
+## Dashtdan dalaga
+Viloyatning katta qismi ilgari Mirzacho‘l degan quruq dasht bo‘lgan. XX asrda qazilgan kanallar uni paxta, bug‘doy, qovun va sabzavot dalalariga aylantirdi. Milliy turizm portali bu yerda yiliga 247 kun quyoshli bo‘lishini yozadi.[^ut-gul] Tuproq sho‘rlanishi va suvni tejash hamon dehqonchilikning asosiy muammosi.
+Iqtisodiyotda elektr energiyasi, to‘qimachilik, oziq-ovqat va qurilish materiallari yetakchi. Viloyat tibbiy sug‘urta islohoti ilk joriy etilgan hudud sifatida ham ajralib turadi; batafsil [sog‘liqni saqlashni moliyalashtirish](k08-05) sahifasida.
+## Mamlakatning transport tayanchi
+| Yo‘nalish | Nima beradi |
+| Toshkent – Samarqand – Buxoro | Tezyurar poyezd va asosiy avtomagistral |
+| Buxoro – Urganch – Nukus | Cho‘ldan o‘tadigan temir yo‘l va yo‘l |
+| Toshkent – Angren – Pop – vodiy | Dovon va temir yo‘l tunneli |
+| Samarqand – Qarshi – Termiz | Afg‘oniston tomon janubiy yo‘nalish |
+Janubiy va g‘arbiy yo‘nalishlarning boshlanishi Sirdaryodan o‘tadi, bu omborlar va oziq-ovqatni qayta ishlash uchun qulaylik yaratadi.
+## Hudud tanlashda
+Sayohatchi uchun Sirdaryo ko‘pincha o‘tish joyi. Ish ochmoqchi bo‘lganlar esa bozor qayerda, xomashyo qayerdan keladi, ishchi kuchi qaysi hududda — shularni so‘rashi kerak. Toshkentga yaqinlik, ijara va energiya ulanishi birga baholanadi. Yuk va bojxona infratuzilmasi haqida [logistika](k10-08), yo‘lovchi poyezdlari haqida [temir yo‘l](k09-03) sahifasida o‘qing.
+## Sayohatchilarga
+Yo‘l bo‘yidagi oshxonalar baliq va qovun bilan mashhur. Yoz oxirida Mirzacho‘l qovuni uchun to‘xtash — shu yo‘lning kichik an’anasi.

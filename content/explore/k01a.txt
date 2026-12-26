@@ -1,0 +1,225 @@
+#k01
+checked: 2026-12-25
+svc: intel
+@tr
+T: Özbekistan Hakkında: Coğrafya, Nüfus ve Ülke Bilgileri
+H: Özbekistan Hakkında
+D: Özbekistan’ın konumu, iklimi, nüfusu, dilleri, idari bölgeleri ve doğal kaynakları için resmî kaynaklara dayanan başlangıç rehberi.
+L: Özbekistan, Orta Asya’nın merkezinde, bölgedeki diğer dört ülkenin tamamıyla ve Afganistan’la sınırı olan bir ülkedir. Bu bölüm, ülkeyi ilk kez inceleyenlerin en sık aradığı temel bilgileri tek yerde toplar.
+## Bir bakışta Özbekistan
+Ülkenin resmî yüzölçümü 448,9 bin km², komşularıyla ortak sınırının uzunluğu yaklaşık 7.090 km’dir.[^const-geo] Ulusal İstatistik Komitesi, daimî nüfusu 1 Temmuz 2026 itibarıyla 38.519,5 bin kişi olarak açıkladı; bu rakam 2026 sayımının ön sonuçlarını içermez.[^stat-demo] Sayımın ön sonucu ise 15 Ocak 2026 için 39.047.321 kişidir.[^stat-census] İki sayının farklı olması bir hata değildir: biri idari kayıtlardan, diğeri doğrudan sayımdan gelir.
+Anayasa ülkeyi egemen, demokratik, hukuki, sosyal ve laik bir cumhuriyet olarak tanımlar; devlet dili Özbekçe, başkent Taşkent’tir.[^const]
+## Bu bölümde neler var
+- [Coğrafi konum ve komşu ülkeler](k01-01): sınırlar, mesafeler ve denize kıyısı olmamanın anlamı.
+- [İklim ve doğal coğrafya](k01-02): çöl, vadi ve dağ kuşakları ile mevsimler.
+- [Nüfus ve demografik yapı](k01-03): bölgelere göre dağılım, kentleşme ve yaş yapısı.
+- [Resmî dil ve konuşulan diller](k01-04): Özbekçe, Rusça ve bölgesel diller.
+- [İdari yapı ve bölgeler](k01-06): 14 üst düzey idari birim ve merkezleri.
+## Verileri nasıl okumalı
+Her sayfada verinin ait olduğu tarih ile içeriğin son kontrol tarihi ayrı gösterilir. Nüfus gibi hızlı değişen göstergelerde önce resmî istatistik kurumunun yayını, karşılaştırma gerektiğinde Dünya Bankası serisi kullanılır. Kaynaklar farklı yöntem kullanıyorsa sayılar birleştirilmez, fark açıklanır.
+Ülkeyi iş amacıyla inceliyorsanız bu bölümden sonra [ekonomi ve iş dünyası](k10) sayfalarına geçebilirsiniz.
+@en
+T: About Uzbekistan: Geography, Population and Key Facts
+H: About Uzbekistan
+D: A source-based introduction to Uzbekistan: its location, climate, population, languages, administrative regions and natural resources.
+L: Uzbekistan lies at the centre of Central Asia and borders all four of the region’s other states as well as Afghanistan. This section brings together the basic facts that first-time readers look for most often.
+## Uzbekistan at a glance
+The official area of the country is 448.9 thousand km², and its borders run for about 7,090 km in total.[^const-geo] The National Statistics Committee put the permanent population at 38,519.5 thousand on 1 July 2026, a figure that excludes the preliminary results of the 2026 census.[^stat-demo] The preliminary census count was 39,047,321 people as of 15 January 2026.[^stat-census] The gap is not an error: one number comes from administrative records, the other from direct enumeration.
+The Constitution describes the country as a sovereign, democratic, legal, social and secular republic. The state language is Uzbek and the capital is Tashkent.[^const]
+## What this section covers
+- [Location and neighbouring countries](k01-01): borders, distances and what it means to have no sea coast.
+- [Climate and physical geography](k01-02): desert, valley and mountain belts, and the seasons.
+- [Population and demographics](k01-03): regional distribution, urbanisation and age structure.
+- [Official and spoken languages](k01-04): Uzbek, Russian and regional languages.
+- [Administrative structure](k01-06): the 14 top-level units and their centres.
+## How to read the figures
+Each page shows the date a figure refers to separately from the date the content was last checked. For fast-moving indicators such as population, we use the national statistics office first and World Bank series where a comparison is needed. When sources use different methods, we explain the difference instead of merging the numbers.
+If you are studying the country for business, continue with the [economy and business](k10) pages.
+@ru
+T: Об Узбекистане: география, население, основные сведения
+H: Об Узбекистане
+D: Введение в страну по официальным источникам: расположение, климат, население, языки, регионы и природные ресурсы Узбекистана.
+L: Узбекистан находится в центре Средней Азии и граничит со всеми четырьмя остальными странами региона, а также с Афганистаном. В этом разделе собраны базовые сведения, с которых обычно начинают знакомство со страной.
+## Коротко о стране
+Официальная площадь страны — 448,9 тыс. км², общая протяжённость границ — около 7090 км.[^const-geo] По данным Национального комитета по статистике, постоянное население на 1 июля 2026 года составило 38 519,5 тыс. человек; предварительные итоги переписи 2026 года в этот показатель не включены.[^stat-demo] По предварительным итогам переписи, на 15 января 2026 года в стране насчитали 39 047 321 человека.[^stat-census] Расхождение не ошибка: первая цифра получена из административных реестров, вторая — прямым подсчётом.
+Конституция определяет страну как суверенную, демократическую, правовую, социальную и светскую республику. Государственный язык — узбекский, столица — Ташкент.[^const]
+## Что вы найдёте в разделе
+- [Расположение и соседние страны](k01-01): границы, расстояния и жизнь без выхода к морю.
+- [Климат и природа](k01-02): пустыни, долины, горы и времена года.
+- [Население и демография](k01-03): распределение по регионам, урбанизация, возраст.
+- [Государственный язык и языки общения](k01-04): узбекский, русский и региональные языки.
+- [Административное устройство](k01-06): 14 регионов верхнего уровня и их центры.
+## Как читать данные
+На каждой странице дата, к которой относятся данные, указана отдельно от даты последней проверки текста. Для быстро меняющихся показателей мы прежде всего берём публикации национальной статистики, а для сравнения — ряды Всемирного банка. Если методики различаются, мы объясняем разницу, а не складываем цифры.
+Если страна интересует вас с деловой точки зрения, переходите к разделу [«Экономика и бизнес»](k10).
+@uz
+T: O‘zbekiston haqida: geografiya, aholi va asosiy ma’lumotlar
+H: O‘zbekiston haqida
+D: O‘zbekistonning joylashuvi, iqlimi, aholisi, tillari, hududlari va tabiiy boyliklari haqida rasmiy manbalarga asoslangan qo‘llanma.
+L: O‘zbekiston Markaziy Osiyoning qoq markazida joylashgan bo‘lib, mintaqadagi qolgan to‘rt davlatning barchasi va Afg‘oniston bilan chegaradosh. Ushbu bo‘lim mamlakat bilan tanishishni boshlaganlar eng ko‘p izlaydigan ma’lumotlarni jamlaydi.
+## Bir qarashda O‘zbekiston
+Mamlakatning rasmiy maydoni 448,9 ming km², davlat chegarasining umumiy uzunligi qariyb 7090 km.[^const-geo] Milliy statistika qo‘mitasi ma’lumotiga ko‘ra, 2026-yil 1-iyul holatiga doimiy aholi soni 38 519,5 ming kishini tashkil etgan; bu raqamga 2026-yilgi aholini ro‘yxatga olishning dastlabki natijalari kiritilmagan.[^stat-demo] Ro‘yxatga olishning dastlabki natijasiga ko‘ra esa 2026-yil 15-yanvar holatiga mamlakatda 39 047 321 kishi yashagan.[^stat-census] Bu farq xato emas: birinchi raqam ma’muriy reyestrlardan, ikkinchisi bevosita sanoqdan olingan.
+Konstitutsiyaga ko‘ra O‘zbekiston — suveren, demokratik, huquqiy, ijtimoiy va dunyoviy respublika. Davlat tili o‘zbek tili, poytaxti Toshkent shahri.[^const]
+## Bo‘limda nimalar bor
+- [Geografik joylashuv va qo‘shni davlatlar](k01-01): chegaralar, masofalar va dengizga chiqish yo‘qligining ahamiyati.
+- [Iqlim va tabiiy geografiya](k01-02): cho‘l, vodiy va tog‘ mintaqalari, fasllar.
+- [Aholi va demografik tuzilma](k01-03): hududlar bo‘yicha taqsimot, urbanizatsiya, yosh tarkibi.
+- [Davlat tili va so‘zlashuv tillari](k01-04): o‘zbek, rus va mintaqaviy tillar.
+- [Ma’muriy tuzilma va hududlar](k01-06): yuqori darajadagi 14 ta hudud va ularning markazlari.
+## Raqamlarni qanday o‘qish kerak
+Har bir sahifada ma’lumot tegishli bo‘lgan sana va matn oxirgi marta tekshirilgan sana alohida ko‘rsatiladi. Aholi soni kabi tez o‘zgaradigan ko‘rsatkichlarda avvalo milliy statistika idorasi e’lonlariga, taqqoslash zarur bo‘lganda Jahon banki qatorlariga tayanamiz. Manbalar turli usuldan foydalangan bo‘lsa, raqamlarni qo‘shib yubormaymiz, farqini tushuntiramiz.
+Mamlakatni biznes nuqtayi nazaridan o‘rganayotgan bo‘lsangiz, [iqtisodiyot va biznes](k10) sahifalariga o‘ting.
+#k01-01
+checked: 2026-12-25
+rel: k01-06, k10-08, k05
+@t brd
+{nb} | {dir} | {len}
+{kaz} | {north} | 2356.31
+{tkm} | {west} | 1831.49
+{kgz} | {east} | 1476.12
+{tjk} | {east} | 1283.2
+{afg} | {south} | 143
+{total} | – | 7090.12
+@tr cografi-konum-ve-komsu-ulkeler
+T: Özbekistan Nerede? Coğrafi Konum ve Komşu Ülkeler
+H: Özbekistan’ın Coğrafi Konumu ve Komşu Ülkeleri
+D: Özbekistan nerede, hangi ülkelerle komşu ve sınırları kaç kilometre? Resmî verilerle konum, uzaklık ve denize erişim bilgisi.
+S: Coğrafi Konum ve Komşular
+L: Özbekistan, Orta Asya’nın iki büyük nehri Amuderya ile Sirderya arasında uzanır. Beş ülkeyle kara sınırı vardır ve bölgedeki diğer dört cumhuriyetin tamamıyla komşu olan tek Orta Asya ülkesidir.
+## Ülkenin haritadaki yeri
+Resmî verilere göre ülkenin yüzölçümü 448,9 bin km²’dir. Batıdan doğuya en uzun mesafe 1.425 km, kuzeyden güneye 930 km’dir.[^const-geo] Dünya Bankası serisi 2024 için 448.923 km² verir; iki değer birbirini doğrular.[^wb-area] Türkiye Dışişleri Bakanlığı’nın ülke künyesinde görülen 447.400 km² ise daha eski bir ölçüme dayanan, hâlâ yaygın kullanılan değerdir.[^mfa-prof]
+Toprakların biçimi haritada kolayca fark edilir: batıda Ustyurt Platosu ve Aral havzası, ortada Kızılkum Çölü, doğuda ise dağlarla çevrili Fergana Vadisi yer alır. Nüfusun büyük bölümü doğudaki ve güneydeki sulanan vadilerde yaşar.
+## Komşu ülkeler ve sınır uzunlukları
+{{brd}}
+Tablodaki uzunluklar Özbekistan’ın resmî anayasa portalından alınmıştır.[^const-geo] Sınır belirleme çalışmaları sürdüğü için farklı kurumların yayımladığı uzunluklar arasında küçük farklar bulunabilir.
+## Denize kıyısı olmayan bir ülke
+Özbekistan’ın açık denize kıyısı yoktur. Üstelik beş komşusu da açık denize kıyısı olmayan ülkelerdir; bu yüzden bir yük, limana ulaşmak için en az iki ülke sınırı geçmek zorundadır. Hazar Denizi’ne kıyısı olan Kazakistan ve Türkmenistan bu hesapta istisna sayılmaz, çünkü Hazar okyanuslara doğal bağlantısı olmayan kapalı bir havzadır.
+Bu konum günlük hayatta iki sonuç doğurur. Birincisi, dış ticarette demiryolu ve karayolu koridorları belirleyicidir; ayrıntılar [lojistik ve ticaret altyapısı](k10-08) sayfasındadır. İkincisi, ülke tarih boyunca kervan yollarının kesiştiği bir geçiş alanı olmuştur; bunun izleri [İpek Yolu ve ticaret merkezleri](k02-02) sayfasında anlatılır.
+## Türkiye’ye göre konum
+Özbekistan UTC+5 saat dilimindedir ve Türkiye ile arasında iki saat fark vardır: Ankara’da saat 10.00 iken Taşkent’te 12.00’dir.[^ut-tips] Yaz saati uygulaması iki ülkede de bulunmadığından bu fark yıl boyunca değişmez.
+@en location-and-neighbouring-countries
+T: Where Is Uzbekistan? Location and Neighbouring Countries
+H: Where Uzbekistan Is and Which Countries It Borders
+D: Where Uzbekistan is, which countries it borders and how long each border is, with official figures on area, distance and access to the sea.
+S: Location and Neighbours
+L: Uzbekistan stretches between Central Asia’s two great rivers, the Amu Darya and the Syr Darya. It shares land borders with five countries and is the only Central Asian state that touches all four of the others.
+## Position on the map
+Official figures give an area of 448.9 thousand km². The greatest distance is 1,425 km from west to east and 930 km from north to south.[^const-geo] The World Bank series shows 448,923 km² for 2024, which is consistent.[^wb-area] The figure of 447,400 km², found for example in the country profile of Türkiye’s foreign ministry, reflects an older measurement that is still widely quoted.[^mfa-prof]
+The shape of the country is easy to recognise. The Ustyurt Plateau and the Aral basin lie in the west, the Kyzylkum Desert fills the centre, and the Fergana Valley, ringed by mountains, forms the eastern end. Most people live in the irrigated valleys of the east and south.
+## Neighbouring countries and border lengths
+{{brd}}
+The lengths in the table come from Uzbekistan’s official constitution portal.[^const-geo] Demarcation work continues, so figures published by other institutions may differ slightly.
+## A country without a sea coast
+Uzbekistan has no coast on the open sea, and neither do any of its five neighbours. Cargo must therefore cross at least two national borders to reach an ocean port. Kazakhstan and Turkmenistan do have a shoreline on the Caspian, but the Caspian is an enclosed basin with no natural outlet to the oceans.
+This has two practical consequences. First, rail and road corridors shape foreign trade; see [logistics and trade infrastructure](k10-08). Second, the territory has long been a crossing point for caravan routes, a story told in [the Silk Road and trading centres](k02-02).
+## Position relative to Türkiye
+Uzbekistan is in the UTC+5 time zone, two hours ahead of Türkiye: when it is 10:00 in Ankara, it is 12:00 in Tashkent.[^ut-tips] Neither country changes its clocks in summer, so the difference stays the same all year.
+@ru raspolozhenie-i-sosednie-strany
+T: Где находится Узбекистан: расположение и соседние страны
+H: Где находится Узбекистан и с кем он граничит
+D: Где расположен Узбекистан, с какими странами граничит и какова длина границ: официальные данные о площади, расстояниях и выходе к морю.
+S: Расположение и соседи
+L: Узбекистан лежит между двумя крупнейшими реками Средней Азии — Амударьёй и Сырдарьёй. Он имеет сухопутные границы с пятью странами и единственный в регионе граничит со всеми четырьмя остальными республиками.
+## Место на карте
+По официальным данным, площадь страны составляет 448,9 тыс. км². Наибольшая протяжённость с запада на восток — 1425 км, с севера на юг — 930 км.[^const-geo] В ряду Всемирного банка за 2024 год указано 448 923 км², то есть значения согласуются.[^wb-area] Цифра 447 400 км², которую приводит, например, МИД Турции, отражает более раннее измерение и до сих пор часто встречается в справочниках.[^mfa-prof]
+Очертания страны легко узнать. На западе находятся плато Устюрт и Приаралье, в центре — пустыня Кызылкум, на востоке — окружённая горами Ферганская долина. Большая часть населения живёт в орошаемых долинах востока и юга.
+## Соседние страны и длина границ
+{{brd}}
+Данные таблицы взяты с официального портала Конституции Узбекистана.[^const-geo] Работы по демаркации продолжаются, поэтому цифры разных ведомств могут немного отличаться.
+## Страна без выхода к морю
+У Узбекистана нет выхода к открытому морю, как нет его и у всех пяти соседей. Поэтому груз на пути к океанскому порту пересекает как минимум две государственные границы. Казахстан и Туркменистан выходят к Каспию, но Каспий — замкнутый водоём без естественной связи с океаном.
+Отсюда два практических следствия. Во-первых, внешняя торговля зависит от железнодорожных и автомобильных коридоров; подробнее — на странице [«Логистика и торговая инфраструктура»](k10-08). Во-вторых, через эту территорию веками проходили караванные пути, о чём рассказывает страница [«Шёлковый путь и торговые центры»](k02-02).
+## Относительно Турции
+Узбекистан живёт по времени UTC+5, что на два часа больше турецкого: когда в Анкаре 10:00, в Ташкенте 12:00.[^ut-tips] Ни одна из стран не переводит часы на летнее время, поэтому разница одинакова круглый год.
+@uz geografik-joylashuv-va-qoshni-davlatlar
+T: O‘zbekiston qayerda? Joylashuvi va qo‘shni davlatlari
+H: O‘zbekistonning geografik joylashuvi va qo‘shni davlatlari
+D: O‘zbekiston qayerda joylashgan, qaysi davlatlar bilan chegaradosh va chegaralari qancha? Maydon, masofa va dengizga chiqish haqida rasmiy ma’lumotlar.
+S: Joylashuv va qo‘shnilar
+L: O‘zbekiston Markaziy Osiyoning ikki yirik daryosi — Amudaryo va Sirdaryo oralig‘ida joylashgan. U besh davlat bilan quruqlikdagi chegaraga ega va mintaqadagi qolgan to‘rt respublikaning hammasi bilan chegaradosh yagona davlatdir.
+## Xaritadagi o‘rni
+Rasmiy ma’lumotlarga ko‘ra, mamlakat maydoni 448,9 ming km². G‘arbdan sharqqa eng katta masofa 1425 km, shimoldan janubga 930 km.[^const-geo] Jahon banki qatorida 2024-yil uchun 448 923 km² ko‘rsatilgan, ya’ni ikki qiymat bir-biriga mos.[^wb-area] Turkiya Tashqi ishlar vazirligi ma’lumotnomasidagi 447 400 km² esa avvalgi o‘lchovga asoslangan bo‘lib, hanuz ko‘p uchraydi.[^mfa-prof]
+Mamlakat shaklini xaritada tanib olish oson: g‘arbda Ustyurt platosi va Orol havzasi, markazda Qizilqum cho‘li, sharqda tog‘lar bilan o‘ralgan Farg‘ona vodiysi joylashgan. Aholining katta qismi sharq va janubdagi sug‘oriladigan vodiylarda yashaydi.
+## Qo‘shni davlatlar va chegara uzunligi
+{{brd}}
+Jadvaldagi uzunliklar O‘zbekiston Konstitutsiyasining rasmiy portalidan olingan.[^const-geo] Chegaralarni belgilash ishlari davom etayotgani uchun turli idoralar e’lon qilgan raqamlar biroz farq qilishi mumkin.
+## Dengizga chiqish yo‘li yo‘q mamlakat
+O‘zbekistonning ochiq dengizga chiqish yo‘li yo‘q, beshala qo‘shnisining ham. Shu sabab yuk okean portiga yetishi uchun kamida ikki davlat chegarasini kesib o‘tishi kerak. Qozog‘iston va Turkmaniston Kaspiy bo‘yida joylashgan, biroq Kaspiy okeanga tabiiy ulanmagan yopiq havzadir.
+Bundan ikki amaliy xulosa kelib chiqadi. Birinchidan, tashqi savdoda temir yo‘l va avtomobil yo‘laklari hal qiluvchi ahamiyatga ega; batafsil: [logistika va savdo infratuzilmasi](k10-08). Ikkinchidan, bu hudud asrlar davomida karvon yo‘llari kesishgan joy bo‘lgan; bu haqda [Ipak yo‘li va savdo markazlari](k02-02) sahifasida o‘qing.
+## Turkiyaga nisbatan joylashuvi
+O‘zbekiston UTC+5 vaqt mintaqasida, Turkiyadan ikki soat oldinda: Anqarada soat 10:00 bo‘lganda Toshkentda 12:00 bo‘ladi.[^ut-tips] Ikkala mamlakatda ham yozgi vaqtga o‘tilmaydi, shu bois farq yil davomida o‘zgarmaydi.
+#k01-02
+checked: 2026-12-25
+rel: k01-07, k09-06, k09-04
+@tr iklim-ve-dogal-cografya
+T: Özbekistan İklimi ve Doğal Coğrafyası: Mevsimler, Çöller
+H: Özbekistan’ın İklimi ve Doğal Coğrafyası
+D: Özbekistan’da hava nasıl, hangi mevsimde gidilir? Karasal iklim, yağış miktarı, çöl, vadi ve dağ kuşakları hakkında kaynaklı bilgi.
+S: İklim ve Doğal Coğrafya
+L: Özbekistan’da yaz uzun, sıcak ve kurudur; kış ise bölgeye göre ılıman ya da sert geçer. Bu farkı yaratan, denizden uzaklık ve ülkenin çölden yüksek dağlara uzanan yer şekilleridir.
+## Karasal iklim ne anlama gelir
+Ülkenin iklimi belirgin biçimde karasaldır: gece ile gündüz, yaz ile kış arasındaki sıcaklık farkı yüksektir. Ulusal tanıtım portalına göre en soğuk ayda sıcaklık −6 °C’nin altına inebilir, en sıcak ayda 32 °C’nin üzerine çıkar.[^ut-tips] Dünya Bankası serisinde uzun dönem ortalama yağış yılda 206 mm’dir; bu, ülkenin büyük bölümünün kurak olduğunu gösterir.[^wb-rain]
+Yağışın çoğu kış sonu ile ilkbaharda düşer. Yaz aylarında aylarca yağmur görülmeyebilir. Bu yüzden tarım yağışa değil, nehirlerden alınan sulama suyuna dayanır.
+## Çöl, vadi ve dağ
+- **Çöl ve plato:** Kızılkum ve Ustyurt, ülkenin batı ve orta kesimini kaplar. Kışın çok soğuk, yazın çok sıcaktır. Kazakistan ve Türkmenistan’la paylaşılan “Turan’ın Soğuk Kış Çölleri” 2023’te UNESCO Dünya Mirası Listesi’ne alındı.[^whc-turan]
+- **Vahalar ve vadiler:** Zerefşan, Fergana, Kaşkaderya ve Surhanderya vadileri ile Harezm vahası, şehirlerin ve tarımın toplandığı alanlardır.
+- **Dağlar:** Doğuda Tien-Şan, güneydoğuda Pamir-Alay sistemlerinin uzantıları yükselir. Batı Tien-Şan, ceviz ve yabani meyve ormanlarıyla Dünya Mirası Listesi’ndedir.[^whc-tien]
+## “Çille” dönemi
+Özbekler yılın en sıcak ve en soğuk kırk gününe “çille” der. Yaz çillesi haziran sonunda başlar ve ağustos başında biter; kış çillesi aralık ortasından ocak sonuna kadar sürer.[^ut-tips] Bu iki dönem, açık hava programı yapanların en çok dikkat etmesi gereken zamandır.
+## Mevsime göre ne beklenir
+İlkbahar (mart sonu–mayıs) ve sonbahar (eylül–ekim), şehir gezileri için en rahat dönemlerdir. Yazın Tirmiz ve Buhara çok sıcak olurken Zaamin gibi dağ bölgeleri serin kalır. Kışın Nukus ve Hive çevresi, güney şehirlerine göre belirgin biçimde soğuktur. Seyahat planı için [konaklama ve hazırlık](k09-04) sayfasına bakabilirsiniz.
+> Bu sayfa uzun dönem iklim özelliklerini anlatır; güncel hava tahmini yerine geçmez.
+@en climate-and-physical-geography
+T: Uzbekistan Climate and Geography: Seasons, Deserts, Mountains
+H: Climate and Physical Geography of Uzbekistan
+D: What the weather is like in Uzbekistan and when to go: continental climate, rainfall, and the desert, valley and mountain belts, with sources.
+S: Climate and Geography
+L: Summers in Uzbekistan are long, hot and dry, while winters range from mild to severe depending on the region. Distance from the sea and terrain that rises from desert to high mountains explain the contrast.
+## What a continental climate means here
+The climate is sharply continental, with wide swings between day and night and between summer and winter. According to the national tourism portal, temperatures can fall below −6 °C in the coldest month and rise above 32 °C in the hottest.[^ut-tips] The World Bank series puts long-term average precipitation at 206 mm a year, which shows how dry most of the country is.[^wb-rain]
+Most rain falls in late winter and spring, and summer months can pass without any. Farming therefore depends on irrigation water drawn from rivers rather than on rainfall.
+## Desert, valley and mountain
+- **Desert and plateau:** the Kyzylkum and the Ustyurt cover the west and centre, with very cold winters and very hot summers. The Cold Winter Deserts of Turan, shared with Kazakhstan and Turkmenistan, joined the UNESCO World Heritage List in 2023.[^whc-turan]
+- **Oases and valleys:** the Zarafshan, Fergana, Kashkadarya and Surkhandarya valleys and the Khorezm oasis are where cities and farmland concentrate.
+- **Mountains:** spurs of the Tian Shan rise in the east and of the Pamir-Alay in the south-east. The Western Tien-Shan, known for walnut and wild fruit forests, is also a World Heritage site.[^whc-tien]
+## The “chilla” periods
+Uzbeks call the forty hottest and the forty coldest days of the year “chilla”. The summer chilla begins in late June and ends in early August; the winter one runs from mid-December to almost the end of January.[^ut-tips] Anyone planning outdoor activities should pay most attention to these two windows.
+## What to expect by season
+Spring (late March to May) and autumn (September and October) are the most comfortable times for city trips. In summer Termez and Bukhara become very hot, while mountain areas such as Zaamin stay cooler. In winter the area around Nukus and Khiva is noticeably colder than the southern cities. For trip planning, see [accommodation and preparation](k09-04).
+> This page describes long-term climate patterns and does not replace a current weather forecast.
+@ru klimat-i-prirodnaya-geografiya
+T: Климат и природа Узбекистана: сезоны, пустыни, горы
+H: Климат и природная география Узбекистана
+D: Какая погода в Узбекистане и когда лучше ехать: континентальный климат, осадки, пустыни, долины и горы. Сведения со ссылками на источники.
+S: Климат и природа
+L: Лето в Узбекистане долгое, жаркое и сухое, а зима в зависимости от региона бывает и мягкой, и суровой. Контраст объясняется удалённостью от моря и рельефом, который поднимается от пустынь к высоким горам.
+## Что значит континентальный климат
+Климат резко континентальный: велика разница между днём и ночью, летом и зимой. По данным национального туристического портала, в самый холодный месяц температура может опускаться ниже −6 °C, а в самый жаркий превышает 32 °C.[^ut-tips] В ряду Всемирного банка средняя многолетняя норма осадков — 206 мм в год, то есть большая часть страны засушлива.[^wb-rain]
+Основные осадки выпадают в конце зимы и весной, а летом дождей может не быть месяцами. Поэтому земледелие опирается не на дожди, а на речную воду для орошения.
+## Пустыни, долины, горы
+- **Пустыни и плато:** Кызылкум и Устюрт занимают запад и центр страны, зимой здесь очень холодно, летом очень жарко. «Холодные зимние пустыни Турана», общий объект с Казахстаном и Туркменистаном, вошли в список Всемирного наследия ЮНЕСКО в 2023 году.[^whc-turan]
+- **Оазисы и долины:** города и пашни сосредоточены в долинах Зарафшана, Ферганы, Кашкадарьи и Сурхандарьи, а также в Хорезмском оазисе.
+- **Горы:** на востоке поднимаются отроги Тянь-Шаня, на юго-востоке — Памиро-Алая. Западный Тянь-Шань с ореховыми и дикоплодовыми лесами тоже входит в список Всемирного наследия.[^whc-tien]
+## Что такое «чилля»
+Сорок самых жарких и сорок самых холодных дней года узбеки называют «чилля». Летняя чилля начинается в конце июня и заканчивается в начале августа, зимняя длится с середины декабря почти до конца января.[^ut-tips] Планируя отдых на открытом воздухе, учитывайте прежде всего эти периоды.
+## Чего ждать в разные сезоны
+Весна (конец марта — май) и осень (сентябрь — октябрь) удобнее всего для поездок по городам. Летом в Термезе и Бухаре очень жарко, а в горах, например в Заамине, прохладнее. Зимой в окрестностях Нукуса и Хивы заметно холоднее, чем на юге. О подготовке к поездке читайте на странице [«Размещение и подготовка»](k09-04).
+> Здесь описаны многолетние особенности климата; страница не заменяет актуальный прогноз погоды.
+@uz iqlim-va-tabiiy-geografiya
+T: O‘zbekiston iqlimi va tabiati: fasllar, cho‘llar, tog‘lar
+H: O‘zbekistonning iqlimi va tabiiy geografiyasi
+D: O‘zbekistonda ob-havo qanday va qaysi faslda borgan ma’qul? Kontinental iqlim, yog‘in miqdori, cho‘l, vodiy va tog‘lar haqida manbali ma’lumot.
+S: Iqlim va tabiat
+L: O‘zbekistonda yoz uzoq, issiq va quruq keladi, qish esa hududga qarab yumshoq yoki qattiq bo‘ladi. Bunga dengizdan uzoqlik va cho‘ldan baland tog‘largacha ko‘tariladigan relyef sabab.
+## Kontinental iqlim nimani anglatadi
+Mamlakat iqlimi keskin kontinental: kecha bilan kunduz, yoz bilan qish harorati orasidagi farq katta. Milliy sayyohlik portaliga ko‘ra, eng sovuq oyda harorat −6 °C dan pasayishi, eng issiq oyda 32 °C dan oshishi mumkin.[^ut-tips] Jahon banki qatorida ko‘p yillik o‘rtacha yog‘in miqdori yiliga 206 mm; demak, mamlakatning katta qismi qurg‘oqchil.[^wb-rain]
+Yog‘inning asosiy qismi qish oxiri va bahorda tushadi, yozda oylab yomg‘ir yog‘masligi mumkin. Shuning uchun dehqonchilik yomg‘irga emas, daryolardan olinadigan sug‘orish suviga tayanadi.
+## Cho‘l, vodiy va tog‘
+- **Cho‘l va plato:** Qizilqum va Ustyurt mamlakatning g‘arbiy va markaziy qismini egallaydi; qishi juda sovuq, yozi juda issiq. Qozog‘iston va Turkmaniston bilan umumiy “Turonning sovuq qishli cho‘llari” 2023-yilda YuNESKOning Butunjahon merosi ro‘yxatiga kiritilgan.[^whc-turan]
+- **Vohalar va vodiylar:** shaharlar va ekin maydonlari Zarafshon, Farg‘ona, Qashqadaryo, Surxondaryo vodiylari hamda Xorazm vohasida jamlangan.
+- **Tog‘lar:** sharqda Tyanshan, janubi-sharqda Pomir-Oloy tizmalarining tarmoqlari ko‘tariladi. Yong‘oq va yovvoyi mevali o‘rmonlari bilan mashhur G‘arbiy Tyanshan ham Butunjahon merosi ro‘yxatida.[^whc-tien]
+## “Chilla” davri
+O‘zbeklar yilning eng issiq va eng sovuq qirq kunini “chilla” deb ataydi. Yozgi chilla iyun oxirida boshlanib, avgust boshida tugaydi; qishki chilla dekabr o‘rtasidan yanvar oxirigacha davom etadi.[^ut-tips] Ochiq havoda tadbir rejalashtirganlar aynan shu ikki davrga e’tibor berishi kerak.
+## Fasllar bo‘yicha nimani kutish kerak
+Shaharlar bo‘ylab sayohat uchun eng qulay payt — bahor (mart oxiri–may) va kuz (sentabr–oktabr). Yozda Termiz va Buxoroda juda issiq bo‘ladi, Zomin kabi tog‘li joylar esa salqin. Qishda Nukus va Xiva atrofi janubiy shaharlarga qaraganda ancha sovuq. Safarga tayyorgarlik haqida [turar joy va tayyorgarlik](k09-04) sahifasida o‘qing.
+> Bu sahifa ko‘p yillik iqlim xususiyatlarini tavsiflaydi va joriy ob-havo prognozining o‘rnini bosmaydi.

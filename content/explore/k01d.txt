@@ -1,0 +1,139 @@
+#k01-08
+checked: 2026-12-25
+rel: k06-05, k10-01, k09-01
+@tr ulke-profili-ve-temel-bilgiler
+T: Özbekistan Ülke Profili: Para Birimi, Saat Farkı, Kod
+H: Özbekistan Ülke Profili: Para Birimi, Saat Dilimi ve Temel Bilgiler
+D: Özbekistan’ın para birimi, saat farkı, telefon kodu, resmî tatilleri ve temel göstergeleri tek tabloda; her satırda kaynak ve tarih var.
+S: Ülke Profili
+L: Seyahat, yazışma ya da ilk pazar araştırması için gereken temel bilgiler bu sayfada özetlenir. Zamanla değişen her değerin yanında ait olduğu tarih yazar.
+## Kısa künye
+| Bilgi | Değer |
+| Resmî ad | Özbekistan Cumhuriyeti [^const] |
+| Başkent | Taşkent [^const] |
+| Devlet dili | Özbekçe [^const] |
+| Para birimi | Som (so‘m), uluslararası kod UZS |
+| Saat dilimi | UTC+5, yaz saati yok [^ut-tips] |
+| Telefon kodu | +998 [^ut-tips] |
+| İnternet uzantısı | .uz [^ut-tips] |
+| Yüzölçümü | 448,9 bin km² [^const-geo] |
+| Nüfus | 38.519,5 bin (1 Temmuz 2026) [^stat-demo] |
+| GSYH | 2.126,8 trilyon som, yaklaşık 169 milyar dolar (2025) [^stat-gdp] |
+| Trafik | Sağdan |
+## Para birimi hakkında
+Anayasa’ya göre som, ülkedeki tek yasal ödeme aracıdır ve banknot çıkarma yetkisi yalnızca Merkez Bankası’ndadır.[^lex-const] Bu yüzden fiyatlar som üzerinden ödenir; dolar veya avro ile alışveriş yapılmaz. Kur her gün değiştiği için burada sabit bir değer vermiyoruz. Ödeme alışkanlıkları [para ve bankacılık](k06-05) sayfasında anlatılır.
+## GSYH rakamı neden değişti
+Ulusal İstatistik Komitesi 13 Kasım 2026’da 2017–2025 GSYH serisini revize etti. 2025 değeri 1.849,7 trilyon somdan 2.126,8 trilyon soma, yani %15 yukarı çıktı. Bu, ekonominin bir yılda o kadar büyüdüğü anlamına gelmez; sayım sonuçlarıyla kapsam genişlemiştir. 2025’in reel büyümesi revize seride %7,8’dir.[^stat-gdp] Eski yayınlarda gördüğünüz 147 milyar dolar, revizyon öncesi değerdir.
+## Resmî tatiller
+- 1 Ocak: Yeni Yıl
+- 14 Ocak: Vatan Savunucuları Günü
+- 8 Mart: Kadınlar Günü
+- 21 Mart: Nevruz
+- 9 Mayıs: Anma ve Saygı Günü
+- 1 Eylül: Bağımsızlık Günü
+- 1 Ekim: Öğretmenler Günü
+- 8 Aralık: Anayasa Günü
+- Ramazan ve Kurban bayramlarının ilk günü, tarihi her yıl değişir
+Liste ulusal turizm portalına dayanır.[^ut-tips] Portal 14 Ocak’ı da bayramlar arasında sayar; o günün iş günü olup olmadığını ve köprü tatillerini her yıl için ayrıca kontrol edin. Kutlamaların anlamı [millî bayramlar](k03-02) sayfasındadır.
+@en country-profile-and-key-facts
+T: Uzbekistan Country Profile: Currency, Time Zone, Key Facts
+H: Uzbekistan Country Profile: Currency, Time Zone and Key Facts
+D: Currency, time zone, dialling code, public holidays and key indicators of Uzbekistan in one table, each with its source and date.
+S: Country Profile
+L: This page sums up the essentials you need for a trip, a first letter or early market research. Any value that changes over time is shown with the date it refers to.
+## Key facts
+| Item | Value |
+| Official name | Republic of Uzbekistan [^const] |
+| Capital | Tashkent [^const] |
+| State language | Uzbek [^const] |
+| Currency | Soum (so‘m), international code UZS |
+| Time zone | UTC+5, no daylight saving [^ut-tips] |
+| Dialling code | +998 [^ut-tips] |
+| Internet domain | .uz [^ut-tips] |
+| Area | 448.9 thousand km² [^const-geo] |
+| Population | 38,519.5 thousand (1 July 2026) [^stat-demo] |
+| GDP | 2,126.8 trillion soums, about USD 169 billion (2025) [^stat-gdp] |
+| Traffic | Drives on the right |
+## About the currency
+Under the Constitution the soum is the only legal tender in the country, and only the Central Bank may issue banknotes.[^lex-const] Prices are therefore paid in soums, not in dollars or euros. The exchange rate moves daily, so we do not quote a fixed value here. Payment habits are described under [money and banking](k06-05).
+## Why the GDP figure changed
+On 13 November 2026 the National Statistics Committee revised its GDP series for 2017–2025. The 2025 value rose from 1,849.7 to 2,126.8 trillion soums, or by 15%. This does not mean the economy grew by that much in a year: census results widened the coverage. Real growth in 2025 is 7.8% in the revised series.[^stat-gdp] The figure of USD 147 billion found in older publications is the value before revision.
+## Public holidays
+- 1 January: New Year
+- 14 January: Defenders of the Motherland Day
+- 8 March: Women’s Day
+- 21 March: Navruz
+- 9 May: Day of Remembrance and Honour
+- 1 September: Independence Day
+- 1 October: Teachers’ Day
+- 8 December: Constitution Day
+- First days of Ramadan Hayit and Qurbon Hayit; the dates change each year
+The list follows the national tourism portal.[^ut-tips] The portal also counts 14 January among the holidays; check each year whether it is a working day and which bridge days apply. What the celebrations mean is explained under [national holidays](k03-02).
+@ru profil-strany-i-osnovnye-svedeniya
+T: Профиль Узбекистана: валюта, часовой пояс, телефонный код
+H: Профиль Узбекистана: валюта, часовой пояс и основные сведения
+D: Валюта, часовой пояс, телефонный код, праздники и основные показатели Узбекистана в одной таблице, с источником и датой для каждого значения.
+S: Профиль страны
+L: Здесь собраны базовые сведения для поездки, деловой переписки или первого знакомства с рынком. Рядом с каждым меняющимся показателем указана дата, к которой он относится.
+## Краткая справка
+| Показатель | Значение |
+| Официальное название | Республика Узбекистан [^const] |
+| Столица | Ташкент [^const] |
+| Государственный язык | Узбекский [^const] |
+| Валюта | Сум (so‘m), международный код UZS |
+| Часовой пояс | UTC+5, без летнего времени [^ut-tips] |
+| Телефонный код | +998 [^ut-tips] |
+| Домен | .uz [^ut-tips] |
+| Площадь | 448,9 тыс. км² [^const-geo] |
+| Население | 38 519,5 тыс. (1 июля 2026 г.) [^stat-demo] |
+| ВВП | 2126,8 трлн сумов, около 169 млрд долларов (2025 г.) [^stat-gdp] |
+| Движение | Правостороннее |
+## О валюте
+По Конституции сум — единственное законное платёжное средство в стране, а выпускать банкноты вправе только Центральный банк.[^lex-const] Поэтому расплачиваются сумами, а не долларами или евро. Курс меняется ежедневно, и фиксированного значения мы здесь не приводим. О том, как принято платить, — на странице [«Деньги и банки»](k06-05).
+## Почему изменилась цифра ВВП
+13 ноября 2026 года Национальный комитет по статистике пересмотрел ряд ВВП за 2017–2025 годы. Показатель 2025 года вырос с 1849,7 до 2126,8 трлн сумов, то есть на 15 %. Это не означает, что экономика за год настолько увеличилась: по итогам переписей расширился охват учёта. Реальный рост в 2025 году по новому ряду — 7,8 %.[^stat-gdp] Цифра 147 млрд долларов из более ранних публикаций — значение до пересмотра.
+## Государственные праздники
+- 1 января — Новый год
+- 14 января — День защитников Родины
+- 8 марта — Женский день
+- 21 марта — Навруз
+- 9 мая — День памяти и почестей
+- 1 сентября — День независимости
+- 1 октября — День учителя
+- 8 декабря — День Конституции
+- первые дни Рамазан-хайита и Курбан-хайита, даты меняются каждый год
+Список составлен по национальному туристическому порталу.[^ut-tips] Портал относит к праздникам и 14 января; рабочий ли это день и какие дни переносятся, стоит уточнять на каждый год. О смысле праздников — на странице [«Национальные праздники»](k03-02).
+@uz mamlakat-profili-va-asosiy-malumotlar
+T: O‘zbekiston profili: pul birligi, vaqt mintaqasi, kod
+H: O‘zbekiston profili: pul birligi, vaqt mintaqasi va asosiy ma’lumotlar
+D: O‘zbekistonning pul birligi, vaqt mintaqasi, telefon kodi, bayramlari va asosiy ko‘rsatkichlari bitta jadvalda, manbasi va sanasi bilan.
+S: Mamlakat profili
+L: Bu sahifada safar, yozishma yoki bozorni dastlabki o‘rganish uchun zarur bo‘lgan ma’lumotlar jamlangan. Vaqt o‘tishi bilan o‘zgaradigan har bir qiymat yonida uning sanasi ko‘rsatilgan.
+## Qisqacha ma’lumotnoma
+| Ma’lumot | Qiymati |
+| Rasmiy nomi | O‘zbekiston Respublikasi [^const] |
+| Poytaxti | Toshkent [^const] |
+| Davlat tili | O‘zbek tili [^const] |
+| Pul birligi | So‘m, xalqaro kodi UZS |
+| Vaqt mintaqasi | UTC+5, yozgi vaqt yo‘q [^ut-tips] |
+| Telefon kodi | +998 [^ut-tips] |
+| Internet domeni | .uz [^ut-tips] |
+| Maydoni | 448,9 ming km² [^const-geo] |
+| Aholisi | 38 519,5 ming (2026-yil 1-iyul) [^stat-demo] |
+| YaIM | 2126,8 trln so‘m, qariyb 169 mlrd dollar (2025) [^stat-gdp] |
+| Yo‘l harakati | O‘ng tomonlama |
+## Pul birligi haqida
+Konstitutsiyaga ko‘ra so‘m mamlakatdagi yagona qonuniy to‘lov vositasi bo‘lib, banknotlarni faqat Markaziy bank chiqaradi.[^lex-const] Shu bois to‘lovlar dollar yoki yevroda emas, so‘mda amalga oshiriladi. Kurs har kuni o‘zgargani uchun bu yerda aniq qiymat keltirmaymiz. To‘lov odatlari [pul va bank xizmatlari](k06-05) sahifasida yoritilgan.
+## YaIM raqami nega o‘zgardi
+Milliy statistika qo‘mitasi 2026-yil 13-noyabrda 2017–2025-yillar YaIM qatorini qayta ko‘rib chiqdi. 2025-yil ko‘rsatkichi 1849,7 trln so‘mdan 2126,8 trln so‘mga, ya’ni 15 % ga oshdi. Bu iqtisodiyot bir yilda shuncha o‘sdi degani emas: ro‘yxatga olish natijalari hisobiga qamrov kengaygan. Yangi qatorda 2025-yilning real o‘sishi 7,8 %.[^stat-gdp] Avvalgi nashrlardagi 147 mlrd dollar — qayta ko‘rib chiqishdan oldingi qiymat.
+## Bayram kunlari
+- 1-yanvar — Yangi yil
+- 14-yanvar — Vatan himoyachilari kuni
+- 8-mart — Xotin-qizlar kuni
+- 21-mart — Navro‘z
+- 9-may — Xotira va qadrlash kuni
+- 1-sentabr — Mustaqillik kuni
+- 1-oktabr — O‘qituvchi va murabbiylar kuni
+- 8-dekabr — Konstitutsiya kuni
+- Ramazon hayiti va Qurbon hayitining birinchi kuni, sanasi har yili o‘zgaradi
+Ro‘yxat milliy sayyohlik portaliga asoslangan.[^ut-tips] Portal 14-yanvarni ham bayramlar qatorida keltiradi; u ish kuni yoki dam olish kuni ekanini va qo‘shimcha dam olish kunlarini har yil uchun alohida tekshiring. Bayramlar mazmuni [milliy bayramlar](k03-02) sahifasida.

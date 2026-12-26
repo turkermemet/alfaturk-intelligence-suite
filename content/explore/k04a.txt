@@ -1,0 +1,288 @@
+#k04
+checked: 2026-12-25
+@tr
+T: Özbek Mutfağı: Pilav, Samsa, Mantı ve Çay Kültürü
+H: Özbekistan’da Gastronomi
+D: Özbek mutfağının temel yemekleri, bölgesel farkları ve sofra geleneği: pilav, samsa, mantı, şaşlık, çorba, tandır ekmeği, çay ve tatlılar.
+L: Özbek mutfağı ateş, hamur ve sabırla kurulur. Pilav kazanda, ekmek tandırda, şaşlık közde pişer; her şehir kendi usulünün en iyisi olduğuna inanır.
+## Mutfağın dört temeli
+- **Et:** çoğunlukla koyun ve sığır; at etinden yapılan kazı da sevilir.[^ut-food]
+- **Tahıl:** buğday unu ve pirinç, neredeyse her öğünde vardır.
+- **Sebze ve otlar:** havuç, soğan, nohut, kimyon, taze kişniş.
+- **Süt ürünleri:** katık, ayran ve kurt denen kurutulmuş yoğurt topları.
+## Ne okumak istersiniz
+| Lezzet | Sayfa |
+| Ülkenin simgesi | [Özbek pilavı](k04-01) |
+| Fırın ve tandır hamurları | [Samsa](k04-02) |
+| Buharda pişenler | [Mantı ve hanum](k04-03) |
+| Köz ve kazan | [Şaşlık ve et yemekleri](k04-04) |
+| Şurpa, mastava, lagman | [Çorbalar](k04-05) |
+| Non, patır, katlama | [Ekmek kültürü](k04-06) |
+| Harezm’den Fergana’ya | [Yöresel mutfaklar](k04-07) |
+| Piyola ve navat | [Çay ve tatlılar](k04-08) |
+## Yola çıkmadan bilinmesi iyi olanlar
+Yemekler doyurucu ve yağlıdır; öğle saatinde yenen pilavın ardından sıcak çay içmek bu yüzden âdettir. Pilav lokantaları öğleden sonra kapanabilir, çünkü kazan günde bir kez kurulur. Etsiz beslenenler için salata, sebzeli samsa, kabak mantısı, mercimek ve meyve bulunur; ancak çorbaların suyu genellikle ettendir, sorarak sipariş vermek gerekir. Alerjiniz varsa bunu yerel dilde yazılı taşıyın. Baharat genelde kimyon ve kişniş çevresinde döner; yemekler Güney Asya mutfağı kadar acı değildir, acı sos isteyene ayrıca verilir.
+@en
+T: Uzbek Cuisine: Palov, Samsa, Manti, Bread and Tea Culture
+H: Gastronomy in Uzbekistan
+D: The main dishes, regional differences and table customs of Uzbek cuisine: palov, samsa, manti, shashlik, soups, tandoor bread, tea and sweets.
+L: Uzbek cuisine is built on fire, dough and patience. Pilaf cooks in a cauldron, bread in a clay oven and shashlik over embers, and every city believes its own way is the best.
+## Four foundations of the kitchen
+- **Meat:** mostly lamb and beef; qazi, a sausage of horse meat, is also popular.[^ut-food]
+- **Grains:** wheat flour and rice appear at almost every meal.
+- **Vegetables and herbs:** carrots, onions, chickpeas, cumin and fresh coriander.
+- **Dairy:** qatiq (yoghurt), ayran and qurt, small dried yoghurt balls.
+## What would you like to read
+| Taste | Page |
+| The symbol of the country | [Uzbek palov](k04-01) |
+| Oven and tandoor pastries | [Samsa](k04-02) |
+| Steamed dishes | [Manti and khanum](k04-03) |
+| Embers and cauldron | [Shashlik and meat dishes](k04-04) |
+| Shurpa, mastava, lagman | [Soups](k04-05) |
+| Non, patir, katlama | [Bread culture](k04-06) |
+| From Khorezm to Fergana | [Regional cuisines](k04-07) |
+| Piyola and navvot | [Tea and sweets](k04-08) |
+## Good to know before you go
+The food is filling and rich, which is why hot tea after a midday pilaf is customary. Pilaf restaurants may close in the afternoon because the cauldron is set up once a day. For those who avoid meat there are salads, vegetable samsa, pumpkin manti, pulses and fruit, but soups are usually made with meat stock, so ask before ordering. If you have an allergy, carry a note about it in the local language.
+@ru
+T: Узбекская кухня: плов, самса, манты, лепёшки и чай
+H: Гастрономия Узбекистана
+D: Главные блюда, региональные различия и застольные обычаи узбекской кухни: плов, самса, манты, шашлык, супы, лепёшки, чай и сладости.
+L: Узбекская кухня держится на огне, тесте и терпении. Плов готовят в казане, хлеб — в тандыре, шашлык — на углях, и каждый город уверен, что его способ лучший.
+## Четыре основы кухни
+- **Мясо:** в основном баранина и говядина; любят и казы — колбасу из конины.[^ut-food]
+- **Зерно:** пшеничная мука и рис есть почти в каждой трапезе.
+- **Овощи и травы:** морковь, лук, нут, зира, свежая кинза.
+- **Молочное:** катык, айран и курт — шарики сушёного йогурта.
+## Что почитать
+| Вкус | Страница |
+| Символ страны | [Узбекский плов](k04-01) |
+| Выпечка из печи и тандыра | [Самса](k04-02) |
+| Блюда на пару | [Манты и ханум](k04-03) |
+| Угли и казан | [Шашлык и мясные блюда](k04-04) |
+| Шурпа, мастава, лагман | [Супы](k04-05) |
+| Нон, патыр, катлама | [Хлебная культура](k04-06) |
+| От Хорезма до Ферганы | [Региональные кухни](k04-07) |
+| Пиала и нават | [Чай и сладости](k04-08) |
+## Что полезно знать заранее
+Еда сытная и жирная, поэтому после полуденного плова принято пить горячий чай. Плов-центры могут закрыться после обеда: казан закладывают раз в день. Тем, кто не ест мяса, подойдут салаты, овощная самса, манты с тыквой, бобовые и фрукты, но супы обычно варят на мясном бульоне — уточняйте при заказе. При аллергии держите при себе записку на местном языке. Из специй чаще всего встречаются зира и кориандр; блюда не такие острые, как в Южной Азии, а острый соус подают отдельно.
+@uz
+T: O‘zbek oshxonasi: palov, somsa, manti, non va choy
+H: O‘zbekistonda gastronomiya
+D: O‘zbek oshxonasining asosiy taomlari, hududiy farqlari va dasturxon odati: palov, somsa, manti, kabob, sho‘rva, non, choy va shirinlik.
+L: O‘zbek oshxonasi olov, xamir va sabr ustiga qurilgan. Palov qozonda, non tandirda, kabob cho‘g‘da pishadi, har bir shahar esa o‘z usulini eng yaxshisi deb biladi.
+## Oshxonaning to‘rt asosi
+- **Go‘sht:** asosan qo‘y va mol go‘shti; ot go‘shtidan qilinadigan qazi ham sevib yeyiladi.[^ut-food]
+- **Don:** bug‘doy uni va guruch deyarli har taomda bor.
+- **Sabzavot va ko‘katlar:** sabzi, piyoz, no‘xat, zira, kashnich.
+- **Sut mahsulotlari:** qatiq, ayron va qurt.
+## Nimani o‘qimoqchisiz
+| Ta’m | Sahifa |
+| Yurt ramzi | [O‘zbek palovi](k04-01) |
+| Tandir va pech pishiriqlari | [Somsa](k04-02) |
+| Bug‘da pishganlar | [Manti va xonim](k04-03) |
+| Cho‘g‘ va qozon | [Kabob va go‘shtli taomlar](k04-04) |
+| Sho‘rva, mastava, lag‘mon | [Sho‘rvalar](k04-05) |
+| Non, patir, qatlama | [Non madaniyati](k04-06) |
+| Xorazmdan Farg‘onagacha | [Hududiy oshxonalar](k04-07) |
+| Piyola va novvot | [Choy va shirinliklar](k04-08) |
+## Oldindan bilib qo‘ygan yaxshi
+Taomlar to‘yimli va yog‘li, shu bois tushki palovdan keyin issiq choy ichish odat. Osh markazlari tushdan keyin yopilishi mumkin, chunki qozon kuniga bir marta osiladi. Go‘sht yemaydiganlar uchun salat, sabzavotli somsa, oshqovoqli manti, dukkaklilar va meva bor; ammo sho‘rvalar odatda go‘sht suvida pishadi, buyurtma berishdan oldin so‘rang. Allergiyangiz bo‘lsa, buni mahalliy tilda yozib olib yuring. Ziravorlardan ko‘proq zira va kashnich ishlatiladi; taomlar Janubiy Osiyodagidek achchiq emas, achchiq qayla xohlovchilarga alohida beriladi.
+#k04-01
+checked: 2026-12-25
+rel: k04-06, k04-08, k04-07
+@tr ozbek-pilavi-palov
+T: Özbek Pilavı (Palov): Tarifi, Çeşitleri ve UNESCO Mirası
+H: Özbek Pilavı: Palov
+D: Özbek pilavı nasıl yapılır, zirvak nedir, Semerkant ve Fergana pilavı neden farklıdır? Palov kültürü, malzemesi ve yeme adabı.
+S: Özbek Pilavı (Palov)
+L: Palov, Özbekistan’da bir yemekten fazlasıdır: düğün, bayram, anma ve misafir demektir. UNESCO, palov kültürünü ve geleneğini 2016’da Somut Olmayan Kültürel Miras listesine aldı.[^ich-01166]
+## Türk pilavından farkı
+Türkiye’de pilav çoğunlukla etin yanında gelir. Özbekistan’da ise et, havuç ve pirinç aynı kazanda pişer ve pilav öğünün kendisidir. Tatlandırıcı olarak tereyağı değil, pamuk çekirdeği ya da ayçiçeği yağı ile kuyruk yağı kullanılır.
+## Adım adım pişirme
+- **Yağ:** ağır dökme kazanda iyice kızdırılır.
+- **Zirvak:** soğan ve et kavrulur, kalın çubuklar hâlinde doğranmış havuç eklenir, su konur ve kısık ateşte pişirilir. Pilavın lezzetini bu taban belirler.
+- **Baharat:** kimyon, kurutulmuş kadıntuzluğu (zirk), bazen nohut ve bütün sarımsak.
+- **Pirinç:** yıkanıp ıslatıldıktan sonra zirvağın üstüne yayılır ve karıştırılmaz.
+- **Demleme:** su çekilince pirinç kubbe gibi toplanır, kapak kapatılır ve ateş kısılır.
+## Bölgelere göre pilav
+| Yöre | Belirgin özellik |
+| Fergana Vadisi | Kırmızımsı **devzira** pirinci, bütün sarımsak [^ut-fer] |
+| Hokand | Sarımsak ve acı biber; tatlı malzeme konmaz [^ut-kok] |
+| Semerkant | Katmanlar karıştırılmadan servis edilir [^ut-sam] |
+| Buhara | **Oşi sofi**: bakır kazanda, hafif usul [^ut-buk] |
+Taşkent’te **düğün pilavı** yaygındır; nohut, kuru üzüm ve üzerinde kazı ya da bıldırcın yumurtasıyla sunulur.
+## Rekor bir kazan
+8 Eylül 2017’de Taşkent’te 50 aşçı 7.360 kilogramlık bir pilav pişirdi ve Guinness Dünya Rekoru kırıldı.[^guin-plov]
+## Nasıl yenir
+Pilav büyük bir **lagan**da ortaya gelir. Yanında **açık-çuçuk** denen ince doğranmış domates, soğan ve biber salatası ile yeşil çay bulunur. Elle yemek eski bir gelenektir ama kaşık istemek ayıp sayılmaz. En iyi saat öğle vaktidir: ünlü pilav merkezlerinde kazan çoğu gün öğleden sonra boşalır. Porsiyalar büyüktür; ilk kez deniyorsanız yarım porsiyayla başlayabilirsiniz.
+@en uzbek-palov
+T: Uzbek Palov (Plov): Method, Varieties and UNESCO Heritage
+H: Uzbek Palov: The National Pilaf
+D: How is Uzbek plov cooked, what is zirvak and why do Samarkand and Fergana differ? The culture, ingredients and manners around palov.
+S: Uzbek Palov (Plov)
+L: In Uzbekistan palov is more than a dish. It stands for weddings, holidays, remembrance and guests. In 2016 UNESCO added palov culture and tradition to its list of Intangible Cultural Heritage.[^ich-01166]
+## How it differs from other pilafs
+In many countries pilaf is a side dish. In Uzbekistan meat, carrots and rice cook in the same cauldron and palov is the meal itself. It is made with cottonseed or sunflower oil and often the fat of the sheep’s tail rather than butter.
+## Cooking step by step
+- **Oil:** heated until very hot in a heavy cast-iron cauldron, the qozon.
+- **Zirvak:** onions and meat are browned, carrots cut into thick strips are added, then water, and everything simmers gently. This base decides the flavour.
+- **Spices:** cumin, dried barberries, sometimes chickpeas and whole heads of garlic.
+- **Rice:** washed and soaked, then spread over the zirvak without stirring.
+- **Resting:** once the water is absorbed, the rice is gathered into a dome, covered and left on low heat.
+## Palov by region
+| Area | Distinctive feature |
+| Fergana Valley | Reddish **devzira** rice and whole garlic [^ut-fer] |
+| Kokand | Garlic and hot pepper, never anything sweet [^ut-kok] |
+| Samarkand | Served in layers, not mixed during cooking [^ut-sam] |
+| Bukhara | **Oshi sofi**, a lighter version cooked in a copper cauldron [^ut-buk] |
+In Tashkent **wedding palov** is common, with chickpeas, raisins and slices of qazi or quail eggs on top.
+## A record-breaking cauldron
+On 8 September 2017, 50 chefs in Tashkent cooked 7,360 kilograms of palov and set a Guinness World Record.[^guin-plov]
+## How to eat it
+Palov arrives on a large platter, the **lagan**, to be shared. It comes with **achichuk**, a salad of thinly sliced tomato, onion and pepper, and with green tea. Eating by hand is an old custom, but asking for a spoon is perfectly fine. The best time is midday: at well-known palov centres the cauldron is often empty by the afternoon.
+@ru uzbekskiy-plov
+T: Узбекский плов: как готовят, виды и наследие ЮНЕСКО
+H: Узбекский плов — палов
+D: Как готовят узбекский плов, что такое зирвак и чем самаркандский отличается от ферганского? Культура, продукты и правила застолья.
+S: Узбекский плов
+L: В Узбекистане плов — больше чем блюдо: это свадьба, праздник, поминки и гость в доме. В 2016 году ЮНЕСКО включила культуру и традиции палова в список нематериального культурного наследия.[^ich-01166]
+## Чем он отличается от других
+Во многих странах плов подают на гарнир. Здесь мясо, морковь и рис готовятся в одном казане, и плов — это вся трапеза. Берут не сливочное, а хлопковое или подсолнечное масло, часто вместе с курдючным жиром.
+## Приготовление по шагам
+- **Масло** сильно раскаляют в тяжёлом чугунном казане.
+- **Зирвак:** обжаривают лук и мясо, добавляют морковь толстой соломкой, вливают воду и томят на слабом огне. Эта основа определяет вкус.
+- **Специи:** зира, сушёный барбарис, иногда нут и целые головки чеснока.
+- **Рис** промывают, замачивают и выкладывают поверх зирвака, не перемешивая.
+- **Отдых:** когда вода впитается, рис собирают горкой, накрывают и держат на малом огне.
+## Плов по регионам
+| Местность | Отличительная черта |
+| Ферганская долина | Красноватый рис **девзира** и целый чеснок [^ut-fer] |
+| Коканд | Чеснок и острый перец, ничего сладкого [^ut-kok] |
+| Самарканд | Подают слоями, при готовке не мешают [^ut-sam] |
+| Бухара | **Оши софи** — более лёгкий, в медном казане [^ut-buk] |
+В Ташкенте популярен **свадебный плов** с нутом, изюмом и ломтиками казы или перепелиными яйцами сверху.
+## Рекордный казан
+8 сентября 2017 года 50 поваров приготовили в Ташкенте 7360 килограммов плова и установили рекорд Гиннесса.[^guin-plov]
+## Как его едят
+Плов приносят на большом блюде — **лягане** — для всех. К нему подают **ачичук**, салат из тонко нарезанных помидоров, лука и перца, и зелёный чай. Есть руками — старый обычай, но попросить ложку не стыдно. Лучшее время — полдень: в известных плов-центрах казан после обеда часто уже пуст.
+@uz ozbek-palovi
+T: O‘zbek palovi: tayyorlash usuli, turlari va YuNESKO merosi
+H: O‘zbek palovi
+D: O‘zbek palovi qanday pishiriladi, zirvak nima, Samarqand oshi Farg‘onanikidan nimasi bilan farq qiladi? Palov madaniyati va yeyish odobi.
+S: O‘zbek palovi
+L: O‘zbekistonda palov oddiy taom emas: u to‘y, bayram, xotira va mehmon degani. YuNESKO 2016-yilda palov madaniyati va an’analarini nomoddiy madaniy meros ro‘yxatiga kiritdi.[^ich-01166]
+## Boshqa palovlardan farqi
+Ko‘p mamlakatlarda guruchli taom garnir sifatida beriladi. O‘zbekistonda esa go‘sht, sabzi va guruch bitta qozonda pishadi va palovning o‘zi to‘liq ovqat hisoblanadi. Sariyog‘ emas, paxta yoki kungaboqar yog‘i, ko‘pincha dumba yog‘i ishlatiladi.
+## Pishirish bosqichlari
+- **Yog‘:** og‘ir cho‘yan qozonda yaxshilab qizdiriladi.
+- **Zirvak:** piyoz va go‘sht qovuriladi, yo‘g‘on to‘g‘ralgan sabzi solinadi, suv quyilib, past olovda qaynatiladi. Oshning ta’mini shu asos belgilaydi.
+- **Ziravorlar:** zira, quritilgan zirk, ba’zan no‘xat va butun sarimsoq.
+- **Guruch:** yuvilib, ivitilgach, zirvak ustiga yoyiladi va aralashtirilmaydi.
+- **Damlash:** suvi tortilgach, guruch gumbaz qilib yig‘iladi, usti yopilib, past olovda qoldiriladi.
+## Hududlar bo‘yicha palov
+| Hudud | O‘ziga xos jihati |
+| Farg‘ona vodiysi | Qizg‘ish **devzira** guruchi va butun sarimsoq [^ut-fer] |
+| Qo‘qon | Sarimsoq va achchiq qalampir; shirin narsa solinmaydi [^ut-kok] |
+| Samarqand | Qatlam-qatlam suziladi, pishirishda aralashtirilmaydi [^ut-sam] |
+| Buxoro | **Oshi so‘fi** — mis qozonda pishadigan yengilroq turi [^ut-buk] |
+Toshkentda **to‘y oshi** keng tarqalgan: no‘xat, mayiz bilan pishirilib, ustiga qazi yoki bedana tuxumi qo‘yiladi.
+## Rekord qozon
+2017-yil 8-sentabrda Toshkentda 50 nafar oshpaz 7360 kilogramm palov pishirib, Ginnes rekordini o‘rnatdi.[^guin-plov]
+## Qanday yeyiladi
+Palov katta **lagan**da o‘rtaga qo‘yiladi. Yonida yupqa to‘g‘ralgan pomidor, piyoz va qalampirdan **achchiq-chuchuk** hamda ko‘k choy beriladi. Qo‘lda yeyish eski odat, lekin qoshiq so‘rash uyat emas. Eng yaxshi vaqti — tush payti: mashhur osh markazlarida qozon ko‘pincha tushdan keyin bo‘shab qoladi. Porsiyalar katta bo‘ladi; birinchi marta tatib ko‘rayotgan bo‘lsangiz, yarim porsiyadan boshlang. Ovqatdan keyin muzdek ichimlik o‘rniga issiq ko‘k choy ichish tavsiya qilinadi, chunki yog‘li taom shunda yengilroq hazm bo‘ladi, deb hisoblashadi.
+#k04-02
+checked: 2026-12-25
+rel: k04-03, k04-06, k04-07
+@tr samsa-ve-hamur-isleri
+T: Özbek Samsası: Tandırdan Çıkan Hamur İşi ve Çeşitleri
+H: Samsa ve Geleneksel Hamur İşleri
+D: Samsa nedir, tandıra nasıl yapıştırılır, Cizzak ve Karşı samsası neden farklıdır? Özbek hamur işleri ve sokak lezzetleri rehberi.
+S: Samsa ve Hamur İşleri
+L: Samsa, Özbekistan’da kahvaltıdan akşam atıştırmasına kadar her saatte yenen, içi etli kat kat hamur işidir. En iyisi, tandırın duvarından yeni koparılmış olandır.
+## Hamuru ve içi
+Hamur un, su ve tuzla yoğrulur, incecik açılıp yağlanır ve rulo yapılır. Dilimlenen rulolar yeniden açılınca pişerken yaprak yaprak ayrılır. Geleneksel iç; elle kıyılmış koyun ya da sığır eti, aynı ağırlıkta soğan, biraz kuyruk yağı, kimyon ve karabiberdir. Kıyma makinesi kullanılmaz, çünkü elle kıyılan et suyunu daha iyi tutar.
+## Tandıra yapıştırmak
+Usta, samsanın altını hafifçe ıslatır ve kızgın kil duvara hızla yapıştırır. Üzerine su serpilir, ağız kapatılır. Alt taraf çıtır, üst parlak ve altın renkli olur. Tatmak isteyenler sokakta tezgâhın arkasındaki kuyuya benzer fırını izleyebilir.
+## Çeşitleri
+| Tür | Özelliği |
+| Tandır samsası | Kil fırında, etli ve sulu |
+| Kabaklı samsa | Etsiz, hafif tatlı |
+| Otlu samsa | İlkbaharda yabani otlarla |
+İlkbaharda çobançantası ve ıspanakla yapılan **kök samsa**, mevsimin geldiğini haber verir. Kaşkaderya’da samsa sıcak domates sosuyla sunulur.[^ut-kar]
+## Öteki hamur işleri
+- **Çuçvara:** içi etli küçük mantı; çorbada ya da kızartılarak yenir.
+- **Katlama:** yağda ya da sacda pişen katmanlı ekmek.
+- **Boğirsak:** kızartılmış küçük hamur topları.
+- **Norin:** ince kesilmiş hamur ve soğuk et; uzbekistan.travel onu hamur yemekleri arasında sayar.[^ut-food]
+## Yerken dikkat
+Samsanın içi çok sıcak ve suludur. Yerliler önce bir köşesinden küçük bir ısırık alıp buharını çıkarır. Yanında sirkeli soğan ya da acı sos istenir. Taze olup olmadığını anlamanın en kolay yolu kuyruğa bakmaktır: hızlı dönen tezgâhta ürün beklemez.
+@en samsa-and-pastries
+T: Uzbek Samsa: Tandoor-Baked Pastry and Its Varieties
+H: Samsa and Traditional Pastries of Uzbekistan
+D: What is samsa, how does it stick to the tandoor and why do Jizzakh and Karshi versions differ? A guide to Uzbek pastries and street food.
+S: Samsa and Pastries
+L: Samsa is a layered pastry, usually filled with meat, that people in Uzbekistan eat at any hour from breakfast to a late snack. The best one has just been pulled from the wall of a tandoor.
+## Dough and filling
+The dough of flour, water and salt is rolled very thin, brushed with fat and rolled up. When slices of the roll are flattened again, they separate into leaves as they bake. The classic filling is hand-chopped lamb or beef with the same weight of onion, a little tail fat, cumin and black pepper. Cooks avoid mincers because chopped meat keeps its juices better.
+## Sticking it to the tandoor
+The baker wets the base of the samsa and quickly presses it against the hot clay wall. Water is sprinkled on top and the opening is covered. The base turns crisp and the top becomes glossy and golden. On the street you can often watch this happen in the well-like oven behind the counter.
+## Varieties
+| Type | Character |
+| Tandoor samsa | Baked in a clay oven, meaty and juicy |
+| Pumpkin samsa | Meat-free and slightly sweet |
+| Herb samsa | Made with wild greens in spring |
+In spring, **ko‘k somsa** with shepherd’s purse and spinach announces the season. In Kashkadarya samsa is served with a hot tomato sauce.[^ut-kar]
+## Other dough dishes
+- **Chuchvara:** small meat dumplings, served in broth or fried.
+- **Katlama:** a layered flatbread cooked in oil or on a griddle.
+- **Bo‘g‘irsoq:** small balls of fried dough.
+- **Norin:** finely cut dough with cold meat, which the national tourism site lists among dough dishes.[^ut-food]
+## A tip for eating
+The inside of a samsa is very hot and full of juice. Locals first take a small bite from one corner to let the steam out. Ask for onions in vinegar or a hot sauce on the side. The easiest way to judge freshness is to look at the queue: where the counter turns over quickly, nothing waits.
+@ru samsa-i-vypechka
+T: Узбекская самса: выпечка из тандыра и её разновидности
+H: Самса и традиционная выпечка Узбекистана
+D: Что такое самса, как её лепят к стенке тандыра и чем отличаются джизакская и каршинская? Гид по узбекской выпечке и уличной еде.
+S: Самса и выпечка
+L: Самса — слоёная выпечка, чаще всего с мясом, которую в Узбекистане едят в любое время, от завтрака до позднего перекуса. Лучшая — та, что только что снята со стенки тандыра.
+## Тесто и начинка
+Тесто из муки, воды и соли раскатывают очень тонко, смазывают жиром и сворачивают рулетом. Ломтики рулета снова раскатывают, и при выпечке они расслаиваются. Классическая начинка — рубленая вручную баранина или говядина, столько же лука, немного курдюка, зира и чёрный перец. Мясорубку не используют: рубленое мясо лучше держит сок.
+## Как самсу лепят к тандыру
+Пекарь смачивает донышко и быстро прижимает самсу к раскалённой глиняной стенке. Сверху брызгают водой, отверстие закрывают. Низ становится хрустящим, верх — блестящим и золотистым. На улице за прилавком часто можно увидеть эту печь, похожую на колодец.
+## Разновидности
+| Вид | Особенность |
+| Тандырная | Из глиняной печи, мясная и сочная |
+| С тыквой | Без мяса, чуть сладкая |
+| С зеленью | Весенняя, с дикими травами |
+Весной о сезоне напоминает **кук-самса** с пастушьей сумкой и шпинатом. В Кашкадарье самсу подают с горячим томатным соусом.[^ut-kar]
+## Другие блюда из теста
+- **Чучвара:** маленькие пельмени, в бульоне или жареные.
+- **Катлама:** слоёная лепёшка на масле или на сковороде.
+- **Богирсак:** жареные шарики из теста.
+- **Нарын:** тонко нарезанное тесто с холодным мясом; национальный туристический портал относит его к блюдам из теста.[^ut-food]
+## Как есть
+Внутри самса очень горячая и сочная. Местные сначала откусывают уголок, чтобы вышел пар. Попросите лук в уксусе или острый соус. Свежесть проще всего оценить по очереди: где товар расходится быстро, там он не залёживается.
+@uz somsa-va-xamirli-taomlar
+T: O‘zbek somsasi: tandirda pishadigan pishiriq va turlari
+H: Somsa va an’anaviy xamirli taomlar
+D: Somsa nima, tandirga qanday yopishtiriladi, Jizzax va Qarshi somsasi nimasi bilan farq qiladi? O‘zbek pishiriqlari bo‘yicha qo‘llanma.
+S: Somsa va xamirli taomlar
+L: Somsa — O‘zbekistonda nonushtadan kechki tamaddigacha istalgan paytda yeyiladigan, ko‘pincha go‘shtli qatlama pishiriq. Eng mazalisi — tandir devoridan endigina uzilgani.
+## Xamiri va qiymasi
+Un, suv va tuzdan qorilgan xamir yupqa yoyilib, yog‘ surtiladi va o‘raladi. O‘ramdan kesilgan bo‘laklar qayta yoyilgach, pishganda varaq-varaq bo‘lib ajraladi. An’anaviy qiyma — qo‘lda to‘g‘ralgan qo‘y yoki mol go‘shti, shuncha piyoz, ozgina dumba, zira va murch. Go‘sht maydalagich ishlatilmaydi, chunki to‘g‘ralgan go‘sht suvini yaxshiroq saqlaydi.
+## Tandirga yopishtirish
+Somsapaz somsaning tagini namlab, qizigan loy devorga tez yopishtiradi. Ustiga suv sepilib, og‘zi yopiladi. Tagi qarsildoq, usti yaltiroq va tilla rang bo‘ladi. Ko‘chada peshtaxta ortidagi quduqqa o‘xshash tandirni tomosha qilish mumkin.
+## Turlari
+| Turi | Xususiyati |
+| Tandir somsa | Loy tandirda, go‘shtli va seruv |
+| Qovoq somsa | Go‘shtsiz, biroz shirin |
+| Ko‘kat somsa | Bahorda, yovvoyi ko‘katlar bilan |
+Bahorda jag‘-jag‘ va ismaloqli **ko‘k somsa** fasl kelganini bildiradi. Qashqadaryoda somsa issiq pomidor qaylasi bilan beriladi.[^ut-kar]
+## Boshqa xamirli taomlar
+- **Chuchvara:** kichik go‘shtli taom, sho‘rvada yoki qovurib yeyiladi.
+- **Qatlama:** yog‘da yoki tovada pishadigan qavatli non.
+- **Bo‘g‘irsoq:** yog‘da qovurilgan mayda xamir.
+- **Norin:** mayda kesilgan xamir va sovuq go‘sht; milliy turizm portali uni xamirli taomlar qatorida sanaydi.[^ut-food]
+## Yeyish siri
+Somsaning ichi juda issiq va suvli bo‘ladi. Mahalliylar avval bir burchagidan tishlab, bug‘ini chiqaradi. Yoniga sirkali piyoz yoki achchiq qayla so‘rang. Yangi ekanini bilishning oson yo‘li — navbatga qarash: savdosi tez joyda somsa turib qolmaydi. Qovoqli va ko‘katli turlari go‘sht yemaydiganlar uchun qulay, lekin xamirga hayvon yog‘i surtilgan bo‘lishi mumkin. Shuning uchun sotuvchidan aniqlashtirib oling.

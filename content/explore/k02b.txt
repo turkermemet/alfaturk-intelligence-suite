@@ -1,0 +1,254 @@
+#k02-03
+checked: 2026-12-25
+rel: k12-04, k02-04, k01-04
+@tr turk-dunyasiyla-tarihi-baglar
+T: Özbekistan ve Türk Dünyası: Tarihî ve Kültürel Bağlar
+H: Özbekistan’ın Türk Dünyasıyla Tarihî Bağları
+D: Göktürklerden Karahanlılara, Nevai’den bugüne Özbekistan’ın Türk dünyasıyla ortak tarihi, edebî dili ve kültürel mirası.
+S: Türk Dünyasıyla Tarihî Bağlar
+L: Özbekistan, Türk tarihinin yalnızca bir durağı değil, dil ve edebiyatının biçimlendiği merkezlerden biridir. Bu sayfa ortak geçmişi siyasi olaylardan çok kalıcı izleri üzerinden anlatır.
+## Türk varlığının başlangıcı
+6. yüzyılda Göktürk Kağanlığı batıya doğru genişleyince Soğd şehirleri onun etki alanına girdi. Şehirleri Soğdlar yönetiyor ve ticareti onlar yürütüyordu; askerî ve siyasi üstünlük ise Türk kağanlarındaydı. Bu iş bölümü, yerleşik ve göçebe dünyaların birlikte yaşadığı uzun bir dönemi başlattı.
+## Karahanlılar: dönüm noktası
+Karahanlı Devleti 10. yüzyıldan itibaren Maveraünnehir ile Doğu Türkistan’da hüküm sürdü ve İslam’ı devlet dini olarak benimseyen ilk büyük Türk hanedanlarından biri oldu.[^iran-kar] Hanedan, 10. yüzyılın sonunda Buhara’yı Samanilerden aldı. Buhara’daki ünlü Kalan Minaresi bu dönemin eseridir.[^whc-bukhara]
+Kaşgarlı Mahmud’un sözlüğü ve Yusuf Has Hacib’in “Kutadgu Bilig”’i aynı kültür çevresinde yazıldı. Türkçe böylece yazılı bir devlet ve edebiyat dili kimliği kazandı.
+## Çağatay Türkçesi ve Ali Şir Nevai
+15. yüzyıldan 20. yüzyılın başına kadar Orta Asya’nın ortak edebî dili Çağatay Türkçesiydi. Herat ve Semerkant bu edebiyatın başlıca merkezleriydi; Ali Şir Nevai onu klasik düzeyine ulaştırdı.[^iran-cag] Dil, Osmanlı şairleri arasında da okundu ve örnek alındı. 20. yüzyılda yerini Özbek edebî diline bıraktı.[^iran-cag]
+## Ortak miras bugün nerede yaşar
+- **Dil:** sayılar, akrabalık adları ve günlük sözcüklerde büyük ortaklık.
+- **Sözlü gelenek:** Alpamış destanı ve Nasreddin Hoca fıkraları birçok Türk topluluğunda anlatılır.
+- **Bayram ve sofra:** Nevruz, pilav ve çay ikramı.
+- **Kurumlar:** Türk Devletleri Teşkilatı içindeki iş birliği; ayrıntılar [kültürel bağlar](k12-04) sayfasındadır.
+## Dikkat edilmesi gereken bir ayrım
+“Türk”, “Türki” ve “Türkiye Türkü” aynı anlama gelmez. Özbeklerin ayrı bir dili, edebiyatı ve ulusal kimliği vardır; ayrıca ülkenin kültüründe Soğd ve Tacik mirası da güçlüdür. Ortak kökenden söz ederken bu çeşitliliği tanımak, yerel muhataplarla kurulan iletişimi de kolaylaştırır.
+@en historical-ties-with-the-turkic-world
+T: Uzbekistan and the Turkic World: Historical and Cultural Ties
+H: Uzbekistan’s Historical Ties with the Turkic World
+D: From the Göktürks and Karakhanids to Navoi and today: the shared history, literary language and heritage linking Uzbekistan and the Turkic world.
+S: Ties with the Turkic World
+L: Uzbekistan is more than a stop in Turkic history. It is one of the places where Turkic language and literature took shape. This page follows the shared past through its lasting traces rather than political events.
+## The first Turkic presence
+In the 6th century the Göktürk Khaganate expanded westward and Sogdian cities came under its influence. Sogdians ran the cities and the trade, while Turkic khagans held military and political power. This division of roles opened a long period in which settled and nomadic worlds lived side by side.
+## The Karakhanids: a turning point
+From the 10th century the Karakhanid state ruled Transoxiana and Eastern Turkestan and was among the first major Turkic dynasties to adopt Islam as the religion of state.[^iran-kar] It took Bukhara from the Samanids at the end of that century. The famous Kalyan Minaret in Bukhara dates from Karakhanid times.[^whc-bukhara]
+Mahmud al-Kashgari’s dictionary and Yusuf Khass Hajib’s “Kutadgu Bilig” came out of the same cultural world. With them Turkic became a written language of government and literature.
+## Chagatai and Alisher Navoi
+From the 15th to the early 20th century the shared literary language of Central Asia was Chagatai Turkic. Herat and Samarkand were its main centres, and Alisher Navoi raised it to its classical level.[^iran-cag] Ottoman poets read and imitated it as well. In the 20th century it gave way to modern literary Uzbek.[^iran-cag]
+## Where the shared heritage lives on
+- **Language:** numbers, kinship terms and everyday words overlap widely.
+- **Oral tradition:** the Alpamysh epic and the anecdotes of Nasreddin Hodja are told among many Turkic peoples.
+- **Festivals and food:** Navruz, pilaf and the custom of offering tea.
+- **Institutions:** cooperation within the Organization of Turkic States, described under [cultural ties](k12-04).
+## A distinction worth keeping
+“Turkic” and “Turkish” do not mean the same thing. Uzbeks have their own language, literature and national identity, and the Sogdian and Tajik heritage is also strong in the country’s culture. Recognising this variety makes conversations with local counterparts easier.
+@ru istoricheskie-svyazi-s-tyurkskim-mirom
+T: Узбекистан и тюркский мир: исторические и культурные связи
+H: Исторические связи Узбекистана с тюркским миром
+D: От Тюркского каганата и Караханидов до Навои и наших дней: общая история, литературный язык и наследие Узбекистана и тюркского мира.
+S: Связи с тюркским миром
+L: Узбекистан — не просто одна из остановок в тюркской истории, а место, где складывались тюркский литературный язык и словесность. Страница рассказывает об общем прошлом через его долговечные следы, а не через политические события.
+## Начало тюркского присутствия
+В VI веке Тюркский каганат расширился на запад, и согдийские города попали под его влияние. Городами и торговлей управляли согдийцы, а военная и политическая власть принадлежала тюркским каганам. Так началась долгая эпоха соседства оседлого и кочевого миров.
+## Караханиды — поворотный момент
+С X века государство Караханидов правило Мавераннахром и Восточным Туркестаном; это одна из первых крупных тюркских династий, принявших ислам как государственную религию.[^iran-kar] В конце X века она отняла Бухару у Саманидов. К караханидскому времени относится знаменитый минарет Калян в Бухаре.[^whc-bukhara]
+В том же культурном кругу появились словарь Махмуда Кашгари и «Кутадгу билиг» Юсуфа Баласагуни. Так тюркский стал письменным языком государства и литературы.
+## Чагатайский язык и Алишер Навои
+С XV до начала XX века общим литературным языком Средней Азии был чагатайский тюркский. Главными его центрами были Герат и Самарканд, а до классического уровня его поднял Алишер Навои.[^iran-cag] Навои читали и ему подражали и османские поэты. В XX веке чагатайский уступил место современному узбекскому литературному языку.[^iran-cag]
+## Где общее наследие живёт сегодня
+- **Язык:** числительные, термины родства и бытовая лексика во многом совпадают.
+- **Устная традиция:** эпос «Алпамыш» и анекдоты о Ходже Насреддине известны многим тюркским народам.
+- **Праздники и стол:** Навруз, плов, обычай подавать гостю чай.
+- **Институты:** сотрудничество в Организации тюркских государств; подробнее — на странице [«Культурные связи»](k12-04).
+## Важное различие
+Слова «тюркский» и «турецкий» означают не одно и то же. У узбеков свой язык, литература и национальная идентичность, а в культуре страны сильно также согдийское и таджикское наследие. Уважение к этому разнообразию помогает и в общении с местными партнёрами.
+@uz turkiy-dunyo-bilan-tarixiy-aloqalar
+T: O‘zbekiston va turkiy dunyo: tarixiy va madaniy aloqalar
+H: O‘zbekistonning turkiy dunyo bilan tarixiy aloqalari
+D: Turk xoqonligi va Qoraxoniylardan Navoiygacha va bugungacha: O‘zbekiston bilan turkiy dunyoning mushtarak tarixi, adabiy tili va merosi.
+S: Turkiy dunyo bilan aloqalar
+L: O‘zbekiston turkiy xalqlar tarixidagi oddiy bekat emas, balki turkiy til va adabiyot shakllangan markazlardan biridir. Bu sahifa mushtarak o‘tmishni siyosiy voqealardan ko‘ra saqlanib qolgan izlari orqali hikoya qiladi.
+## Turkiylar davrining boshlanishi
+VI asrda Turk xoqonligi g‘arbga kengaygach, So‘g‘d shaharlari uning ta’sir doirasiga kirdi. Shaharlarni va savdoni so‘g‘dlar boshqargan, harbiy va siyosiy hokimiyat esa turk xoqonlari qo‘lida bo‘lgan. Shu tariqa o‘troq va ko‘chmanchi olam yonma-yon yashagan uzoq davr boshlandi.
+## Qoraxoniylar — burilish nuqtasi
+Qoraxoniylar davlati X asrdan boshlab Movarounnahr va Sharqiy Turkistonda hukm surgan hamda islomni davlat dini sifatida qabul qilgan ilk yirik turkiy sulolalardan biri bo‘lgan.[^iran-kar] X asr oxirida u Buxoroni Somoniylardan tortib oldi. Buxorodagi mashhur Minorai Kalon shu davrga oid.[^whc-bukhara]
+Mahmud Koshg‘ariyning lug‘ati va Yusuf Xos Hojibning “Qutadg‘u bilig” asari ham ana shu madaniy muhitda yaratilgan. Shunday qilib, turkiy til yozma davlat va adabiyot tiliga aylandi.
+## Chig‘atoy tili va Alisher Navoiy
+XV asrdan XX asr boshigacha Markaziy Osiyoning umumiy adabiy tili chig‘atoy turkiysi bo‘lgan. Hirot va Samarqand uning asosiy markazlari edi, Alisher Navoiy esa uni mumtoz darajaga ko‘tardi.[^iran-cag] Navoiyni usmonli shoirlar ham o‘qigan va unga ergashgan. XX asrda bu til o‘rnini hozirgi o‘zbek adabiy tiliga bo‘shatib berdi.[^iran-cag]
+## Mushtarak meros bugun qayerda yashaydi
+- **Til:** sonlar, qarindoshlik atamalari va kundalik so‘zlar ko‘p jihatdan umumiy.
+- **Og‘zaki ijod:** “Alpomish” dostoni va Nasriddin Afandi latifalari ko‘plab turkiy xalqlarda aytiladi.
+- **Bayram va dasturxon:** Navro‘z, palov, mehmonga choy tutish odati.
+- **Tashkilotlar:** Turkiy davlatlar tashkiloti doirasidagi hamkorlik; batafsil [madaniy aloqalar](k12-04) sahifasida.
+## E’tibor berish kerak bo‘lgan farq
+“Turkiy” va “turk” so‘zlari bir ma’noni bildirmaydi. O‘zbeklarning o‘z tili, adabiyoti va milliy o‘zligi bor, mamlakat madaniyatida so‘g‘d va tojik merosi ham kuchli. Umumiy ildizlar haqida gapirganda shu rang-baranglikni e’tirof etish muloqotni ham osonlashtiradi.
+#k02-04
+checked: 2026-12-25
+rel: k02-05, k02-07, k05-04
+@tr tarihi-devletler-ve-hanliklar
+T: Özbekistan’da Kurulan Devletler ve Hanlıklar: Kısa Tarih
+H: Özbekistan Topraklarındaki Tarihî Devletler ve Hanlıklar
+D: Samanilerden Harezmşahlara, Buhara, Hive ve Hokand hanlıklarına: Özbekistan topraklarında kurulan başlıca devletler ve dönemleri.
+S: Tarihî Devletler ve Hanlıklar
+L: Bugünkü Özbekistan’ın sınırları 20. yüzyılda çizildi. Ondan önceki bin yılda aynı şehirler farklı hanedanların başkenti ya da eyaleti oldu; bu sayfa o devletleri sırasıyla tanıtır.
+## Başlıca devletler
+| Devlet | Dönem (yaklaşık) | Merkez |
+| Samaniler | 9–10. yüzyıl | Buhara |
+| Karahanlılar | 10. yüzyıl sonu–13. yüzyıl başı | Semerkant ve Buhara |
+| Harezmşahlar | 11–13. yüzyıl | Gürgenç |
+| Timurlular | 1370–1500 | Semerkant, sonra Herat |
+| Buhara Hanlığı ve Emirliği | 1500–1920 | Buhara |
+| Hive Hanlığı | 1512–1920 | Ürgenç, sonra Hive |
+| Hokand Hanlığı | yaklaşık 1710–1876 | Hokand |
+Timurluların Maveraünnehir’deki egemenliği için 1370–1500 yılları Encyclopaedia Iranica’ya dayanır.[^iran-buk] Hanlıkların başlangıç yılları kaynaktan kaynağa birkaç yıl değişebilir.
+## Samaniler ve Buhara’nın yükselişi
+Samanilerin ilk merkezi Semerkant’tı; İsmail Samani 874’te Buhara’ya vali oldu ve şehir kısa sürede hanedanın yönetim merkezi hâline geldi.[^iran-buk2] Şehirdeki Samani Türbesi, UNESCO’ya göre bütün İslam dünyasında 10. yüzyıl mimarisinin en iyi korunmuş örneğidir.[^whc-bukhara] Farsça edebiyat ve ilim bu dönemde büyük destek gördü.
+## Harezmşahlar ve Moğol istilası
+Harezmşahlar 13. yüzyıl başında bölgenin en güçlü devletiydi. Cengiz Han’ın 1219–1221 seferi bu devleti yıktı; Buhara ve Semerkant ağır tahribat gördü. Sulama düzeninin zarar görmesi, toparlanmayı yavaşlattı.
+## Üç hanlık
+Şeybani Han önderliğindeki göçebe Özbek boyları 1500’de Buhara’yı aldı; şehir 16. yüzyılda Şeybanilerin başkenti oldu.[^iran-buk] Zamanla üç ayrı güç belirdi: Buhara, Hive ve Fergana Vadisi’nde Hokand. Aralarındaki rekabet ortak savunmayı zorlaştırdı.
+19. yüzyılda Rus İmparatorluğu ilerledi. 1868 savaşından sonra Semerkant Rus yönetimine geçti, 1873’te Hive koruma altına alındı, 1876’da Hokand Hanlığı kaldırıldı.[^ham-east] Buhara ve Hive, 1920’ye kadar yerel hükümdarlarıyla varlıklarını sürdürdü.
+## Hanlıklardan kalanlar
+Hokand’daki Hudayar Han Sarayı, Buhara’daki Ark Kalesi ve Hive’deki Köhne Ark, hanlık döneminin yönetim merkezleridir. Üçü de ziyarete açıktır; şehir bilgileri [şehirler ve bölgeler](k05) kategorisinde yer alır.
+@en historical-states-and-khanates
+T: States and Khanates in the History of Uzbekistan: An Overview
+H: Historical States and Khanates on the Territory of Uzbekistan
+D: From the Samanids and Khwarazmshahs to the khanates of Bukhara, Khiva and Kokand: the main states that ruled the lands of today’s Uzbekistan.
+S: Historical States and Khanates
+L: The borders of modern Uzbekistan were drawn in the 20th century. For a thousand years before that, the same cities served as capitals or provinces of different dynasties. This page introduces those states in order.
+## The main states
+| State | Period (approximate) | Centre |
+| Samanids | 9th–10th centuries | Bukhara |
+| Karakhanids | late 10th–early 13th century | Samarkand and Bukhara |
+| Khwarazmshahs | 11th–13th centuries | Gurganj |
+| Timurids | 1370–1500 | Samarkand, later Herat |
+| Khanate and Emirate of Bukhara | 1500–1920 | Bukhara |
+| Khanate of Khiva | 1512–1920 | Urgench, later Khiva |
+| Khanate of Kokand | about 1710–1876 | Kokand |
+The dates 1370–1500 for Timurid rule in Transoxiana follow the Encyclopaedia Iranica.[^iran-buk] Starting years for the khanates vary by a few years between sources.
+## The Samanids and the rise of Bukhara
+The Samanids first ruled from Samarkand; Ismail Samani became governor of Bukhara in 874, and the city soon became the dynasty’s administrative capital.[^iran-buk2] The Samanid mausoleum there is, according to UNESCO, the best surviving example of 10th-century architecture in the whole Muslim world.[^whc-bukhara] Persian literature and scholarship enjoyed strong support in this period.
+## The Khwarazmshahs and the Mongol invasion
+In the early 13th century the Khwarazmshahs ruled the strongest state in the region. Genghis Khan’s campaign of 1219–1221 destroyed it, and Bukhara and Samarkand suffered heavily. Damage to the irrigation system slowed recovery.
+## The three khanates
+Nomadic Uzbek tribes led by Shaybani Khan captured Bukhara in 1500, and in the 16th century the city became the Shaybanid capital.[^iran-buk] In time three separate powers emerged: Bukhara, Khiva and, in the Fergana Valley, Kokand. Rivalry between them made a common defence difficult.
+In the 19th century the Russian Empire advanced. After the war of 1868 Samarkand passed to Russian rule, in 1873 Khiva became a protectorate, and in 1876 the Khanate of Kokand was abolished.[^ham-east] Bukhara and Khiva kept their own rulers until 1920.
+## What remains of the khanates
+Khudoyar Khan’s palace in Kokand, the Ark in Bukhara and the Kunya-Ark in Khiva were the seats of power in the khanate era. All three are open to visitors; for the cities themselves see [cities and regions](k05).
+@ru istoricheskie-gosudarstva-i-khanstva
+T: Государства и ханства в истории Узбекистана: краткий обзор
+H: Исторические государства и ханства на территории Узбекистана
+D: От Саманидов и Хорезмшахов до Бухарского, Хивинского и Кокандского ханств: главные государства на землях современного Узбекистана.
+S: Исторические государства
+L: Границы нынешнего Узбекистана проведены в XX веке. За тысячу лет до этого одни и те же города были столицами или провинциями разных династий; здесь эти государства представлены по порядку.
+## Основные государства
+| Государство | Период (примерно) | Центр |
+| Саманиды | IX–X века | Бухара |
+| Караханиды | конец X — начало XIII века | Самарканд и Бухара |
+| Хорезмшахи | XI–XIII века | Гургандж |
+| Темуриды | 1370–1500 | Самарканд, затем Герат |
+| Бухарское ханство и эмират | 1500–1920 | Бухара |
+| Хивинское ханство | 1512–1920 | Ургенч, затем Хива |
+| Кокандское ханство | около 1710–1876 | Коканд |
+Даты власти Темуридов в Мавераннахре (1370–1500) приведены по «Энциклопедии Ираника».[^iran-buk] Годы основания ханств в разных источниках расходятся на несколько лет.
+## Саманиды и подъём Бухары
+Сначала Саманиды правили из Самарканда; в 874 году Исмаил Самани стал наместником Бухары, и вскоре город превратился в столицу династии.[^iran-buk2] Мавзолей Саманидов в этом городе ЮНЕСКО считает лучшим сохранившимся образцом архитектуры X века во всём мусульманском мире.[^whc-bukhara] Персидская литература и наука пользовались тогда щедрой поддержкой.
+## Хорезмшахи и монгольское нашествие
+В начале XIII века Хорезмшахи владели сильнейшим государством региона. Поход Чингисхана 1219–1221 годов уничтожил его, Бухара и Самарканд были жестоко разорены. Разрушение оросительных систем замедлило восстановление.
+## Три ханства
+В 1500 году кочевые узбекские племена во главе с Шейбани-ханом взяли Бухару, а в XVI веке город стал столицей Шейбанидов.[^iran-buk] Со временем сложились три силы: Бухара, Хива и Коканд в Ферганской долине. Соперничество мешало им защищаться сообща.
+В XIX веке продвигалась Российская империя. После войны 1868 года Самарканд отошёл под русское управление, в 1873 году Хива стала протекторатом, а в 1876-м Кокандское ханство упразднили.[^ham-east] Бухара и Хива сохраняли собственных правителей до 1920 года.
+## Что осталось от ханств
+Дворец Худояр-хана в Коканде, крепость Арк в Бухаре и Куня-Арк в Хиве были резиденциями власти в эпоху ханств. Все три открыты для посещения; о самих городах — в разделе [«Города и регионы»](k05).
+@uz tarixiy-davlatlar-va-xonliklar
+T: O‘zbekiston tarixidagi davlatlar va xonliklar: qisqa sharh
+H: O‘zbekiston hududidagi tarixiy davlatlar va xonliklar
+D: Somoniylar va Xorazmshohlardan Buxoro, Xiva va Qo‘qon xonliklarigacha: O‘zbekiston hududida hukm surgan asosiy davlatlar va davrlar.
+S: Tarixiy davlatlar va xonliklar
+L: Hozirgi O‘zbekiston chegaralari XX asrda belgilangan. Undan oldingi ming yil davomida ayni shu shaharlar turli sulolalarning poytaxti yoki viloyati bo‘lgan; bu sahifada o‘sha davlatlar tartib bilan tanishtiriladi.
+## Asosiy davlatlar
+| Davlat | Davri (taxminan) | Markazi |
+| Somoniylar | IX–X asrlar | Buxoro |
+| Qoraxoniylar | X asr oxiri – XIII asr boshi | Samarqand va Buxoro |
+| Xorazmshohlar | XI–XIII asrlar | Gurganj |
+| Temuriylar | 1370–1500 | Samarqand, keyin Hirot |
+| Buxoro xonligi va amirligi | 1500–1920 | Buxoro |
+| Xiva xonligi | 1512–1920 | Urganch, keyin Xiva |
+| Qo‘qon xonligi | taxminan 1710–1876 | Qo‘qon |
+Temuriylarning Movarounnahrdagi hukmronligi uchun 1370–1500-yillar “Encyclopaedia Iranica”ga asoslangan.[^iran-buk] Xonliklarning boshlanish yillari manbalarda bir necha yilga farq qilishi mumkin.
+## Somoniylar va Buxoroning yuksalishi
+Somoniylar dastlab Samarqanddan boshqargan; 874-yilda Ismoil Somoniy Buxoroga hokim bo‘ldi va shahar tez orada sulolaning poytaxtiga aylandi.[^iran-buk2] Shahardagi Somoniylar maqbarasi YuNESKO fikricha butun musulmon olamida X asr me’morligining eng yaxshi saqlangan namunasidir.[^whc-bukhara] Bu davrda forsiy adabiyot va ilm-fan katta homiylik ko‘rgan.
+## Xorazmshohlar va mo‘g‘ul istilosi
+XIII asr boshida Xorazmshohlar mintaqadagi eng qudratli davlatga ega edi. Chingizxonning 1219–1221-yillardagi yurishi uni yo‘q qildi, Buxoro va Samarqand qattiq vayron bo‘ldi. Sug‘orish tizimiga yetgan zarar tiklanishni sekinlashtirdi.
+## Uch xonlik
+1500-yilda Shayboniyxon boshchiligidagi ko‘chmanchi o‘zbek qabilalari Buxoroni egalladi, XVI asrda shahar Shayboniylar poytaxtiga aylandi.[^iran-buk] Vaqt o‘tib uchta alohida kuch paydo bo‘ldi: Buxoro, Xiva va Farg‘ona vodiysidagi Qo‘qon. O‘zaro raqobat birgalikda himoyalanishni qiyinlashtirdi.
+XIX asrda Rossiya imperiyasi bostirib keldi. 1868-yilgi urushdan so‘ng Samarqand ruslar boshqaruviga o‘tdi, 1873-yilda Xiva protektoratga aylandi, 1876-yilda Qo‘qon xonligi tugatildi.[^ham-east] Buxoro va Xiva 1920-yilgacha o‘z hukmdorlarini saqlab qoldi.
+## Xonliklardan nima qoldi
+Qo‘qondagi Xudoyorxon saroyi, Buxorodagi Ark va Xivadagi Ko‘hna Ark xonliklar davrining hokimiyat markazlari bo‘lgan. Uchalasi ham ziyoratga ochiq; shaharlar haqida [shaharlar va hududlar](k05) bo‘limida o‘qing.
+#k02-05
+checked: 2026-12-25
+img: guremir
+rel: k02-06, k02-08, k05-02
+@tr emir-timur-ve-timurlular-donemi
+T: Emir Timur ve Timurlular Dönemi: Semerkant’ın Altın Çağı
+H: Emir Timur ve Timurlular Dönemi
+D: Emir Timur kimdi, Timurlular Semerkant’a ve sanata ne kattı? Şehrisebz, Registan, Uluğ Bey ve dönemin mirası için dengeli bir anlatım.
+S: Emir Timur ve Timurlular
+L: Emir Timur, Özbekistan’ın ulusal hafızasındaki en önemli tarihî kişiliktir. Kurduğu devlet hem büyük yıkımların hem de Orta Asya’nın en parlak sanat ve bilim döneminin adıdır.
+## Şehrisebz’den Semerkant’a
+Timur, bugünkü Şehrisebz (eski adıyla Keş) yakınlarında dünyaya geldi. 1370’te iktidarı ele aldı ve Semerkant’ı başkent yaptı.[^iran-buk] Doğduğu şehri de ihmal etmedi: 1380’de yapımına başlanan Aksaray’ın dev giriş kapısının kalıntıları bugün hâlâ ayaktadır. UNESCO, Harezm’in fethinden sonra oradan getirilen ustaların bu sarayda çalıştırıldığını aktarır.[^whc-shakh]
+## İki yönlü bir miras
+Timur’un seferleri İran’dan Anadolu’ya, Hindistan’dan Kafkasya’ya uzandı. Birçok şehir ağır yıkım gördü. 1402 Ankara Savaşı’nda Osmanlı padişahı I. Bayezid’i yenmesi, Türkiye’deki tarih anlatısında olumsuz bir yer tutar. Özbekistan’da ise Timur devlet kurucusu ve kültür hamisi olarak anılır. İki bakışın farkında olmak, konuyu konuşurken yanlış anlamaları önler.
+## Semerkant’ın dönüşümü
+Fethedilen ülkelerden gelen mimarlar, çiniciler ve hattatlar Semerkant’ta toplandı. Bibi Hanım Camisi, Şah-ı Zinde türbeleri ve Gur-i Emir bu dönemin eserleridir. UNESCO’ya göre Timurlu ustaların yapıtları İran’daki Safevileri, Hindistan’daki Babürlüleri ve Osmanlı mimarisini etkiledi.[^whc-samarkand]
+## Uluğ Bey ve bilim
+Timur’un torunu Uluğ Bey, hükümdardan çok bilgin olarak tanınır. Semerkant dışındaki bir tepede kurduğu rasathanede hazırlanan yıldız kataloğu, Batlamyus’tan sonraki ilk kapsamlı katalog sayılır.[^mac-ulu] Registan’daki en eski medrese de onun adını taşır. Bilginler için [bilim insanları](k02-06) sayfasına bakın.
+## Dönemin sonu
+Timur’un 1405’teki ölümünden sonra devlet, oğulları ve torunları arasında bölündü. Şahruh Herat’ı, Uluğ Bey Semerkant’ı yönetti. 1500’de Semerkant Şeybanilerin eline geçti. Hanedandan Babür ise güneye çekilip Hindistan’da yeni bir imparatorluğun temelini attı; Andican’da adına bir müze vardır.
+@en amir-temur-and-the-timurid-era
+T: Amir Temur and the Timurid Era: Samarkand’s Golden Age
+H: Amir Temur (Tamerlane) and the Timurid Era
+D: Who Amir Temur was and what the Timurids gave Samarkand, art and science: a balanced account of Shakhrisabz, the Registan and Ulugh Beg.
+S: Amir Temur and the Timurids
+L: Amir Temur, known in the West as Tamerlane, is the most important historical figure in Uzbekistan’s national memory. The state he founded stands for both immense destruction and Central Asia’s most brilliant age of art and science.
+## From Shakhrisabz to Samarkand
+Temur was born near today’s Shakhrisabz, then called Kesh. He took power in 1370 and made Samarkand his capital.[^iran-buk] He did not neglect his birthplace: remains of the giant gateway of the Ak-Saray Palace, begun in 1380, still stand. UNESCO records that artisans brought from Khorezm after its conquest were put to work on the palace.[^whc-shakh]
+## A legacy with two sides
+Temur’s campaigns reached from Iran to Anatolia and from India to the Caucasus, and many cities were devastated. His victory over the Ottoman sultan Bayezid I at Ankara in 1402 gives him a negative place in Turkish historical memory. In Uzbekistan he is remembered as a founder of the state and a patron of culture. Knowing both views helps avoid misunderstandings when the subject comes up.
+## The transformation of Samarkand
+Architects, tile makers and calligraphers from conquered lands gathered in Samarkand. The Bibi-Khanym Mosque, the Shah-i-Zinda mausoleums and Gur-e-Amir belong to this period. According to UNESCO, the work of Timurid masters influenced the Safavids in Persia, the Mughals in India and Ottoman architecture.[^whc-samarkand]
+## Ulugh Beg and science
+Temur’s grandson Ulugh Beg is better known as a scholar than as a ruler. The star catalogue compiled at his observatory on a hill outside Samarkand is regarded as the first comprehensive star catalogue since Ptolemy’s.[^mac-ulu] The oldest madrasah on the Registan also bears his name. For other scholars, see [scholars and heritage](k02-06).
+## The end of the era
+After Temur’s death in 1405 the state was divided among his sons and grandsons. Shah Rukh ruled from Herat and Ulugh Beg from Samarkand. In 1500 Samarkand fell to the Shaybanids. Babur, a prince of the dynasty, withdrew south and laid the foundation of a new empire in India; a museum in Andijan is dedicated to him.
+@ru amir-temur-i-epokha-temuridov
+T: Амир Темур и эпоха Темуридов: золотой век Самарканда
+H: Амир Темур (Тамерлан) и эпоха Темуридов
+D: Кем был Амир Темур и что Темуриды дали Самарканду, искусству и науке: взвешенный рассказ о Шахрисабзе, Регистане и Улугбеке.
+S: Амир Темур и Темуриды
+L: Амир Темур, известный на Западе как Тамерлан, — главная историческая фигура в национальной памяти Узбекистана. Созданное им государство связано и с огромными разрушениями, и с самой блестящей эпохой искусства и науки в Средней Азии.
+## Из Шахрисабза в Самарканд
+Темур родился близ нынешнего Шахрисабза, который тогда назывался Кеш. В 1370 году он пришёл к власти и сделал столицей Самарканд.[^iran-buk] Не забыл он и родной город: до сих пор стоят остатки гигантского портала дворца Ак-Сарай, начатого в 1380 году. По данным ЮНЕСКО, на его строительстве работали мастера, вывезенные из завоёванного Хорезма.[^whc-shakh]
+## Наследие с двумя сторонами
+Походы Темура охватили земли от Ирана до Анатолии и от Индии до Кавказа, многие города были разорены. Победа над османским султаном Баязидом I при Анкаре в 1402 году определила отрицательное отношение к нему в турецкой исторической памяти. В Узбекистане же его чтут как основателя государства и покровителя культуры. Если помнить об обоих взглядах, в разговоре легче избежать недоразумений.
+## Преображение Самарканда
+В Самарканде собрались зодчие, мастера изразцов и каллиграфы из покорённых стран. К этой эпохе относятся мечеть Биби-Ханым, мавзолеи Шахи-Зинда и Гур-Эмир. По оценке ЮНЕСКО, работы темуридских мастеров повлияли на Сефевидов в Персии, Моголов в Индии и на османскую архитектуру.[^whc-samarkand]
+## Улугбек и наука
+Внук Темура Улугбек больше известен как учёный, чем как правитель. Звёздный каталог, составленный в его обсерватории на холме под Самаркандом, считается первым полным каталогом звёзд после Птолемея.[^mac-ulu] Его имя носит и старейшее медресе Регистана. О других учёных — на странице [«Учёные и наследие»](k02-06).
+## Конец эпохи
+После смерти Темура в 1405 году державу поделили сыновья и внуки. Шахрух правил в Герате, Улугбек — в Самарканде. В 1500 году Самарканд взяли Шейбаниды. Представитель династии Бабур ушёл на юг и заложил основу новой империи в Индии; в Андижане ему посвящён музей.
+@uz amir-temur-va-temuriylar-davri
+T: Amir Temur va Temuriylar davri: Samarqandning oltin asri
+H: Amir Temur va Temuriylar davri
+D: Amir Temur kim bo‘lgan, Temuriylar Samarqandga, san’at va ilm-fanga nima bergan? Shahrisabz, Registon va Ulug‘bek haqida xolis hikoya.
+S: Amir Temur va Temuriylar
+L: Amir Temur O‘zbekistonning milliy xotirasidagi eng muhim tarixiy siymodir. U qurgan davlat katta vayronagarchiliklar bilan ham, Markaziy Osiyoda san’at va ilm-fanning eng yorqin davri bilan ham bog‘liq.
+## Shahrisabzdan Samarqandga
+Temur hozirgi Shahrisabz (o‘sha paytdagi Kesh) yaqinida tug‘ilgan. 1370-yilda hokimiyatni qo‘lga olib, Samarqandni poytaxt qildi.[^iran-buk] Ona shahrini ham unutmadi: 1380-yilda qurilishi boshlangan Oqsaroyning ulkan peshtoqi qoldiqlari hamon turibdi. YuNESKO ma’lumotiga ko‘ra, saroy qurilishida Xorazm zabt etilgach keltirilgan ustalar ishlagan.[^whc-shakh]
+## Ikki tomonlama meros
+Temurning yurishlari Erondan Onado‘ligacha, Hindistondan Kavkazgacha yetgan, ko‘p shaharlar vayron bo‘lgan. 1402-yilgi Anqara jangida usmonli sultoni Boyazid I ni yengishi sababli Turkiyadagi tarixiy xotirada unga munosabat salbiy. O‘zbekistonda esa u davlat asoschisi va madaniyat homiysi sifatida e’zozlanadi. Ikkala qarashdan xabardor bo‘lish suhbatda tushunmovchilikning oldini oladi.
+## Samarqandning o‘zgarishi
+Zabt etilgan yurtlardan me’morlar, koshinkorlar va xattotlar Samarqandga to‘plandi. Bibixonim masjidi, Shohi Zinda maqbaralari va Go‘ri Amir shu davr mahsulidir. YuNESKO fikricha, temuriy ustalarning ishlari Erondagi Safaviylarga, Hindistondagi Boburiylarga va usmonli me’morligiga ta’sir ko‘rsatgan.[^whc-samarkand]
+## Ulug‘bek va ilm-fan
+Temurning nabirasi Ulug‘bek hukmdordan ko‘ra olim sifatida mashhur. Samarqand chekkasidagi tepalikda qurdirgan rasadxonasida tuzilgan yulduzlar jadvali Ptolemeydan keyingi birinchi to‘liq katalog hisoblanadi.[^mac-ulu] Registondagi eng qadimgi madrasa ham uning nomi bilan ataladi. Boshqa olimlar haqida [allomalar](k02-06) sahifasida o‘qing.
+## Davr yakuni
+1405-yilda Temur vafot etgach, davlat o‘g‘il va nabiralari o‘rtasida bo‘lindi. Shohrux Hirotda, Ulug‘bek Samarqandda hukm surdi. 1500-yilda Samarqand Shayboniylar qo‘liga o‘tdi. Sulola vakili Bobur esa janubga chekinib, Hindistonda yangi saltanatga asos soldi; Andijonda unga bag‘ishlangan muzey bor.

@@ -1,0 +1,360 @@
+#k09-05
+checked: 2026-12-25
+rel: k05-02, k05-03, k05-04
+@tr ipek-yolu-kultur-turizmi
+T: İpek Yolu Turu: 5, 7 ve 10 Günlük Özbekistan Rotası
+H: İpek Yolu Kültür Turizmi
+D: Taşkent, Semerkant, Buhara ve Hiva’yı kaç günde gezmeli? Özbekistan İpek Yolu için üç örnek rota, tempo önerisi ve dünya mirası listesi.
+S: İpek Yolu Turu
+L: Kervanların aylarca süren yolunu bugün bir haftada izleyebilirsiniz. Bu sayfadaki rotalar şehirleri saymak için değil, her birinde nefes alacak kadar kalmak için hazırlandı.
+## Dünya mirası şehirleri
+Özbekistan’ın dört tarihî şehri UNESCO listesindedir: Hiva’nın iç kalesi [İçan Kale](k05-04), [Buhara’nın tarihî merkezi](k05-03), [Şehrisebz](k05-07) ve [Semerkant](k05-02).[^whc-uz] 2023’te Tacikistan ve Türkmenistan ile ortak **Zerefşan–Karakum Koridoru** da listeye girdi; İpek Yolu’nun bu bölümü dağlardan çöle uzanır.[^whc-silk]
+## Üç örnek rota
+| Süre | Rota | Gece |
+| 5 gün | Taşkent – Semerkant – Buhara – Taşkent | 1 + 2 + 1 |
+| 7 gün | Taşkent – Semerkant – Buhara – Hiva, Ürgenç’ten dönüş | 1 + 2 + 2 + 1 |
+| 10 gün | Yedi günlük rotaya Şehrisebz, Nurata çölü ya da Fergana Vadisi eklenir | esnek |
+Bunlar örnektir; tren ve uçuş saatlerine göre sırayı ters çevirebilirsiniz.
+## Temponuzu kurun
+- Büyük yapıları sabah erken gezin; ışık yumuşak, avlular boştur.
+- Öğle sıcağında müze, çayhane ya da kısa uyku iyi gelir.
+- Registan’a bir kez gündüz, bir kez akşam gidin.
+- Buhara’da bir öğleden sonrayı plansız bırakın; şehir en iyi yürürken anlaşılır.
+## Yapıların arkasındaki insanlar
+Zanaat atölyelerini rotaya ekleyin: Buhara’da altın işleme, Hiva’da ahşap oyma, Semerkant yakınlarında el yapımı kâğıt. Ustaya sorular sorun, küçük bir parça alın. Yerel rehberle geçen iki saat, tek başına okunan bir tabeladan çok daha fazlasını anlatır.
+@en silk-road-cultural-tourism
+T: Silk Road Tour of Uzbekistan: Routes for 5, 7 and 10 Days
+H: Silk Road Cultural Tourism
+D: How many days do Tashkent, Samarkand, Bukhara and Khiva need? Three sample Silk Road routes, advice on pace and the World Heritage list.
+S: The Silk Road Tour
+L: A road that took caravans months can now be followed in a week. The routes on this page are not meant for ticking off cities but for staying long enough in each to catch your breath.
+## World Heritage cities
+Four historic cities of Uzbekistan are on the UNESCO list: [Itchan Kala](k05-04), the inner fortress of Khiva, the [historic centre of Bukhara](k05-03), [Shakhrisabz](k05-07) and [Samarkand](k05-02).[^whc-uz] In 2023 the **Zarafshan–Karakum Corridor**, shared with Tajikistan and Turkmenistan, joined them; this section of the Silk Roads runs from the mountains to the desert.[^whc-silk]
+## Three sample routes
+| Length | Route | Nights |
+| 5 days | Tashkent – Samarkand – Bukhara – Tashkent | 1 + 2 + 1 |
+| 7 days | Tashkent – Samarkand – Bukhara – Khiva, return from Urgench | 1 + 2 + 2 + 1 |
+| 10 days | the seven-day route plus Shakhrisabz, the Nurata desert or the Fergana Valley | flexible |
+These are examples; reverse the order if train and flight times suit you better.
+## Find your pace
+- See the great monuments early in the morning, when the light is soft and the courtyards are empty.
+- At midday choose a museum, a teahouse or a short rest.
+- Visit the Registan twice: once by day and once in the evening.
+- Leave one afternoon in Bukhara without a plan; the city is best understood on foot.
+## The people behind the buildings
+Add craft workshops to the route: gold embroidery in Bukhara, wood carving in Khiva, handmade paper near Samarkand. Ask the master questions and buy something small. Two hours with a local guide will tell you far more than a signboard read alone.
+@ru tur-po-shelkovomu-puti
+T: Тур по Шёлковому пути в Узбекистане: 5, 7 и 10 дней
+H: Культурный туризм по Шёлковому пути
+D: Сколько дней нужно на Ташкент, Самарканд, Бухару и Хиву? Три примера маршрута, советы о темпе и список всемирного наследия.
+S: Тур по Шёлковому пути
+L: Путь, на который у караванов уходили месяцы, сегодня можно пройти за неделю. Эти маршруты нужны не для галочки: в каждом городе есть время остановиться и осмотреться.
+## Города всемирного наследия
+В списке ЮНЕСКО четыре исторических города Узбекистана: [Ичан-Кала](k05-04), внутренняя крепость Хивы, [исторический центр Бухары](k05-03), [Шахрисабз](k05-07) и [Самарканд](k05-02).[^whc-uz] В 2023 году к ним добавился **Зарафшано-Каракумский коридор**, общий с Таджикистаном и Туркменистаном: этот участок Шёлкового пути тянется от гор до пустыни.[^whc-silk]
+## Три примера
+| Срок | Маршрут | Ночи |
+| 5 дней | Ташкент – Самарканд – Бухара – Ташкент | 1 + 2 + 1 |
+| 7 дней | Ташкент – Самарканд – Бухара – Хива, вылет из Ургенча | 1 + 2 + 2 + 1 |
+| 10 дней | тот же путь плюс Шахрисабз, пустыня у Нураты или Ферганская долина | свободно |
+Это примеры: если так удобнее по расписанию, пройдите маршрут в обратном порядке.
+## Выберите темп
+- Главные памятники смотрите рано утром: мягкий свет, пустые дворы.
+- В полдень хороши музей, чайхана или короткий сон.
+- На Регистан сходите дважды, днём и вечером.
+- Оставьте в Бухаре полдня без плана: этот город понимают пешком.
+## Люди за стенами памятников
+Включите в маршрут мастерские: золотое шитьё в Бухаре, резьбу по дереву в Хиве, бумагу ручной работы под Самаркандом. Расспросите мастера, купите небольшую вещь. Два часа с местным гидом расскажут больше, чем табличка у входа.
+@uz ipak-yoli-madaniy-turizmi
+T: Ipak yo‘li sayohati: 5, 7 va 10 kunlik O‘zbekiston yo‘li
+H: Ipak yo‘li madaniy turizmi
+D: Toshkent, Samarqand, Buxoro va Xivaga necha kun kerak? Ipak yo‘li bo‘ylab uchta namuna yo‘nalish, maslahatlar va jahon merosi ro‘yxati.
+S: Ipak yo‘li sayohati
+L: Karvonlar oylab yurgan yo‘lni bugun bir haftada bosib o‘tish mumkin. Bu yo‘nalishlar shaharlarni sanab chiqish uchun emas, har birida bemalol nafas olish uchun tuzilgan.
+## Jahon merosi shaharlari
+O‘zbekistonning to‘rt tarixiy shahri YUNESKO ro‘yxatida: Xivaning ichki qal’asi [Ichan Qal’a](k05-04), [Buxoroning tarixiy markazi](k05-03), [Shahrisabz](k05-07) va [Samarqand](k05-02).[^whc-uz] 2023-yilda Tojikiston va Turkmaniston bilan umumiy **Zarafshon–Qoraqum yo‘lagi** ham qo‘shildi, Ipak yo‘lining bu qismi tog‘dan cho‘lgacha cho‘zilgan.[^whc-silk]
+## Uchta namuna
+| Muddat | Yo‘nalish | Tun |
+| 5 kun | Toshkent – Samarqand – Buxoro – Toshkent | 1 + 2 + 1 |
+| 7 kun | Toshkent – Samarqand – Buxoro – Xiva, Urganchdan qaytish | 1 + 2 + 2 + 1 |
+| 10 kun | shu yo‘lga Shahrisabz, Nurota cho‘li yoki Farg‘ona vodiysi qo‘shiladi | erkin |
+Bular namuna; poyezd va reys vaqtiga qarab teskari tartibda ham yurish mumkin.
+## Sur’atni tanlang
+- Katta obidalarni erta tongda ko‘ring: yorug‘lik mayin, hovlilar bo‘sh bo‘ladi.
+- Peshin issig‘ida muzey, choyxona yoki qisqa dam yaxshi.
+- Registonga ikki marta boring: kunduzi va kechqurun.
+- Buxoroda yarim kunni rejasiz qoldiring, bu shahar piyoda yurganda tushuniladi.
+## Obidalar ortidagi odamlar
+Yo‘nalishga ustaxonalarni qo‘shing: Buxoroda zardo‘zlik, Xivada yog‘och o‘ymakorligi, Samarqand yaqinida qo‘lda qog‘oz tayyorlash. Ustadan so‘rang, kichik buyum xarid qiling. Mahalliy gid bilan o‘tgan ikki soat yolg‘iz o‘qilgan lavhadan ko‘proq narsani aytib beradi.
+#k09-06
+checked: 2026-12-25
+rel: k01-04, k01-05, k05-08
+@tr doga-dag-ve-kirsal-turizm
+T: Özbekistan’da Doğa: Dağlar, Zaamin, Çöl ve Aral Gezisi
+H: Doğa, Dağ ve Kırsal Turizm
+D: Çimgan ve Amirsoy’da kayak, Zaamin’in ardıç ormanları, Aydarkul’da yurt kampı ve Muynak’ta Aral Denizi: Özbekistan’ın doğa rotaları.
+S: Doğa ve Dağ
+L: Medreselerden sonra başka bir Özbekistan başlar: ardıç kokan yamaçlar, tuzlu göller, çadırın üstünde Samanyolu. Taşkent’ten çıkıp iki saat içinde kendinizi dağda bulabilirsiniz.
+## Korunan doğa
+1 Ocak 2026’da korunan alanların toplamı {n:5359.3} bin hektardı; bunun yaklaşık %69’u Karakalpakistan’dadır.[^stat-prot] Ziyaretçiler için öne çıkan yerler arasında Ugam–Çatkal Millî Parkı, Amuderya deltasının nehir ormanları, Nurata dağları ve Aydarkul gölü bulunur.[^ut-eco]
+## Nereye, ne zaman
+| Yer | Ne yapılır | En iyi dönem |
+| Çimgan, Amirsoy | Kayak, teleferik, yürüyüş | Kış; mayıs–ekim |
+| Zaamin | Orman yürüyüşü, serin hava | Haziran–eylül |
+| Aydarkul, Nurata | Yurt kampı, deve, göl | Nisan–mayıs, eylül–ekim |
+| Muynak | Gemi mezarlığı, Aralkum çölü | Mayıs, eylül |
+Zaamin yazın bile serindir; yanınıza kalın bir giysi alın. Yerel sofrada iri Cizzak samsası ve ardıç dalıyla pişen tandır kebabı vardır.[^ut-zaa]
+## Köyde bir gün
+Turizm köylerinde konuklar pilavın ocakta pişmesini izler, hasada katılır, çömlek ya da ipek yapımını görür.[^ut-agro] Bu ziyaretler gösteri değil gerçek hayattır: ev sahibinin işini bölmeyin, fotoğraf için izin isteyin, küçük bir hediye götürün.
+## Dağda ve çölde güvenlik
+Dağda hava bir saatte değişebilir. Tek başınıza işaretsiz yola çıkmayın, dönüş saatinizi birine söyleyin. Çöl için yerel sürücü tutun ve kişi başı günde en az dört litre su hesaplayın. Sınıra yakın bazı bölgeler izin gerektirebilir; bunu tur şirketine önceden sorun. Çöpünüzü yanınızda geri getirin.
+@en nature-mountain-and-rural-tourism
+T: Nature in Uzbekistan: Mountains, Zaamin, Desert and Aral
+H: Nature, Mountain and Rural Tourism
+D: Skiing at Chimgan and Amirsoy, juniper forests in Zaamin, a yurt camp by Lake Aydarkul and the Aral Sea at Muynak: nature routes in Uzbekistan.
+S: Nature and Mountains
+L: Beyond the madrasas another Uzbekistan begins: slopes that smell of juniper, salt lakes, the Milky Way above a tent. Leave Tashkent and within two hours you can be in the mountains.
+## Protected nature
+On 1 January 2026 protected areas covered {n:5359.3} thousand hectares, about 69% of them in Karakalpakstan.[^stat-prot] Places that stand out for visitors include Ugam–Chatkal National Park, the riverside forests of the Amu Darya delta, the Nurata mountains and Lake Aydarkul.[^ut-eco]
+## Where and when
+| Place | What to do | Best season |
+| Chimgan, Amirsoy | skiing, cable car, hiking | winter; May–October |
+| Zaamin | forest walks, cool air | June–September |
+| Aydarkul, Nurata | yurt camp, camels, lake | April–May, September–October |
+| Muynak | ship graveyard, Aralkum desert | May, September |
+Zaamin is cool even in summer, so take something warm. Local tables offer large Jizzakh samsa and tandoor kebab cooked with juniper branches.[^ut-zaa]
+## A day in a village
+In tourist villages guests watch pilaf being cooked over a fire, help with the harvest and see pottery or silk being made.[^ut-agro] This is real life, not a show: do not interrupt your host’s work, ask before taking photographs and bring a small present.
+## Safety in the mountains and the desert
+Mountain weather can change within an hour. Do not set out alone on unmarked paths, and tell someone when you will be back. In the desert hire a local driver and count on at least four litres of water per person a day. Some areas near the border may require a permit; ask the tour company in advance. Bring your rubbish back with you.
+@ru priroda-gory-i-selskiy-turizm
+T: Природа Узбекистана: горы, Зааминский лес, пустыня, Арал
+H: Природный, горный и сельский туризм
+D: Лыжи в Чимгане и Амирсое, арчовые леса Заамина, юрты у Айдаркуля и Аральское море в Муйнаке: природные маршруты Узбекистана.
+S: Природа и горы
+L: За медресе начинается другой Узбекистан: склоны с запахом арчи, солёные озёра, Млечный Путь над юртой. Выехав из Ташкента, уже через два часа можно оказаться в горах.
+## Охраняемая природа
+На 1 января 2026 года охраняемые территории занимали {n:5359.3} тыс. гектаров, примерно 69% из них — в Каракалпакстане.[^stat-prot] Гостям интересны Угам-Чаткальский национальный парк, тугайные леса в дельте Амударьи, горы Нуратау и озеро Айдаркуль.[^ut-eco]
+## Куда и когда
+| Место | Чем заняться | Лучшее время |
+| Чимган, Амирсой | лыжи, канатная дорога, походы | зима; май–октябрь |
+| Заамин | прогулки по лесу, прохлада | июнь–сентябрь |
+| Айдаркуль, Нурата | юрты, верблюды, озеро | апрель–май, сентябрь–октябрь |
+| Муйнак | кладбище кораблей, Аралкум | май, сентябрь |
+В Заамине прохладно даже летом, возьмите тёплую вещь. На столе — крупная джизакская самса и тандыр-кебаб с ветками арчи.[^ut-zaa]
+## День в деревне
+В туристических сёлах гости смотрят, как на очаге готовят плов, помогают собирать урожай, видят работу гончара или ткача.[^ut-agro] Это не спектакль, а обычная жизнь: не отвлекайте хозяев от дел, спрашивайте разрешения на съёмку, привезите небольшой подарок.
+## Безопасность
+Погода в горах меняется за час. Не уходите в одиночку на тропы без разметки и скажите кому-нибудь, когда вернётесь. В пустыню берите местного водителя и не меньше четырёх литров воды на человека в день. Для некоторых мест у границы может понадобиться разрешение, уточните заранее у турфирмы. Мусор увезите с собой.
+@uz tabiat-tog-va-qishloq-turizmi
+T: O‘zbekiston tabiati: tog‘lar, Zomin, cho‘l va Orol safari
+H: Tabiat, tog‘ va qishloq turizmi
+D: Chimyon va Amirsoyda chang‘i, Zominda archazor, Aydarko‘lda o‘tov, Mo‘ynoqda Orol dengizi: O‘zbekistonning tabiat yo‘nalishlari.
+S: Tabiat va tog‘
+L: Madrasalardan narida boshqa O‘zbekiston boshlanadi: archa hidi kelgan yonbag‘irlar, sho‘r ko‘llar, o‘tov ustidagi Somon yo‘li. Toshkentdan chiqib, ikki soatda tog‘ga yetish mumkin.
+## Muhofazadagi tabiat
+2026-yil 1-yanvarda muhofaza qilinadigan hududlar {n:5359.3} ming gektar edi, ularning qariyb 69 foizi Qoraqalpog‘istonda.[^stat-prot] Mehmonlar uchun Ugom-Chotqol milliy bog‘i, Amudaryo deltasidagi to‘qaylar, Nurota tog‘lari va Aydarko‘l qiziqarli.[^ut-eco]
+## Qayerga va qachon
+| Joy | Nima qilish mumkin | Eng yaxshi payt |
+| Chimyon, Amirsoy | chang‘i, osma yo‘l, piyoda sayr | qish; may–oktabr |
+| Zomin | o‘rmon sayri, salqin havo | iyun–sentabr |
+| Aydarko‘l, Nurota | o‘tov, tuya, ko‘l | aprel–may, sentabr–oktabr |
+| Mo‘ynoq | kemalar qabristoni, Orolqum | may, sentabr |
+Zomin yozda ham salqin, issiqroq kiyim oling. Dasturxonda katta Jizzax somsasi va archa shoxi bilan pishgan tandir kabob bo‘ladi.[^ut-zaa]
+## Qishloqda bir kun
+Turizm qishloqlarida mehmon o‘choqda osh damlashni ko‘radi, hosil yig‘ishga qo‘shiladi, kulol yoki ipakchi ishini tomosha qiladi.[^ut-agro] Bu tomosha emas, oddiy hayot: mezbonni ishidan qo‘ymang, suratga ruxsat so‘rang, kichik sovg‘a olib boring.
+## Tog‘ va cho‘lda xavfsizlik
+Tog‘da ob-havo bir soatda o‘zgaradi. Belgisiz yo‘lga yolg‘iz chiqmang, qaytish vaqtingizni kimgadir ayting. Cho‘lga mahalliy haydovchi bilan boring va kishi boshiga kuniga kamida to‘rt litr suv oling. Chegaraga yaqin ayrim joylar uchun ruxsat kerak bo‘lishi mumkin, sayyohlik firmasidan oldindan so‘rang. Chiqindini o‘zingiz bilan olib keting.
+#k09-07
+checked: 2026-12-25
+rel: k05-01, k02-08, k09-05
+@tr muzeler-ve-kulturel-rotalar
+T: Özbekistan Müzeleri: Taşkent’ten Savitsky’ye Rota
+H: Müze, Tarihî Yapı ve Kültürel Rotalar
+D: Özbekistan’ın görülmeye değer müzeleri hangileri, Savitsky koleksiyonu neden önemli, konuya göre üç kültür rotası ve ziyaret ipuçları.
+S: Müze ve Yapılar
+L: Özbekistan’da 400’den fazla müze ve 7.000’den fazla kültürel miras nesnesi vardır.[^ut-cult] Hepsini görmek mümkün değil, zaten gerekmez. İlgi alanınızı seçin, rota kendini gösterir.
+## Başlıca müzeler
+| Müze | Şehir | Ne için gidilir |
+| Özbekistan Tarihi Devlet Müzesi | Taşkent | Tarih öncesinden bugüne |
+| Güzel Sanatlar Devlet Müzesi | Taşkent | Resim ve heykel |
+| Uygulamalı Sanatlar Müzesi | Taşkent | Seramik, nakış, ahşap |
+| Timurlular Tarihi Müzesi | Taşkent | Timurlu dönemi |
+| Savitsky Sanat Müzesi | Nukus | Avangart ve Karakalpak sanatı |
+Liste ulusal turizm sitesinin öne çıkardığı kurumlara dayanır.[^ut-cult]
+## Üç konu, üç rota
+- **Gökyüzü ve bilim:** Semerkant’ta Uluğ Bey Rasathanesi, ardından [Orta Çağ bilginleri](k03-06) sayfası.
+- **Budist miras:** Termiz çevresindeki eski manastır kalıntıları ve yerel arkeoloji müzesi.[^ut-ter]
+- **Modern şehir:** Taşkent metrosu istasyonları, 20. yüzyıl yapıları ve Çorsu Pazarı. Turizm sitesi metroyu “sanat galerisi” olarak anlatır.[^ut-tips]
+## Bir yapıya nasıl bakmalı
+Önce uzaktan bütün cepheyi görün. Sonra portala yaklaşın: yazı kuşağı, geometrik desen ve renk size dönemi anlatır. En son avluya geçip hücrelere, ağaca ve sessizliğe bakın. Parlak görünen çininin bir bölümü sonraki onarımlardan kalmıştır; rehberinize hangisinin özgün olduğunu sorun.
+## Pratik bilgiler
+Pek çok müze haftada bir gün kapalıdır ve günler müzeye göre değişir; gitmeden arayın. Fotoğraf için ayrı ücret alınabilir. Nukus’a yalnız Savitsky için gidiyorsanız bir gece kalın ve ertesi gün eski kaleleri ekleyin.
+@en museums-and-cultural-routes
+T: Museums in Uzbekistan: From Tashkent to the Savitsky
+H: Museums, Historic Buildings and Cultural Routes
+D: Which museums in Uzbekistan are worth your time, why the Savitsky collection matters, three routes by theme and tips for visiting.
+S: Museums and Monuments
+L: Uzbekistan has more than 400 museums and over 7,000 objects of cultural heritage.[^ut-cult] Nobody can see them all, and nobody needs to. Choose what interests you and the route will follow.
+## Main museums
+| Museum | City | Why go |
+| State Museum of the History of Uzbekistan | Tashkent | from prehistory to today |
+| State Museum of Arts | Tashkent | painting and sculpture |
+| Museum of Applied Arts | Tashkent | ceramics, embroidery, wood |
+| Museum of the History of the Timurids | Tashkent | the Timurid period |
+| Savitsky Museum of Art | Nukus | avant-garde and Karakalpak art |
+The list is based on institutions highlighted by the national tourism site.[^ut-cult]
+## Three themes, three routes
+- **Sky and science:** Ulugh Beg’s observatory in Samarkand, then our page on [medieval scholars](k03-06).
+- **Buddhist heritage:** the remains of old monasteries around Termez and the local archaeological museum.[^ut-ter]
+- **The modern city:** Tashkent metro stations, twentieth-century buildings and Chorsu Bazaar. The tourism site calls the metro an “art gallery”.[^ut-tips]
+## How to look at a building
+First take in the whole façade from a distance. Then go up to the portal: the band of writing, the geometric pattern and the colour will tell you the period. Finally step into the courtyard and look at the cells, the tree and the silence. Some of the bright tilework comes from later restoration, so ask your guide which part is original.
+## Practical points
+Many museums close one day a week, and the day varies, so call before you go. There may be a separate charge for photography. If you travel to Nukus only for the Savitsky, stay a night and add the ancient fortresses the next day.
+@ru muzei-i-kulturnye-marshruty
+T: Музеи Узбекистана: от Ташкента до музея Савицкого
+H: Музеи, памятники и культурные маршруты
+D: Какие музеи Узбекистана стоит увидеть, чем важна коллекция Савицкого, три маршрута по темам и советы для посещения.
+S: Музеи и памятники
+L: В Узбекистане больше 400 музеев и свыше 7000 объектов культурного наследия.[^ut-cult] Увидеть всё невозможно, да и не нужно. Выберите тему, и маршрут сложится сам.
+## Главные музеи
+| Музей | Город | Зачем идти |
+| Государственный музей истории Узбекистана | Ташкент | от древности до наших дней |
+| Государственный музей искусств | Ташкент | живопись и скульптура |
+| Музей прикладного искусства | Ташкент | керамика, вышивка, дерево |
+| Музей истории Темуридов | Ташкент | эпоха Темуридов |
+| Музей искусств имени Савицкого | Нукус | авангард и каракалпакское искусство |
+Список основан на том, что выделяет национальный туристический портал.[^ut-cult]
+## Три темы — три маршрута
+- **Небо и наука:** обсерватория Улугбека в Самарканде, а затем страница о [средневековых учёных](k03-06).
+- **Буддийское наследие:** остатки монастырей вокруг Термеза и местный археологический музей.[^ut-ter]
+- **Современный город:** станции ташкентского метро, здания XX века и базар Чорсу. Туристический портал называет метро «художественной галереей».[^ut-tips]
+## Как смотреть на памятник
+Сначала окиньте взглядом весь фасад издалека. Потом подойдите к порталу: полоса надписей, геометрический узор и цвет подскажут эпоху. И только затем войдите во двор, к кельям, дереву и тишине. Часть ярких изразцов появилась при поздней реставрации, спросите гида, что здесь подлинное.
+## Практические советы
+Многие музеи закрыты один день в неделю, и дни у всех разные, поэтому позвоните заранее. За съёмку могут взять отдельную плату. Если едете в Нукус только ради музея Савицкого, останьтесь на ночь и на следующий день посмотрите древние крепости.
+@uz muzeylar-va-madaniy-yonalishlar
+T: O‘zbekiston muzeylari: Toshkentdan Savitskiy muzeyigacha
+H: Muzeylar, obidalar va madaniy yo‘nalishlar
+D: O‘zbekistonda qaysi muzeylarni ko‘rish kerak, Savitskiy to‘plami nega muhim, mavzu bo‘yicha uchta yo‘nalish va foydali maslahatlar.
+S: Muzey va obidalar
+L: O‘zbekistonda 400 dan ortiq muzey va 7000 dan ortiq madaniy meros obyekti bor.[^ut-cult] Hammasini ko‘rishning iloji ham, hojati ham yo‘q. Qiziqqan mavzuni tanlang, yo‘nalish o‘zi chiqadi.
+## Asosiy muzeylar
+| Muzey | Shahar | Nima uchun boriladi |
+| O‘zbekiston tarixi davlat muzeyi | Toshkent | qadimdan bugungacha |
+| Davlat san’at muzeyi | Toshkent | rangtasvir va haykal |
+| Amaliy san’at muzeyi | Toshkent | kulolchilik, kashta, yog‘och |
+| Temuriylar tarixi muzeyi | Toshkent | Temuriylar davri |
+| Savitskiy nomidagi san’at muzeyi | Nukus | avangard va qoraqalpoq san’ati |
+Ro‘yxat milliy turizm portali ajratib ko‘rsatgan muzeylarga asoslangan.[^ut-cult]
+## Uch mavzu, uch yo‘l
+- **Osmon va ilm:** Samarqanddagi Ulug‘bek rasadxonasi, so‘ng [o‘rta asr olimlari](k03-06) sahifasi.
+- **Budda merosi:** Termiz atrofidagi qadimgi ibodatxona qoldiqlari va arxeologiya muzeyi.[^ut-ter]
+- **Zamonaviy shahar:** Toshkent metrosi bekatlari, XX asr binolari va Chorsu bozori. Turizm portali metroni “san’at galereyasi” deb ataydi.[^ut-tips]
+## Obidaga qanday qarash kerak
+Avval uzoqdan butun peshtoqni ko‘ring. Keyin yaqinlashing: yozuv, girih naqshi va rang davrini aytib turadi. Oxirida hovliga kirib, hujralar, daraxt va sukunatga qarang. Yorqin koshinlarning bir qismi keyingi ta’mirda qo‘yilgan, qaysi biri asl ekanini giddan so‘rang.
+## Amaliy maslahat
+Ko‘p muzeylar haftada bir kun yopiq, kuni har birida har xil, oldindan qo‘ng‘iroq qiling. Suratga olish uchun alohida pul so‘ralishi mumkin. Nukusga faqat Savitskiy muzeyi uchun borsangiz, bir kecha qoling va ertasiga qadimgi qal’alarni ko‘ring.
+#k09-08
+checked: 2026-12-25
+rel: k08-08, k02-07, k09-01
+@tr guvenlik-kurallar-ve-ziyaret-adabi
+T: Özbekistan’da Güvenlik ve Adap: Neye Dikkat Etmeli?
+H: Seyahat Güvenliği, Yerel Kurallar ve Ziyaret Adabı
+D: Özbekistan güvenli mi, neler yasak, camide nasıl giyinilir, fotoğraf çekmek serbest mi, dolandırıcılıktan nasıl korunulur? Kısa ve pratik rehber.
+S: Güvenlik ve Adap
+L: Özbekistan’da akşam yürüyüşü yapmak çoğu ziyaretçi için şaşırtıcı ölçüde rahattır. Yine de birkaç kuralı bilmek sizi cezadan, birkaç nezaket sözü de mahcubiyetten korur.
+## Kurallar
+| Konu | Kural |
+| Alkol | Kamuya açık yerlerde içmek yasak |
+| Sigara | Yalnız ayrılmış alanlarda; sokak, park ve durakta ceza var |
+| Kayıt | Üç iş günü içinde[^lex-reg] |
+| Drone | Ülkeye getirmek yasak[^ita-bus] |
+| Alkollü araç kullanma | Yasak |
+Alkol ve sigara kuralları ulusal turizm sitesinde de hatırlatılır.[^ut-tips]
+## Cami ve türbede
+İbadet saatleri dışında gidin, şort ve kolsuz giysi giymeyin; kadınlar başlarını örter. Namaz sırasında fotoğraf çekilmez.[^ut-tips] Türbede yüksek sesle konuşmayın, dua edenin önünden geçmeyin. Ayakkabınızı çıkarmanız gereken yer eşikten bellidir.
+## Fotoğraf
+İnsanları çekmeden önce izin isteyin; çoğu gülümseyerek kabul eder.[^ut-tips] Askerî tesislerin, sınır kapılarının ve güvenlik noktalarının fotoğrafını çekmeyin.
+## Sık görülen küçük sorunlar
+- Fiyatı sorulmadan binilen taksi en yaygın tartışma nedenidir.
+- Döviz yalnız banka ve resmî büroda bozdurulur, sokakta değil.
+- Kalabalık pazarda telefonunuzu ön cebinizde tutun.
+- Karşıdan karşıya geçerken yeşil ışıkta da sağa sola bakın.
+## Yardım
+Kalabalık yerlerde polis noktaları bulunur ve turizm polisi yabancılara yardım eder; polis 102, ambulans 103’tür.[^ut-tips] Turizm çağrı merkezi 1173 numarasındadır.[^ut-cult] Pasaportunuzu kaybederseniz önce polise tutanak tutturun, sonra büyükelçiliğinize gidin.
+@en safety-rules-and-etiquette
+T: Is Uzbekistan Safe? Local Rules and Visitor Etiquette
+H: Travel Safety, Local Rules and Visitor Etiquette
+D: Is Uzbekistan safe, what is forbidden, how to dress in a mosque, may you take photographs and how to avoid small scams? A short practical guide.
+S: Safety and Etiquette
+L: For most visitors an evening walk in Uzbekistan is surprisingly relaxed. Still, knowing a few rules will save you a fine, and a few polite words will save you embarrassment.
+## The rules
+| Subject | Rule |
+| Alcohol | drinking in public places is prohibited |
+| Smoking | only in marked areas; fines in streets, parks and at stops |
+| Registration | within three working days[^lex-reg] |
+| Drones | bringing one into the country is prohibited[^ita-bus] |
+| Drinking and driving | prohibited |
+The national tourism site also reminds visitors of the rules on alcohol and smoking.[^ut-tips]
+## In mosques and shrines
+Go outside prayer times and avoid shorts and sleeveless clothes; women cover their heads. No photographs are taken during prayer.[^ut-tips] At a shrine keep your voice low and do not walk in front of someone who is praying. The threshold shows where shoes come off.
+## Photography
+Ask before you photograph people; most agree with a smile.[^ut-tips] Do not photograph military sites, border crossings or security posts.
+## Common small problems
+- A taxi taken without asking the price is the most frequent cause of arguments.
+- Change money only at banks and official offices, never in the street.
+- In a crowded bazaar keep your phone in a front pocket.
+- Look both ways when crossing, even on a green light.
+## Getting help
+There are police posts in busy places, and the tourist police assist foreigners; the police number is 102 and the ambulance 103.[^ut-tips] The tourism call centre answers on 1173.[^ut-cult] If you lose your passport, get a police report first and then go to your embassy.
+@ru bezopasnost-pravila-i-etiket
+T: Безопасно ли в Узбекистане: правила и этикет для гостей
+H: Безопасность, местные правила и этикет
+D: Безопасно ли в Узбекистане, что запрещено, как одеться в мечеть, можно ли фотографировать людей и как избежать мелкого обмана.
+S: Безопасность и этикет
+L: Вечерняя прогулка в Узбекистане для большинства гостей на удивление спокойна. Но знание нескольких правил убережёт от штрафа, а пара вежливых слов — от неловкости.
+## Правила
+| Тема | Правило |
+| Алкоголь | пить в общественных местах запрещено |
+| Курение | только в отведённых местах; на улице, в парке и на остановке — штраф |
+| Регистрация | в течение трёх рабочих дней[^lex-reg] |
+| Дроны | ввоз в страну запрещён[^ita-bus] |
+| Алкоголь за рулём | запрещён |
+О правилах, связанных с алкоголем и курением, напоминает и национальный туристический портал.[^ut-tips]
+## В мечети и мавзолее
+Приходите вне времени молитвы, не надевайте шорты и майки; женщины покрывают голову. Во время намаза не снимают.[^ut-tips] В мавзолее говорите тихо и не проходите перед молящимся. Где снять обувь, видно по порогу.
+## Фотографии
+Прежде чем снимать людей, спросите разрешения: почти все соглашаются с улыбкой.[^ut-tips] Не фотографируйте военные объекты, пограничные переходы и посты охраны.
+## Частые мелкие неприятности
+- Чаще всего спорят из-за такси, в которое сели, не спросив цену.
+- Меняйте деньги только в банке и официальном обменном пункте, не на улице.
+- На людном базаре держите телефон в переднем кармане.
+- Переходя дорогу, смотрите по сторонам даже на зелёный свет.
+## Где искать помощь
+В людных местах есть посты полиции, иностранцам помогает туристическая полиция; телефон полиции 102, скорой 103.[^ut-tips] Туристический колл-центр отвечает по номеру 1173.[^ut-cult] Потеряли паспорт — сначала получите справку в полиции, затем идите в посольство.
+@uz xavfsizlik-qoidalar-va-odob
+T: O‘zbekistonda xavfsizlik: qoidalar va mehmon odobi
+H: Sayohat xavfsizligi, mahalliy qoidalar va odob
+D: O‘zbekiston xavfsizmi, nima taqiqlangan, masjidga qanday kiyinib boriladi, odamlarni suratga olish mumkinmi, mayda firibdan qanday saqlanish kerak?
+S: Xavfsizlik va odob
+L: O‘zbekistonda kechki sayr ko‘pchilik mehmon uchun kutilganidan ham xotirjam o‘tadi. Shunday bo‘lsa-da, bir necha qoidani bilish jarimadan, ikki og‘iz shirin so‘z esa xijolatdan saqlaydi.
+## Qoidalar
+| Mavzu | Qoida |
+| Spirtli ichimlik | jamoat joyida ichish taqiqlangan |
+| Chekish | faqat ajratilgan joyda; ko‘cha, bog‘ va bekatda jarima bor |
+| Ro‘yxat | uch ish kuni ichida[^lex-reg] |
+| Dron | olib kirish taqiqlangan[^ita-bus] |
+| Mast holda mashina haydash | taqiqlangan |
+Ichimlik va chekish qoidalarini milliy turizm portali ham eslatib turadi.[^ut-tips]
+## Masjid va ziyoratgohda
+Namoz vaqtidan tashqari boring, shorti va yengsiz kiyim kiymang; ayollar boshini yopadi. Namoz paytida suratga olinmaydi.[^ut-tips] Ziyoratgohda past ovozda gapiring, duo qilayotgan kishi oldidan o‘tmang. Oyoq kiyimni qayerda yechish ostonadan bilinadi.
+## Suratga olish
+Odamlarni suratga olishdan oldin ruxsat so‘rang, ko‘pchilik jilmayib rozi bo‘ladi.[^ut-tips] Harbiy obyekt, chegara posti va qo‘riqlanadigan joylarni suratga olmang.
+## Ko‘p uchraydigan mayda muammolar
+- Narxi so‘ralmay o‘tirilgan taksi eng ko‘p tortishuvga sabab bo‘ladi.
+- Pulni faqat bank yoki rasmiy shoxobchada almashtiring, ko‘chada emas.
+- Gavjum bozorda telefonni oldingi cho‘ntakda saqlang.
+- Yo‘ldan yashil chiroqda ham ikki tomonga qarab o‘ting.
+## Yordam
+Gavjum joylarda ichki ishlar postlari bor, chet elliklarga turizm politsiyasi yordam beradi; politsiya 102, tez yordam 103.[^ut-tips] Turizm qo‘ng‘iroq markazi — 1173.[^ut-cult] Pasport yo‘qolsa, avval politsiyadan ma’lumotnoma oling, keyin elchixonangizga boring.

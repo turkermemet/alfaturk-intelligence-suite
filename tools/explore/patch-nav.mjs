@@ -1,0 +1,29 @@
+// Mevcut sayfalarin ortak menusune tek bir oge ekler. Tekrar calistirilabilir; --remove geri alir.
+// Kullanim: node patch-nav.mjs <kaynak kok> [hedef kok] [--remove]
+import fs from 'node:fs'; import path from 'node:path';
+import { LANGS, MENU, SUBMENU, CATS, hubUrl, catUrl } from './routes.mjs';
+const li = (l) => CATS.map((c) => `<li><a href="${catUrl(l, c)}">${c[l][1]}</a></li>`).join('');
+export const inner = (l) => `<li class="has-sub sub-explore"><a href="${hubUrl(l)}" aria-haspopup="true" aria-expanded="false">${MENU[l]}</a><ul class="submenu">${li(l)}</ul></li>`;
+export const home = (l) => `<li class="hx-has"><a href="${hubUrl(l)}">${MENU[l]}</a><button type="button" class="hx-subbtn" aria-expanded="false" aria-controls="hx-sub-explore" aria-label="${SUBMENU[l]}"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2"/></svg></button><ul class="hx-sub" id="hx-sub-explore">${li(l)}</ul></li>`;
+// Ana sayfa: 10 oge sigmadigi genislikte mevcut hamburger duzeni kullanilir (dile gore, mevcut <link media> + data-navbp duzeni)
+const BP = { tr: 1200, en: 1260, uz: 1310, ru: 1320 }; const BP0 = 1180, V0 = 28, V1 = 29;
+const bp = (s, l, rm) => { const [a, b, x, y] = rm ? [BP[l], BP0, V1, V0] : [BP0, BP[l], V0, V1];
+  return s.replace(`data-navbp="${a}"`, `data-navbp="${b}"`).replace(`home-v3-nav.css?v=${x}" media="(min-width:${a}px)"`, `home-v3-nav.css?v=${y}" media="(min-width:${b}px)"`); };
+const RX = /<li class="has-sub sub-explore">.*?<\/ul><\/li>|<li class="hx-has"><a href="[^"]*">[^<]*<\/a><button[^>]*aria-controls="hx-sub-explore".*?<\/ul><\/li>/s;
+export function patch(s, l, remove = false) {
+  s = s.replace(RX, ''); if (remove) return bp(s, l, true);
+  const a = s.indexOf(`<li class="has-sub sub-mobile"><a href="/${l}/reports/"`);
+  if (a > 0) return s.slice(0, a) + inner(l) + s.slice(a);
+  const m = s.match(new RegExp(`<li class="hx-has"><a href="/${l}/reports/"`));
+  return m ? bp(s.slice(0, m.index) + home(l) + s.slice(m.index), l, false) : s;
+}
+if (process.argv[1]?.endsWith('patch-nav.mjs')) {
+  const [src, dst = src] = process.argv.slice(2).filter((x) => !x.startsWith('--')); const rm = process.argv.includes('--remove');
+  let n = 0; const miss = [];
+  for (const l of LANGS) for (const f of fs.readdirSync(path.join(src, l), { recursive: true })) {
+    if (!String(f).endsWith('.html')) continue; const p = path.join(l, String(f)); const s = fs.readFileSync(path.join(src, p), 'utf8');
+    const o = patch(s, l, rm); if (o === s && !rm) { miss.push(p); continue; }
+    fs.mkdirSync(path.dirname(path.join(dst, p)), { recursive: true }); fs.writeFileSync(path.join(dst, p), o); n++;
+  }
+  console.log(`menu: ${n} sayfa, eklenemeyen ${miss.length}`, miss.slice(0, 10));
+}

@@ -1,0 +1,295 @@
+#k05-03
+checked: 2026-12-25
+img: poikalon
+rel: k02-02, k02-08, k01-07
+@t buh
+{region} | {center} | {pop26} | {area}
+{buxo} | {c-buxo} | 2117.2 | 40.3
+{navo} | {c-navo} | 1118.5 | 110.99
+@tr buhara-ve-nevai
+T: Buhara ve Nevai Rehberi: Eski Şehir, Çöl ve Altın Madenleri
+H: Buhara ve Nevai Bölgeleri
+D: Buhara’da görülecek yapılar, Nevai’de Sarmışsay kaya resimleri ve madencilik: iki bölgenin tarihi, doğası, ekonomisi ve gezi önerileri.
+S: Buhara ve Nevai
+L: Buhara, Orta Asya’nın ortaçağ şehir dokusunu en bütün hâliyle koruyan yerdir. Komşusu Nevai ise genç bir sanayi şehri, geniş çöller ve ülkenin altın üretimiyle bambaşka bir yüz gösterir.
+## Kısa bilgi
+{{buh}}
+Nüfus bin kişi, yüzölçümü bin km²’dir.[^stat-pop][^ut-regions] Nevai, ülkenin en geniş ama en seyrek nüfuslu vilayetlerinden biridir.
+## Buhara: yürüyerek gezilen şehir
+Buhara’nın tarihî merkezi 1993’ten beri UNESCO Dünya Mirası Listesi’ndedir. Şehir iki bin yıldan eskidir ve 9–16. yüzyıllar arasında 200’den fazla cami ile 100’den fazla medreseye ev sahipliği yapmıştır.[^whc-bukhara]
+- **Poi-Kalan:** minare, cami ve Mir Arap Medresesi
+- **Samani Türbesi:** 10. yüzyıldan kalma tuğla işçiliği
+- **Ark:** emirlerin kalesi
+- **Lebi Havuz:** akşam yemeği için en güzel meydan
+- **Ticaret kubbeleri:** zanaatkâr dükkânları
+- **Magoki Attari:** şehrin en eski camilerinden biri
+Yapıların çoğu birbirine yürüme mesafesindedir. İki gün hem anıtlara hem de atölyelere yeter. Şehir dışında Bahaeddin Nakşibend külliyesi ve emirlerin yazlık sarayı Sitorai Mohi Hosa görülebilir.
+## Nevai: taş, çöl ve maden
+Nevai 20. yüzyılda kurulmuş genç bir şehirdir.[^ut-nav] Bölgede Rabat-ı Melik kervansarayının anıtsal kapısı, Sarmışsay vadisinin binlerce yıllık kaya resimleri ve Nurata’daki kutsal su kaynağı gezilir. Nurata ayrıca suzani nakışıyla tanınır.
+Ekonominin temeli madenciliktir: Muruntav altın yatağı, uranyum işletmeleri ve kimya tesisleri buradadır. Altın, ülkenin dış satımında belirleyici bir kalemdir; ayrıntılar [doğal kaynaklar](k01-07) sayfasındadır.[^ita-min]
+## Gezi önerisi
+Buhara’dan Nurata’ya giden yolda çöl manzarası, yurt kampı ve Aydarkul Gölü aynı güne sığar. Yaz ortasında öğle sıcağından kaçınmak için nisan–mayıs ve eylül–ekim ayları en rahat dönemdir. İki şehir de Taşkent’e demiryoluyla bağlıdır; Buhara’nın uluslararası havalimanı bulunur.
+@en bukhara-and-navoi
+T: Bukhara and Navoi: Old City, Desert and Gold Mines
+H: Bukhara and Navoi Regions
+D: Monuments of Bukhara, the Sarmishsay rock carvings and mining in Navoi: history, nature, economy and travel ideas for two neighbouring regions.
+S: Bukhara and Navoi
+L: Bukhara preserves the fabric of a medieval Central Asian city more completely than any other place. Its neighbour Navoi shows a very different face, with a young industrial city, wide deserts and the country’s gold production.
+## At a glance
+{{buh}}
+Population is in thousands and area in thousand km².[^stat-pop][^ut-regions] Navoi is one of the largest and least densely populated regions.
+## Bukhara: a city for walking
+The historic centre of Bukhara has been a UNESCO World Heritage Site since 1993. The city is more than two thousand years old, and between the 9th and 16th centuries it had over 200 mosques and more than 100 madrasahs.[^whc-bukhara]
+- **Poi-Kalyan:** minaret, mosque and Mir-i-Arab Madrasah
+- **Samanid Mausoleum:** brickwork from the 10th century
+- **The Ark:** fortress of the emirs
+- **Lyabi-Hauz:** the best square for an evening meal
+- **Trading domes:** shops of craftspeople
+- **Magoki-Attori:** one of the oldest mosques in the city
+Most buildings are within walking distance of each other, and two days are enough for monuments and workshops. Outside the city you can visit the Bahauddin Naqshband complex and Sitorai Mohi-Hosa, the summer palace of the emirs.
+## Navoi: stone, desert and mines
+Navoi is a young city, founded in the 20th century.[^ut-nav] In the region you can see the monumental gate of the Rabati Malik caravanserai, rock carvings thousands of years old in the Sarmishsay valley and the sacred spring of Nurata, a town also known for suzani embroidery.
+Mining is the base of the economy, with the Muruntau gold deposit, uranium operations and chemical plants. Gold is a decisive item in the country’s exports; see [natural resources](k01-07).[^ita-min]
+## Travel idea
+On the way from Bukhara to Nurata, desert scenery, a yurt camp and Lake Aydarkul fit into one day. To avoid the midday heat of summer, come in April and May or in September and October. Both cities are linked to Tashkent by rail, and Bukhara has an international airport.
+@ru bukhara-i-navoi
+T: Бухара и Навои: старый город, пустыня и золотые рудники
+H: Бухарская и Навоийская области
+D: Памятники Бухары, петроглифы Сармышсая и горная промышленность Навои: история, природа, экономика и советы по поездке в две области.
+S: Бухара и Навои
+L: Бухара полнее других мест сохранила ткань средневекового города Средней Азии. Соседняя Навои показывает иное лицо: молодой промышленный город, просторы пустыни и добыча золота.
+## Коротко
+{{buh}}
+Население — в тысячах человек, площадь — в тысячах км².[^stat-pop][^ut-regions] Навоийская область — одна из самых больших и малонаселённых.
+## Бухара — город для прогулок
+Исторический центр Бухары с 1993 года входит в список Всемирного наследия ЮНЕСКО. Городу более двух тысяч лет, а в IX–XVI веках в нём было свыше 200 мечетей и более 100 медресе.[^whc-bukhara]
+- **Пои-Калян:** минарет, мечеть и медресе Мири-Араб
+- **Мавзолей Саманидов:** кирпичная кладка X века
+- **Арк:** крепость эмиров
+- **Ляби-Хауз:** лучшая площадь для ужина
+- **Торговые купола:** лавки ремесленников
+- **Магоки-Аттори:** одна из древнейших мечетей города
+Почти всё находится в пешей доступности, двух дней хватает и на памятники, и на мастерские. За городом стоит посетить комплекс Бахауддина Накшбанда и летний дворец эмиров Ситораи Мохи-Хоса.
+## Навои: камень, пустыня и рудники
+Навои — молодой город, основанный в XX веке.[^ut-nav] В области сохранился монументальный портал караван-сарая Рабати-Малик, в ущелье Сармышсай — петроглифы возрастом в тысячи лет, в Нурате — священный источник. Нурата известна и вышивкой сюзане.
+Основа экономики — добыча: золоторудное месторождение Мурунтау, урановые предприятия, химические заводы. Золото — ключевая статья экспорта страны; подробнее — в [«Природных ресурсах»](k01-07).[^ita-min]
+## Идея для поездки
+По дороге из Бухары в Нурату в один день поместятся пустынные пейзажи, юртовый лагерь и озеро Айдаркуль. Чтобы избежать летнего зноя, приезжайте в апреле — мае или в сентябре — октябре. Оба города связаны с Ташкентом железной дорогой, в Бухаре есть международный аэропорт.
+@uz buxoro-va-navoiy
+T: Buxoro va Navoiy: qadimiy shahar, cho‘l va oltin konlari
+H: Buxoro va Navoiy viloyatlari
+D: Buxoro obidalari, Sarmishsoy qoyatosh rasmlari va Navoiy konchiligi: ikki viloyatning tarixi, tabiati, iqtisodiyoti va sayohat maslahatlari.
+S: Buxoro va Navoiy
+L: Buxoro Markaziy Osiyoning o‘rta asr shahar qiyofasini eng to‘liq saqlagan maskan. Qo‘shnisi Navoiy esa yosh sanoat shahri, bepoyon cho‘llari va oltin koni bilan butunlay boshqa qiyofa ko‘rsatadi.
+## Qisqacha
+{{buh}}
+Aholi ming kishida, maydon ming km² da.[^stat-pop][^ut-regions] Navoiy — hududi eng katta, aholisi eng siyrak viloyatlardan biri.
+## Buxoro: piyoda kezish shahri
+Buxoroning tarixiy markazi 1993-yildan YuNESKO Butunjahon merosi ro‘yxatida. Shahar yoshi ikki ming yildan oshgan, IX–XVI asrlarda bu yerda 200 dan ortiq masjid va 100 dan ziyod madrasa bo‘lgan.[^whc-bukhara]
+- **Poyi Kalon:** minora, masjid va Mir Arab madrasasi
+- **Somoniylar maqbarasi:** X asr g‘isht san’ati
+- **Ark:** amirlar qal’asi
+- **Labi Hovuz:** kechki ovqat uchun eng go‘zal maydon
+- **Savdo toqlari:** hunarmandlar do‘konlari
+- **Mag‘oki Attori:** shahardagi eng qadimgi masjidlardan biri
+Obidalarning ko‘pi bir-biriga piyoda yaqin, ikki kun yodgorliklarga ham, ustaxonalarga ham yetadi. Shahar tashqarisida Bahouddin Naqshband majmuasi va amirlarning yozgi saroyi Sitorai Mohi Xosani ko‘rish mumkin.
+## Navoiy: tosh, cho‘l va kon
+Navoiy XX asrda bunyod etilgan yosh shahar.[^ut-nav] Viloyatda Raboti Malik karvonsaroyining ulkan peshtoqi, Sarmishsoydagi ming yillik qoyatosh rasmlar va Nurotadagi muqaddas chashma bor. Nurota so‘zanasi bilan ham mashhur.
+Iqtisodiyot asosi — konchilik: Muruntov oltin koni, uran korxonalari va kimyo zavodlari. Oltin mamlakat eksportida hal qiluvchi o‘rinda; batafsil [tabiiy boyliklar](k01-07) sahifasida.[^ita-min]
+## Sayohat uchun fikr
+Buxorodan Nurotaga borishda cho‘l manzarasi, o‘tov lageri va Aydarko‘l bir kunga sig‘adi. Yozgi jaziramadan qochish uchun aprel–may yoki sentabr–oktabr oylarida keling. Ikkala shahar Toshkent bilan temir yo‘l orqali bog‘langan, Buxoroda xalqaro aeroport bor.
+#k05-04
+checked: 2026-12-25
+img: hive
+rel: k02-04, k03-05, k04-07
+@t har
+{region} | {center} | {pop26} | {area}
+{xora} | {c-urga} | 2079.5 | 6.05
+@tr harezm-ve-hive
+T: Hive ve Harezm Rehberi: İçankale, Lazgi ve Çöl Kaleleri
+H: Harezm Bölgesi ve Hive
+D: Hive’nin surlarla çevrili İçankale’si, Harezm’in kaleleri, Lazgi dansı ve mutfağı: ne görülür, ne zaman gidilir, nasıl ulaşılır?
+S: Harezm ve Hive
+L: Hive’ye akşamüstü varan biri, kerpiç surların ve turkuaz minarelerin arasında zamanın durduğu duygusuna kapılır. Şehrin çevresindeki Harezm vahası ise binlerce yıllık sulama kültürünün eseridir.
+## Kısa bilgi
+{{har}}
+Nüfus bin kişi, yüzölçümü bin km²’dir.[^stat-pop][^ut-regions] Yönetim merkezi Ürgenç, tarihî merkez Hive’dir; iki şehrin arası yaklaşık yarım saatlik yoldur.
+## İçankale: açık hava müzesi
+İçankale, yaklaşık on metre yüksekliğindeki kerpiç surların içinde 26 hektarlık bir alandır. 1990’da Özbekistan’ın UNESCO listesine giren ilk alanı oldu. İçinde 51 anıtsal yapı ve 250 ev bulunur; insanlar hâlâ burada yaşar.[^whc-khiva]
+- **Kelte Minare:** tamamlanmamış, turkuaz çinili geniş gövde
+- **Cuma Camisi:** 212 oymalı ahşap sütun
+- **Köhne Ark:** hanların kalesi; terası gün batımı için idealdir
+- **Pehlivan Mahmud Türbesi:** şehrin manevi koruyucusu sayılan şair ve güreşçi
+- **Taş Havlı Sarayı:** mavi çinili harem avluları
+Hive, 2024’te İslam dünyası turizm başkenti ilan edildi.[^ut-khi]
+## Harezm’in kaleleri
+Kuzeyde, Karakalpakistan sınırları içinde Ayaz Kale ve Toprak Kale gibi antik kaleler yükselir. Çöl ortasındaki kerpiç duvarlar, eski Harezm’in savunma ve sulama düzenini anlatır. Bir günlük araç kiralamak en pratik yoldur; yanınıza su ve şapka alın.
+## Kültür ve mutfak
+Harezm lehçesi Oğuz Türkçesine yakın olduğundan Türkiye’den gelenler sözcükleri kolay seçer. Bölgenin hızlı dansı Lazgi UNESCO listesindedir.[^ich-01364] Sofrada yumurtalı tuhum barak ve dereotulu yeşil erişte şivit oşi mutlaka denenmelidir.[^ut-khi]
+## Ulaşım ve zaman
+Ürgenç Havalimanı’na Taşkent’ten uçuş, Hive’ye de Taşkent ve Buhara üzerinden tren vardır. Yazın sıcaklık çok yükselir, kışın sıfırın altına sık iner. Gündüz kalabalığı dağıldıktan sonraki akşam saatleri için surların içinde bir gece geçirmek iyi bir seçimdir.
+@en khorezm-and-khiva
+T: Khiva and Khorezm: Itchan Kala, Lazgi and Desert Forts
+H: Khorezm Region and Khiva
+D: The walled Itchan Kala of Khiva, the desert fortresses, Lazgi dance and local food: what to see in Khorezm, when to go and how to get there.
+S: Khorezm and Khiva
+L: Arrive in Khiva in the late afternoon and time seems to stand still among mud-brick walls and turquoise minarets. The Khorezm oasis around the city is the work of an irrigation culture thousands of years old.
+## At a glance
+{{har}}
+Population is in thousands and area in thousand km².[^stat-pop][^ut-regions] The administrative centre is Urgench and the historic centre is Khiva, about half an hour apart by road.
+## Itchan Kala: an open-air museum
+Itchan Kala covers 26 hectares inside mud-brick walls about ten metres high. In 1990 it became the first site in Uzbekistan on the UNESCO list. It contains 51 monumental structures and 250 dwellings, and people still live here.[^whc-khiva]
+- **Kalta Minor:** a wide, unfinished minaret covered in turquoise tiles
+- **Juma Mosque:** 212 carved wooden columns
+- **Kunya-Ark:** the fortress of the khans, with a terrace ideal at sunset
+- **Pahlavon Mahmud Mausoleum:** the poet and wrestler regarded as the city’s patron
+- **Tosh-Hovli Palace:** harem courtyards with blue tiles
+Khiva was named tourism capital of the Islamic world for 2024.[^ut-khi]
+## The fortresses of Khorezm
+To the north, within Karakalpakstan, stand ancient fortresses such as Ayaz-Qala and Tuproqqala. Their mud-brick walls in the desert explain how old Khorezm organised defence and irrigation. Hiring a car for a day is the most practical way to see them; take water and a hat.
+## Culture and food
+The Khorezm dialect is close to Oghuz Turkic, so visitors from Türkiye recognise many words. The region’s fast dance, Lazgi, is on the UNESCO list.[^ich-01364] At the table try tukhum barak, dumplings filled with egg, and shivit oshi, green noodles with dill.[^ut-khi]
+## Getting there and when
+There are flights from Tashkent to Urgench airport and trains to Khiva via Tashkent and Bukhara. Summers are very hot, and winter temperatures often fall below zero. Spending a night inside the walls is a good choice, because the evening hours after the day crowds have left are the best.
+@ru khorezm-i-khiva
+T: Хива и Хорезм: Ичан-Кала, лазги и крепости пустыни
+H: Хорезмская область и Хива
+D: Ичан-Кала за крепостными стенами, древние крепости, танец лазги и местная кухня: что посмотреть в Хорезме, когда ехать и как добраться.
+S: Хорезм и Хива
+L: Если приехать в Хиву под вечер, кажется, что среди глинобитных стен и бирюзовых минаретов время остановилось. А хорезмский оазис вокруг города создан тысячелетней культурой орошения.
+## Коротко
+{{har}}
+Население — в тысячах человек, площадь — в тысячах км².[^stat-pop][^ut-regions] Административный центр — Ургенч, исторический — Хива; между ними около получаса езды.
+## Ичан-Кала — музей под открытым небом
+Ичан-Кала занимает 26 гектаров внутри глинобитных стен высотой около десяти метров. В 1990 году она стала первым объектом Узбекистана в списке ЮНЕСКО. Здесь 51 монументальное сооружение и 250 домов, в которых до сих пор живут люди.[^whc-khiva]
+- **Кальта-Минор:** широкий недостроенный минарет в бирюзовых изразцах
+- **Джума-мечеть:** 212 резных деревянных колонн
+- **Куня-Арк:** крепость ханов с террасой, лучшей на закате
+- **Мавзолей Пахлавана Махмуда:** поэта и борца, покровителя города
+- **Дворец Таш-Хаули:** дворы гарема с синими изразцами
+Хиву объявили туристической столицей исламского мира 2024 года.[^ut-khi]
+## Крепости Хорезма
+Севернее, уже в Каракалпакстане, стоят древние крепости Аяз-кала и Топрак-кала. Глинобитные стены посреди пустыни рассказывают об обороне и орошении древнего Хорезма. Удобнее всего взять машину на день; захватите воду и головной убор.
+## Культура и кухня
+Хорезмский диалект близок к огузским языкам, поэтому гости из Турции узнают многие слова. Быстрый танец лазги внесён в список ЮНЕСКО.[^ich-01364] За столом попробуйте тухум-барак с яичной начинкой и зелёную лапшу шивит-оши с укропом.[^ut-khi]
+## Дорога и сезон
+Из Ташкента летают в аэропорт Ургенча, в Хиву ходят поезда через Ташкент и Бухару. Летом очень жарко, зимой часто ниже нуля. Стоит провести ночь внутри стен: вечерние часы, когда дневные гости уже уехали, — лучшие.
+@uz xorazm-va-xiva
+T: Xiva va Xorazm: Ichan qal’a, lazgi va cho‘l qal’alari
+H: Xorazm viloyati va Xiva
+D: Xivaning devor bilan o‘ralgan Ichan qal’asi, Xorazm qal’alari, lazgi va taomlari: nimani ko‘rish, qachon borish, qanday yetib olish?
+S: Xorazm va Xiva
+L: Xivaga oqshomga yaqin kirib kelgan odamga paxsa devorlar va feruza minoralar orasida vaqt to‘xtab qolgandek tuyuladi. Shahar atrofidagi Xorazm vohasi esa ming yillik sug‘orish madaniyatining mahsulidir.
+## Qisqacha
+{{har}}
+Aholi ming kishida, maydon ming km² da.[^stat-pop][^ut-regions] Ma’muriy markaz — Urganch, tarixiy markaz — Xiva; oralari taxminan yarim soatlik yo‘l.
+## Ichan qal’a — ochiq osmon ostidagi muzey
+Ichan qal’a balandligi o‘n metrcha paxsa devorlar ichidagi 26 gektar maydonni egallaydi. 1990-yilda u O‘zbekistonning YuNESKO ro‘yxatiga kirgan birinchi obyekti bo‘ldi. Ichida 51 ta monumental inshoot va 250 ta uy bor, odamlar hamon shu yerda yashaydi.[^whc-khiva]
+- **Kalta Minor:** feruza koshinli, bitmay qolgan keng minora
+- **Juma masjidi:** 212 ta o‘ymakor yog‘och ustun
+- **Ko‘hna Ark:** xonlar qal’asi; ayvoni quyosh botishini tomosha qilish uchun qulay
+- **Pahlavon Mahmud maqbarasi:** shahar piri sanalgan shoir va polvon
+- **Tosh hovli saroyi:** ko‘k koshinli haram hovlilari
+Xiva 2024-yilda islom olamining turizm poytaxti deb e’lon qilingan.[^ut-khi]
+## Xorazm qal’alari
+Shimolda, Qoraqalpog‘iston hududida Ayozqal’a va Tuproqqal’a kabi qadimiy qal’alar qad ko‘targan. Cho‘l o‘rtasidagi paxsa devorlar qadimgi Xorazmning mudofaa va sug‘orish tizimidan hikoya qiladi. Bir kunga mashina yollash eng qulay yo‘l; suv va bosh kiyim oling.
+## Madaniyat va oshxona
+Xorazm shevasi o‘g‘uz tillariga yaqin, shuning uchun turkiyalik mehmonlar ko‘p so‘zni taniydi. Shiddatli lazgi raqsi YuNESKO ro‘yxatida.[^ich-01364] Dasturxonda tuxum barak va shivitli yashil shivit oshini albatta tatib ko‘ring.[^ut-khi]
+## Yo‘l va mavsum
+Toshkentdan Urganch aeroportiga reyslar, Xivaga Toshkent va Buxoro orqali poyezdlar bor. Yozda juda issiq, qishda harorat ko‘p marta noldan tushadi. Kunduzgi olomon tarqagach, oqshom ayniqsa go‘zal, shuning uchun devor ichida bir kecha qolish ma’qul.
+#k05-05
+checked: 2026-12-25
+rel: k03-04, k03-06, k04-07
+@t fer
+{region} | {center} | {pop26} | {area}
+{farg} | {c-farg} | 4254.2 | 6.76
+{andi} | {c-andi} | 3545.4 | 4.24
+{nama} | {c-nama} | 3213.6 | 7.44
+@tr fergana-vadisi
+T: Fergana Vadisi: Andican, Namangan, Fergana ve Hokand
+H: Fergana Vadisi: Andican, Namangan ve Fergana
+D: Fergana Vadisi’nde ne görülür? Riştan seramiği, Margilan ipeği, Hokand Sarayı, Andican sanayisi ve Namangan bahçeleri için bölge rehberi.
+S: Fergana Vadisi
+L: Dağlarla çevrili Fergana Vadisi, ülke topraklarının küçük bir bölümünü kaplar ama nüfusunun dörtte birinden fazlasını barındırır. Burası bahçelerin, zanaatın ve kalabalık pazarların ülkesidir.
+## Kısa bilgi
+{{fer}}
+Nüfus bin kişi, yüzölçümü bin km²’dir.[^stat-pop][^ut-regions] Üç vilayetin toplam nüfusu 11 milyonu geçer; bu oran ülke nüfusunun yaklaşık %29’udur.
+## Fergana vilayeti: seramik ve ipek
+- **Riştan:** mavi seramiğin merkezi; 20’den fazla atölyeyi bir araya getiren zanaatkârlar merkezi ve seramik müzesi bulunur.[^ut-fer]
+- **Margilan:** ikat atlas ve adrasın şehri; dokuma tezgâhları ziyarete açıktır.[^ich-01254]
+- **Hokand:** Hudayar Han Sarayı, Cuma Camisi ve hanların mezarlığı Dahma-i Şahan.[^ut-kok]
+- **Fergana şehri:** ağaçlı caddeleriyle 19. yüzyılda planlanmış yönetim merkezi.
+## Andican: Babür’ün şehri
+Babürlü İmparatorluğu’nun kurucusu Zahirüddin Babür burada doğdu; anı parkı ve müzesi vardır.[^ut-and] Andican bugün otomobil sanayisiyle tanınır: Asaka’daki fabrika ülkenin en önemli üretim tesislerindendir.
+## Namangan: çiçek şehri
+Namangan, her yıl düzenlenen çiçek şenliği ve bahçeleriyle bilinir. Molla Kırgız Medresesi ve Mevlana Buva külliyesi gezilecek yerler arasındadır.[^ut-nam] Çadak köyü dağ yürüyüşü sevenlere uygundur. Bölgedeki Çust, bıçağı ve doppisiyle ünlüdür.
+## Ulaşım
+Taşkent’ten vadiye karayolu Kamçık Geçidi’nden geçer; 2016’da açılan Angren–Pap demiryolu tüneli dağları aşmayı kolaylaştırdı. Fergana, Andican ve Namangan’da havalimanı vardır. Vadinin Kırgızistan ve Tacikistan’la sınırı girintilidir, bu yüzden araçla gezerken güzergâhınızı önceden belirleyin.
+## Ne zaman gitmeli
+İlkbahar çiçekler, yaz sonu ve sonbahar meyve ile üzüm zamanıdır. Riştan ve Margilan atölyeleri hafta içi daha canlıdır. Yaz ortasında açık pazarları sabah erken gezmek daha rahattır.
+@en fergana-valley
+T: Fergana Valley: Andijan, Namangan, Fergana and Kokand
+H: The Fergana Valley: Andijan, Namangan and Fergana
+D: What to see in the Fergana Valley: Rishtan ceramics, Margilan silk, the palace of Kokand, industrial Andijan and the gardens of Namangan.
+S: Fergana Valley
+L: Ringed by mountains, the Fergana Valley covers a small part of the country but holds more than a quarter of its people. This is a land of orchards, crafts and crowded bazaars.
+## At a glance
+{{fer}}
+Population is in thousands and area in thousand km².[^stat-pop][^ut-regions] Together the three regions have more than 11 million people, about 29% of the national population.
+## Fergana region: ceramics and silk
+- **Rishtan:** the home of blue ceramics, with a craft centre of more than 20 workshops and a ceramics museum.[^ut-fer]
+- **Margilan:** the city of ikat atlas and adras, where weaving workshops welcome visitors.[^ich-01254]
+- **Kokand:** Khudoyar Khan’s palace, the Juma Mosque and Dakhma-i-Shahon, the burial place of the khans.[^ut-kok]
+- **Fergana city:** an administrative centre planned in the 19th century, with tree-lined streets.
+## Andijan: the city of Babur
+Zahiruddin Babur, founder of the Mughal Empire, was born here and is remembered with a park and a museum.[^ut-and] Today Andijan is known for its car industry: the plant in Asaka is one of the country’s most important factories.
+## Namangan: the city of flowers
+Namangan is known for its annual flower festival and its gardens. Sights include the Mullah Kyrgyz Madrasah and the Mavlon-Buva complex.[^ut-nam] The village of Chodak suits those who like mountain walks. Chust, in the same region, is famous for knives and caps.
+## Getting there
+The road from Tashkent crosses the Kamchik Pass, and the Angren–Pap railway tunnel, opened in 2016, made it easier to cross the mountains. Fergana, Andijan and Namangan have airports. The valley’s border with Kyrgyzstan and Tajikistan is winding, so plan your route in advance if you travel by car.
+## When to go
+Spring brings blossom, while late summer and autumn are the time for fruit and grapes. Workshops in Rishtan and Margilan are livelier on weekdays.
+@ru ferganskaya-dolina
+T: Ферганская долина: Андижан, Наманган, Фергана и Коканд
+H: Ферганская долина: Андижан, Наманган и Фергана
+D: Что посмотреть в Ферганской долине: керамика Риштана, шёлк Маргилана, дворец в Коканде, промышленный Андижан и сады Намангана.
+S: Ферганская долина
+L: Окружённая горами Ферганская долина занимает малую часть страны, но в ней живёт более четверти населения. Это край садов, ремёсел и многолюдных базаров.
+## Коротко
+{{fer}}
+Население — в тысячах человек, площадь — в тысячах км².[^stat-pop][^ut-regions] Вместе в трёх областях более 11 миллионов человек, около 29% населения страны.
+## Ферганская область: керамика и шёлк
+- **Риштан:** родина голубой керамики; есть центр ремесленников с более чем 20 мастерскими и музей керамики.[^ut-fer]
+- **Маргилан:** город икатных атласа и адраса, ткацкие мастерские открыты для гостей.[^ich-01254]
+- **Коканд:** дворец Худояр-хана, Джума-мечеть и усыпальница ханов Дахма-и-Шахан.[^ut-kok]
+- **Фергана:** административный центр с зелёными улицами, распланированный в XIX веке.
+## Андижан — город Бабура
+Здесь родился Захириддин Бабур, основатель империи Великих Моголов; ему посвящены парк и музей.[^ut-and] Сегодня Андижан известен автопромом: завод в Асаке — одно из важнейших предприятий страны.
+## Наманган — город цветов
+Наманган знаменит ежегодным фестивалем цветов и садами. Среди достопримечательностей — медресе Мулла-Киргиз и комплекс Мавлон-Бува.[^ut-nam] Село Чадак понравится любителям горных прогулок. Чуст в этой же области славится ножами и тюбетейками.
+## Как добраться
+Дорога из Ташкента идёт через перевал Камчик, а железнодорожный тоннель Ангрен — Пап, открытый в 2016 году, упростил путь через горы. В Фергане, Андижане и Намангане есть аэропорты. Граница долины с Киргизией и Таджикистаном извилиста, поэтому маршрут на машине продумайте заранее.
+## Когда ехать
+Весной здесь цветут сады, конец лета и осень — время фруктов и винограда. Мастерские Риштана и Маргилана оживлённее в будни.
+@uz fargona-vodiysi
+T: Farg‘ona vodiysi: Andijon, Namangan, Farg‘ona va Qo‘qon
+H: Farg‘ona vodiysi: Andijon, Namangan va Farg‘ona
+D: Farg‘ona vodiysida nimalarni ko‘rish mumkin: Rishton sopoli, Marg‘ilon ipagi, Qo‘qon saroyi, Andijon sanoati va Namangan bog‘lari.
+S: Farg‘ona vodiysi
+L: Tog‘lar o‘ragan Farg‘ona vodiysi mamlakat hududining kichik qismini egallaydi, ammo aholining to‘rtdan biridan ko‘prog‘i shu yerda yashaydi. Bu — bog‘lar, hunarlar va gavjum bozorlar o‘lkasi.
+## Qisqacha
+{{fer}}
+Aholi ming kishida, maydon ming km² da.[^stat-pop][^ut-regions] Uch viloyatda jami 11 milliondan ortiq kishi yashaydi, bu mamlakat aholisining taxminan 29 foizi.
+## Farg‘ona viloyati: sopol va ipak
+- **Rishton:** moviy sopol vatani; 20 dan ortiq ustaxonani birlashtirgan hunarmandlar markazi va kulolchilik muzeyi bor.[^ut-fer]
+- **Marg‘ilon:** abr atlas va adras shahri, to‘quv ustaxonalari mehmonlarga ochiq.[^ich-01254]
+- **Qo‘qon:** Xudoyorxon saroyi, Jome masjidi va xonlar qabristoni Dahmai Shohon.[^ut-kok]
+- **Farg‘ona shahri:** XIX asrda rejalashtirilgan, sersoya ko‘chali ma’muriy markaz.
+## Andijon — Bobur shahri
+Boburiylar saltanati asoschisi Zahiriddin Bobur shu yerda tug‘ilgan, unga bog‘ va muzey bag‘ishlangan.[^ut-and] Bugun Andijon avtomobil sanoati bilan tanilgan: Asakadagi zavod mamlakatning eng muhim korxonalaridan biri.
+## Namangan — gullar shahri
+Namangan har yilgi gullar festivali va bog‘lari bilan mashhur. Mulla Qirg‘iz madrasasi va Mavlono Buva majmuasi ko‘rishga arziydi.[^ut-nam] Chodak qishlog‘i tog‘da sayr qilishni sevuvchilarga mos. Shu viloyatdagi Chust pichog‘i va do‘ppisi bilan nom qozongan.
+## Qanday borish mumkin
+Toshkentdan avtomobil yo‘li Qamchiq dovonidan o‘tadi, 2016-yilda ochilgan Angren–Pop temir yo‘l tunneli esa tog‘dan oshishni yengillashtirdi. Farg‘ona, Andijon va Namanganda aeroport bor. Vodiyning Qirg‘iziston va Tojikiston bilan chegarasi egri-bugri, mashinada yursangiz yo‘nalishni oldindan belgilang.
+## Qachon borish kerak
+Bahorda bog‘lar gullaydi, yoz oxiri va kuz — meva va uzum fasli. Rishton va Marg‘ilon ustaxonalari ish kunlari gavjumroq bo‘ladi.

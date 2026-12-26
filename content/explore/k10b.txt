@@ -1,0 +1,396 @@
+#k10-05
+checked: 2026-12-25
+svc: local
+rel: k02-07, k10-06, k10-07
+@tr is-kulturu-ve-ticari-iliskiler
+T: Özbekistan’da İş Kültürü: Toplantı, Güven ve Takip
+H: İş Kültürü ve Ticari İlişkiler
+D: Özbekistan’da iş toplantısına nasıl hazırlanılır, kime nasıl hitap edilir, hediye verilir mi, söz ne zaman sözleşmeye dönüşür? Pratik rehber.
+S: İş Kültürü
+L: Özbekistan’da iyi bir teklif kapıyı aralar, ama içeri girmenizi sağlayan ilişkidir. İlk görüşmede fiyat listesinden önce çay gelir; bunu vakit kaybı değil, işin başlangıcı sayın.
+## İlk toplantı
+Mesai çoğunlukla 9 ile 18 arasındadır. Kartvizit önemlidir; bir yüzünün Özbekçe ya da Rusça olması iyi karşılanır. Hitapta unvan ve saygılı söz kullanılır, tokalaşma yaygındır.[^ita-bus] Erkekseniz bir kadına elinizi uzatmadan önce onun uzatmasını bekleyin.
+| Aşama | Beklenti |
+| Randevu | Bir hafta önce iste, bir gün önce teyit et |
+| Başlangıç | Aile, yolculuk ve şehir üzerine kısa sohbet |
+| Sunum | Kısa dosya, basılı katalog, numune |
+| Sonuç | Karar çoğu zaman masada olmayan üst yöneticiden çıkar |
+| Sonrası | Aynı gün mesajla özet gönder |
+## “Olur” ne demektir
+Karşınızdaki sizi kırmamak için doğrudan “hayır” demeyebilir. “Bakarız” ya da “inşallah” duyduğunuzda somut bir sonraki adım sorun: kim, ne zaman, hangi belgeyle? Cevap netleşmiyorsa konu henüz olgunlaşmamıştır.
+## Hediye ve ikram
+Küçük, kurumunuzu ya da şehrinizi anlatan bir hediye uygundur. Çiçek verirseniz sayısı tek olsun.[^ita-bus] Kamu görevlisine değerli hediye vermeyin; bu, yasal sorun doğurabilir. Yemek daveti almak iyi bir işarettir, geri çevirecekseniz nedenini nazikçe açıklayın.
+## Dil ve yazışma
+Genç yöneticilerin bir bölümü İngilizce konuşur, ancak sözleşme görüşmelerinde Özbekçe ya da Rusça bilen bir tercüman gerekir. Günlük iletişim Telegram üzerinden yürür. Yine de fiyat, teslim ve ödeme koşullarını e-postayla ve imzalı belgeyle kayda geçirin.
+@en business-culture
+T: Business Culture in Uzbekistan: Meetings, Trust, Follow-Up
+H: Business Culture and Commercial Relations
+D: How to prepare for a business meeting in Uzbekistan, how to address people, whether to bring gifts and when a promise becomes a contract.
+S: Business Culture
+L: In Uzbekistan a good offer opens the door a little, but it is the relationship that lets you in. At a first meeting tea arrives before the price list; treat this as the beginning of the business, not as lost time.
+## The first meeting
+Offices usually work from 9 to 18. Business cards matter, and one side in Uzbek or Russian is appreciated. People use titles and respectful forms of address, and shaking hands is common.[^ita-bus] A man should wait for a woman to offer her hand first.
+| Stage | What to expect |
+| Appointment | ask a week ahead and confirm the day before |
+| Opening | a short talk about family, the journey and the city |
+| Presentation | a short file, a printed catalogue, samples |
+| Outcome | the decision often comes from a senior person who is not in the room |
+| Afterwards | send a summary by message the same day |
+## What “yes” means
+Your counterpart may avoid a direct “no” in order not to offend you. When you hear “we will see”, ask about a concrete next step: who, when and with which document? If the answer stays vague, the matter is not ripe yet.
+## Gifts and hospitality
+A small gift that says something about your company or city is suitable. If you give flowers, choose an odd number.[^ita-bus] Do not give valuable presents to public officials; this can cause legal trouble. An invitation to a meal is a good sign, so explain politely if you have to decline.
+## Language and correspondence
+Some younger managers speak English, but contract talks need an interpreter who knows Uzbek or Russian. Everyday communication runs through Telegram. Even so, record price, delivery and payment terms by e-mail and in a signed document.
+@ru delovaya-kultura
+T: Деловая культура Узбекистана: встречи, доверие, договор
+H: Деловая культура и коммерческие отношения
+D: Как готовиться к деловой встрече в Узбекистане, как обращаться к людям, нужны ли подарки и когда слово становится договором.
+S: Деловая культура
+L: В Узбекистане хорошее предложение приоткрывает дверь, но войти помогают отношения. На первой встрече чай появляется раньше прайс-листа: считайте это началом дела, а не потерей времени.
+## Первая встреча
+Рабочий день обычно длится с 9 до 18. Визитки важны, хорошо, если одна сторона на узбекском или русском. Обращаются по должности и уважительно, рукопожатие привычно.[^ita-bus] Мужчине лучше подождать, пока женщина сама подаст руку.
+| Этап | Чего ждать |
+| Договорённость | попросить за неделю, подтвердить за день |
+| Начало | короткий разговор о семье, дороге, городе |
+| Презентация | краткая папка, печатный каталог, образцы |
+| Итог | решение часто принимает руководитель, которого нет в комнате |
+| После | в тот же день отправить краткие итоги |
+## Что значит «хорошо»
+Собеседник может не сказать прямо «нет», чтобы вас не обидеть. Услышав «посмотрим», спросите о следующем шаге: кто, когда, с каким документом? Если ответ остаётся туманным, вопрос ещё не созрел.
+## Подарки и угощение
+Подойдёт небольшой подарок, который рассказывает о вашей компании или городе. Цветов дарят нечётное число.[^ita-bus] Не дарите дорогих вещей чиновникам: это грозит проблемами с законом. Приглашение на обед — хороший знак; если отказываетесь, вежливо объясните почему.
+## Язык и переписка
+Часть молодых менеджеров говорит по-английски, но на переговорах о договоре нужен переводчик с узбекским или русским. Повседневное общение идёт в Telegram. И всё же цену, поставку и оплату закрепляйте письмом и подписанным документом.
+@uz ish-madaniyati
+T: O‘zbekistonda ish madaniyati: uchrashuv, ishonch, shartnoma
+H: Ish madaniyati va tijorat munosabatlari
+D: O‘zbekistonda ish uchrashuviga qanday tayyorlaniladi, kimga qanday murojaat qilinadi, sovg‘a kerakmi, so‘z qachon shartnomaga aylanadi?
+S: Ish madaniyati
+L: O‘zbekistonda yaxshi taklif eshikni qiya ochadi, ichkariga esa munosabat olib kiradi. Birinchi uchrashuvda narxlar ro‘yxatidan oldin choy keladi: buni vaqt yo‘qotish emas, ishning boshlanishi deb biling.
+## Birinchi uchrashuv
+Ish vaqti odatda 9 dan 18 gacha. Tashrif qog‘ozi muhim, bir tomoni o‘zbek yoki rus tilida bo‘lsa yaxshi. Lavozim va hurmat bilan murojaat qilinadi, qo‘l berib ko‘rishish odatiy.[^ita-bus] Erkak kishi ayol o‘zi qo‘l uzatishini kutgani ma’qul.
+| Bosqich | Nimani kutish kerak |
+| Kelishish | bir hafta oldin so‘rang, bir kun oldin tasdiqlang |
+| Boshlanish | oila, yo‘l va shahar haqida qisqa suhbat |
+| Taqdimot | ixcham papka, bosma katalog, namuna |
+| Natija | qarorni ko‘pincha xonada yo‘q rahbar qabul qiladi |
+| Keyin | o‘sha kuni qisqa xulosa yuboring |
+## “Xo‘p” nimani bildiradi
+Suhbatdosh sizni ranjitmaslik uchun ochiq “yo‘q” demasligi mumkin. “Ko‘ramiz” degan javobni eshitsangiz, keyingi qadamni so‘rang: kim, qachon, qaysi hujjat bilan? Javob aniq bo‘lmasa, masala hali pishmagan.
+## Sovg‘a va mehmondorchilik
+Korxonangiz yoki shahringizni eslatadigan kichik sovg‘a mos. Gul soni toq bo‘lsin.[^ita-bus] Davlat xizmatchisiga qimmat sovg‘a bermang, bu qonuniy muammo keltirishi mumkin. Ovqatga taklif yaxshi belgi, rad etsangiz sababini muloyim tushuntiring.
+## Til va yozishma
+Yosh menejerlarning bir qismi inglizcha gapiradi, ammo shartnoma muzokarasida o‘zbek yoki rus tilini biladigan tarjimon kerak. Kundalik aloqa Telegramda kechadi. Shunga qaramay narx, yetkazish va to‘lov shartini elektron xat va imzolangan hujjat bilan mustahkamlang.
+#k10-06
+checked: 2026-12-25
+svc: local
+rel: k10-04, k10-05, k11-07
+@tr sirket-kurmanin-genel-cercevesi
+T: Özbekistan’da Şirket Kurmak: Sermaye, Adımlar, Vergiler
+H: Özbekistan’da Şirket Kurmanın Genel Çerçevesi
+D: Özbekistan’da şirket kurmak için neler gerekli: şirket türü, 400 milyon som asgari sermaye, elektronik imza, kayıt süresi ve temel vergiler.
+S: Şirket Kurma
+L: Özbekistan’da şirket kaydı kâğıt üzerinde yarım saatte biter. Asıl zamanı belgelerin çevirisi, elektronik imza, banka hesabı ve iş izinleri alır. Bu sayfa sırayı ve temel koşulları gösterir.
+## Hangi şirket türü
+Yabancıların en çok seçtiği biçim **limited şirkettir** (Özbekçe kısaltması MChJ). Ülkedeki ticari kuruluşların yüzde sekseni bu türdedir.[^stat-llc] Tek kişi kurabilir, ortak sayısı elliyi geçemez.[^lex-llc] Yalnız tanıtım ve temas için temsilcilik de açılabilir; bunun için Yatırım, Sanayi ve Ticaret Bakanlığı akreditasyonu gerekir.[^ita-dis]
+## Asgari sermaye
+| Yer | Yabancı yatırımlı işletme için en az sermaye |
+| Karakalpakistan ve Harezm | 200 milyon som |
+| Diğer bütün bölgeler | 400 milyon som |
+Yabancı payı **en az yüzde on beş** olan şirket “yabancı yatırımlı işletme” sayılır.[^lex-inv] Lisanslı işlerde daha yüksek tutar istenebilir.[^lex-reg66] Ortaklar paylarını kayıttan sonra en geç bir yıl içinde öder.[^lex-llc]
+## Adımlar
+1. Şirket adı, adresi ve faaliyet alanını belirleyin.
+2. Ortak yabancı şirketse kuruluş belgelerini apostil ve çeviriyle hazırlayın.
+3. Yabancı kurucular için yerel **elektronik imza** alın; başvuru bununla imzalanır.
+4. Devlet hizmet merkezinden ya da elektronik sistemden başvurun, harcı ödeyin.
+5. Kayıt onaylanınca banka hesabı açın, vergi düzenini seçin.
+6. Alanınız lisans gerektiriyorsa lisansı alın, sonra çalışmaya başlayın.
+Kayıt, başvurudan sonra en çok otuz dakikada sonuçlanır.[^lex-reg66]
+## Temel vergi oranları
+| Vergi | Oran (%) |
+| KDV | 12 |
+| Kâr vergisi, genel oran | 15 |
+| Ciro vergisi, genel oran (küçük işletme) | 4 |
+| Gelir vergisi, ülkede mukim çalışan | 12 |
+| Sosyal vergi, işveren | 12 |
+Bankalar ve bazı alanlar için oranlar farklıdır.[^lex-tax]
+## Başlamadan önce
+Kira sözleşmesinin tescil için uygun olduğunu, müdürün oturma ve çalışma durumunu ve kasa düzenini mali müşavirinizle kontrol edin. Ayrıntılı kaynaklar [Bilgi Bankası şirket sayfasında](kb:company) yer alır.
+@en setting-up-a-company
+T: Setting Up a Company in Uzbekistan: Capital, Steps, Taxes
+H: Setting Up a Company in Uzbekistan: The General Framework
+D: What you need to start a company in Uzbekistan: legal form, minimum capital of 400 million soum, electronic signature, registration time and taxes.
+S: Setting Up a Company
+L: On paper a company in Uzbekistan is registered within half an hour. What takes time is translating documents, obtaining an electronic signature, opening a bank account and getting permits. This page shows the order and the basic conditions.
+## Which legal form
+Foreigners most often choose a **limited liability company** (MChJ in Uzbek). Four out of five commercial organisations in the country have this form.[^stat-llc] One person can found it, and it may have no more than fifty members.[^lex-llc] A representative office is possible for promotion and contacts only; it needs accreditation from the Ministry of Investments, Industry and Trade.[^ita-dis]
+## Minimum capital
+| Place | Minimum capital for an enterprise with foreign investment |
+| Karakalpakstan and Khorezm | 200 million soum |
+| All other regions | 400 million soum |
+A company in which foreigners hold **at least fifteen per cent** counts as an enterprise with foreign investment.[^lex-inv] Licensed activities may require more.[^lex-reg66] Members must pay in their shares within one year of registration at the latest.[^lex-llc]
+## Steps
+1. Decide on the name, the address and the field of activity.
+2. If the founder is a foreign company, prepare its documents with an apostille and a translation.
+3. Obtain a local **electronic signature** for foreign founders; the application is signed with it.
+4. Apply at a public service centre or in the electronic system and pay the fee.
+5. After registration open a bank account and choose the tax regime.
+6. If your field requires a licence, obtain it before you begin work.
+Registration takes no more than thirty minutes after the application is filed.[^lex-reg66]
+## Main tax rates
+| Tax | Rate (%) |
+| VAT | 12 |
+| Profit tax, general rate | 15 |
+| Turnover tax, general rate (small business) | 4 |
+| Income tax, resident employee | 12 |
+| Social tax, employer | 12 |
+Different rates apply to banks and some other fields.[^lex-tax]
+## Before you begin
+Check with your accountant that the lease is suitable for registration, that the director’s residence and work status are in order and how cash sales must be recorded. More detailed sources are on the [company page of our Knowledge Base](kb:company).
+@ru otkrytie-kompanii
+T: Как открыть компанию в Узбекистане: капитал и налоги
+H: Открытие компании в Узбекистане: общие правила
+D: Что нужно для открытия компании в Узбекистане: форма, минимальный капитал 400 млн сумов, электронная подпись, срок регистрации и налоги.
+S: Открытие компании
+L: На бумаге компанию в Узбекистане регистрируют за полчаса. Время уходит на перевод документов, электронную подпись, счёт в банке и разрешения. Здесь показаны порядок действий и основные условия.
+## Какую форму выбрать
+Иностранцы чаще всего открывают **общество с ограниченной ответственностью** (по-узбекски MChJ). Такую форму имеют четыре из пяти коммерческих организаций страны.[^stat-llc] Основать его может один человек, участников не бывает больше пятидесяти.[^lex-llc] Для продвижения и контактов можно открыть представительство; ему нужна аккредитация в Министерстве инвестиций, промышленности и торговли.[^ita-dis]
+## Минимальный капитал
+| Место | Минимум для предприятия с иностранными инвестициями |
+| Каракалпакстан и Хорезм | 200 млн сумов |
+| Все остальные регионы | 400 млн сумов |
+Таким считается предприятие, где иностранцам принадлежит **не менее пятнадцати процентов**.[^lex-inv] Для лицензируемой деятельности сумма может быть выше.[^lex-reg66] Свои доли участники вносят не позднее года после регистрации.[^lex-llc]
+## Шаги
+1. Определите название, адрес и вид деятельности.
+2. Если учредитель — иностранная компания, подготовьте её документы с апостилем и переводом.
+3. Получите для иностранных учредителей местную **электронную подпись**: ею подписывают заявление.
+4. Подайте заявление в центре государственных услуг или в электронной системе и оплатите пошлину.
+5. После регистрации откройте счёт в банке и выберите налоговый режим.
+6. Если нужна лицензия, получите её до начала работы.
+Регистрация занимает не больше тридцати минут с момента подачи.[^lex-reg66]
+## Основные налоги
+| Налог | Ставка (%) |
+| НДС | 12 |
+| Налог на прибыль, общая ставка | 15 |
+| Налог с оборота, общая ставка (малый бизнес) | 4 |
+| Подоходный налог, работник-резидент | 12 |
+| Социальный налог, работодатель | 12 |
+Для банков и некоторых сфер ставки другие.[^lex-tax]
+## Прежде чем начать
+Проверьте с бухгалтером, подходит ли договор аренды для регистрации, в порядке ли статус проживания и работы директора, как учитывать наличные продажи. Подробные источники собраны на [странице Базы знаний о компаниях](kb:company).
+@uz korxona-ochish
+T: O‘zbekistonda korxona ochish: kapital, qadamlar, soliqlar
+H: O‘zbekistonda korxona ochishning umumiy tartibi
+D: O‘zbekistonda korxona ochish uchun nima kerak: shakl, 400 million so‘m eng kam kapital, elektron imzo, ro‘yxatdan o‘tish vaqti va soliqlar.
+S: Korxona ochish
+L: Qog‘ozda O‘zbekistonda korxona yarim soatda ro‘yxatdan o‘tadi. Asosiy vaqt hujjat tarjimasi, elektron imzo, bank hisobi va ruxsatnomalarga ketadi. Bu sahifada tartib va asosiy shartlar ko‘rsatilgan.
+## Qaysi shakl
+Chet elliklar ko‘pincha **mas’uliyati cheklangan jamiyat** (MChJ) tanlaydi. Mamlakatdagi tijorat tashkilotlarining beshtadan to‘rttasi shu shaklda.[^stat-llc] Uni bir kishi ham tuza oladi, ishtirokchilar elliktadan oshmaydi.[^lex-llc] Faqat tanishtiruv va aloqa uchun vakolatxona ochish mumkin, unga Investitsiyalar, sanoat va savdo vazirligi akkreditatsiyasi kerak.[^ita-dis]
+## Eng kam kapital
+| Joy | Xorijiy investitsiyali korxona uchun eng kam kapital |
+| Qoraqalpog‘iston va Xorazm | 200 million so‘m |
+| Qolgan barcha hududlar | 400 million so‘m |
+Chet elliklar ulushi **kamida o‘n besh foiz** bo‘lgan korxona xorijiy investitsiyali hisoblanadi.[^lex-inv] Litsenziyali faoliyatda ko‘proq talab qilinishi mumkin.[^lex-reg66] Ishtirokchilar ulushini ro‘yxatdan o‘tgandan keyin ko‘pi bilan bir yilda to‘laydi.[^lex-llc]
+## Qadamlar
+1. Nom, manzil va faoliyat turini belgilang.
+2. Ta’sischi xorijiy kompaniya bo‘lsa, hujjatlarini apostil va tarjima bilan tayyorlang.
+3. Chet ellik ta’sischilarga mahalliy **elektron imzo** oling, ariza shu bilan imzolanadi.
+4. Davlat xizmatlari markazi yoki elektron tizim orqali ariza bering, bojni to‘lang.
+5. Ro‘yxatdan o‘tgach, bank hisobini oching va soliq tartibini tanlang.
+6. Faoliyat litsenziya talab qilsa, ish boshlashdan oldin uni oling.
+Ro‘yxatdan o‘tkazish ariza berilgandan keyin 30 daqiqadan oshmaydi.[^lex-reg66]
+## Asosiy soliqlar
+| Soliq | Stavka (%) |
+| QQS | 12 |
+| Foyda solig‘i, umumiy stavka | 15 |
+| Aylanma soliq, umumiy stavka (kichik biznes) | 4 |
+| Daromad solig‘i, rezident xodim | 12 |
+| Ijtimoiy soliq, ish beruvchi | 12 |
+Banklar va ayrim sohalar uchun stavka boshqacha.[^lex-tax]
+## Boshlashdan oldin
+Ijara shartnomasi ro‘yxat uchun mosligini, direktorning yashash va ishlash holatini hamda naqd savdo hisobini buxgalter bilan tekshiring. Batafsil manbalar [Bilimlar bazasidagi korxona sahifasida](kb:company).
+#k10-07
+checked: 2026-12-25
+svc: dist
+rel: k10-05, k10-08, k10-06
+@tr distributorluk-perakende-ve-pazara-giris
+T: Özbekistan Pazarına Giriş: Distribütör, Mağaza, E-Ticaret
+H: Distribütörlük, Perakende ve Pazara Giriş Yapısı
+D: Özbekistan pazarına hangi kanaldan girilir, distribütör nasıl seçilir, etiket kuralı nedir, e-ticaret ne kadar büyük? Karşılaştırmalı rehber.
+S: Dağıtım ve Pazara Giriş
+L: Bir ürünü Özbekistan’a göndermek kolaydır; onu rafa koyup orada tutmak ayrı bir iştir. İlk karar fiyat değil kanaldır: kim taşıyacak, kim satacak, kim servis verecek?
+## Pazar nerede
+Nüfusun neredeyse yarısı Taşkent ve Fergana Vadisi’nde yaşar; en yüksek alım gücü Taşkent’tedir.[^ita-dis] 2026’nın ilk on ayındaki {n:267.7} trilyon somluk ticaret hizmetinin {n:106.3} trilyonu başkentte gerçekleşti.[^stat-ret]
+## Dört yol
+| Yol | Güçlü yanı | Zayıf yanı |
+| Tek ülke distribütörü | Hızlı başlangıç, tek muhatap | Pazarı onun temposu belirler |
+| Bölgesel distribütörler | Geniş kapsama | Fiyat ve stok denetimi zorlaşır |
+| Kendi şirketi ve deposu | Tam kontrol | Sermaye ve yönetim yükü |
+| E-ticaret | Düşük giriş maliyeti | İade, kargo, güven sorunu |
+## Distribütör seçerken
+Depo ve satış noktalarını yerinde görün, son bir yılın satışını sorun, rakip ürün taşıyıp taşımadığına bakın. Münhasırlığı baştan ve süresiz vermeyin; altı aylık hedefe bağlayın. Ticari markanızı ülkede kendi adınıza tescil ettirin, bunu dağıtıcıya bırakmayın.
+## Etiket ve belge
+Ürün üzerinde ad, içerik, son kullanma tarihi, menşe ülke, üretici ve ithalatçı bilgisi bulunmalıdır. Etiket **üretim yerinde** basılır; ülke içinde sonradan etiketlemeye izin verilmez.[^ita-sel] Ambalajı bastırmadan önce metni yerel ortağınıza kontrol ettirin.
+## Çevrim içi satış
+2024’te e-ticaret {n:1.2} milyar dolardı, yani perakendenin %{n:3.8}’i. Alıcılar en çok elektronik ve giyim aldı.[^ita-eco] Pay hâlâ küçük, ama tanıtım ve fiyat karşılaştırması çoktan internete taşındı.
+@en distribution-retail-and-market-entry
+T: Entering the Uzbek Market: Distributors, Shops, E-Commerce
+H: Distribution, Retail and Market Entry
+D: Which channel to use to enter the market of Uzbekistan, how to choose a distributor, what the labelling rule says and how large e-commerce is.
+S: Distribution and Market Entry
+L: Sending a product to Uzbekistan is easy; getting it on the shelf and keeping it there is another matter. The first decision is not the price but the channel: who carries it, who sells it and who provides service?
+## Where the market is
+Almost half of the population lives in Tashkent and the Fergana Valley, and purchasing power is highest in Tashkent.[^ita-dis] Of {n:267.7} trillion soum of trade services in the first ten months of 2026, {n:106.3} trillion came from the capital.[^stat-ret]
+## Four ways in
+| Way | Strength | Weakness |
+| One national distributor | quick start, a single contact | the distributor sets the pace |
+| Regional distributors | wide coverage | harder to control price and stock |
+| Own company and warehouse | full control | capital and management effort |
+| E-commerce | low cost of entry | returns, delivery and trust |
+## Choosing a distributor
+See the warehouse and sales points for yourself, ask for last year’s sales and find out whether they carry competing goods. Do not grant exclusivity at once and without a time limit; tie it to a six-month target. Register your trade mark in the country in your own name instead of leaving it to the distributor.
+## Labels and documents
+The product must show its name, ingredients, expiry date, country of origin, manufacturer and importer. The label is applied **where the product is made**; labelling inside the country is not allowed.[^ita-sel] Let your local partner check the text before you print the packaging.
+## Selling online
+In 2024 e-commerce was worth {n:1.2} billion US dollars, or {n:3.8}% of retail trade. Buyers mostly ordered electronics and clothing.[^ita-eco] The share is still small, but promotion and price comparison have long since moved to the internet.
+@ru distributsiya-i-vykhod-na-rynok
+T: Выход на рынок Узбекистана: дистрибьютор или интернет
+H: Дистрибуция, розница и выход на рынок
+D: Через какой канал выходить на рынок Узбекистана, как выбрать дистрибьютора, что требуется от этикетки и насколько велика интернет-торговля.
+S: Дистрибуция и рынок
+L: Отправить товар в Узбекистан легко, а поставить на полку и удержать там — отдельная работа. Сначала решают не цену, а канал: кто везёт, кто продаёт, кто обслуживает?
+## Где рынок
+Почти половина жителей живёт в Ташкенте и Ферганской долине, самая высокая покупательная способность в Ташкенте.[^ita-dis] Из {n:267.7} трлн сумов торговых услуг за десять месяцев 2026 года {n:106.3} трлн пришлось на столицу.[^stat-ret]
+## Четыре пути
+| Путь | Сильная сторона | Слабая сторона |
+| Один дистрибьютор на страну | быстрый старт, один партнёр | темп задаёт он |
+| Региональные дистрибьюторы | широкий охват | труднее следить за ценой и запасом |
+| Своя компания и склад | полный контроль | капитал и управление |
+| Интернет-торговля | недорогой вход | возвраты, доставка, доверие |
+## Как выбрать дистрибьютора
+Осмотрите склад и точки продаж, спросите о продажах за последний год и узнайте, везёт ли он товары конкурентов. Не давайте эксклюзив сразу и бессрочно: привяжите его к цели на полгода. Товарный знак зарегистрируйте в стране на себя, не поручайте это дистрибьютору.
+## Этикетка и документы
+На товаре указывают название, состав, срок годности, страну происхождения, производителя и импортёра. Этикетку наносят **на месте производства**, маркировать товар уже внутри страны не разрешают.[^ita-sel] Покажите текст местному партнёру до печати упаковки.
+## Продажи в интернете
+В 2024 году интернет-торговля составила {n:1.2} млрд долларов, или {n:3.8}% розницы. Чаще всего покупали электронику и одежду.[^ita-eco] Доля пока мала, но реклама и сравнение цен давно ушли в сеть.
+@uz distribyutsiya-va-bozorga-kirish
+T: O‘zbekiston bozoriga kirish: distribyutor, do‘kon, internet
+H: Distribyutsiya, chakana savdo va bozorga kirish
+D: O‘zbekiston bozoriga qaysi kanaldan kirish kerak, distribyutor qanday tanlanadi, yorliq talabi nima, elektron tijorat qanchalik katta?
+S: Distribyutsiya va bozor
+L: Mahsulotni O‘zbekistonga jo‘natish oson, uni peshtaxtaga qo‘yib, o‘sha yerda ushlab turish esa boshqa ish. Birinchi qaror narx emas, kanal: kim olib keladi, kim sotadi, kim xizmat ko‘rsatadi?
+## Bozor qayerda
+Aholining deyarli yarmi Toshkent va Farg‘ona vodiysida yashaydi, eng yuqori xarid quvvati Toshkentda.[^ita-dis] 2026-yilning o‘n oyidagi {n:267.7} trillion so‘mlik savdo xizmatining {n:106.3} trillioni poytaxtga to‘g‘ri keldi.[^stat-ret]
+## To‘rt yo‘l
+| Yo‘l | Kuchli tomoni | Zaif tomoni |
+| Mamlakat bo‘yicha bitta distribyutor | tez boshlanish, bitta hamkor | sur’atni u belgilaydi |
+| Hududiy distribyutorlar | keng qamrov | narx va zaxirani nazorat qilish qiyin |
+| O‘z korxonasi va ombori | to‘liq nazorat | kapital va boshqaruv yuki |
+| Elektron tijorat | kirish arzon | qaytarish, yetkazish, ishonch |
+## Distribyutor tanlash
+Ombor va savdo nuqtalarini o‘zingiz ko‘ring, bir yillik savdosini so‘rang, raqobatchi tovar olib keladimi, bilib oling. Eksklyuziv huquqni darrov va muddatsiz bermang, olti oylik maqsadga bog‘lang. Savdo belgisini o‘z nomingizga ro‘yxatdan o‘tkazing, distribyutorga qoldirmang.
+## Yorliq va hujjat
+Mahsulotda nomi, tarkibi, yaroqlilik muddati, kelib chiqqan davlat, ishlab chiqaruvchi va importchi ko‘rsatiladi. Yorliq **ishlab chiqarilgan joyda** qo‘yiladi, mamlakat ichida keyin yopishtirishga ruxsat yo‘q.[^ita-sel] Qadoqni bosishdan oldin matnni mahalliy hamkorga ko‘rsating.
+## Internetda sotish
+2024-yilda elektron tijorat {n:1.2} milliard dollar, ya’ni chakana savdoning {n:3.8} foizi bo‘ldi. Eng ko‘p elektronika va kiyim olingan.[^ita-eco] Ulushi hali kichik, ammo reklama va narx solishtirish allaqachon internetga ko‘chgan.
+#k10-08
+checked: 2026-12-25
+svc: trade
+rel: k10-03, k10-07, k01-02
+@tr lojistik-ve-ticaret-altyapisi
+T: Özbekistan’a Lojistik: Güzergâhlar, Demiryolu, Teslim
+H: Lojistik ve Ticaret Altyapısı
+D: Denize kapalı Özbekistan’a mal hangi yoldan gider, Orta Koridor nedir, Çin–Kırgızistan–Özbekistan demiryolu ne durumda, teslim planı nasıl yapılır?
+S: Lojistik
+L: Özbekistan’dan denize ulaşmak için en az iki ülke geçmek gerekir. Bu yüzden lojistik burada maliyetin bir satırı değil, işin kendisidir: güzergâhı seçen, fiyatı ve teslim tarihini de seçer.
+## Ülke içinde taşıma
+Ulaşım hizmetleri Ocak–Ekim 2026’da {n:181.9} trilyon soma ulaştı ve reel olarak %{n:15.5} arttı.[^stat-tra]
+| Tür | Hizmet hacmindeki pay (%) |
+| Kara yolu | {n:52.8} |
+| Yardımcı hizmetler | {n:15.7} |
+| Hava yolu | {n:15.2} |
+| Demiryolu | {n:8.9} |
+| Boru hattı | {n:7.4} |
+Demiryolu parasal olarak küçük görünür, ama dokuz ayda {n:84.3} milyon ton yük taşıdı.[^stat-rail]
+## Dışarıya açılan yollar
+- **Orta Koridor:** Çin’i Orta Asya, Hazar, Kafkasya ve Türkiye üzerinden Avrupa’ya bağlar; önemi son yıllarda arttı.
+- **Kuzey yolu:** Kazakistan ve Rusya üzerinden gider; yaptırım kontrolleri nedeniyle belge denetimi sıkıdır.
+- **Güney yönü:** Afganistan ve Pakistan üzerinden denize inecek demiryolu için ortak fizibilite anlaşması 2025’te imzalandı.
+- **Doğu hattı:** 486 kilometrelik Çin–Kırgızistan–Özbekistan demiryolunun yapımı Aralık 2024’te başladı.[^ita-dis]
+## Teslim planı
+Teslim süresini tek bir gün olarak değil aralık olarak verin; sınır yoğunluğu ve Hazar’daki hava koşulları takvimi kaydırır. Teslim şeklini (Incoterms) sözleşmeye yazın: gümrükleme ve sigorta kimde? Soğuk zincir gereken üründe yaz sıcağını hesaba katın.
+## Belgeler
+Fatura, çeki listesi, menşe belgesi ve ürün uygunluk belgesi aynı tanımı ve aynı ağırlığı göstermelidir. Küçük bir yazım farkı bile aracı günlerce bekletebilir. İhracat adımları için [Bilgi Bankası ihracat sayfasına](kb:export) bakın.
+@en logistics-and-trade-infrastructure
+T: Logistics to Uzbekistan: Routes, Railways and Delivery
+H: Logistics and Trade Infrastructure
+D: Which routes carry goods to landlocked Uzbekistan, what the Middle Corridor is, the China–Kyrgyzstan–Uzbekistan railway and how to plan delivery.
+S: Logistics
+L: To reach the sea from Uzbekistan you must cross at least two countries. Here logistics is therefore not one line in the cost sheet but the business itself: whoever chooses the route also chooses the price and the delivery date.
+## Transport inside the country
+Transport services reached {n:181.9} trillion soum in January–October 2026 and grew by {n:15.5}% in real terms.[^stat-tra]
+| Type | Share of services (%) |
+| Road | {n:52.8} |
+| Supporting services | {n:15.7} |
+| Air | {n:15.2} |
+| Rail | {n:8.9} |
+| Pipeline | {n:7.4} |
+Rail looks small in money terms, yet it carried {n:84.3} million tonnes of freight in nine months.[^stat-rail]
+## Routes to the outside world
+- **The Middle Corridor** links China with Europe through Central Asia, the Caspian, the Caucasus and Türkiye; its importance has grown in recent years.
+- **The northern route** runs through Kazakhstan and Russia, and documents are checked closely because of sanctions.
+- **To the south**, an agreement on a joint feasibility study for a railway through Afghanistan and Pakistan towards the sea was signed in 2025.
+- **To the east**, construction of the 486-kilometre China–Kyrgyzstan–Uzbekistan railway began in December 2024.[^ita-dis]
+## Planning delivery
+Quote delivery as a range, not as a single day; queues at borders and weather on the Caspian shift the calendar. Write the delivery term (Incoterms) into the contract: who handles customs clearance and insurance? For goods that need a cold chain, take the summer heat into account.
+## Documents
+The invoice, packing list, certificate of origin and certificate of conformity must show the same description and the same weight. Even a small spelling difference can hold a truck for days. For the export steps see the [export page of our Knowledge Base](kb:export).
+@ru logistika-i-torgovaya-infrastruktura
+T: Логистика в Узбекистан: маршруты, поезда и сроки
+H: Логистика и торговая инфраструктура
+D: Какими путями везут товар в Узбекистан, что такое Средний коридор, как строится дорога Китай – Кыргызстан – Узбекистан и как планировать срок.
+S: Логистика
+L: Чтобы добраться из Узбекистана до моря, нужно пересечь минимум две страны. Поэтому логистика здесь — не строка в расходах, а сама суть дела: кто выбирает маршрут, тот выбирает цену и срок.
+## Перевозки внутри страны
+Транспортные услуги за январь–октябрь 2026 года достигли {n:181.9} трлн сумов, реальный рост {n:15.5}%.[^stat-tra]
+| Вид | Доля в объёме услуг (%) |
+| Автомобильный | {n:52.8} |
+| Вспомогательные услуги | {n:15.7} |
+| Воздушный | {n:15.2} |
+| Железнодорожный | {n:8.9} |
+| Трубопроводный | {n:7.4} |
+В деньгах железная дорога выглядит скромно, но за девять месяцев она перевезла {n:84.3} млн тонн грузов.[^stat-rail]
+## Пути наружу
+- **Средний коридор** соединяет Китай с Европой через Центральную Азию, Каспий, Кавказ и Турцию; в последние годы его значение растёт.
+- **Северный путь** идёт через Казахстан и Россию, из-за санкций документы проверяют строго.
+- **На юг:** в 2025 году подписано соглашение о совместном ТЭО железной дороги через Афганистан и Пакистан к морю.
+- **На восток:** строительство дороги Китай – Кыргызстан – Узбекистан длиной 486 км началось в декабре 2024 года.[^ita-dis]
+## Как планировать срок
+Называйте не один день, а интервал: очереди на границе и погода на Каспии сдвигают график. Условие поставки (Инкотермс) впишите в договор: на ком таможня и страховка? Если товару нужен холод, учитывайте летнюю жару.
+## Документы
+В счёте, упаковочном листе, сертификатах происхождения и соответствия должны совпадать описание и вес. Даже опечатка может задержать машину на несколько дней. Шаги экспорта описаны на [странице Базы знаний об экспорте](kb:export).
+@uz logistika-va-savdo-infratuzilmasi
+T: O‘zbekistonga logistika: yo‘nalishlar, temir yo‘l, muddat
+H: Logistika va savdo infratuzilmasi
+D: Dengizga chiqmagan O‘zbekistonga yuk qaysi yo‘ldan boradi, O‘rta yo‘lak nima, Xitoy – Qirg‘iziston – O‘zbekiston temir yo‘li qay holatda?
+S: Logistika
+L: O‘zbekistondan dengizga yetish uchun kamida ikki davlatni kesib o‘tish kerak. Shuning uchun logistika bu yerda xarajatning bir qatori emas, ishning o‘zi: yo‘lni tanlagan kishi narx va muddatni ham tanlaydi.
+## Mamlakat ichida tashish
+Transport xizmatlari 2026-yil yanvar–oktabrda {n:181.9} trillion so‘mga yetdi, real o‘sish {n:15.5} foiz.[^stat-tra]
+| Turi | Xizmatlardagi ulushi (%) |
+| Avtomobil | {n:52.8} |
+| Yordamchi xizmatlar | {n:15.7} |
+| Havo | {n:15.2} |
+| Temir yo‘l | {n:8.9} |
+| Quvur | {n:7.4} |
+Temir yo‘l pulda kichik ko‘rinadi, lekin to‘qqiz oyda {n:84.3} million tonna yuk tashidi.[^stat-rail]
+## Tashqariga chiqish yo‘llari
+- **O‘rta yo‘lak** Xitoyni Markaziy Osiyo, Kaspiy, Kavkaz va Turkiya orqali Yevropa bilan bog‘laydi, so‘nggi yillarda ahamiyati oshdi.
+- **Shimoliy yo‘l** Qozog‘iston va Rossiya orqali o‘tadi, sanksiyalar sababli hujjat qattiq tekshiriladi.
+- **Janub tomon:** Afg‘oniston va Pokiston orqali dengizga chiqadigan temir yo‘lning qo‘shma asoslovi bo‘yicha kelishuv 2025-yilda imzolandi.
+- **Sharq tomon:** 486 kilometrlik Xitoy – Qirg‘iziston – O‘zbekiston temir yo‘li qurilishi 2024-yil dekabrda boshlandi.[^ita-dis]
+## Muddatni rejalash
+Yetkazish muddatini bitta kun emas, oraliq qilib ayting: chegaradagi navbat va Kaspiydagi ob-havo jadvalni suradi. Yetkazish shartini (Incoterms) shartnomaga yozing: bojxona va sug‘urta kimda? Sovuq zanjir kerak bo‘lgan tovarda yoz issig‘ini hisobga oling.
+## Hujjatlar
+Hisob-faktura, qadoqlash varag‘i, kelib chiqish va muvofiqlik sertifikatlarida tavsif va og‘irlik bir xil bo‘lsin. Kichik imlo farqi ham mashinani bir necha kun to‘xtatib qo‘yadi. Eksport qadamlari [Bilimlar bazasining eksport sahifasida](kb:export).

@@ -1,0 +1,471 @@
+#k09
+checked: 2026-12-25
+@tr
+T: Özbekistan Gezi Rehberi: Giriş, Ulaşım, Rota, Adab
+H: Özbekistan’da Turizm ve Seyahat
+D: Özbekistan’a giriş kuralları, uçuş ve tren, konaklama, İpek Yolu şehirleri, dağ ve çöl gezileri, ziyaret adabı: resmî kaynaklı rehber.
+L: Özbekistan 2026’nın ilk on ayında {n:11.6} milyon turist ağırladı; bu, bir önceki yılın aynı dönemine göre %{n:19.4} artış demek.[^stat-tour] Bu bölüm yolculuğunuzu kapıdan kapıya planlamanıza yardım eder.
+## Kim geliyor
+| Ülke, Ocak–Ekim 2026 | Turist (bin) |
+| Kırgızistan | {n:3180.4} |
+| Kazakistan | {n:2703.4} |
+| Tacikistan | {n:2553.1} |
+| Rusya | {n:1104.1} |
+| Çin | {n:430.3} |
+| Türkiye | {n:169.6} |
+Rakamlar komşulardan gelen kısa ziyaretleri de içerir; bu yüzden Semerkant’taki kalabalığı değil, sınırdan geçen toplam kişiyi gösterir.[^stat-tour]
+## Konular
+- [Giriş kuralları](k09-01): vize, kayıt, gümrük
+- [Uçuşlar](k09-02): havalimanları ve bağlantılar
+- [Tren ve şehirler arası yol](k09-03): Afrosiyob, otobüs, taksi
+- [Konaklama ve hazırlık](k09-04): otel, konukevi, yurt kampı
+- [İpek Yolu turu](k09-05): örnek rotalar
+- [Doğa ve dağ](k09-06): Çimgan’dan Aral’a
+- [Müzeler ve yapılar](k09-07): konuya göre gezi
+- [Güvenlik ve adap](k09-08): kurallar ve nezaket
+## Ne zaman gitmeli
+2026’da en kalabalık ay ağustos, en sakin ay şubattı.[^stat-tourm] İlkbahar ve sonbahar yürüyerek gezmek için en rahat dönemdir; yaz ortasında ovalar çok sıcaktır.
+@en
+T: Uzbekistan Travel Guide: Entry, Transport, Routes, Etiquette
+H: Tourism and Travel in Uzbekistan
+D: Entry rules for Uzbekistan, flights and trains, places to stay, Silk Road cities, mountains and desert, and visitor etiquette: a sourced guide.
+L: Uzbekistan received {n:11.6} million tourists in the first ten months of 2026, up {n:19.4}% on the same period a year earlier.[^stat-tour] This section helps you plan the journey from door to door.
+## Who is coming
+| Country, January–October 2026 | Tourists (thousand) |
+| Kyrgyzstan | {n:3180.4} |
+| Kazakhstan | {n:2703.4} |
+| Tajikistan | {n:2553.1} |
+| Russia | {n:1104.1} |
+| China | {n:430.3} |
+| Türkiye | {n:169.6} |
+The figures include short visits from neighbouring countries, so they show everyone who crossed the border rather than the crowd you will meet in Samarkand.[^stat-tour]
+## Topics
+- [Entry rules](k09-01): visas, registration, customs
+- [Flights](k09-02): airports and connections
+- [Trains and intercity travel](k09-03): Afrosiyob, buses, taxis
+- [Accommodation and preparation](k09-04): hotels, guest houses, yurt camps
+- [The Silk Road tour](k09-05): sample routes
+- [Nature and mountains](k09-06): from Chimgan to the Aral Sea
+- [Museums and monuments](k09-07): sightseeing by theme
+- [Safety and etiquette](k09-08): rules and manners
+## When to go
+In 2026 the busiest month was August and the quietest was February.[^stat-tourm] Spring and autumn are the most comfortable seasons for walking; the plains are very hot in midsummer.
+@ru
+T: Путеводитель по Узбекистану: въезд, транспорт, маршруты
+H: Туризм и путешествия в Узбекистане
+D: Правила въезда в Узбекистан, самолёты и поезда, жильё, города Шёлкового пути, горы и пустыня, правила поведения: путеводитель с источниками.
+L: За первые десять месяцев 2026 года Узбекистан принял {n:11.6} млн туристов — на {n:19.4}% больше, чем за тот же период годом раньше.[^stat-tour] Этот раздел поможет спланировать поездку от двери до двери.
+## Кто приезжает
+| Страна, январь–октябрь 2026 | Туристы (тыс.) |
+| Кыргызстан | {n:3180.4} |
+| Казахстан | {n:2703.4} |
+| Таджикистан | {n:2553.1} |
+| Россия | {n:1104.1} |
+| Китай | {n:430.3} |
+| Турция | {n:169.6} |
+В эти цифры входят и короткие визиты соседей, поэтому они показывают всех пересёкших границу, а не толпу на Регистане.[^stat-tour]
+## Темы
+- [Правила въезда](k09-01): виза, регистрация, таможня
+- [Авиаперелёты](k09-02): аэропорты и рейсы
+- [Поезда и дороги](k09-03): «Афросиаб», автобусы, такси
+- [Жильё и подготовка](k09-04): отели, гостевые дома, юрты
+- [Тур по Шёлковому пути](k09-05): примеры маршрутов
+- [Природа и горы](k09-06): от Чимгана до Арала
+- [Музеи и памятники](k09-07): прогулки по темам
+- [Безопасность и этикет](k09-08): правила и вежливость
+## Когда ехать
+В 2026 году больше всего гостей было в августе, меньше всего — в феврале.[^stat-tourm] Гулять пешком удобнее всего весной и осенью; в разгар лета на равнинах очень жарко.
+@uz
+T: O‘zbekiston bo‘ylab sayohat: kirish, transport, yo‘nalish
+H: O‘zbekistonda turizm va sayohat
+D: O‘zbekistonga kirish qoidalari, parvoz va poyezd, turar joy, Ipak yo‘li shaharlari, tog‘ va cho‘l, ziyorat odobi: manbali qo‘llanma.
+L: 2026-yilning dastlabki o‘n oyida O‘zbekistonga {n:11.6} million sayyoh keldi, bu o‘tgan yilning shu davridagidan {n:19.4} foiz ko‘p.[^stat-tour] Ushbu bo‘lim safarni boshidan oxirigacha rejalashtirishga yordam beradi.
+## Kim keladi
+| Davlat, 2026-yil yanvar–oktabr | Sayyoh (ming) |
+| Qirg‘iziston | {n:3180.4} |
+| Qozog‘iston | {n:2703.4} |
+| Tojikiston | {n:2553.1} |
+| Rossiya | {n:1104.1} |
+| Xitoy | {n:430.3} |
+| Turkiya | {n:169.6} |
+Raqamlarga qo‘shni davlatlardan qisqa muddatli tashriflar ham kiradi, ya’ni ular Registondagi olomonni emas, chegaradan o‘tgan barcha mehmonlarni ko‘rsatadi.[^stat-tour]
+## Mavzular
+- [Kirish qoidalari](k09-01): viza, ro‘yxat, bojxona
+- [Parvozlar](k09-02): aeroportlar va reyslar
+- [Poyezd va shaharlararo yo‘l](k09-03): Afrosiyob, avtobus, taksi
+- [Turar joy va tayyorgarlik](k09-04): mehmonxona, mehmon uyi, o‘tov
+- [Ipak yo‘li sayohati](k09-05): namuna yo‘nalishlar
+- [Tabiat va tog‘](k09-06): Chimyondan Orolgacha
+- [Muzey va obidalar](k09-07): mavzu bo‘yicha sayr
+- [Xavfsizlik va odob](k09-08): qoida va muomala
+## Qachon borish kerak
+2026-yilda eng gavjum oy avgust, eng tinch oy fevral bo‘ldi.[^stat-tourm] Piyoda sayr uchun bahor va kuz eng qulay, yoz o‘rtasida tekisliklar juda issiq.
+#k09-01
+checked: 2026-12-25
+rel: k06-08, k08-07, k09-04
+@tr ozbekistana-giris-kurallari
+T: Özbekistan’a Giriş: Vize, Kayıt ve Gümrük Kuralları
+H: Özbekistan’a Seyahat ve Giriş Prosedürleri
+D: Türk vatandaşları için Özbekistan vizesi gerekli mi, kaç gün kalınır, üç günlük kayıt nedir, yanınızda ne kadar para ve eşya taşınır?
+S: Giriş Kuralları
+L: Özbekistan’a giriş koşulları pasaportunuza göre değişir. Bu sayfa genel çerçeveyi verir; kesin karar sınırda verilir, bu yüzden yola çıkmadan önce ülkenizin dışişleri sayfasına ya da Özbekistan temsilciliğine bakın.
+## Kim vizesiz girebilir
+| Pasaport | Kural |
+| Türkiye (umuma mahsus, hususi, hizmet) | 30 gün vizesiz[^mfa-visa] |
+| ABD | 1 Ocak 2026’dan itibaren 30 gün vizesiz[^lex-visus] |
+| Hindistan | Geçerli çok girişli ABD, Birleşik Krallık, Schengen, Japonya gibi iş ya da turist vizesi ve devam uçuş bileti varsa 30 gün vizesiz[^lex-visin] |
+Ağustos 2025 itibarıyla 90 ülkenin vatandaşları vizesiz girebiliyor, 56 ülkenin vatandaşları elektronik vize alabiliyordu.[^ita-tour] Sayı o tarihten sonra arttı. Elektronik vize başvurusu yalnız resmî e-visa.gov.uz adresinden yapılır.[^ut-tips]
+## Üç iş günü kuralı
+Geldikten sonra **üç iş günü içinde** kaldığınız yerde kaydedilmeniz gerekir. Otel ve konukevi bunu kendisi yapar. Bir evde kalıyorsanız ev sahibi elektronik sistemden kaydeder.[^lex-reg] Kayıt belgesini çıkışa kadar saklayın. İstisnalar ve yaptırımlar [yabancılar için yaşam](k06-08) sayfasındadır.
+## Gümrük
+| Konu | Sınır |
+| Uçakla getirilen eşya | 2.000 dolar |
+| Trenle getirilen eşya | 1.000 dolar |
+| Kara yoluyla getirilen eşya | 300 dolar |
+| Çıkarılan eşya | 3.000 dolar |
+| Alkollü içki | 2 litre |
+Döviz girişinde sınır yoktur ama tutar T-6 formunda beyan edilmelidir; çıkarken en çok beyan ettiğiniz kadarını götürebilirsiniz.[^ut-tips] **Drone getirmeyin**, girişi yasaktır.[^ita-bus] İlaç sınırları ayrı bir [sayfada](k08-07) anlatılır.
+@en entry-rules
+T: Entering Uzbekistan: Visa, Registration and Customs Rules
+H: Travel to Uzbekistan and Entry Procedures
+D: Who can visit Uzbekistan without a visa, how long you may stay, what the three-day registration means and how much cash and goods you may carry.
+S: Entry Rules
+L: The conditions for entering Uzbekistan depend on your passport. This page gives the general picture; the final decision is made at the border, so check your foreign ministry’s page or an Uzbek mission before you leave.
+## Who can enter without a visa
+| Passport | Rule |
+| Türkiye (ordinary, special, service) | 30 days without a visa[^mfa-visa] |
+| United States | 30 days without a visa since 1 January 2026[^lex-visus] |
+| India | 30 days without a visa for holders of a valid multiple-entry business or tourist visa of, for example, the USA, UK, Schengen states or Japan, with an onward air ticket[^lex-visin] |
+As of August 2025 citizens of 90 countries could enter without a visa and citizens of 56 could obtain an electronic visa.[^ita-tour] The list has grown since then. Apply for an e-visa only on the official site, e-visa.gov.uz.[^ut-tips]
+## The three-working-day rule
+You must be registered at the place where you stay **within three working days** of arrival. Hotels and guest houses do this themselves. If you stay in a private home, the host registers you through the electronic system.[^lex-reg] Keep the confirmation until you leave. Exceptions and penalties are on the page about [life for foreigners](k06-08).
+## Customs
+| Item | Limit |
+| Goods brought by air | 2,000 US dollars |
+| Goods brought by train | 1,000 US dollars |
+| Goods brought by road | 300 US dollars |
+| Goods taken out | 3,000 US dollars |
+| Alcoholic drinks | 2 litres |
+There is no limit on the foreign currency you bring, but it must be declared on form T-6; on departure you may take out no more than you declared.[^ut-tips] **Do not bring a drone**: importing one is prohibited.[^ita-bus] Limits on medicines have their own [page](k08-07).
+@ru pravila-vezda
+T: Въезд в Узбекистан: виза, регистрация и таможня
+H: Поездка в Узбекистан и порядок въезда
+D: Кому не нужна виза в Узбекистан, сколько можно пробыть, что такое регистрация за три дня и сколько денег и вещей разрешено ввозить.
+S: Правила въезда
+L: Условия въезда в Узбекистан зависят от паспорта. Здесь дана общая картина; окончательное решение принимают на границе, поэтому перед поездкой проверьте сайт своего МИДа или представительства Узбекистана.
+## Кто въезжает без визы
+| Паспорт | Правило |
+| Турция (обычный, особый, служебный) | 30 дней без визы[^mfa-visa] |
+| США | 30 дней без визы с 1 января 2026 года[^lex-visus] |
+| Индия | 30 дней без визы при действующей многократной деловой или туристической визе, например, США, Великобритании, Шенгена или Японии и билете на дальнейший рейс[^lex-visin] |
+На август 2025 года без визы могли приехать граждане 90 стран, электронную визу могли получить граждане 56 стран.[^ita-tour] С тех пор список вырос. Электронную визу оформляют только на официальном сайте e-visa.gov.uz.[^ut-tips]
+## Правило трёх рабочих дней
+После приезда нужно **в течение трёх рабочих дней** зарегистрироваться по месту проживания. Отели и гостевые дома делают это сами. Если вы живёте в частном доме, вас регистрирует хозяин через электронную систему.[^lex-reg] Храните подтверждение до отъезда. Исключения и санкции описаны на странице о [жизни иностранцев](k06-08).
+## Таможня
+| Что | Предел |
+| Вещи при прилёте | 2000 долларов США |
+| Вещи при въезде поездом | 1000 долларов |
+| Вещи при въезде по дороге | 300 долларов |
+| Вывоз вещей | 3000 долларов |
+| Алкоголь | 2 литра |
+Ввоз валюты не ограничен, но сумму указывают в форме Т-6; вывезти можно не больше задекларированного.[^ut-tips] **Не берите дрон**: ввоз запрещён.[^ita-bus] Нормы для лекарств описаны на отдельной [странице](k08-07).
+@uz kirish-qoidalari
+T: O‘zbekistonga kirish: viza, ro‘yxat va bojxona qoidalari
+H: O‘zbekistonga sayohat va kirish tartibi
+D: O‘zbekistonga kim vizasiz kiradi, necha kun qolish mumkin, uch kunlik ro‘yxat nima, qancha pul va buyum olib kirsa bo‘ladi?
+S: Kirish qoidalari
+L: O‘zbekistonga kirish sharti pasportingizga bog‘liq. Bu sahifa umumiy manzarani beradi; yakuniy qaror chegarada qabul qilinadi, shuning uchun safardan oldin davlatingiz tashqi ishlar vazirligi yoki O‘zbekiston vakolatxonasi saytini tekshiring.
+## Kim vizasiz kira oladi
+| Pasport | Qoida |
+| Turkiya (oddiy, maxsus, xizmat) | 30 kun vizasiz[^mfa-visa] |
+| AQSH | 2026-yil 1-yanvardan 30 kun vizasiz[^lex-visus] |
+| Hindiston | AQSH, Buyuk Britaniya, Shengen, Yaponiya kabi davlatlarning amaldagi ko‘p martalik biznes yoki turistik vizasi va keyingi parvoz chiptasi bo‘lsa, 30 kun vizasiz[^lex-visin] |
+2025-yil avgust holatiga ko‘ra 90 davlat fuqarolari vizasiz kirishi, 56 davlat fuqarolari elektron viza olishi mumkin edi.[^ita-tour] Shundan keyin ro‘yxat kengaydi. Elektron viza faqat rasmiy e-visa.gov.uz saytida olinadi.[^ut-tips]
+## Uch ish kuni qoidasi
+Kelganingizdan keyin **uch ish kuni ichida** turgan joyingizda ro‘yxatga olinishingiz kerak. Mehmonxona va mehmon uylari buni o‘zi bajaradi. Xonadonda tursangiz, uy egasi elektron tizim orqali ro‘yxatdan o‘tkazadi.[^lex-reg] Tasdiqni ketguningizcha saqlang. Istisno va jazolar [chet elliklar hayoti](k06-08) sahifasida.
+## Bojxona
+| Nima | Chegara |
+| Samolyotda olib kirilgan buyum | 2000 AQSH dollari |
+| Poyezdda olib kirilgan buyum | 1000 dollar |
+| Avtomobil yo‘lida | 300 dollar |
+| Olib chiqiladigan buyum | 3000 dollar |
+| Spirtli ichimlik | 2 litr |
+Valyuta olib kirish cheklanmagan, lekin T-6 shaklida ko‘rsatiladi; chiqishda ko‘pi bilan shuncha olib chiqiladi.[^ut-tips] **Dron olib kelmang**: olib kirish taqiqlangan.[^ita-bus] Dori me’yorlari alohida [sahifada](k08-07).
+#k09-02
+checked: 2026-12-25
+rel: k09-01, k09-03, k12-06
+@tr ucuslar-ve-havalimanlari
+T: Özbekistan Uçuşları: Hangi Havalimanına İnmeli?
+H: Uluslararası Uçuşlar ve Havalimanları
+D: İstanbul’dan Özbekistan’a uçuş, Taşkent mi Semerkant mı, havalimanından şehre ulaşım ve açık uçlu bilet önerileri: pratik uçuş rehberi.
+S: Uçuşlar ve Havalimanları
+L: Çoğu yolcu Taşkent’e iner, ama tek kapı orası değildir. Rotanız Semerkant, Buhara ya da Hiva ağırlıklıysa bir şehre inip başka bir şehirden dönmek size en az bir gün kazandırabilir.
+## Rakamlarla hava yolu
+2026’nın ilk dokuz ayında Özbekistan’da hava yoluyla {n:6.9} milyon yolcu taşındı.[^stat-air] Ülkede 11 uluslararası havalimanı vardır. Semerkant’ın yeni terminali Mart 2022’de açıldı; şehir o yıldan beri “açık semalar” düzeninde çalışıyor.[^ita-tour]
+## Hangi şehre inmeli
+| Şehir | Kimin için uygun |
+| Taşkent | İş seyahati, en geniş uçuş seçeneği |
+| Semerkant | Doğrudan İpek Yolu turuna başlayanlar |
+| Buhara | Batı şehirlerine yönelenler |
+| Ürgenç | Hiva’ya gidenler; şehir çok yakındır |
+| Fergana, Namangan, Andican | Vadide aile ve iş ziyareti |
+## Türkiye’den uçuş
+Türk Hava Yolları İstanbul ve Ankara’dan, Uzbekistan Airways İstanbul’dan Taşkent’e uçar.[^ita-bus] Semerkant ve diğer şehirlere de seferler vardır, ama tarife mevsime göre değişir; günleri doğrudan havayolunun sitesinden kontrol edin.
+## Havalimanından şehre
+Taşkent havalimanı merkeze yakındır. Bagaj alanından çıkınca taksiciler sizi karşılayabilir; önce fiyatı sorun ya da telefon uygulamasından araç çağırın. Bunun için havalimanında yerel bir SIM kart almak iyi bir ilk adımdır.
+## Bilet alırken
+- Aktarma için en az iki saat bırakın.
+- Gece inişlerinde otele varış saatinizi bildirin.
+- Son gününüzü uçuş şehrinde geçirin; tren gecikirse uçağı kaçırmazsınız.
+@en flights-and-airports
+T: Flights to Uzbekistan: Which Airport Should You Choose?
+H: International Flights and Airports
+D: Flying to Uzbekistan: Tashkent or Samarkand, which airlines go there, how to reach the city from the airport and why open-jaw tickets help.
+S: Flights and Airports
+L: Most travellers land in Tashkent, but it is not the only gateway. If your route centres on Samarkand, Bukhara or Khiva, flying into one city and out of another can save you at least a day.
+## Air travel in figures
+In the first nine months of 2026 airlines carried {n:6.9} million passengers in Uzbekistan.[^stat-air] The country has 11 international airports. Samarkand’s new terminal opened in March 2022, and since that year the city has worked under an “open skies” regime.[^ita-tour]
+## Which city to land in
+| City | Good for |
+| Tashkent | business trips and the widest choice of flights |
+| Samarkand | starting a Silk Road tour straight away |
+| Bukhara | heading for the western cities |
+| Urgench | visitors to Khiva, which is very close |
+| Fergana, Namangan, Andijan | family and business visits in the valley |
+## Airlines
+Uzbekistan Airways links Tashkent with cities such as London, Paris, Frankfurt, New York, Dubai, Delhi, Seoul and Tokyo. Turkish Airlines flies there from Istanbul and Ankara.[^ita-bus] There are also flights to Samarkand and other cities, but timetables change with the season, so check the days on the airline’s own site.
+## From the airport to the city
+Tashkent airport is close to the centre. Taxi drivers may approach you as you leave the baggage hall; ask the price first or call a car through an app. Buying a local SIM card at the airport is therefore a good first step.
+## When you book
+- Leave at least two hours for a connection.
+- For a night arrival, tell the hotel what time you will come.
+- Spend the last day in your departure city, so that a late train does not cost you the flight.
+@ru aviareysy-i-aeroporty
+T: Авиарейсы в Узбекистан: какой аэропорт выбрать
+H: Международные рейсы и аэропорты
+D: Ташкент или Самарканд, какие авиакомпании летают в Узбекистан, как добраться из аэропорта и чем удобен билет с вылетом из другого города.
+S: Рейсы и аэропорты
+L: Большинство прилетает в Ташкент, но это не единственные ворота. Если маршрут связан с Самаркандом, Бухарой или Хивой, прилететь в один город и улететь из другого — значит сэкономить минимум день.
+## Авиация в цифрах
+За девять месяцев 2026 года в Узбекистане перевезли по воздуху {n:6.9} млн пассажиров.[^stat-air] В стране 11 международных аэропортов. Новый терминал Самарканда открылся в марте 2022 года, с того же года город работает в режиме «открытого неба».[^ita-tour]
+## В какой город лететь
+| Город | Кому подходит |
+| Ташкент | деловые поездки, самый большой выбор рейсов |
+| Самарканд | тем, кто сразу начинает тур по Шёлковому пути |
+| Бухара | тем, кто едет на запад страны |
+| Ургенч | гостям Хивы: она совсем рядом |
+| Фергана, Наманган, Андижан | семейные и деловые визиты в долину |
+## Авиакомпании
+Uzbekistan Airways связывает Ташкент с Москвой, Лондоном, Парижем, Дубаем, Дели, Сеулом и другими городами. Turkish Airlines летает из Стамбула и Анкары.[^ita-bus] Есть рейсы и в Самарканд, и в другие города, но расписание меняется по сезонам: проверяйте дни на сайте перевозчика.
+## Из аэропорта в город
+Ташкентский аэропорт находится недалеко от центра. У выхода могут подойти таксисты: сначала спросите цену или вызовите машину через приложение. Поэтому первым делом полезно купить местную SIM-карту.
+## Когда покупаете билет
+- Оставляйте на пересадку не меньше двух часов.
+- При ночном прилёте сообщите отелю время приезда.
+- Последний день проведите в городе вылета, тогда опоздавший поезд не сорвёт рейс.
+@uz parvozlar-va-aeroportlar
+T: O‘zbekistonga parvozlar: qaysi aeroportni tanlash kerak?
+H: Xalqaro parvozlar va aeroportlar
+D: O‘zbekistonga qaysi aviakompaniyalar uchadi, Toshkentmi yoki Samarqand, aeroportdan shaharga qanday boriladi, chipta olishda nimaga qarash kerak?
+S: Parvozlar va aeroportlar
+L: Ko‘pchilik Toshkentga uchib keladi, lekin bu yagona darvoza emas. Yo‘nalishingiz Samarqand, Buxoro yoki Xiva bo‘lsa, bir shaharga qo‘nib, boshqasidan qaytish kamida bir kun vaqtni tejaydi.
+## Raqamlarda
+2026-yilning to‘qqiz oyida O‘zbekistonda havo yo‘li bilan {n:6.9} million yo‘lovchi tashildi.[^stat-air] Mamlakatda 11 ta xalqaro aeroport bor. Samarqandning yangi terminali 2022-yil martda ochildi va shahar o‘sha yildan “ochiq osmon” tartibida ishlaydi.[^ita-tour]
+## Qaysi shaharga qo‘nish kerak
+| Shahar | Kimga mos |
+| Toshkent | ish safari, reyslar eng ko‘p |
+| Samarqand | Ipak yo‘li sayohatini darrov boshlaydiganlar |
+| Buxoro | g‘arbiy shaharlarga boradiganlar |
+| Urganch | Xiva mehmonlari, shahar juda yaqin |
+| Farg‘ona, Namangan, Andijon | vodiydagi oila va ish safari |
+## Aviakompaniyalar
+Uzbekistan Airways Toshkentni Moskva, London, Parij, Dubay, Dehli, Seul va boshqa shaharlar bilan bog‘laydi. Turkish Airlines Istanbul va Anqaradan uchadi.[^ita-bus] Samarqand va boshqa shaharlarga ham reyslar bor, ammo jadval mavsumga qarab o‘zgaradi: kunlarini aviakompaniya saytidan tekshiring.
+## Aeroportdan shaharga
+Toshkent aeroporti markazga yaqin. Chiqishda taksichilar yoningizga kelishi mumkin: avval narxini so‘rang yoki ilova orqali mashina chaqiring. Shuning uchun aeroportda mahalliy SIM-karta olish yaxshi boshlanish bo‘ladi.
+## Chipta olayotganda
+- Reys almashtirishga kamida ikki soat qoldiring.
+- Tunda qo‘nsangiz, mehmonxonaga kelish vaqtini ayting.
+- Oxirgi kunni uchib ketadigan shaharda o‘tkazing, shunda poyezd kechiksa ham reysdan qolmaysiz.
+#k09-03
+checked: 2026-12-25
+img: afrosiyob
+rel: k06-03, k09-05, k10-08
+@tr demiryolu-ve-sehirler-arasi-ulasim
+T: Özbekistan’da Hızlı Tren: Afrosiyob, Bilet ve Rota
+H: Demiryolu ve Şehirler Arası Ulaşım
+D: Taşkent’ten Semerkant ve Buhara’ya hızlı tren, bilet ne zaman alınmalı, Hiva’ya nasıl gidilir, otobüs ve paylaşımlı taksi ne işe yarar?
+S: Tren ve Şehirler Arası
+L: Özbekistan’ı gezmenin en keyifli yolu trendir. Taşkent, Semerkant ve Buhara aynı hat üzerindedir; pencereden bozkır akarken çayınızı içersiniz ve şehir merkezine dinlenmiş inersiniz.
+## Demiryolu bugün
+Ulusal işletme Uzbekiston Temir Yollari 2026’nın ilk dokuz ayında 9 milyon yolcu taşıdı; bu, bir önceki yıla göre {n:0.9} milyon fazladır.[^stat-rail] Hızlı tren **Afrosiyob** 2012’den beri çalışıyor.[^ita-bus]
+## Hangi araç, ne zaman
+| Yol | Uygun araç |
+| Taşkent – Semerkant | Hızlı tren |
+| Semerkant – Buhara | Hızlı tren ya da ekspres |
+| Buhara – Hiva | Tren, araç ya da otobüs; yol uzundur |
+| Taşkent – Fergana Vadisi | Tren ya da araç, dağ geçidi üzerinden |
+| Taşkent – Nukus | Uçak ya da gece treni |
+## Bileti erken alın
+Nisan–haziran döneminde hızlı tren biletleri çoğu zaman haftalar, bazen aylar öncesinden tükenir.[^ita-bus] Tarihiniz kesinleşince ilk iş bileti alın. Adınız pasaporttakiyle aynı yazılmalıdır; istasyona girişte bagaj ve kimlik kontrolü vardır, bu yüzden en az kırk dakika önce orada olun.
+## Hiva’ya hızlı tren
+Buhara–Ürgenç–Hiva hattında hızlı tren için hazırlık yürütülüyor. Seferlerin başladığını resmî bir kaynaktan doğrulayamadık; planınızı eski yolculuk süresine göre yapın.
+## Otobüs ve taksi
+Şehirler arası otobüsler sık kalkar ve ucuzdur. Paylaşımlı taksi, dört yolcu dolunca hareket eder; tek başına kalkmak isterseniz boş koltukların parasını ödersiniz. Pazarlığı yola çıkmadan yapın ve emniyet kemerini takın.
+@en trains-and-intercity-travel
+T: High-Speed Trains in Uzbekistan: Afrosiyob, Tickets, Routes
+H: Railways and Intercity Travel
+D: The high-speed train from Tashkent to Samarkand and Bukhara, when to buy tickets, how to reach Khiva, and when buses and shared taxis make sense.
+S: Trains and Intercity Travel
+L: The most pleasant way to see Uzbekistan is by train. Tashkent, Samarkand and Bukhara lie on one line: you drink tea while the steppe slides past the window and arrive rested in the middle of the city.
+## The railway today
+The national operator, Uzbekiston Temir Yollari, carried 9 million passengers in the first nine months of 2026, {n:0.9} million more than a year earlier.[^stat-rail] The high-speed **Afrosiyob** has been running since 2012.[^ita-bus]
+## Which transport, and when
+| Route | Suitable transport |
+| Tashkent – Samarkand | high-speed train |
+| Samarkand – Bukhara | high-speed or express train |
+| Bukhara – Khiva | train, car or bus; it is a long way |
+| Tashkent – Fergana Valley | train or car over the mountain pass |
+| Tashkent – Nukus | plane or night train |
+## Buy tickets early
+From April to June tickets for the fast train often sell out weeks and sometimes months ahead.[^ita-bus] Once your dates are fixed, buy them first. The name must match your passport. Luggage and documents are checked at the station entrance, so arrive at least forty minutes before departure.
+## The fast train to Khiva
+A high-speed service on the Bukhara–Urgench–Khiva line is being prepared. We could not confirm from an official source that it has started, so plan with the older, longer travel time.
+## Buses and taxis
+Intercity buses leave often and are cheap. A shared taxi sets off when four passengers have filled it; if you want to leave at once, you pay for the empty seats. Agree the price before departure and wear a seat belt.
+@ru poezda-i-mezhdugorodnie-poezdki
+T: Поезд «Афросиаб» и поездки между городами Узбекистана
+H: Железная дорога и междугородний транспорт
+D: Скоростной поезд из Ташкента в Самарканд и Бухару, когда брать билеты, как доехать до Хивы, чем удобны автобус и общее такси.
+S: Поезда и дороги
+L: Приятнее всего смотреть Узбекистан из окна поезда. Ташкент, Самарканд и Бухара стоят на одной линии: пьёте чай, за окном степь, а выходите отдохнувшим уже в городе.
+## Железная дорога сегодня
+Национальный перевозчик «Узбекистон темир йуллари» за девять месяцев 2026 года перевёз 9 млн пассажиров, на {n:0.9} млн больше, чем годом раньше.[^stat-rail] Скоростной **«Афросиаб»** ходит с 2012 года.[^ita-bus]
+## На чём ехать
+| Маршрут | Чем удобнее |
+| Ташкент – Самарканд | скоростной поезд |
+| Самарканд – Бухара | скоростной поезд или экспресс |
+| Бухара – Хива | поезд, машина или автобус; путь долгий |
+| Ташкент – Ферганская долина | поезд или машина через перевал |
+| Ташкент – Нукус | самолёт или ночной поезд |
+## Берите билеты заранее
+С апреля по июнь билеты на скоростной поезд часто заканчиваются за недели, а иногда и за месяцы.[^ita-bus] Определились с датами — сразу покупайте. Имя должно совпадать с паспортом. На входе в вокзал проверяют багаж и документы, приезжайте минимум за сорок минут.
+## Скоростной поезд в Хиву
+Скоростное движение на линии Бухара – Ургенч – Хива готовят. Подтвердить его запуск по официальному источнику нам не удалось, поэтому рассчитывайте на прежнее, более долгое время в пути.
+## Автобусы и такси
+Междугородние автобусы ходят часто и стоят недорого. Общее такси отправляется, когда набралось четыре пассажира; хотите ехать сразу — платите за пустые места. О цене договоритесь заранее и пристегнитесь.
+@uz temir-yol-va-shaharlararo-transport
+T: O‘zbekistonda tezyurar poyezd: Afrosiyob, chipta, yo‘nalish
+H: Temir yo‘l va shaharlararo transport
+D: Toshkentdan Samarqand va Buxoroga tezyurar poyezd, chipta qachon olinadi, Xivaga qanday boriladi, avtobus va umumiy taksi qachon qulay?
+S: Poyezd va shaharlararo yo‘l
+L: O‘zbekistonni ko‘rishning eng yoqimli yo‘li — poyezd. Toshkent, Samarqand va Buxoro bitta yo‘nalishda: derazadan dasht ko‘rinib turadi, siz choy ichasiz va shaharga charchamay yetib borasiz.
+## Temir yo‘l bugun
+“O‘zbekiston temir yo‘llari” 2026-yilning to‘qqiz oyida 9 million yo‘lovchi tashidi, bu bir yil oldingidan {n:0.9} million ko‘p.[^stat-rail] Tezyurar **Afrosiyob** 2012-yildan beri qatnaydi.[^ita-bus]
+## Qaysi yo‘lga nima mos
+| Yo‘nalish | Qulay transport |
+| Toshkent – Samarqand | tezyurar poyezd |
+| Samarqand – Buxoro | tezyurar poyezd yoki ekspress |
+| Buxoro – Xiva | poyezd, mashina yoki avtobus; yo‘l uzoq |
+| Toshkent – Farg‘ona vodiysi | poyezd yoki dovon orqali mashina |
+| Toshkent – Nukus | samolyot yoki tungi poyezd |
+## Chiptani erta oling
+Aprel–iyun oylarida tezyurar poyezd chiptalari ko‘pincha haftalar, ba’zan oylar oldin tugaydi.[^ita-bus] Sana aniq bo‘lishi bilan avval chiptani oling. Ism pasportdagidek yozilishi shart. Vokzalga kirishda yuk va hujjat tekshiriladi, kamida qirq daqiqa oldin boring.
+## Xivaga tezyurar poyezd
+Buxoro – Urganch – Xiva yo‘nalishida tezyurar qatnov tayyorlanmoqda. Uning boshlanganini rasmiy manbadan tasdiqlay olmadik, shuning uchun rejani avvalgi, uzoqroq yo‘l vaqtiga qarab tuzing.
+## Avtobus va taksi
+Shaharlararo avtobuslar tez-tez jo‘naydi va arzon. Umumiy taksi to‘rt yo‘lovchi to‘lganda yuradi; darrov ketmoqchi bo‘lsangiz, bo‘sh o‘rinlar pulini to‘laysiz. Narxni oldindan kelishing va xavfsizlik kamarini taqing.
+#k09-04
+checked: 2026-12-25
+rel: k09-01, k09-03, k02-07
+@tr konaklama-ve-hazirlik
+T: Özbekistan’da Nerede Kalınır? Otel, Konukevi, Yurt
+H: Konaklama Seçenekleri ve Seyahat Hazırlığı
+D: Özbekistan’da otel, konukevi, hostel ve yurt kampı arasındaki farklar, rezervasyon ipuçları, bavul listesi ve yanınızda bulunması gerekenler.
+S: Konaklama ve Hazırlık
+L: Buhara’da yüz yıllık bir tüccar evinin avlusunda kahvaltı etmekle Taşkent’te bir iş oteline yerleşmek çok farklı iki yolculuktur. Hangisini istediğinize önceden karar verirseniz bütçe ve rota kendiliğinden oturur.
+## Dört seçenek
+| Tür | Nasıl bir deneyim | Kime uygun |
+| Şehir oteli | Resepsiyon, asansör, toplantı odası | İş yolcusu, aile |
+| Konukevi | Avlu, ev kahvaltısı, sohbet | İlk kez gelenler |
+| Hostel | Ortak oda, düşük fiyat | Genç gezginler |
+| Yurt kampı | Keçe çadır, ortak ateş, yıldızlar | Çöl meraklıları |
+Yurtlar genellikle beş kişiliktir ve çoğu kampta üç öğün yemek ile deve gezisi pakete dahildir.[^ut-agro]
+## Rezervasyondan önce sorun
+- Yabancı konuk kaydını yapıyor musunuz? Yasal kayıt için bu şarttır.[^lex-reg]
+- Fiyata kahvaltı ve turist ücreti dahil mi?
+- Kart geçiyor mu, yoksa nakit mi gerekir?
+- Oda avluya mı sokağa mı bakıyor, klima var mı?
+Tatil dönemlerinde Semerkant ve Buhara’da küçük konukevleri çabuk dolar.
+## Bavulda ne olmalı
+Yazın şapka, güneş kremi ve ince uzun kollu giysi; ilkbaharda ve sonbaharda akşam için ceket; kışın sıcak ayakkabı. Cami ziyaretleri için omuz ve dizleri örten kıyafet ve bir eşarp bulundurun. Türkiye’den gelenlerin prizleri uyar.
+## Para ve belgeler
+Küçük şehirlerde kart her zaman geçmez, yanınızda som bulundurun.[^ita-bus] Pasaport fotokopisini, sigorta poliçesini ve otel adresini telefonunuzda çevrimdışı saklayın. İlaçlarınızı [sınırlara](k08-07) göre hazırlayın.
+@en accommodation-and-preparation
+T: Where to Stay in Uzbekistan: Hotels, Guest Houses, Yurts
+H: Accommodation and Travel Preparation
+D: The difference between hotels, guest houses, hostels and yurt camps in Uzbekistan, questions to ask before booking and a sensible packing list.
+S: Accommodation and Preparation
+L: Breakfast in the courtyard of an old merchant’s house in Bukhara and a room in a Tashkent business hotel are two very different trips. Decide which you want, and the budget and the route will fall into place.
+## Four options
+| Type | What it is like | Suits |
+| City hotel | reception, lift, meeting room | business travellers, families |
+| Guest house | courtyard, home breakfast, conversation | first-time visitors |
+| Hostel | shared room, low price | young travellers |
+| Yurt camp | felt tent, shared fire, stars | desert lovers |
+A yurt usually sleeps about five people, and in most camps three meals a day and a camel ride are part of the package.[^ut-agro]
+## Questions to ask before booking
+- Do you register foreign guests? It is required by law.[^lex-reg]
+- Are breakfast and the tourist fee included in the price?
+- Can I pay by card, or do I need cash?
+- Does the room face the courtyard or the street, and is there air conditioning?
+Small guest houses in Samarkand and Bukhara fill up quickly during holidays.
+## What to pack
+In summer bring a hat, sun cream and light clothes with long sleeves; in spring and autumn a jacket for the evening; in winter warm shoes. For mosques you need clothes that cover shoulders and knees, and a scarf. Sockets take the round two-pin plug used in continental Europe.
+## Money and documents
+Cards are not accepted everywhere in smaller towns, so carry some soum.[^ita-bus] Keep a copy of your passport, the insurance policy and the hotel address on your phone, available offline. Prepare your medicines according to the [limits](k08-07).
+@ru zhilyo-i-podgotovka
+T: Где остановиться в Узбекистане: отель, гостевой дом, юрта
+H: Жильё и подготовка к поездке
+D: Чем отличаются отель, гостевой дом, хостел и юртовый лагерь в Узбекистане, что спросить до брони и что положить в чемодан.
+S: Жильё и подготовка
+L: Завтрак во дворе старого купеческого дома в Бухаре и номер в деловом отеле Ташкента — две разные поездки. Решите, какая вам ближе, и бюджет с маршрутом сложатся сами.
+## Четыре варианта
+| Тип | Как это | Кому подходит |
+| Городской отель | стойка, лифт, переговорная | деловым гостям, семьям |
+| Гостевой дом | двор, домашний завтрак, беседа | тем, кто приехал впервые |
+| Хостел | общая комната, низкая цена | молодым путешественникам |
+| Юртовый лагерь | войлочная юрта, костёр, звёзды | любителям пустыни |
+Юрта обычно рассчитана примерно на пять человек, а в большинстве лагерей трёхразовое питание и прогулка на верблюдах входят в пакет.[^ut-agro]
+## Что спросить до брони
+- Регистрируете ли вы иностранных гостей? Этого требует закон.[^lex-reg]
+- Входят ли в цену завтрак и туристический сбор?
+- Можно ли платить картой или нужны наличные?
+- Куда выходят окна, во двор или на улицу, есть ли кондиционер?
+Небольшие гостевые дома в Самарканде и Бухаре в праздники быстро заполняются.
+## Что взять с собой
+Летом — шляпу, крем от солнца и лёгкую одежду с длинным рукавом; весной и осенью — куртку на вечер; зимой — тёплую обувь. Для мечетей нужна одежда, закрывающая плечи и колени, и платок. Розетки подходят для обычной европейской вилки.
+## Деньги и документы
+В небольших городах карту принимают не везде, держите при себе сумы.[^ita-bus] Сохраните в телефоне копию паспорта, полис и адрес отеля так, чтобы они открывались без интернета. Лекарства соберите с учётом [норм](k08-07).
+@uz turar-joy-va-tayyorgarlik
+T: O‘zbekistonda qayerda turish mumkin: mehmonxona, o‘tov
+H: Turar joy va safarga tayyorgarlik
+D: O‘zbekistonda mehmonxona, mehmon uyi, xostel va o‘tov lageri farqi, band qilishdan oldingi savollar, sumkaga nima solish kerak?
+S: Turar joy va tayyorgarlik
+L: Buxorodagi eski savdogar uyi hovlisida nonushta qilish bilan Toshkentdagi biznes mehmonxonada turish ikki xil safar. Qaysi biri yoqishini oldindan hal qilsangiz, byudjet ham, yo‘nalish ham o‘z-o‘zidan aniqlashadi.
+## To‘rt xil tanlov
+| Turi | Qanday | Kimga mos |
+| Shahar mehmonxonasi | qabulxona, lift, majlis xonasi | ish bilan kelganlar, oilalar |
+| Mehmon uyi | hovli, uy nonushtasi, suhbat | birinchi marta kelganlar |
+| Xostel | umumiy xona, arzon narx | yosh sayyohlar |
+| O‘tov lageri | kigiz o‘tov, gulxan, yulduzlar | cho‘l ishqibozlari |
+Bitta o‘tov odatda besh kishilik, ko‘p lagerlarda uch mahal ovqat va tuya sayri narxga kiradi.[^ut-agro]
+## Band qilishdan oldin so‘rang
+- Chet ellik mehmonni ro‘yxatga olasizmi? Buni qonun talab qiladi.[^lex-reg]
+- Nonushta va turistik yig‘im narxga kiradimi?
+- Karta bilan to‘lash mumkinmi yoki naqd pul kerakmi?
+- Xona hovliga qaraganmi yoki ko‘chaga, konditsioner bormi?
+Samarqand va Buxorodagi kichik mehmon uylari bayramlarda tez to‘ladi.
+## Sumkada nima bo‘lsin
+Yozda shlyapa, quyosh kremi va yengi uzun yupqa kiyim; bahor va kuzda kechqurun uchun kurtka; qishda issiq poyabzal. Masjid uchun yelka va tizzani yopadigan kiyim va ro‘mol kerak bo‘ladi. Rozetkalar odatdagi yevropacha vilkaga mos.
+## Pul va hujjatlar
+Kichik shaharlarda karta hamma joyda qabul qilinmaydi, yoningizda so‘m bo‘lsin.[^ita-bus] Pasport nusxasi, sug‘urta polisi va mehmonxona manzilini telefonda internetsiz ochiladigan qilib saqlang. Dorilarni [me’yorga](k08-07) qarab tayyorlang.

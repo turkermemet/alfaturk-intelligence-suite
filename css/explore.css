@@ -1,0 +1,19 @@
+/* Özbekistan’ı Keşfedin: yalnız mevcut bileşenlerin yerleşimi (yeni tasarım dili yok; ölçüler fuar aramasından) */
+.xp-ara{margin:0 0 1.4rem}
+.xp-ara label{display:block;margin-bottom:.35rem;font-size:.9375rem;font-weight:600}
+.xp-satir{display:flex;gap:.6rem}
+.xp-ara :is(input,select){min-height:48px;padding:.6rem .85rem;border:1px solid #8794A6;border-radius:4px;background:#fff;color:var(--ink);font:inherit;font-size:1rem;min-width:0;max-width:100%}
+.xp-satir input{flex:1}
+.xp-filtre{display:flex;flex-wrap:wrap;gap:.5rem .8rem;align-items:center;margin-top:.8rem}
+.xp-filtre[hidden]{display:none}
+.xp-filtre label{margin:0}
+.l3 .xp-ara .muted{color:#4a5f75;margin:.6rem 0;min-height:1.5em}
+.xp-oneri{border:0;background:none;padding:.2rem;font:inherit;color:#0e5a8a;text-decoration:underline;cursor:pointer}
+.article .table-wrap{overflow-x:auto}
+.article ol{overflow-wrap:anywhere}
+.article sup{line-height:0}
+.article sup a{padding:.2rem}
+.sec-body>.wrap>.grid3{margin-bottom:2rem}
+@media(max-width:480px){.xp-satir{flex-direction:column}.xp-filtre select{width:100%}}
+[data-xp-search] button[type=submit]{justify-content:center;text-align:center}
+.article sup,.phero .lead sup{white-space:nowrap}

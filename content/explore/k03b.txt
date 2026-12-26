@@ -1,0 +1,257 @@
+#k03-03
+checked: 2026-12-25
+rel: k04-08, k03-01, k09-08
+@tr misafirperverlik-ve-sofra-adabi
+T: Özbekistan’da Misafirlik: Sofra Adabı ve Nezaket Kuralları
+H: Özbekistan’da Misafirperverlik ve Sofra Adabı
+D: Bir Özbek evine davet edildiniz mi? Oturma düzeni, çay ikramı, ekmek kuralları, hediye seçimi ve kaçınılacak davranışlar için pratik rehber.
+S: Misafirperverlik ve Sofra Adabı
+L: Özbekistan’da misafir, evin bereketi sayılır. Tanımadığınız birinin sizi çaya çağırması sıradan bir nezakettir; daveti kabul edince uymanız gereken birkaç basit kural vardır.
+## Kapıdan sofraya
+Ayakkabılar girişte çıkarılır. Büyüklere önce selam verilir. Sofra, alçak bir masaya ya da yere serilen örtüye, yani **dasturhan**a kurulur. Kapıdan en uzak yer, “tör”, en saygın köşedir ve genellikle en yaşlı kişiye ya da misafire ayrılır. Ev sahibi göstermeden bu yere oturmayın.
+## Çayın dili
+Karşılama yeşil çayla başlar. Ev sahibi ilk çayı üç kez kâseye döküp demliğe geri boşaltır; bu işleme “kaytarma” denir ve çayın demini eşitler. **Piyola** adı verilen kulpsuz kâse yarıya kadar doldurulur. Az çay koymak cimrilik değil, ilgi işaretidir: sık sık tazelemek için fırsat bırakır. Ağzına kadar dolu kâse ise “artık kalkabilirsiniz” anlamına çekilebilir.
+## Ekmek ve pilav
+- Ekmeği bıçakla kesmeyin; ev sahibi elle böler ve parçaları dağıtır.
+- Ekmeği yere ya da ters koymayın, üstüne eşya bırakmayın.
+- Pilav ortak bir tabakta, **lagan**da gelir. Önünüzdeki bölümden yiyin.
+- Misafire et ayırmak saygı göstergesidir; tadına bakmanız yeterlidir.
+Ülkede “misafir pilav yemeden evden çıkmaz” sözü yaygındır; UNESCO’nun pilav dosyası da bu sözle başlar.[^ich-01166]
+## Hediye ve veda
+Tatlı, meyve ya da ülkenizden küçük bir armağan uygundur. Çocuklara verilen küçük hediyeler çok sevilir. Hediye çoğu zaman yanınızda açılmaz; bu bir ilgisizlik belirtisi değildir. Sofranın sonunda dua edilir, avuçlar yüze sürülür. Siz de sessizce eşlik edebilirsiniz.
+## Kaçınılması gerekenler
+Yemeği hemen reddetmek, büyüklere sırtını dönmek, izinsiz fotoğraf çekmek ve sol elle bir şey uzatmak hoş karşılanmaz. Alkol bazı evlerde ikram edilir, bazılarında hiç bulunmaz; ev sahibinin tutumuna uyun. İstemediğiniz bir ikramı elinizi göğsünüze koyup teşekkür ederek geri çevirebilirsiniz.
+@en hospitality-and-table-manners
+T: Hospitality in Uzbekistan: Table Manners and Etiquette
+H: Hospitality and Table Manners in Uzbekistan
+D: Invited to an Uzbek home? A practical guide to seating, tea service, rules about bread, choosing a gift and the behaviour to avoid.
+S: Hospitality and Table Manners
+L: In Uzbekistan a guest is thought to bring blessings to the home. An invitation to tea from someone you have just met is ordinary courtesy, and once you accept there are a few simple rules to follow.
+## From the door to the table
+Shoes come off at the entrance, and elders are greeted first. The meal is laid on a **dasturkhan**, a cloth spread over a low table or the floor. The place farthest from the door, called the “to‘r”, is the seat of honour and is usually kept for the oldest person or the guest. Do not take it until your host points you there.
+## The language of tea
+A welcome begins with green tea. The host pours the first tea into a bowl and back into the pot three times, a step called “qaytarma” that evens out the brew. The handleless bowl, the **piyola**, is filled only halfway. A small pour is a sign of attention, not stinginess, because it gives the host a reason to keep refilling. A bowl filled to the brim may be read as a hint that it is time to leave.
+## Bread and pilaf
+- Do not cut bread with a knife. The host breaks it by hand and shares out the pieces.
+- Never put bread on the floor or upside down, and do not place things on top of it.
+- Pilaf comes on a shared platter, the **lagan**. Eat from the part in front of you.
+- Offering the meat to a guest is a mark of respect; tasting it is enough.
+A common saying holds that a guest may leave only after palov has been offered. UNESCO’s file on palov opens with the same words.[^ich-01166]
+## Gifts and farewells
+Sweets, fruit or a small present from your country are suitable, and little gifts for the children are always welcome. Your present will often not be opened in front of you, which does not mean lack of interest. The meal closes with a prayer in which people pass their palms over the face. You may join in quietly.
+## What to avoid
+Refusing food at once, turning your back on elders, taking photos without asking and handing things over with the left hand are not well received. Alcohol is served in some homes and absent in others, so follow your host. To decline something politely, place your hand on your chest and say thank you.
+@ru gostepriimstvo-i-zastolnyy-etiket
+T: Гостеприимство в Узбекистане: этикет за столом и в гостях
+H: Гостеприимство и застольный этикет в Узбекистане
+D: Вас пригласили в узбекский дом? Где сесть, как подают чай, как обращаться с хлебом, что подарить и чего лучше не делать.
+S: Гостеприимство и этикет
+L: В Узбекистане гость считается благословением для дома. Приглашение на чай от едва знакомого человека — обычная вежливость, а согласившись, достаточно помнить несколько простых правил.
+## От порога до дастархана
+Обувь снимают у входа, первыми приветствуют старших. Угощение накрывают на **дастархане** — скатерти на низком столе или на полу. Место дальше всего от двери, «тёр», считается самым почётным и предназначено старшему или гостю. Не занимайте его, пока хозяин не пригласит.
+## Язык чая
+Встреча начинается с зелёного чая. Первую порцию хозяин трижды наливает в пиалу и возвращает в чайник: это «кайтарма», она выравнивает заварку. **Пиалу** наполняют лишь до половины. Мало чая — знак внимания, а не скупости: так у хозяина есть повод подливать снова. Полная до краёв пиала может намекать, что пора прощаться.
+## Хлеб и плов
+- Не режьте лепёшку ножом: хозяин ломает её руками и раздаёт куски.
+- Не кладите хлеб на пол или вверх дном и ничего не ставьте на него.
+- Плов подают на общем блюде — **лягане**. Ешьте с той стороны, что перед вами.
+- Мясо отдают гостю в знак уважения; достаточно его попробовать.
+Есть поговорка: гость уходит из дома только после плова. С неё же начинается досье ЮНЕСКО о культуре плова.[^ich-01166]
+## Подарки и прощание
+Подойдут сладости, фрукты или небольшой сувенир из вашей страны; маленькие подарки детям особенно радуют. Подарок часто не открывают при вас, и это не признак равнодушия. Трапезу завершает молитва, после которой проводят ладонями по лицу. Можно молча присоединиться.
+## Чего избегать
+Не стоит сразу отказываться от еды, поворачиваться спиной к старшим, снимать без разрешения и подавать вещи левой рукой. В одних домах предлагают алкоголь, в других его нет вовсе — следуйте за хозяином. Вежливо отказаться можно, приложив руку к груди и поблагодарив.
+@uz mehmondostlik-va-dasturxon-odobi
+T: O‘zbek mehmondo‘stligi: dasturxon odobi va muomala qoidalari
+H: O‘zbekistonda mehmondo‘stlik va dasturxon odobi
+D: O‘zbek xonadoniga taklif qilindingizmi? O‘tirish tartibi, choy uzatish, non odobi, sovg‘a tanlash va nimadan tiyilish haqida qo‘llanma.
+S: Mehmondo‘stlik va dasturxon odobi
+L: O‘zbekistonda mehmon uyga baraka olib keladi, deyishadi. Endigina tanishgan odamning choyga chorlashi oddiy odob, taklifni qabul qilgach esa bir nechta sodda qoidani bilish kifoya.
+## Ostonadan dasturxongacha
+Oyoq kiyim kiraverishda yechiladi, avval kattalarga salom beriladi. Taom past xontaxta yoki yerga yozilgan **dasturxon** ustiga tortiladi. Eshikdan eng uzoq joy — “to‘r” — eng hurmatli o‘rin bo‘lib, odatda yoshi ulug‘ kishi yoki mehmonga beriladi. Mezbon ko‘rsatmaguncha u yerga o‘tirmang.
+## Choyning tili
+Mehmon kutish ko‘k choydan boshlanadi. Mezbon ilk choyni uch marta piyolaga quyib, choynakka qaytaradi; bu “qaytarma” deyiladi va damlamani bir tekis qiladi. **Piyola** yarmigacha to‘ldiriladi. Choyni oz quyish xasislik emas, e’tibor belgisidir: mezbon tez-tez yangilab turadi. Labigacha to‘la piyola esa “ketish vaqti keldi” degan ishora sifatida tushunilishi mumkin.
+## Non va osh
+- Nonni pichoq bilan kesmang; mezbon uni qo‘lda sindirib ulashadi.
+- Nonni yerga yoki teskari qo‘ymang, ustiga narsa qo‘ymang.
+- Osh umumiy **lagan**da keladi. O‘z oldingizdan yeng.
+- Go‘shtni mehmonga ilinish hurmat belgisi; tatib ko‘rishning o‘zi yetarli.
+Xalqda “mehmon osh yemay ketmaydi” degan gap bor; YuNESKOning palov haqidagi hujjati ham shu fikr bilan boshlanadi.[^ich-01166]
+## Sovg‘a va xayrlashuv
+Shirinlik, meva yoki yurtingizdan kichik esdalik mos keladi, bolalarga atalgan sovg‘a ayniqsa quvontiradi. Sovg‘a ko‘pincha oldingizda ochilmaydi, bu befarqlik emas. Ovqat oxirida duo qilinib, kaftlar yuzga tortiladi. Siz ham jimgina qo‘shilishingiz mumkin.
+## Nimalardan tiyilish kerak
+Taomni darrov rad etish, kattalarga orqa o‘girish, so‘ramay suratga olish va narsani chap qo‘lda uzatish yaxshi qabul qilinmaydi. Ayrim xonadonlarda spirtli ichimlik taklif qilinadi, boshqalarida umuman bo‘lmaydi; mezbonga qarab ish tuting. Xohlamagan narsangizni qo‘lingizni ko‘ksingizga qo‘yib, rahmat aytib rad etsangiz bo‘ladi.
+#k03-04
+checked: 2026-12-25
+rel: k03-06, k05-05, k03-05
+@tr geleneksel-kiyafetler-ve-tekstil
+T: Özbek Kumaşları ve Kıyafetleri: Atlas, Adras, Doppi, Çapan
+H: Geleneksel Özbek Kıyafetleri ve Tekstil
+D: Atlas ile adras arasındaki fark nedir, ikat nasıl boyanır, doppi neyi anlatır? Özbek ipeği, nakışı ve gerçek el işini ayırt etme ipuçları.
+S: Kıyafet ve Tekstil
+L: Özbekistan’ın en tanınan kumaşı, desenleri sanki suya düşmüş gibi titreşen ikat ipeğidir. Bugün Margilan’daki tezgâhlardan dünyanın moda evlerine uzanan bu kumaşın kökleri Geç Antik Çağ’a iner.[^ich-01254]
+## İkat nasıl yapılır
+İkatta kumaş değil, iplik boyanır. Çözgü iplikleri dokumadan önce desene göre bölüm bölüm bağlanır ve her renk için ayrı ayrı boyaya batırılır. Yerel adı **abrbandi**, “bulut bağlama” demektir. Renklerin kenarlarındaki yumuşak geçiş bu yöntemden gelir.
+| Kumaş | Bileşimi | Özelliği |
+| Atlas | İpek çözgü ve ipek atkı | Parlak, akışkan |
+| Adras | İpek çözgü, pamuk atkı | Daha mat ve dayanıklı |
+| Bekasam | İpek ve pamuk | Çizgili; erkek çapanlarında kullanılır |
+## Margilan’ın yeniden doğuşu
+Sovyet döneminde elde dokuma bilgisi yok olma tehlikesi yaşadı. 2007’de kurulan Margilan El Sanatları Geliştirme Merkezi eğitimler ve şenliklerle bu bilgiyi canlandırdı; UNESCO çalışmayı iyi koruma uygulamaları arasında gösterdi.[^ich-01254] İpekböcekçiliği ve ipek üretimi geleneği de 2022’de listeye girdi.[^ich-01890]
+## Doppi ve çapan
+**Doppi**, dört köşeli işlemeli başlıktır. Siyah zemin üzerine beyaz badem motifli Çust doppisi en bilinen türdür; motifler kötülükten korunmayı simgeler. **Çapan** ise pamukla doldurulmuş uzun kaftandır ve törenlerde saygı nişanesi olarak misafire giydirilir. Kadın giyiminde atlas elbise ve altındaki dar paçalı lozim, bayram günlerinde hâlâ yaygındır.
+## Nakış: suzani
+Gelin çeyizi için işlenen büyük duvar örtülerine **suzani** denir. Nar bereketi, biber korunmayı, güneş motifi yaşamı anlatır. Buhara, Nurata, Şehrisebz ve Taşkent’in ayrı üslupları vardır. Nakış sanatı ortak bir dosyayla UNESCO listesindedir.[^ich-02259]
+## Gerçek el işini nasıl anlarsınız
+El dokumasında desen kumaşın iki yüzünde de görünür ve tekrarlar milimetrik değildir. Baskılı taklitlerde arka yüz soluktur. Satıcıya ustanın adını ve kumaşın bileşimini sorun. Antika suzani ya da kumaş alıyorsanız ihracat iznini satın almadan önce netleştirin.
+@en traditional-clothing-and-textiles
+T: Uzbek Textiles and Dress: Atlas, Adras, Doppi and Chapan
+H: Traditional Uzbek Clothing and Textiles
+D: What is the difference between atlas and adras, how is ikat dyed and what does the doppi say? A guide to Uzbek silk, embroidery and real handwork.
+S: Clothing and Textiles
+L: The best-known fabric of Uzbekistan is ikat silk, with patterns that seem to shimmer as if reflected in water. It now travels from the looms of Margilan to international fashion houses, and its history goes back to Late Antiquity.[^ich-01254]
+## How ikat is made
+In ikat the thread is dyed, not the cloth. Before weaving, the warp threads are tied in sections to follow the pattern and dipped separately for each colour. The local name, **abrbandi**, means “tying clouds”. The soft edges between colours come from this method.
+| Fabric | Composition | Character |
+| Atlas | Silk warp and silk weft | Glossy and fluid |
+| Adras | Silk warp, cotton weft | More matt and durable |
+| Bekasam | Silk and cotton | Striped; used for men’s robes |
+## Margilan’s revival
+Hand-weaving skills were at risk of disappearing in Soviet times. The Margilan Crafts Development Centre, launched in 2007, revived them with training and festivals, and UNESCO lists its work among good safeguarding practices.[^ich-01254] The tradition of sericulture and silk making joined the UNESCO list in 2022.[^ich-01890]
+## The doppi and the chapan
+The **doppi** is a four-cornered embroidered cap. The most familiar type, from Chust, has white almond motifs on black, and the motifs are believed to protect the wearer. The **chapan** is a long cotton-padded robe, placed on a guest’s shoulders at ceremonies as a mark of respect. For women, an atlas dress over narrow trousers called lozim is still common on festive days.
+## Embroidery: suzani
+Large wall hangings embroidered for a bride’s dowry are known as **suzani**. The pomegranate stands for abundance, the pepper for protection and the sun disc for life. Bukhara, Nurata, Shakhrisabz and Tashkent each have their own style. The art of embroidery is on the UNESCO list through a joint file.[^ich-02259]
+## How to recognise genuine handwork
+On hand-woven ikat the pattern shows on both sides, and repeats are never perfectly identical. Printed imitations look pale on the back. Ask the seller for the maker’s name and the composition of the fabric. If you are buying an antique suzani or textile, clarify the export permit before you pay.
+@ru natsionalnaya-odezhda-i-tekstil
+T: Узбекские ткани и одежда: атлас, адрас, тюбетейка, чапан
+H: Традиционная узбекская одежда и текстиль
+D: Чем атлас отличается от адраса, как красят икат, о чём говорит тюбетейка? Узбекский шёлк, вышивка и признаки настоящей ручной работы.
+S: Одежда и ткани
+L: Самая известная ткань Узбекистана — шёлковый икат, чей узор словно дрожит в отражении воды. Сегодня он попадает со станков Маргилана в модные дома мира, а история его восходит к поздней Античности.[^ich-01254]
+## Как делают икат
+В икате красят не полотно, а нить. До ткачества нити основы перевязывают по рисунку и окунают в краску отдельно для каждого цвета. Местное название **абрбанди** означает «связывание облаков». Отсюда и мягкие переходы на границах цветов.
+| Ткань | Состав | Особенность |
+| Атлас | Шёлковые основа и уток | Блестящая, струящаяся |
+| Адрас | Шёлковая основа, хлопковый уток | Более матовая и прочная |
+| Бекасам | Шёлк и хлопок | Полосатая, для мужских чапанов |
+## Возрождение Маргилана
+В советское время ручное ткачество едва не исчезло. Маргиланский центр развития ремёсел, открытый в 2007 году, вернул эти знания через обучение и фестивали; ЮНЕСКО включила его работу в число лучших практик сохранения.[^ich-01254] Традиция шелководства и производства шёлка вошла в список в 2022 году.[^ich-01890]
+## Тюбетейка и чапан
+**Дуппи** — четырёхгранная вышитая тюбетейка. Самая узнаваемая, чустская, украшена белым миндальным узором на чёрном фоне; считается, что он оберегает владельца. **Чапан** — длинный стёганый халат на вате, который на торжествах накидывают гостю в знак уважения. Женщины по праздникам по-прежнему носят платье из атласа с узкими шароварами — лозим.
+## Вышивка сюзане
+Большие настенные вышивки для приданого невесты называют **сюзане**. Гранат означает изобилие, перец — защиту, солнечный круг — жизнь. Свой стиль есть у Бухары, Нураты, Шахрисабза и Ташкента. Искусство вышивки внесено в список ЮНЕСКО по совместной заявке.[^ich-02259]
+## Как узнать настоящую ручную работу
+У ручного иката рисунок виден с обеих сторон, а повторы никогда не совпадают до миллиметра. У печатной подделки изнанка бледная. Спросите у продавца имя мастера и состав ткани. Покупая старинное сюзане или ткань, до оплаты выясните, нужно ли разрешение на вывоз.
+@uz milliy-kiyimlar-va-toqimachilik
+T: O‘zbek matolari va kiyimlari: atlas, adras, do‘ppi, chopon
+H: An’anaviy o‘zbek kiyimlari va to‘qimachiligi
+D: Atlas bilan adrasning farqi nimada, abr mato qanday bo‘yaladi, do‘ppi nimani anglatadi? O‘zbek ipagi, kashtasi va qo‘l mehnatini ajratish.
+S: Kiyim va to‘qimachilik
+L: O‘zbekistonning eng mashhur matosi — naqshi suvda aks etgandek jilvalanadigan abr ipagi. Bugun Marg‘ilon dastgohlaridan jahon moda uylarigacha yetgan bu matoning tarixi so‘nggi antik davrga borib taqaladi.[^ich-01254]
+## Abr mato qanday tayyorlanadi
+Bunda mato emas, ip bo‘yaladi. To‘qishdan oldin tanda iplari naqshga qarab bo‘lib-bo‘lib bog‘lanadi va har bir rang uchun alohida bo‘yoqqa botiriladi. Usulning nomi — **abrbandi**, ya’ni “bulut bog‘lash”. Ranglar chetidagi mayin o‘tish shundan hosil bo‘ladi.
+| Mato | Tarkibi | Xususiyati |
+| Atlas | Ipak tanda va ipak arqoq | Yaltiroq, mayin |
+| Adras | Ipak tanda, paxta arqoq | Xiraroq va pishiqroq |
+| Beqasam | Ipak va paxta | Yo‘l-yo‘l; erkaklar choponi uchun |
+## Marg‘ilonning qayta tug‘ilishi
+Sovet davrida qo‘lda to‘qish bilimi yo‘qolib ketish xavfida qolgan. 2007-yilda ochilgan Marg‘ilon hunarmandchilikni rivojlantirish markazi uni o‘quv mashg‘ulotlari va festivallar orqali tikladi; YuNESKO bu ishni eng yaxshi asrash tajribalari qatoriga kiritdi.[^ich-01254] Pillachilik va ipak ishlab chiqarish an’anasi 2022-yilda ro‘yxatga olindi.[^ich-01890]
+## Do‘ppi va chopon
+**Do‘ppi** — to‘rt qirrali kashtali bosh kiyim. Qora zaminda oq bodom gulli Chust do‘ppisi eng tanilgani; naqshi egasini yomonlikdan asraydi, deb ishonishadi. **Chopon** — paxtali uzun to‘n, tantanalarda hurmat belgisi sifatida mehmonga kiydiriladi. Ayollar orasida bayram kunlari atlas ko‘ylak va lozim hamon keng tarqalgan.
+## Kashta: so‘zana
+Kelin sepi uchun tikiladigan katta devoriy kashtalar **so‘zana** deyiladi. Anor to‘kinlikni, qalampir himoyani, quyosh naqshi hayotni anglatadi. Buxoro, Nurota, Shahrisabz va Toshkentning o‘z uslubi bor. Kashtachilik san’ati qo‘shma hujjat asosida YuNESKO ro‘yxatida turadi.[^ich-02259]
+## Haqiqiy qo‘l ishini qanday bilish mumkin
+Qo‘lda to‘qilgan matoda naqsh ikki tomondan ham ko‘rinadi va takrorlari hech qachon aynan bir xil bo‘lmaydi. Bosma taqlidning orqasi xira bo‘ladi. Sotuvchidan usta nomi va mato tarkibini so‘rang. Eski so‘zana yoki mato olayotgan bo‘lsangiz, olib chiqish ruxsatini to‘lovdan oldin aniqlang.
+#k03-05
+checked: 2026-12-25
+rel: k02-06, k03-08, k05-04
+@tr muzik-dans-ve-sahne-sanatlari
+T: Özbek Müziği ve Dansı: Şaşmakom, Lazgi, Bahşi Geleneği
+H: Özbekistan’da Müzik, Dans ve Sahne Sanatları
+D: Şaşmakom nedir, Lazgi nereden gelir, bahşi kimdir? Özbek müziği, dansları, çalgıları ve sahne sanatları için dinleme ve izleme rehberi.
+S: Müzik, Dans ve Sahne Sanatları
+L: Özbek müziğini anlamanın kısa yolu iki ucu dinlemektir: saraylarda olgunlaşan ağırbaşlı şaşmakom ve Harezm meydanlarında bütün bedeni harekete geçiren Lazgi.
+## Klasik gelenek: şaşmakom
+Adı “altı makam” demektir. Çalgısal girişin ardından **nasr** adı verilen ana sözlü bölüm gelir; tek ses ya da topluluk lavtalar, kemençeler, defler ve ney eşliğinde okur.[^ich-00089] Buhara ve Semerkant’ın Özbek ve Tacik toplulukları bu geleneği birlikte taşır. Şiirlerin çoğu Nevai, Hafız ve Bedil gibi ustalardandır. Makamların zamanla usta-çırak yoluyla öğrenilmesi, her icracıya küçük bir yorum alanı bırakır.
+## Fergana’nın “büyük şarkısı”
+**Katta aşula**, iki ile beş şarkıcının çalgı desteği olmadan ya da çok az destekle, yüksek perdeden dönüşümlü söylediği bir türdür. Aşktan evrene kadar geniş konuları işler.[^ich-00288] Şarkıcıların sesi yönlendirmek için ellerinde küçük bir tabak tutması dikkat çeker.
+## Destan anlatıcıları
+Bahşiler, “doston” denen uzun destanları dombra ya da kobuz eşliğinde ezberden söyler. 19. yüzyıldan bu yana kadın bahşiler de vardır.[^ich-01706] Karakalpakistan’da **jirov** denen anlatıcılar at kılından telli kobızı gırtlak sesiyle birleştirir; bu çalgının yapımı ve icrası 2025’te acil koruma listesine alındı.[^ich-02329]
+## Dans okulları
+| Okul | Karakteri |
+| Harezm (Lazgi) | Titreşimli, hızlı, neşeli |
+| Buhara | Zil ve dairelerle ritmik, görkemli |
+| Fergana | Yumuşak kol hareketleri, zarif dönüşler |
+Lazgi’nin izleri Toprakkale kazılarındaki duvar resimlerine kadar götürülür.[^ich-01364]
+## Söz sanatı ve tiyatro
+**Askiya**, iki ya da daha çok kişinin bir konu etrafında karşılıklı nükte yarıştırdığı halk sanatıdır; otuzdan fazla biçimi bilinir.[^ich-00971] Taşkent’teki Alişir Nevai Opera ve Bale Tiyatrosu klasik sahnenin merkezidir. Deneysel tiyatroda ise İlhom Tiyatrosu öne çıkar.
+## Nerede izlenir
+Semerkant’ta Şark Taronaları festivali iki yılda bir düzenlenir. Hive ve Buhara’da yaz akşamları avlularda gösteriler yapılır. Program ve biletleri gezi tarihinize yakın bir zamanda resmî etkinlik sayfalarından kontrol edin.
+@en music-dance-and-performing-arts
+T: Uzbek Music and Dance: Shashmaqom, Lazgi and the Bakhshi
+H: Music, Dance and Performing Arts in Uzbekistan
+D: What is shashmaqom, where does Lazgi come from and who is a bakhshi? A listening and viewing guide to Uzbek music, dance and theatre.
+S: Music, Dance and Stage
+L: A quick way into Uzbek music is to listen to its two extremes: the stately shashmaqom that matured at court, and Lazgi, which sets the whole body moving in the squares of Khorezm.
+## The classical tradition: shashmaqom
+The name means “six maqoms”. An instrumental introduction leads into the main vocal section, the **nasr**, sung solo or by a group with lutes, fiddles, frame drums and flutes.[^ich-00089] Uzbek and Tajik communities in Bukhara and Samarkand carry the tradition together, and many texts are by masters such as Navoi, Hafez and Bedil. Because it is learned from master to pupil, each performer has a little room for interpretation.
+## The “big song” of Fergana
+**Katta ashula** is sung by two to five vocalists who take turns at high pitch with little or no accompaniment. Its themes range from love to the universe.[^ich-00288] Singers often hold a small plate near the mouth to direct the voice.
+## Storytellers of epics
+Bakhshis recite long epics called “doston” from memory with a dombra or kobuz. Women bakhshis have been part of the tradition since the 19th century.[^ich-01706] In Karakalpakstan, storytellers known as **zhyrau** combine the horsehair-stringed kobyz with throat singing. The craft and performance of this instrument was placed on the urgent safeguarding list in 2025.[^ich-02329]
+## Schools of dance
+| School | Character |
+| Khorezm (Lazgi) | Quick, joyful, full of vibration |
+| Bukhara | Rhythmic and grand, with bells and frame drums |
+| Fergana | Soft arm movements and graceful turns |
+The roots of Lazgi are traced as far back as wall paintings found at Tuproqqala.[^ich-01364]
+## Verbal art and theatre
+**Askiya** is a folk art in which two or more people trade witticisms on a theme, and more than thirty forms are known.[^ich-00971] The Alisher Navoi Opera and Ballet Theatre in Tashkent is the centre of the classical stage, while the Ilkhom Theatre is known for experimental work.
+## Where to see it
+Samarkand hosts the Sharq Taronalari music festival every two years. In Khiva and Bukhara courtyards offer performances on summer evenings. Check programmes and tickets on official event pages close to your travel dates.
+@ru muzyka-tanets-i-stsena
+T: Музыка и танец Узбекистана: шашмаком, лазги и бахши
+H: Музыка, танец и сценическое искусство Узбекистана
+D: Что такое шашмаком, откуда пришёл лазги и кто такие бахши? Гид по узбекской музыке, танцам, инструментам и театру.
+S: Музыка, танец и сцена
+L: Чтобы быстро понять узбекскую музыку, послушайте две её крайности: величавый шашмаком, созревший при дворах, и лазги, от которого на площадях Хорезма приходит в движение всё тело.
+## Классическая традиция: шашмаком
+Название означает «шесть макомов». За инструментальным вступлением следует главный вокальный раздел — **наср**; поёт солист или ансамбль под лютни, скрипичные инструменты, бубны и флейты.[^ich-00089] Традицию вместе хранят узбекские и таджикские общины Бухары и Самарканда. Многие тексты принадлежат Навои, Хафизу и Бедилю. Обучение от мастера к ученику оставляет исполнителю небольшое пространство для собственного прочтения.
+## «Большая песня» Ферганы
+**Катта ашула** исполняют от двух до пяти певцов, сменяя друг друга в высоком регистре почти без сопровождения. Темы — от любви до устройства мира.[^ich-00288] Певцы часто держат у рта небольшую тарелку, направляя звук.
+## Сказители
+Бахши наизусть исполняют длинные эпосы — достоны — под домбру или кобуз. С XIX века среди них есть и женщины.[^ich-01706] В Каракалпакстане сказители **жырау** соединяют кобыз со струнами из конского волоса с горловым пением; искусство изготовления и игры на нём в 2025 году внесено в список, требующий срочной охраны.[^ich-02329]
+## Танцевальные школы
+| Школа | Характер |
+| Хорезм (лазги) | Быстрый, радостный, с дрожью движений |
+| Бухара | Ритмичный и торжественный, с бубенцами и дойрой |
+| Фергана | Мягкие движения рук, плавные повороты |
+Корни лазги возводят к росписям, найденным на городище Топрак-кала.[^ich-01364]
+## Искусство слова и театр
+**Аския** — народное искусство, где двое или больше участников состязаются в остроумии на заданную тему; известно более тридцати её форм.[^ich-00971] Центр классической сцены — Театр оперы и балета имени Алишера Навои в Ташкенте, а экспериментальной — театр «Ильхом».
+## Где посмотреть
+В Самарканде раз в два года проходит фестиваль «Шарк тароналари». В Хиве и Бухаре летними вечерами выступают во дворах медресе. Программу и билеты проверяйте на официальных страницах ближе к поездке.
+@uz musiqa-raqs-va-sahna-sanati
+T: O‘zbek musiqasi va raqsi: shashmaqom, lazgi va baxshilar
+H: O‘zbekistonda musiqa, raqs va sahna san’ati
+D: Shashmaqom nima, lazgi qayerdan kelgan, baxshi kim? O‘zbek musiqasi, raqslari, cholg‘ulari va teatri bo‘yicha qisqa qo‘llanma.
+S: Musiqa, raqs va sahna
+L: O‘zbek musiqasini tez tushunish uchun uning ikki chekkasini tinglash kifoya: saroylarda kamolga yetgan vazmin shashmaqom va Xorazm maydonlarida butun vujudni raqsga soladigan lazgi.
+## Mumtoz an’ana: shashmaqom
+Nomi “olti maqom” degani. Cholg‘u muqaddimasidan so‘ng asosiy aytim qismi — **nasr** keladi; uni yakka xonanda yoki guruh torli, kamonli cholg‘ular, doira va nay jo‘rligida ijro etadi.[^ich-00089] Bu an’anani Buxoro va Samarqandning o‘zbek va tojik jamoalari birga saqlaydi. She’rlarning ko‘pi Navoiy, Hofiz va Bedil qalamiga mansub. Ustoz-shogird yo‘li har ijrochiga ozgina talqin erkinligi qoldiradi.
+## Farg‘onaning “katta ashula”si
+**Katta ashula**ni ikki nafardan besh nafargacha xonanda navbatma-navbat, baland pardada, deyarli jo‘rsiz aytadi. Mavzusi muhabbatdan koinotgacha.[^ich-00288] Xonandalar ovozni yo‘naltirish uchun og‘zi yoniga likopcha tutishi ko‘zga tashlanadi.
+## Doston aytuvchilar
+Baxshilar uzun dostonlarni do‘mbira yoki qo‘biz jo‘rligida yoddan kuylaydi. XIX asrdan beri ayol baxshilar ham bor.[^ich-01706] Qoraqalpog‘istonda **jirov**lar ot qilidan torli qo‘bizni bo‘g‘iz ovozi bilan uyg‘unlashtiradi; bu cholg‘uni yasash va chalish san’ati 2025-yilda zudlik bilan asrash ro‘yxatiga kiritildi.[^ich-02329]
+## Raqs maktablari
+| Maktab | Xususiyati |
+| Xorazm (lazgi) | Tez, quvnoq, titroq harakatli |
+| Buxoro | Zang va doira bilan jo‘shqin, viqorli |
+| Farg‘ona | Mayin qo‘l harakatlari, nafis aylanishlar |
+Lazgining ildizlari Tuproqqal’adan topilgan devoriy rasmlargacha borib taqaladi.[^ich-01364]
+## So‘z san’ati va teatr
+**Askiya** — ikki yoki undan ko‘p kishi bir mavzuda hozirjavoblik bilan so‘z o‘ynatadigan xalq san’ati, uning o‘ttizdan ortiq turi ma’lum.[^ich-00971] Toshkentdagi Alisher Navoiy nomidagi opera va balet teatri mumtoz sahna markazi, “Ilhom” teatri esa izlanuvchan spektakllari bilan mashhur.
+## Qayerda tomosha qilish mumkin
+Samarqandda ikki yilda bir marta “Sharq taronalari” festivali o‘tadi. Xiva va Buxoroda yoz oqshomlari hovlilarda chiqishlar bo‘ladi. Dastur va chiptalarni safar sanasiga yaqin rasmiy sahifalardan tekshiring.

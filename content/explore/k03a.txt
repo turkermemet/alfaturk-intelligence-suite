@@ -1,0 +1,268 @@
+#k03
+checked: 2026-12-25
+@tr
+T: Özbekistan Kültürü: Gelenekler, El Sanatları ve Müzik
+H: Özbekistan’da Kültür ve Yaşam
+D: Özbekistan kültürünü tanıyın: gelenekler, bayramlar, misafirperverlik, ipek ve seramik, müzik, aile hayatı ve edebiyat için kaynaklı rehber.
+L: Özbek kültürü müzede duran bir geçmiş değildir. Mahalle düğününde, çay sofrasında ve ipek tezgâhında her gün yeniden yaşanır. Bu bölüm o günlük hayatın kurallarını, sanatlarını ve inceliklerini tanıtır.
+## Yaşayan miras
+UNESCO’nun Somut Olmayan Kültürel Miras listelerinde Özbekistan’la ilişkili 20 unsur vardır.[^ich-uz] Aralarında pilav kültürü, şaşmakom müziği, Harezm’in Lazgi dansı, bahşi destancılığı, seramik ve nakış bulunur. Bir bölümü yalnızca Özbekistan’a, bir bölümü komşu ülkelere ve Türkiye’ye ortaktır.
+## Konulara göre okuma
+| Merak ettiğiniz | Okunacak sayfa |
+| Düğün, doğum ve günlük âdetler | [Gelenek ve görenekler](k03-01) |
+| Resmî tatiller ve Nevruz | [Millî bayramlar](k03-02) |
+| Bir eve davet edildiyseniz | [Misafirperverlik ve sofra adabı](k03-03) |
+| Atlas, adras ve doppi | [Kıyafet ve tekstil](k03-04) |
+| Şaşmakom, Lazgi, bahşi | [Müzik ve dans](k03-05) |
+| Riştan seramiği, bıçak, ahşap | [El sanatları](k03-06) |
+| Mahalle ve aile düzeni | [Aile hayatı](k03-07) |
+| Nevai’den Kadiri’ye | [Edebiyat](k03-08) |
+## Bölgesel farklar
+Tek bir “Özbek kültürü” kalıbı yoktur. Buhara ve Semerkant’ta Tacikçe ve Farsça etkisi güçlüdür. Harezm’in lehçesi Oğuz Türkçesine yakındır, Karakalpakistan bozkır geleneğini korur. Fergana Vadisi zanaatlarıyla, Taşkent ise çok kültürlü şehir hayatıyla öne çıkar. Okurken genellemeleri bu farkları akılda tutarak değerlendirin. Bir bölgede olağan sayılan davranış başka bir bölgede alışılmadık karşılanabilir; en güvenli yol ev sahibini izlemek ve merak ettiğinizi nazikçe sormaktır.
+@en
+T: Culture of Uzbekistan: Traditions, Crafts, Music and Life
+H: Culture and Daily Life in Uzbekistan
+D: Get to know the culture of Uzbekistan: customs, holidays, hospitality, silk and ceramics, music, family life and literature, with sources.
+L: Uzbek culture is not a past kept in museums. It is lived every day at neighbourhood weddings, over tea and at the silk loom. This section introduces the rules, arts and finer points of that everyday life.
+## Living heritage
+UNESCO’s lists of Intangible Cultural Heritage include 20 elements connected with Uzbekistan.[^ich-uz] They range from palov culture, shashmaqom music and the Lazgi dance of Khorezm to bakhshi epic singing, ceramics and embroidery. Some belong to Uzbekistan alone; others are shared with its neighbours and with Türkiye.
+## Reading by topic
+| You want to know about | Page to read |
+| Weddings, births and daily customs | [Customs and traditions](k03-01) |
+| Public holidays and Navruz | [National holidays](k03-02) |
+| Being invited to a home | [Hospitality and table manners](k03-03) |
+| Atlas, adras and the doppi cap | [Clothing and textiles](k03-04) |
+| Shashmaqom, Lazgi, bakhshi | [Music and dance](k03-05) |
+| Rishtan ceramics, knives, wood | [Crafts](k03-06) |
+| The mahalla and family life | [Family life](k03-07) |
+| From Navoi to Qodiriy | [Literature](k03-08) |
+## Regional differences
+There is no single template of Uzbek culture. Tajik and Persian influence is strong in Bukhara and Samarkand. The dialect of Khorezm is close to Oghuz Turkic, and Karakalpakstan keeps steppe traditions. The Fergana Valley stands out for its crafts and Tashkent for its multicultural city life. Keep these differences in mind whenever you read a general statement.
+@ru
+T: Культура Узбекистана: традиции, ремёсла, музыка и быт
+H: Культура и жизнь Узбекистана
+D: Знакомство с культурой Узбекистана: обычаи, праздники, гостеприимство, шёлк и керамика, музыка, семейная жизнь и литература.
+L: Узбекская культура — не прошлое за музейным стеклом. Её каждый день проживают на свадьбах в махалле, за чаем и у шёлкового станка. Этот раздел рассказывает о правилах, искусствах и тонкостях повседневной жизни.
+## Живое наследие
+В списках нематериального культурного наследия ЮНЕСКО — 20 элементов, связанных с Узбекистаном.[^ich-uz] Среди них культура плова, музыка шашмаком, хорезмский танец лазги, искусство бахши, керамика и вышивка. Часть принадлежит только Узбекистану, часть — общая с соседями и Турцией.
+## Что читать
+| Что вас интересует | Страница |
+| Свадьбы, рождение, повседневные обычаи | [Обычаи и традиции](k03-01) |
+| Государственные праздники и Навруз | [Национальные праздники](k03-02) |
+| Вас пригласили в дом | [Гостеприимство и застольный этикет](k03-03) |
+| Атлас, адрас и тюбетейка | [Одежда и ткани](k03-04) |
+| Шашмаком, лазги, бахши | [Музыка и танец](k03-05) |
+| Риштанская керамика, ножи, дерево | [Ремёсла](k03-06) |
+| Махалля и семья | [Семейная жизнь](k03-07) |
+| От Навои до Кадыри | [Литература](k03-08) |
+## Региональные различия
+Единого шаблона узбекской культуры нет. В Бухаре и Самарканде сильно таджикское и персидское влияние. Хорезмский диалект близок к огузским языкам, Каракалпакстан хранит степные традиции. Ферганская долина известна ремёслами, Ташкент — многокультурной городской жизнью. Любые обобщения стоит читать с поправкой на эти различия. То, что привычно в одной области, в другой может удивить; надёжнее всего смотреть на хозяев и вежливо спрашивать о непонятном.
+@uz
+T: O‘zbekiston madaniyati: an’analar, hunarmandchilik, musiqa
+H: O‘zbekistonda madaniyat va turmush
+D: O‘zbekiston madaniyati bilan tanishing: urf-odatlar, bayramlar, mehmondo‘stlik, ipak va kulolchilik, musiqa, oila hayoti va adabiyot.
+L: O‘zbek madaniyati muzeyda turgan o‘tmish emas. U har kuni mahalla to‘yida, choy ustida va ipak dastgohida yashaydi. Ushbu bo‘lim shu kundalik hayotning qoidalari, san’atlari va nozik jihatlarini tanishtiradi.
+## Tirik meros
+YuNESKOning nomoddiy madaniy meros ro‘yxatlarida O‘zbekiston bilan bog‘liq 20 ta unsur bor.[^ich-uz] Ular orasida palov madaniyati, shashmaqom, Xorazm lazgisi, baxshichilik, kulolchilik va kashtachilik mavjud. Bir qismi faqat O‘zbekistonga, bir qismi qo‘shni davlatlar va Turkiya bilan umumiy.
+## Mavzular bo‘yicha o‘qish
+| Nima qiziqtiradi | O‘qiladigan sahifa |
+| To‘y, tug‘ilish va kundalik odatlar | [Urf-odatlar](k03-01) |
+| Rasmiy bayramlar va Navro‘z | [Milliy bayramlar](k03-02) |
+| Uyga taklif qilinsangiz | [Mehmondo‘stlik va dasturxon odobi](k03-03) |
+| Atlas, adras va do‘ppi | [Kiyim va to‘qimachilik](k03-04) |
+| Shashmaqom, lazgi, baxshi | [Musiqa va raqs](k03-05) |
+| Rishton kulolchiligi, pichoq, yog‘och | [Hunarmandchilik](k03-06) |
+| Mahalla va oila | [Oila hayoti](k03-07) |
+| Navoiydan Qodiriygacha | [Adabiyot](k03-08) |
+## Hududiy farqlar
+O‘zbek madaniyatining yagona qolipi yo‘q. Buxoro va Samarqandda tojik va fors ta’siri kuchli. Xorazm shevasi o‘g‘uz tillariga yaqin, Qoraqalpog‘iston dasht an’analarini saqlaydi. Farg‘ona vodiysi hunarmandchiligi bilan, Toshkent esa ko‘p madaniyatli shahar hayoti bilan ajralib turadi. Umumiy fikrlarni o‘qiganda shu farqlarni yodda tuting. Bir hududda odatiy bo‘lgan xatti-harakat boshqasida g‘alati tuyulishi mumkin; eng to‘g‘risi — mezbonga qarab ish tutish va tushunmaganingizni muloyim so‘rash.
+#k03-01
+checked: 2026-12-25
+rel: k03-03, k03-07, k03-02
+@tr gelenek-ve-gorenekler
+T: Özbek Gelenekleri: Düğün, Doğum ve Günlük Âdetler
+H: Özbekistan’da Gelenek ve Görenekler
+D: Özbekistan’da beşik töreni, sünnet ve nikâh düğünleri, sabah pilavı ve selamlaşma gibi gelenekler nasıl yaşanır, misafirden ne beklenir?
+S: Gelenek ve Görenekler
+L: Özbekistan’da hayatın dönüm noktaları yalnızca aile içinde değil, komşularla birlikte karşılanır. Doğum, sünnet, evlilik ve cenaze, mahallenin ortak sorumluluğu sayılır.
+## Çocukluğun törenleri
+**Beşik töyi**, yeni doğan bebeğin ilk kez beşiğe yatırılmasıyla yapılan kutlamadır. Annenin ailesi beşik, giysi ve tatlı getirir; yaşlı kadınlar bebeği dualarla beşiğe yerleştirir. Erkek çocuklar için **sünnet töyi** düzenlenir. Kalabalık bir sofra kurulur, akrabalar çocuğa armağan verir.
+## Evlilik
+Evlilik süreci çoğunlukla ailelerin tanışmasıyla başlar. **Fatiha töyi**nde söz kesilir ve “non sındırış” denilen ekmek bölme âdeti uygulanır: iki ailenin büyükleri ekmeği birlikte bölerek anlaşmayı ilan eder. Düğün günü resmî nikâh yapılır; dinî nikâh da yaygındır. Damadın arkadaşları gelin evine müzikle gider, ertesi gün gelinin akrabaları selamladığı **kelin selam** töreni yapılır.
+Şehirlerde düğünler giderek salonlara taşındı. Aşırı harcama toplumda tartışıldığı için daha sade törenleri seçen aileler de çoğalıyor.
+## Sabah pilavı
+Düğün, yıldönümü ya da anma günlerinde erkekler sabah namazından sonra pilava davet edilir. Konuklar kısa süre oturur, yemek yenir, dua edilir ve sofra sonraki gruba bırakılır. UNESCO da pilavın düğünlerde, zor durumdakilere yardımda ve ölenleri anmada paylaşıldığını belirtir.[^ich-01166]
+## Günlük âdetler
+- Selam verirken sağ el göğse konur; erkekler tokalaşır, yakınlar birbirinin hâlini uzunca sorar.
+- Yaşlılara “siz” denir ve söz önce onlara verilir.
+- Eve girerken ayakkabı çıkarılır.
+- Ekmek yere konmaz, ters çevrilmez.
+## Boysun: geleneklerin saklandığı yer
+Surhanderya’daki Boysun ilçesinde İpek Yolu’nun önemini yitirmesiyle gelen yalıtılmışlık, eski inançların izlerini taşıyan törenleri korudu. UNESCO burada şamanlık, Zerdüştlük, Budizm ve İslam’dan izler bulunduğunu yazar.[^ich-00019] Bahar aylarında düzenlenen Boysun Baharı şenliği, bu geleneği şarkı, giysi ve oyunlarla görmek isteyenler için iyi bir fırsattır.
+@en customs-and-traditions
+T: Uzbek Customs: Weddings, Births and Everyday Traditions
+H: Customs and Traditions in Uzbekistan
+D: How cradle ceremonies, circumcision feasts, weddings, morning pilaf and greetings work in Uzbekistan, and what is expected of a guest.
+S: Customs and Traditions
+L: In Uzbekistan the turning points of life are shared with neighbours, not only with family. A birth, a circumcision, a marriage or a funeral is treated as a common responsibility of the neighbourhood.
+## Ceremonies of childhood
+**Beshik to‘yi** celebrates the first time a newborn is laid in the cradle. The mother’s family brings the cradle, clothes and sweets, and older women place the baby inside with prayers. For boys, families hold a **sunnat to‘yi**, a circumcision feast at which relatives give presents to the child.
+## Marriage
+Marriage usually begins with the families getting to know each other. At the **fotiha to‘yi** the match is agreed and bread is broken: elders of both families split a loaf together to announce the agreement. Civil registration takes place around the wedding day, and a religious ceremony is common too. The groom’s friends go to the bride’s house with music, and on the following day the bride greets her new relatives in the **kelin salom** ceremony.
+In the cities weddings have largely moved to banquet halls. Excessive spending is a topic of public debate, and more families now choose simpler celebrations.
+## Morning pilaf
+For weddings, anniversaries and memorial days, men are invited to pilaf after the dawn prayer. Guests sit briefly, eat, say a prayer and make room for the next group. UNESCO also notes that palov is shared at weddings, to help people in need and to honour the deceased.[^ich-01166]
+## Everyday habits
+- People place the right hand on the chest when greeting. Men shake hands, and friends ask after each other at length.
+- Older people are addressed formally and are given the first word.
+- Shoes come off at the door.
+- Bread is never put on the ground or turned upside down.
+## Boysun: where old customs survived
+In the Boysun district of Surkhandarya, isolation after the decline of the Silk Road preserved ceremonies with traces of older beliefs. UNESCO mentions shamanism, Zoroastrianism, Buddhism and Islam among them.[^ich-00019]
+@ru obychai-i-traditsii
+T: Узбекские обычаи: свадьбы, рождение и повседневность
+H: Обычаи и традиции Узбекистана
+D: Как в Узбекистане проходят бешик-туй, суннат-туй, свадьба и утренний плов, как здороваются и чего ждут от гостя. Подробно и понятно.
+S: Обычаи и традиции
+L: В Узбекистане важные события жизни делят не только с семьёй, но и с соседями. Рождение, обрезание, брак и похороны считаются общей заботой махалли.
+## Обряды детства
+**Бешик-туй** — праздник, когда новорождённого впервые кладут в колыбель. Семья матери привозит колыбель, одежду и сладости, а пожилые женщины с молитвой укладывают ребёнка. Для мальчиков устраивают **суннат-туй** — праздник обрезания с большим столом и подарками от родни.
+## Брак
+Обычно всё начинается со знакомства семей. На **фотиха-туй** заключают договорённость и ломают хлеб: старшие обеих семей вместе разламывают лепёшку, объявляя о согласии. К дню свадьбы брак регистрируют официально, распространён и религиозный обряд. Друзья жениха с музыкой едут к дому невесты, а на следующий день проходит **келин-салом** — невеста приветствует новых родственников.
+В городах свадьбы в основном переместились в банкетные залы. Чрезмерные расходы обсуждают в обществе, и всё больше семей выбирают скромные торжества.
+## Утренний плов
+На свадьбу, годовщину или поминки мужчин приглашают на плов после утренней молитвы. Гости недолго сидят, едят, читают молитву и уступают место следующим. ЮНЕСКО тоже отмечает, что пловом делятся на свадьбах, помогают им нуждающимся и поминают ушедших.[^ich-01166]
+## Повседневные привычки
+- Здороваясь, прикладывают правую руку к груди. Мужчины пожимают руки, близкие подробно расспрашивают друг друга о делах.
+- К старшим обращаются на «вы» и дают им слово первыми.
+- В доме снимают обувь у порога.
+- Хлеб не кладут на землю и не переворачивают.
+## Байсун, где сохранились старые обряды
+В Байсунском районе Сурхандарьи замкнутость, наступившая после упадка Шёлкового пути, сберегла обряды со следами древних верований. ЮНЕСКО называет среди них шаманизм, зороастризм, буддизм и ислам.[^ich-00019]
+@uz urf-odatlar-va-ananalar
+T: O‘zbek urf-odatlari: to‘y, tug‘ilish va kundalik odatlar
+H: O‘zbekistonda urf-odatlar va an’analar
+D: O‘zbekistonda beshik to‘yi, sunnat to‘yi, nikoh va nahorgi osh qanday o‘tadi, qanday salomlashiladi va mehmondan nima kutiladi?
+S: Urf-odatlar va an’analar
+L: O‘zbekistonda hayotning muhim voqealari faqat oila bilan emas, qo‘shnilar bilan birga kutib olinadi. Tug‘ilish, sunnat, nikoh va janoza mahallaning umumiy ishi hisoblanadi.
+## Bolalik marosimlari
+**Beshik to‘yi** — chaqaloq ilk bor beshikka belanadigan bayram. Onaning oilasi beshik, kiyim va shirinlik keltiradi, keksa ayollar duo bilan chaqaloqni beshikka yotqizadi. O‘g‘il bolalar uchun **sunnat to‘yi** qilinadi: katta dasturxon yoziladi, qarindoshlar bolaga sovg‘a beradi.
+## Nikoh
+Odatda hammasi oilalarning tanishuvidan boshlanadi. **Fotiha to‘yi**da unashtiriladi va non sindiriladi: ikki oilaning kattalari nonni birga sindirib, kelishuvni e’lon qiladi. To‘y kuni atrofida nikoh rasman qayd etiladi, diniy nikoh ham keng tarqalgan. Kuyovning do‘stlari kelin uyiga karnay-surnay bilan boradi, ertasi kuni esa **kelin salom** marosimi o‘tadi.
+Shaharlarda to‘ylar asosan to‘yxonalarga ko‘chgan. Ortiqcha xarajatlar jamiyatda muhokama qilinadi, shu bois ixcham to‘yni tanlayotgan oilalar ko‘paymoqda.
+## Nahorgi osh
+To‘y, yubiley yoki xotira kunlarida erkaklar bomdod namozidan keyin oshga chaqiriladi. Mehmonlar qisqa o‘tiradi, osh yeyiladi, duo qilinadi va o‘rin keyingilarga bo‘shatiladi. YuNESKO ham palov to‘ylarda, muhtojlarga yordam berishda va marhumlarni xotirlashda ulashilishini qayd etadi.[^ich-01166]
+## Kundalik odatlar
+- Salomlashganda o‘ng qo‘l ko‘ksiga qo‘yiladi. Erkaklar qo‘l beradi, yaqinlar hol-ahvolni batafsil so‘raydi.
+- Kattalarga “siz” deyiladi va so‘z avval ularga beriladi.
+- Uyga kirishda oyoq kiyim yechiladi.
+- Non yerga qo‘yilmaydi va teskari ag‘darilmaydi.
+## Boysun — qadimiy odatlar maskani
+Surxondaryoning Boysun tumanida Ipak yo‘li ahamiyatini yo‘qotgach yuzaga kelgan yolg‘izlik qadimgi e’tiqodlar izi bor marosimlarni asrab qoldi. YuNESKO ular orasida shomonlik, zardushtiylik, buddizm va islomni tilga oladi.[^ich-00019] Bahorda o‘tadigan “Boysun bahori” festivali bu an’analarni qo‘shiq, libos va o‘yinlar orqali ko‘rish uchun yaxshi imkoniyat beradi. Festival sanasini oldindan aniqlashtirib oling.
+#k03-02
+checked: 2026-12-25
+rel: k03-01, k04-08, k06-07
+@tr milli-bayramlar-ve-kutlamalar
+T: Özbekistan Resmî Tatilleri ve Bayramları: Güncel Liste
+H: Özbekistan’da Millî Bayramlar ve Kültürel Kutlamalar
+D: Özbekistan’da resmî tatil günleri hangileri? İş Kanunu’ndaki liste, dinî bayramlar, Nevruz gelenekleri ve seyahat planı için ipuçları.
+S: Millî Bayramlar
+L: Özbekistan’da çalışılmayan resmî bayram günlerini İş Kanunu’nun 208. maddesi belirler. Bunların yedisi sabit tarihlidir; iki dinî bayramın günü ise her yıl ay takvimine göre değişir.
+## Resmî tatil günleri
+| Tarih | Bayram |
+| 1 Ocak | Yeni Yıl |
+| 8 Mart | Kadınlar Günü |
+| 21 Mart | Nevruz |
+| 9 Mayıs | Anma ve Saygı Günü |
+| 1 Eylül | Bağımsızlık Günü |
+| 1 Ekim | Öğretmen ve Eğitmenler Günü |
+| 8 Aralık | Anayasa Günü |
+| Her yıl değişir | Ramazan Bayramı’nın birinci günü |
+| Her yıl değişir | Kurban Bayramı’nın birinci günü |
+Liste İş Kanunu’na dayanır.[^lex-labor] Uygulamada her yıl ek tatil günleri verilebilir, hafta sonu çalışma günüyle değiştirilebilir. Seyahat ya da toplantı planlarken o yılın resmî takvimine bakın.
+## Nevruz
+Baharın gelişini kutlayan Nevruz, Özbekistan’ın da aralarında olduğu çok sayıda ülkenin ortak mirası olarak UNESCO listesindedir.[^ich-02097] Günün simgesi **sümelek**tir: filizlenmiş buğdayın büyük kazanda, kadınlar tarafından gece boyunca karıştırılarak pişirildiği tatlı bir ezme. Mahalleli kazanın başında şarkı söyler, dilek tutar ve sabah payını alır. Meydanlarda konserler, köylerde güreş ve kupkari denilen atlı oyun düzenlenir.
+## Dinî bayramlar
+Bayram sabahı erkekler namaza gider, ardından büyükler ve yakın zamanda kaybı olan aileler ziyaret edilir. Ramazan’da iftar sofraları komşulara da açılır; iftar gelenekleri 2023’te UNESCO listesine girdi.[^ich-01984]
+## Bağımsızlık Günü ve öteki kutlamalar
+31 Ağustos akşamından itibaren şehirlerde konser ve havai fişek gösterileri yapılır. 9 Mayıs’ta anıtlara çiçek bırakılır, savaş gazileri ziyaret edilir. Yeni Yıl ise ağaç ve hediyelerle, dinî içerik taşımadan aile içinde kutlanır.
+## Ziyaretçi için ipuçları
+Bayram günlerinde bankalar ve devlet daireleri kapalıdır, tren biletleri erken tükenir. Müzeler çoğunlukla açıktır ama saatleri değişebilir. Bir eve davet edilirseniz tatlı ya da meyve götürmek yeterlidir.
+@en national-holidays-and-celebrations
+T: Public Holidays in Uzbekistan: Official List and Customs
+H: National Holidays and Cultural Celebrations in Uzbekistan
+D: Which days are public holidays in Uzbekistan? The Labour Code list, religious holidays, Navruz traditions and tips for planning a visit.
+S: National Holidays
+L: Article 208 of the Labour Code sets the official non-working holidays in Uzbekistan. Seven of them have fixed dates, while two religious holidays move every year with the lunar calendar.
+## Official public holidays
+| Date | Holiday |
+| 1 January | New Year |
+| 8 March | Women’s Day |
+| 21 March | Navruz |
+| 9 May | Day of Remembrance and Honour |
+| 1 September | Independence Day |
+| 1 October | Teachers’ and Mentors’ Day |
+| 8 December | Constitution Day |
+| Changes yearly | First day of Ramazon Hayit (Eid al-Fitr) |
+| Changes yearly | First day of Qurbon Hayit (Eid al-Adha) |
+The list follows the Labour Code.[^lex-labor] In practice extra days off may be announced each year, and weekends may be swapped with working days. Check the official calendar for the year when planning travel or meetings.
+## Navruz
+Navruz welcomes the spring and is on the UNESCO list as shared heritage of many countries, Uzbekistan among them.[^ich-02097] Its symbol is **sumalak**, a sweet paste of sprouted wheat that women stir all night in a large cauldron. Neighbours sing around the pot, make wishes and take home a share in the morning. Squares host concerts, and villages hold wrestling and the horseback game kupkari.
+## Religious holidays
+On the morning of Hayit men go to prayer, and then people visit elders and families who have recently lost someone. During Ramadan, iftar tables are open to neighbours as well; iftar traditions joined the UNESCO list in 2023.[^ich-01984]
+## Independence Day and other occasions
+From the evening of 31 August cities hold concerts and fireworks. On 9 May flowers are laid at memorials and veterans are visited. New Year is a family celebration with a tree and presents and has no religious meaning.
+## Tips for visitors
+On public holidays banks and government offices are closed, and train tickets sell out early. Most museums stay open, though hours may change. If you are invited to a home, sweets or fruit are gift enough.
+@ru natsionalnye-prazdniki
+T: Праздничные дни в Узбекистане: официальный список и обычаи
+H: Национальные праздники и торжества Узбекистана
+D: Какие дни в Узбекистане нерабочие? Список по Трудовому кодексу, религиозные праздники, традиции Навруза и советы для поездки.
+S: Национальные праздники
+L: Нерабочие праздничные дни Узбекистана перечислены в статье 208 Трудового кодекса. Семь из них приходятся на постоянные даты, а два религиозных праздника каждый год сдвигаются по лунному календарю.
+## Официальные праздники
+| Дата | Праздник |
+| 1 января | Новый год |
+| 8 марта | День женщин |
+| 21 марта | Навруз |
+| 9 мая | День памяти и почестей |
+| 1 сентября | День независимости |
+| 1 октября | День учителя и наставника |
+| 8 декабря | День Конституции |
+| Меняется ежегодно | Первый день Рамазан-хайита |
+| Меняется ежегодно | Первый день Курбан-хайита |
+Список приведён по Трудовому кодексу.[^lex-labor] На практике каждый год могут объявить дополнительные выходные и переносы рабочих дней. Планируя поездку или встречу, сверьтесь с официальным календарём на нужный год.
+## Навруз
+Праздник прихода весны входит в список ЮНЕСКО как общее наследие многих стран, включая Узбекистан.[^ich-02097] Его символ — **сумаляк**, сладкая масса из проросшей пшеницы, которую женщины всю ночь помешивают в большом казане. Соседи поют у огня, загадывают желания, а утром разбирают угощение. На площадях проходят концерты, в сёлах — борьба и конная игра купкари.
+## Религиозные праздники
+Утром в день хайита мужчины идут на молитву, затем навещают старших и семьи, недавно потерявшие близких. В Рамадан к ифтару зовут и соседей; традиции ифтара вошли в список ЮНЕСКО в 2023 году.[^ich-01984]
+## День независимости и другие даты
+С вечера 31 августа в городах идут концерты и салюты. 9 мая возлагают цветы к памятникам и навещают ветеранов. Новый год — семейный праздник с ёлкой и подарками, без религиозного смысла.
+## Советы гостю
+В праздники банки и учреждения закрыты, билеты на поезд раскупают заранее. Музеи чаще всего работают, но часы могут измениться. Если вас позвали в гости, достаточно принести сладости или фрукты.
+@uz milliy-bayramlar-va-tantanalar
+T: O‘zbekistonda bayram kunlari: rasmiy ro‘yxat va odatlar
+H: O‘zbekistonda milliy bayramlar va madaniy tantanalar
+D: O‘zbekistonda qaysi kunlar ishlanmaydi? Mehnat kodeksidagi ro‘yxat, diniy bayramlar, Navro‘z odatlari va sayohat uchun maslahatlar.
+S: Milliy bayramlar
+L: O‘zbekistonda ishlanmaydigan bayram kunlari Mehnat kodeksining 208-moddasida belgilangan. Ulardan yettitasining sanasi doimiy, ikki diniy bayram kuni esa har yili oy taqvimiga qarab o‘zgaradi.
+## Rasmiy bayram kunlari
+| Sana | Bayram |
+| 1-yanvar | Yangi yil |
+| 8-mart | Xotin-qizlar kuni |
+| 21-mart | Navro‘z bayrami |
+| 9-may | Xotira va qadrlash kuni |
+| 1-sentabr | Mustaqillik kuni |
+| 1-oktabr | O‘qituvchi va murabbiylar kuni |
+| 8-dekabr | Konstitutsiya kuni |
+| Har yili o‘zgaradi | Ramazon hayitining birinchi kuni |
+| Har yili o‘zgaradi | Qurbon hayitining birinchi kuni |
+Ro‘yxat Mehnat kodeksiga asoslangan.[^lex-labor] Amalda har yili qo‘shimcha dam olish kunlari e’lon qilinishi, ish kunlari ko‘chirilishi mumkin. Safar yoki uchrashuvni rejalashtirganda o‘sha yilgi rasmiy taqvimga qarang.
+## Navro‘z
+Bahor kelishini nishonlaydigan Navro‘z ko‘plab davlatlar, jumladan O‘zbekistonning mushtarak merosi sifatida YuNESKO ro‘yxatida turadi.[^ich-02097] Uning ramzi — **sumalak**: undirilgan bug‘doydan katta qozonda tun bo‘yi kovlab pishiriladigan shirin taom. Mahalla ahli qozon boshida qo‘shiq aytadi, niyat qiladi, ertalab ulushini oladi. Maydonlarda konsertlar, qishloqlarda kurash va ko‘pkari o‘tkaziladi.
+## Diniy bayramlar
+Hayit tongida erkaklar namozga boradi, keyin kattalar va yaqinda yaqinini yo‘qotgan oilalar yo‘qlanadi. Ramazonda iftorlik dasturxoni qo‘shnilarga ham ochiq; iftorlik an’analari 2023-yilda YuNESKO ro‘yxatiga kirgan.[^ich-01984]
+## Mustaqillik kuni va boshqa sanalar
+31-avgust oqshomidan shaharlarda konsert va mushakbozlik boshlanadi. 9-mayda yodgorliklarga gul qo‘yiladi, faxriylar yo‘qlanadi. Yangi yil esa archa va sovg‘alar bilan oilada nishonlanadi, diniy ma’nosi yo‘q.
+## Mehmon uchun maslahatlar
+Bayramlarda banklar va davlat idoralari yopiq bo‘ladi, poyezd chiptalari erta tugaydi. Muzeylar ko‘pincha ochiq, lekin vaqti o‘zgarishi mumkin. Uyga taklif qilishsa, shirinlik yoki meva olib borish kifoya. Rasm olishdan oldin ruxsat so‘rang, chunki bayram dasturxoni ko‘pchilik oilalar uchun shaxsiy marosimdir. Ruxsat berilgach ham bolalarni alohida suratga olmang.

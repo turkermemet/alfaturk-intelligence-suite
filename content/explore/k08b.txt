@@ -1,0 +1,455 @@
+#k08-04
+checked: 2026-12-25
+rel: k08-01, k08-05, k08-08
+@tr birinci-basamak-saglik-hizmetleri
+T: Özbekistan’da Aile Hekimi ve Poliklinik: İlk Başvuru
+H: Birinci Basamak Sağlık Hizmetleri
+D: Özbekistan’da aile hekimine nasıl kaydolunur, poliklinikte hangi hizmet ücretsizdir, yabancılar kaydolabilir mi, sevk nasıl alınır?
+S: Birinci Basamak
+L: Boğaz ağrısı, tansiyon, aşı, çocuk kontrolü: Özbekistan’da bu konuların ilk adresi hastane değil, oturduğunuz bölgenin polikliniği ya da aile hekimliği noktasıdır. Buradaki ekip sizi tanır ve gerektiğinde üst kademeye gönderir.
+## Yasa ne diyor
+Sağlık yasası, kamu kurumlarının verdiği birinci basamak hizmetini **temel, erişilebilir ve ücretsiz** hizmet olarak tanımlar. Yaygın hastalıkların, yaralanma ve zehirlenmelerin tedavisi, salgınlara karşı önlemler ve anne-çocuk sağlığı bunun içindedir.[^lex-health]
+## Poliklinikte bir gün
+Kayıt masasında adınız ve adresinizle dosyanız açılır. Önce hemşire tansiyon, ateş ve kilonuza bakar; sonra aile hekimi görür. Gerekirse kan tahlili istenir ya da uzmana elektronik sevk yazılır. Yoğunluk sabah saatlerindedir; acelesi olmayan işler için öğleden sonrayı deneyin.
+## Aile hekimiyle anlaşma
+Yeni düzende poliklinik ile kayıtlı kişi arasında bir anlaşma imzalanır. Kişi düzenli kontrole gelmeyi ve hekimin önerisine uymayı, hekim de zamanında bakım ve doğru ilaç yazmayı üstlenir. Anlaşma yalnız vatandaşlara değil, **vergi mükellefi sayılan yabancılara** ve vatansız kişilere de açıktır; çocuklar için ebeveyn imzalar.[^lex-smi]
+| İhtiyaç | İlk adım |
+| Hafif hastalık | Aile hekimi |
+| Uzman muayenesi | Aile hekiminden elektronik sevk |
+| Planlı ameliyat | Sevk ve elektronik sıra |
+| Aşı | Poliklinik aşı odası |
+| Hayati tehlike | 103 |
+## Yeni taşınanlar için
+Polikliniğiniz oturduğunuz adrese göre belirlenir; mahalle ofisi ya da komşunuz yerini söyler. Çocuğunuzun aşı kartını çevirterek götürün, takvimler ülkeler arasında farklı olabilir. Kısa süreli kalan ziyaretçilerin poliklinik yerine [özel kliniğe](k08-03) gitmesi genellikle daha hızlıdır.
+@en primary-care
+T: Family Doctors and Polyclinics in Uzbekistan: First Steps
+H: Primary Healthcare
+D: How to register with a family doctor in Uzbekistan, which polyclinic services are free, whether foreigners can join and how a referral works.
+S: Primary Care
+L: A sore throat, blood pressure, a vaccination, a child’s check-up: in Uzbekistan the first address for these is not the hospital but the polyclinic or family doctor’s point in your area. The team there knows you and sends you on when necessary.
+## What the law says
+The health law describes primary care provided by public institutions as the **main, accessible and free** form of medical service. It covers the treatment of common illnesses, injuries and poisoning, measures against epidemics, and the health of mothers and children.[^lex-health]
+## A visit to the polyclinic
+At the reception desk your file is opened with your name and address. A nurse first checks blood pressure, temperature and weight, and then the family doctor sees you. If needed, a blood test is ordered or an electronic referral to a specialist is written. Mornings are the busiest time, so try the afternoon for anything that is not urgent.
+## The agreement with the family doctor
+Under the new system the polyclinic and the registered person sign an agreement. The person undertakes to attend regular check-ups and follow the doctor’s advice; the doctor undertakes to give timely care and prescribe correctly. It is open not only to citizens but also to **foreigners who are tax residents** and to stateless persons; parents sign for children.[^lex-smi]
+| Need | First step |
+| Mild illness | family doctor |
+| Seeing a specialist | electronic referral from the family doctor |
+| Planned operation | referral and electronic queue |
+| Vaccination | vaccination room of the polyclinic |
+| Danger to life | 103 |
+## For people who have just moved
+Your polyclinic is assigned by your address; the mahalla office or a neighbour can tell you where it is. Bring your child’s vaccination card with a translation, since schedules differ between countries. For short-term visitors a [private clinic](k08-03) is usually quicker.
+@ru pervichnaya-pomoshch
+T: Семейный врач и поликлиника в Узбекистане: с чего начать
+H: Первичная медицинская помощь
+D: Как прикрепиться к семейному врачу в Узбекистане, что в поликлинике бесплатно, могут ли прикрепиться иностранцы и как получить направление.
+S: Первичная помощь
+L: Боль в горле, давление, прививка, осмотр ребёнка: в Узбекистане с этим идут сначала не в больницу, а в поликлинику или к семейному врачу по месту жительства. Там вас знают и при необходимости направят дальше.
+## Что говорит закон
+Закон об охране здоровья называет первичную помощь в государственных учреждениях **основным, доступным и бесплатным** видом обслуживания. Сюда входят лечение частых болезней, травм и отравлений, меры против эпидемий, охрана здоровья матери и ребёнка.[^lex-health]
+## Визит в поликлинику
+В регистратуре по имени и адресу заводят карту. Сначала медсестра измеряет давление, температуру и вес, затем принимает семейный врач. При необходимости назначают анализ крови или выписывают электронное направление к специалисту. Больше всего людей утром, поэтому с несрочными делами приходите после обеда.
+## Соглашение с семейным врачом
+По новому порядку поликлиника и прикреплённый человек подписывают соглашение. Человек обязуется приходить на осмотры и выполнять назначения, врач — вовремя помогать и правильно назначать лекарства. Оно открыто не только гражданам, но и **иностранцам — налоговым резидентам**, и лицам без гражданства; за детей подписывают родители.[^lex-smi]
+| Что нужно | Первый шаг |
+| Лёгкая болезнь | семейный врач |
+| Приём специалиста | электронное направление семейного врача |
+| Плановая операция | направление и электронная очередь |
+| Прививка | прививочный кабинет поликлиники |
+| Угроза жизни | 103 |
+## Тем, кто недавно переехал
+Поликлинику определяют по адресу; где она, подскажут в махалле или соседи. Возьмите прививочную карту ребёнка с переводом: календари в разных странах отличаются. Тем, кто приехал ненадолго, обычно быстрее обратиться в [частную клинику](k08-03).
+@uz birlamchi-tibbiy-yordam
+T: O‘zbekistonda oilaviy shifokor va poliklinika: ilk qadam
+H: Birlamchi tibbiy yordam
+D: O‘zbekistonda oilaviy shifokorga qanday biriktiriladi, poliklinikada nima bepul, chet elliklar biriktirilishi mumkinmi, yo‘llanma qanday olinadi?
+S: Birlamchi yordam
+L: Tomoq og‘rig‘i, qon bosimi, emlash, bola ko‘rigi: O‘zbekistonda bunday paytda avval shifoxonaga emas, yashash joyidagi poliklinika yoki oilaviy shifokor punktiga boriladi. U yerda sizni tanishadi va kerak bo‘lsa yuqori bosqichga yo‘llashadi.
+## Qonun nima deydi
+Sog‘liqni saqlash to‘g‘risidagi qonun davlat muassasalari ko‘rsatadigan birlamchi yordamni **asosiy, ochiq va bepul** xizmat deb belgilaydi. Keng tarqalgan kasallik, jarohat va zaharlanishni davolash, epidemiyaga qarshi choralar, ona va bola salomatligi shunga kiradi.[^lex-health]
+## Poliklinikaga borish
+Qabulxonada ism va manzil bo‘yicha karta ochiladi. Avval hamshira qon bosimi, harorat va vaznni o‘lchaydi, keyin oilaviy shifokor ko‘radi. Zarur bo‘lsa, qon tahlili buyuriladi yoki mutaxassisga elektron yo‘llanma yoziladi. Ertalab odam ko‘p bo‘ladi, shoshilmaydigan ish bilan tushdan keyin boring.
+## Oilaviy shifokor bilan kelishuv
+Yangi tartibda poliklinika va biriktirilgan kishi kelishuv imzolaydi. Kishi ko‘riklarga kelish va tavsiyaga amal qilishni, shifokor o‘z vaqtida yordam berish va dorini to‘g‘ri yozishni zimmasiga oladi. Kelishuv fuqarolardan tashqari **soliq rezidenti bo‘lgan chet elliklar** va fuqaroligi yo‘q shaxslarga ham ochiq; bolalar uchun ota-ona imzolaydi.[^lex-smi]
+| Ehtiyoj | Birinchi qadam |
+| Yengil kasallik | oilaviy shifokor |
+| Mutaxassis ko‘rigi | oilaviy shifokorning elektron yo‘llanmasi |
+| Rejali operatsiya | yo‘llanma va elektron navbat |
+| Emlash | poliklinikaning emlash xonasi |
+| Hayotga xavf | 103 |
+## Yangi ko‘chib kelganlar uchun
+Poliklinika yashash manziliga qarab belgilanadi, joyini mahalla yoki qo‘shnilar aytadi. Bolangizning emlash kartasini tarjimasi bilan olib boring: taqvimlar har davlatda har xil. Qisqa muddatga kelganlar uchun [xususiy klinika](k08-03) odatda tezroq. Poliklinika telefonini saqlab qo‘ying, ko‘p joyda navbatga oldindan yozilish mumkin.
+#k08-05
+checked: 2026-12-25
+rel: k08-01, k08-06, k08-02
+@tr saglik-sigortasi-ve-finansman
+T: Özbekistan’da Sağlık Sigortası: Kapsam, Takvim, Ödeme
+H: Sağlık Sigortası ve Finansman
+D: Özbekistan’da devlet sağlık sigortası hangi bölgede ne zaman başladı, ek prim var mı, garantili paket neyi kapsar, cepten ödeme ne kadar?
+S: Sigorta ve Finansman
+L: Özbekistan’da sağlık harcamasının büyük bölümü uzun süre doğrudan hastanın cebinden çıktı. Devlet sağlık sigortası bu yükü azaltmak için kuruldu ve planlanan takvime göre 2026 sonunda bütün bölgelere ulaştı.
+## Sigorta nasıl çalışıyor
+Sistem vergiyle finanse edilir; halktan **ek sigorta primi alınmaz**. Fon, garantili pakette yer alan hizmet ve ilaçları kamu ya da özel sağlık kurumlarından satın alır. Hizmetin ücretsiz olması için aile hekimine başvurmak ve düzenli kontrollere katılmak gerekir; bu yola uyulmazsa hizmet ücretlidir. Acil yardım bu kuralın dışındadır.[^lex-smi]
+## Bölgelere geçiş takvimi
+| Başlangıç | Bölge |
+| 1 Ekim 2024 | Taşkent şehri, Sirderya |
+| 1 Ocak 2025 | Karakalpakistan |
+| 1 Temmuz 2025 | Nevai, Semerkant |
+| 1 Ekim 2025 | Buhara, Harezm, Kaşkaderya |
+| 1 Nisan 2026 | Surhanderya, Fergana |
+| 1 Temmuz 2026 | Andican, Taşkent bölgesi |
+| 1 Ekim 2026 | Namangan, Cizzak |
+Bunlar kararnamedeki tarihlerdir; bakanlık bunları değiştirme yetkisine sahiptir.[^lex-smi]
+## Sırada ne var
+1 Ocak 2027’den itibaren, son bir yılda en az altı ay gelir vergisi ya da sosyal vergi ödemiş kişilere yüksek teknolojili tedavi de ücretsiz verilecektir. Çocuklar, öğrenciler, hamileler ve emekliler gibi gruplar için vergi şartı aranmaz.[^lex-smi]
+## Cepten ödeme gerçeği
+Dünya Bankası verisine göre 2023’te sağlık harcamasının %{n:64.1}’i hastaların cebinden karşılandı.[^wb-hexp] Bu oran reformdan önceki yıla aittir; yeni sistemin etkisini görmek için sonraki verileri beklemek gerekir.
+## İsteğe bağlı sigorta
+Özel sağlık poliçeleri de vardır ve işverenler çalışanlarına bunu yan hak olarak sunabilir. Poliçede anlaşmalı klinikleri, yıllık üst sınırı ve dışarıda kalan hastalıkları okuyun.
+@en health-insurance-and-financing
+T: Health Insurance in Uzbekistan: Cover, Timetable, Payment
+H: Health Insurance and Financing
+D: When state health insurance started in each region of Uzbekistan, whether there is an extra premium, what it covers and how much people pay themselves.
+S: Insurance and Financing
+L: For a long time most health spending in Uzbekistan came straight from the patient’s pocket. State health insurance was created to lighten that burden, and according to the planned timetable it reached every region by the end of 2026.
+## How the insurance works
+The system is financed from taxes, and **no additional premium** is collected from the public. The Fund buys the services and medicines in the guaranteed package from public or private institutions. To receive a service free of charge you must go through your family doctor and attend regular check-ups; otherwise you pay. Emergency care is outside this rule.[^lex-smi]
+## Timetable by region
+| Start | Region |
+| 1 October 2024 | Tashkent city, Syrdarya |
+| 1 January 2025 | Karakalpakstan |
+| 1 July 2025 | Navoi, Samarkand |
+| 1 October 2025 | Bukhara, Khorezm, Kashkadarya |
+| 1 April 2026 | Surkhandarya, Fergana |
+| 1 July 2026 | Andijan, Tashkent region |
+| 1 October 2026 | Namangan, Jizzakh |
+These are the dates in the decree; the ministry has the power to change them.[^lex-smi]
+## What comes next
+From 1 January 2027 high-technology treatment will also be free for people who have paid income tax or social tax for at least six months in the past year. Groups such as children, students, pregnant women and pensioners do not have to meet the tax condition.[^lex-smi]
+## The reality of paying yourself
+According to the World Bank, patients covered {n:64.1}% of health spending out of their own pockets in 2023.[^wb-hexp] The figure dates from before the reform, so later data are needed to see the effect of the new system.
+## Voluntary insurance
+Private health policies exist too, and employers may offer them as a benefit. Read which clinics are covered, the yearly limit and the excluded conditions.
+@ru strakhovanie-i-finansirovanie
+T: Медицинское страхование в Узбекистане: охват и сроки
+H: Медицинское страхование и финансирование
+D: Когда в регионах Узбекистана началось государственное медстрахование, нужно ли платить взнос, что входит в пакет и сколько люди платят сами.
+S: Страхование и финансы
+L: Долгое время большую часть расходов на лечение в Узбекистане пациенты несли сами. Государственное медицинское страхование создали, чтобы облегчить это бремя, и по утверждённому графику к концу 2026 года оно охватило все регионы.
+## Как это работает
+Система живёт за счёт налогов, **дополнительный взнос** с населения не берут. Фонд закупает услуги и лекарства гарантированного пакета у государственных и частных учреждений. Чтобы получить их бесплатно, нужно обращаться через семейного врача и проходить осмотры, иначе услуга платная. Экстренная помощь под это правило не подпадает.[^lex-smi]
+## График по регионам
+| Начало | Регион |
+| 1 октября 2024 | город Ташкент, Сырдарья |
+| 1 января 2025 | Каракалпакстан |
+| 1 июля 2025 | Навои, Самарканд |
+| 1 октября 2025 | Бухара, Хорезм, Кашкадарья |
+| 1 апреля 2026 | Сурхандарья, Фергана |
+| 1 июля 2026 | Андижан, Ташкентская область |
+| 1 октября 2026 | Наманган, Джизак |
+Это даты из постановления; министерство вправе их менять.[^lex-smi]
+## Что дальше
+С 1 января 2027 года бесплатной станет и высокотехнологичная помощь — для тех, кто за последний год не менее шести месяцев платил подоходный или социальный налог. Для детей, студентов, беременных и пенсионеров налогового условия нет.[^lex-smi]
+## Сколько платят сами
+По данным Всемирного банка, в 2023 году пациенты оплатили из своего кармана {n:64.1}% расходов на здоровье.[^wb-hexp] Это цифра до реформы; чтобы увидеть результат новой системы, нужны более поздние данные.
+## Добровольное страхование
+Есть и частные полисы, работодатели могут давать их сотрудникам как льготу. Прочитайте, какие клиники входят, каков годовой лимит и какие болезни исключены.
+@uz tibbiy-sugurta-va-moliyalashtirish
+T: O‘zbekistonda tibbiy sug‘urta: qamrov, muddat, to‘lov
+H: Tibbiy sug‘urta va moliyalashtirish
+D: O‘zbekiston hududlarida davlat tibbiy sug‘urtasi qachon boshlangan, qo‘shimcha badal bormi, paketga nima kiradi, odamlar qancha to‘laydi?
+S: Sug‘urta va moliya
+L: O‘zbekistonda davolanish xarajatining katta qismini uzoq vaqt bemorning o‘zi to‘lagan. Davlat tibbiy sug‘urtasi shu yukni yengillashtirish uchun yaratildi va tasdiqlangan jadvalga ko‘ra 2026-yil oxiriga kelib barcha hududlarni qamrab oldi.
+## Sug‘urta qanday ishlaydi
+Tizim soliqlar hisobidan moliyalashtiriladi, aholidan **qo‘shimcha badal olinmaydi**. Jamg‘arma kafolatlangan paketdagi xizmat va dorilarni davlat hamda xususiy muassasalardan sotib oladi. Bepul xizmat uchun oilaviy shifokor orqali borish va ko‘riklardan o‘tish kerak, aks holda pul to‘lanadi. Shoshilinch yordam bu qoidaga kirmaydi.[^lex-smi]
+## Hududlar bo‘yicha jadval
+| Boshlanishi | Hudud |
+| 2024-yil 1-oktabr | Toshkent shahri, Sirdaryo |
+| 2025-yil 1-yanvar | Qoraqalpog‘iston |
+| 2025-yil 1-iyul | Navoiy, Samarqand |
+| 2025-yil 1-oktabr | Buxoro, Xorazm, Qashqadaryo |
+| 2026-yil 1-aprel | Surxondaryo, Farg‘ona |
+| 2026-yil 1-iyul | Andijon, Toshkent viloyati |
+| 2026-yil 1-oktabr | Namangan, Jizzax |
+Bular qarordagi sanalar; vazirlik ularni o‘zgartirishga haqli.[^lex-smi]
+## Keyin nima bo‘ladi
+2027-yil 1-yanvardan so‘nggi bir yilda kamida olti oy daromad solig‘i yoki ijtimoiy soliq to‘laganlarga yuqori texnologiyali yordam ham bepul bo‘ladi. Bolalar, talabalar, homiladorlar va pensionerlar uchun soliq sharti yo‘q.[^lex-smi]
+## O‘z cho‘ntagidan to‘lash
+Jahon banki ma’lumotiga ko‘ra, 2023-yilda sog‘liqni saqlash xarajatining {n:64.1} foizini bemorlar o‘zi to‘lagan.[^wb-hexp] Bu islohotdan oldingi raqam; yangi tizim natijasini ko‘rish uchun keyingi ma’lumotlar kerak.
+## Ixtiyoriy sug‘urta
+Xususiy polislar ham bor, ish beruvchi uni xodimiga imtiyoz sifatida berishi mumkin. Qaysi klinikalar kirishini, yillik chegarani va qoplanmaydigan kasalliklarni o‘qib chiqing.
+#k08-06
+checked: 2026-12-25
+rel: k08-03, k08-07, k06-08
+@tr yabanci-ziyaretciler-icin-saglik
+T: Özbekistan’da Yabancılar İçin Sağlık: Haklar ve Ödeme
+H: Yabancı Ziyaretçilerin Sağlık Hizmetine Erişimi
+D: Özbekistan’da hastalanan turist nereye gider, acil yardım için ne gerekir, sigorta nasıl kullanılır, hangi belgeler saklanmalı? Pratik rehber.
+S: Yabancılar İçin Sağlık
+L: Seyahatte hastalanmak kimsenin planında yoktur, ama hazırlıklı olan panik yaşamaz. Özbekistan’da ziyaretçi için kural basittir: hayati tehlikede 103, diğer durumlarda özel klinik ve her ikisinde de saklanmış belgeler.
+## Yasal hak
+Sağlık yasası, ülkede bulunan yabancılara sağlığın korunması hakkını **uluslararası anlaşmalar çerçevesinde** tanır. Hizmetin nasıl verileceğini Sağlık Bakanlığı belirler.[^lex-health] Uygulamada kısa süreli ziyaretçi planlı muayene ve tedavinin ücretini öder. Vergi mükellefi olarak yaşayan yabancılar ise aile hekimine kaydolabilir.[^lex-smi]
+## Üç durum, üç yol
+| Durum | Ne yapmalı |
+| Göğüs ağrısı, bilinç kaybı, ağır yaralanma | 103’ü arayın, otelden yardım isteyin |
+| Ateş, ishal, burkulma | Özel klinik ya da otelin önerdiği hekim |
+| Kronik hastalık kontrolü | Randevulu uzman, yanınızda raporunuz |
+## Seyahat sigortası
+Poliçenin Özbekistan’da geçerli olduğunu, acil tıbbi nakli ve dağ yürüyüşü gibi etkinlikleri kapsadığını kontrol edin. Yardım hattını telefonunuza kaydedin; birçok şirket tedaviden **önce** aranmak ister. Doğrudan ödeme yoksa rapor, fatura, reçete ve ödeme fişini toplayın.
+## Sık görülen sorunlar
+Ulusal turizm sitesi musluk suyunu kaynatmadan içmemeyi önerir.[^ut-tips] Yazın sıcak çarpması, yağlı ve yeni yemeklerden sonra mide rahatsızlığı sık görülür. Bol su için, öğle güneşinde yürümeyin, pazardan alınan meyveyi yıkayın. Şikâyet iki günden uzun sürerse hekime görünün.
+## Dil engeli
+Alerjilerinizi, ilaçlarınızı ve kan grubunuzu Rusça ya da Özbekçe yazılı taşıyın. Resepsiyon görevlisi telefonda tercüme edebilir. Ciddi bir durumda büyükelçiliğinize de haber verin.
+@en healthcare-for-foreign-visitors
+T: Healthcare for Foreigners in Uzbekistan: Rights and Costs
+H: Access to Healthcare for Foreign Visitors
+D: Where a sick tourist should go in Uzbekistan, what emergency care requires, how to use insurance and which papers to keep: a practical guide.
+S: Healthcare for Foreigners
+L: Nobody plans to fall ill on a trip, but those who are prepared do not panic. For visitors to Uzbekistan the rule is simple: 103 when life is in danger, a private clinic for everything else, and in both cases keep the papers.
+## Your legal right
+The health law guarantees foreigners in the country the right to health protection **in accordance with international agreements**. The Ministry of Health sets out how care is provided.[^lex-health] In practice a short-term visitor pays for planned examinations and treatment. Foreigners who live here as tax residents can register with a family doctor.[^lex-smi]
+## Three situations, three routes
+| Situation | What to do |
+| Chest pain, loss of consciousness, serious injury | call 103 and ask the hotel for help |
+| Fever, diarrhoea, a sprain | private clinic or a doctor suggested by the hotel |
+| Check-up for a chronic illness | specialist by appointment, with your report |
+## Travel insurance
+Check that the policy is valid in Uzbekistan and covers emergency transport and activities such as mountain walking. Save the assistance number on your phone; many insurers want a call **before** treatment. If they do not pay directly, collect the report, invoice, prescription and receipt.
+## Common problems
+The national tourism site advises against drinking tap water that has not been boiled.[^ut-tips] In summer heatstroke is common, as is an upset stomach after rich, unfamiliar food. Drink plenty of water, avoid walking in the midday sun and wash fruit from the bazaar. See a doctor if symptoms last more than two days.
+## The language barrier
+Carry a written note in Russian or Uzbek with your allergies, medicines and blood group. The receptionist can interpret over the phone. In a serious case inform your embassy as well.
+@ru meditsina-dlya-inostrantsev
+T: Медицина для иностранцев в Узбекистане: права и оплата
+H: Доступ иностранных гостей к медицинской помощи
+D: Куда идти туристу, заболевшему в Узбекистане, что нужно для экстренной помощи, как использовать страховку и какие документы хранить.
+S: Медицина для иностранцев
+L: Болеть в поездке никто не собирается, но подготовленный человек не паникует. Для гостя Узбекистана правило простое: при угрозе жизни — 103, в остальных случаях — частная клиника, и всегда сохраняйте документы.
+## Ваше право по закону
+Закон об охране здоровья гарантирует иностранцам в стране право на охрану здоровья **в соответствии с международными договорами**. Порядок помощи определяет Минздрав.[^lex-health] На практике приезжий на короткий срок платит за плановый осмотр и лечение. Иностранцы — налоговые резиденты могут прикрепиться к семейному врачу.[^lex-smi]
+## Три ситуации — три пути
+| Ситуация | Что делать |
+| Боль в груди, потеря сознания, тяжёлая травма | звонить 103, просить помощи в отеле |
+| Температура, расстройство желудка, растяжение | частная клиника или врач, которого посоветует отель |
+| Контроль хронической болезни | специалист по записи, выписка с собой |
+## Туристическая страховка
+Проверьте, действует ли полис в Узбекистане и покрывает ли он экстренную перевозку и, например, походы в горы. Сохраните номер помощи в телефоне: многие компании просят звонить **до** лечения. Если прямой оплаты нет, соберите заключение, счёт, рецепт и чек.
+## Частые проблемы
+Национальный туристический портал советует не пить некипячёную воду из-под крана.[^ut-tips] Летом нередки тепловые удары и расстройство желудка после жирной непривычной еды. Пейте больше воды, не гуляйте в полдень на солнце, мойте фрукты с базара. Если жалобы держатся дольше двух дней, покажитесь врачу.
+## Языковой барьер
+Носите записку на русском или узбекском: аллергии, лекарства, группа крови. Администратор отеля может переводить по телефону. В серьёзном случае сообщите и в посольство.
+@uz chet-ellik-sayyohlar-uchun-tibbiyot
+T: O‘zbekistonda chet elliklar uchun tibbiyot: huquq va to‘lov
+H: Chet ellik mehmonlar uchun tibbiy yordam
+D: O‘zbekistonda kasal bo‘lgan sayyoh qayerga boradi, shoshilinch yordam uchun nima kerak, sug‘urta qanday ishlatiladi, qaysi hujjat saqlanadi?
+S: Chet elliklar uchun tibbiyot
+L: Safarda kasal bo‘lishni hech kim rejalashtirmaydi, ammo tayyor odam vahimaga tushmaydi. O‘zbekistonga kelgan mehmon uchun qoida oddiy: hayot xavf ostida bo‘lsa 103, boshqa holatda xususiy klinika, har ikkisida ham hujjatni saqlash.
+## Qonuniy huquqingiz
+Sog‘liqni saqlash to‘g‘risidagi qonun mamlakatdagi chet elliklarga sog‘liqni saqlash huquqini **xalqaro shartnomalarga muvofiq** kafolatlaydi. Yordam ko‘rsatish tartibini Sog‘liqni saqlash vazirligi belgilaydi.[^lex-health] Amalda qisqa muddatga kelgan mehmon rejali ko‘rik va davolanishga pul to‘laydi. Soliq rezidenti bo‘lib yashayotgan chet elliklar oilaviy shifokorga biriktirilishi mumkin.[^lex-smi]
+## Uch holat, uch yo‘l
+| Holat | Nima qilish kerak |
+| Ko‘krak og‘rig‘i, hushdan ketish, og‘ir jarohat | 103 ga qo‘ng‘iroq qiling, mehmonxonadan yordam so‘rang |
+| Isitma, ich ketishi, pay cho‘zilishi | xususiy klinika yoki mehmonxona tavsiya qilgan shifokor |
+| Surunkali kasallik nazorati | oldindan yozilgan mutaxassis, xulosangiz bilan |
+## Sayohat sug‘urtasi
+Polis O‘zbekistonda amal qilishini, shoshilinch tashish va tog‘ sayri kabi faoliyatni qoplashini tekshiring. Yordam raqamini telefonga yozib oling: ko‘p kompaniya davolanishdan **oldin** qo‘ng‘iroq qilishni so‘raydi. Bevosita to‘lov bo‘lmasa, xulosa, hisob, retsept va chekni yig‘ing.
+## Ko‘p uchraydigan muammolar
+Milliy turizm portali qaynatilmagan suvni ichmaslikni maslahat beradi.[^ut-tips] Yozda issiq urishi, yog‘li va notanish taomdan keyin oshqozon buzilishi uchrab turadi. Ko‘p suv iching, peshin oftobida yurmang, bozordan olingan mevani yuving. Shikoyat ikki kundan oshsa, shifokorga boring.
+## Til to‘sig‘i
+Allergiya, dori va qon guruhingizni o‘zbek yoki rus tilida yozib olib yuring. Mehmonxona xodimi telefonda tarjima qilib berishi mumkin. Jiddiy holatda elchixonangizga ham xabar bering.
+#k08-07
+checked: 2026-12-25
+rel: k08-06, k09-01, k08-08
+@tr eczaneler-ve-ilac
+T: Özbekistan’a İlaç Götürmek ve Eczaneler: Resmî Sınırlar
+H: Eczaneler ve İlaca Erişim
+D: Özbekistan’a yanınızda kaç kutu ilaç götürebilirsiniz, hangi ilaç için rapor gerekir, eczaneden reçetesiz ne alınır? Resmî gümrük sınırları.
+S: Eczane ve İlaç
+L: Özbekistan’da eczane bulmak kolaydır; yeşil haçlı tabelalar neredeyse her caddede vardır. Zor olan, kendi ilacınızın aynısını bulmaktır. Bu yüzden düzenli ilaç kullananlar gümrük sınırlarını yola çıkmadan öğrenmelidir.
+## Yanınızda ne kadar ilaç getirebilirsiniz
+Kişisel kullanım için, hekim belgesi göstermeden şu miktarlar serbesttir:[^lex-med]
+| Tür | Sınır |
+| İlaç çeşidi | En çok 10 farklı ilaç |
+| Kutu | Her birinden en çok 5 |
+| Tablet, kapsül | Kutu başına en çok 100 adet |
+| Krem, merhem, dış kullanım | En çok 200 ml ya da 200 g |
+| Ampul | Kutu başına en çok 10 |
+| Tıbbi malzeme | En çok 5 parça |
+İlaçlar **üreticinin ambalajında** olmalıdır. Kutudan çıkarıp haftalık hapa bölmek bu yüzden sakıncalıdır. Gümrük, gezinin süresine ve amacına da bakar.
+## Belge gereken ilaçlar
+Sınırı aşan miktar için hastaneden, ilacın adını, biçimini ve tedavi dozunu gösteren bir belge ve gümrük beyanı gerekir. **Uyuşturucu içeren ağrı kesiciler** hekim belgesiyle ve en çok yedi günlük ihtiyaç kadar getirilebilir; beyan zorunludur. Psikotrop ilaçlar en çok beş çeşit ve her birinden iki kutuya kadar belgesizdir, ama onlar da beyan edilir.[^lex-med] Uyku, kaygı ve dikkat ilaçları bu gruba girebilir: hekiminize sorun.
+## Eczanede
+Etken madde adını Latin harfleriyle yazıp gösterin; marka adları ülkeden ülkeye değişir. Basit ağrı kesiciler, tuzlu sıvı karışımı ve mide ilaçları reçetesiz bulunur, antibiyotikler için hekime görünün. Fiyatı sorun, fiş alın, kutunun mührünü ve son kullanma tarihini kontrol edin. Pazardan ya da kişilerden ilaç almayın.
+## Ücretsiz ilaç
+Sigorta sisteminde hekimin elektronik reçetesiyle listedeki ilaçlar eczaneden bedelsiz verilir; bedeli Fon öder.[^lex-smi] Bu hak aile hekimine kayıtlı kişiler içindir.
+@en pharmacies-and-medicines
+T: Bringing Medicine to Uzbekistan and Pharmacies: The Limits
+H: Pharmacies and Access to Medicines
+D: How many packs of medicine you can bring to Uzbekistan, which ones need a medical document and what pharmacies sell: the official customs limits.
+S: Pharmacies and Medicines
+L: Finding a pharmacy in Uzbekistan is easy; there are signs with a green cross on almost every street. The hard part is finding exactly the medicine you use at home. Anyone on regular medication should therefore know the customs limits before travelling.
+## How much you may bring
+For personal use, the following amounts are allowed without a medical document:[^lex-med]
+| Type | Limit |
+| Different medicines | up to 10 |
+| Packs | up to 5 of each |
+| Tablets, capsules | up to 100 per pack |
+| Creams, ointments, external use | up to 200 ml or 200 g |
+| Ampoules | up to 10 per pack |
+| Medical devices | up to 5 items |
+Medicines must be in the **manufacturer’s packaging**, so do not move them into a weekly pill box. Customs officers also consider the length and purpose of the trip.
+## Medicines that need papers
+For larger amounts you need a customs declaration and a document from a medical institution showing the name, the form and the dose for the course of treatment. **Painkillers that contain narcotic substances** may be brought only with a medical document, for up to seven days of use, and must be declared. Psychotropic medicines are allowed without a document up to five kinds and two packs of each, but they must be declared too.[^lex-med] Medicines for sleep, anxiety or attention may fall into this group, so ask your doctor.
+## At the pharmacy
+Write down the active ingredient in Latin letters and show it; brand names differ from country to country. Simple painkillers, rehydration salts and stomach remedies are sold without a prescription; for antibiotics see a doctor. Ask the price, take a receipt and check the seal and the expiry date. Do not buy medicines at a bazaar or from individuals.
+## Free medicines
+Within the insurance system, listed medicines are given free at pharmacies on a doctor’s electronic prescription, and the Fund pays.[^lex-smi] This applies to people registered with a family doctor.
+@ru apteki-i-lekarstva
+T: Ввоз лекарств в Узбекистан и аптеки: официальные нормы
+H: Аптеки и доступ к лекарствам
+D: Сколько упаковок лекарств можно ввезти в Узбекистан, для каких нужна справка врача и что продают в аптеке без рецепта: таможенные нормы.
+S: Аптеки и лекарства
+L: Найти аптеку в Узбекистане легко: вывеска с зелёным крестом есть почти на каждой улице. Труднее найти именно то лекарство, которое вы принимаете дома. Поэтому тем, кто лечится постоянно, стоит узнать таможенные нормы до поездки.
+## Сколько можно ввезти
+Для личного пользования без медицинского документа разрешено:[^lex-med]
+| Вид | Предел |
+| Разные препараты | до 10 |
+| Упаковки | до 5 каждого |
+| Таблетки, капсулы | до 100 штук в упаковке |
+| Мази и наружные средства | до 200 мл или 200 г |
+| Ампулы | до 10 в упаковке |
+| Медицинские изделия | до 5 единиц |
+Лекарства должны быть **в упаковке производителя**, поэтому не перекладывайте их в недельную таблетницу. Таможня учитывает также срок и цель поездки.
+## Когда нужны документы
+Если лекарств больше, нужны таможенная декларация и документ медицинского учреждения с названием, формой и дозой на курс. **Обезболивающие с наркотическими веществами** ввозят только с таким документом, не больше чем на семь суток, и обязательно декларируют. Психотропные препараты разрешены без справки до пяти наименований по две упаковки, но их тоже декларируют.[^lex-med] Сюда могут попасть средства от бессонницы и тревоги: спросите врача.
+## В аптеке
+Запишите действующее вещество латиницей и покажите: торговые названия в разных странах отличаются. Простые обезболивающие, солевые растворы и средства для желудка продают без рецепта, за антибиотиком идите к врачу. Спросите цену, возьмите чек, проверьте пломбу и срок годности. Не покупайте лекарства на базаре и с рук.
+## Бесплатные лекарства
+В системе страхования лекарства из перечня выдают в аптеке бесплатно по электронному рецепту, платит Фонд.[^lex-smi] Это касается тех, кто прикреплён к семейному врачу.
+@uz dorixonalar-va-dori-vositalari
+T: O‘zbekistonga dori olib kirish va dorixonalar: rasmiy me’yor
+H: Dorixonalar va dori vositalari
+D: O‘zbekistonga necha quti dori olib kirish mumkin, qaysi dori uchun shifokor hujjati kerak, dorixonada retseptsiz nima sotiladi? Bojxona me’yori.
+S: Dorixona va dori
+L: O‘zbekistonda dorixona topish oson: yashil xochli belgi deyarli har ko‘chada bor. Uyda ichadigan doringizning aynan o‘zini topish esa qiyinroq. Shuning uchun doimiy dori ichadiganlar bojxona me’yorini safardan oldin bilib olishi kerak.
+## Qancha dori olib kirish mumkin
+Shaxsiy foydalanish uchun tibbiy hujjatsiz quyidagicha ruxsat etiladi:[^lex-med]
+| Turi | Chegara |
+| Turli dorilar | 10 tagacha |
+| Qutilar | har biridan 5 tagacha |
+| Tabletka, kapsula | qutida 100 donagacha |
+| Malham va tashqi vositalar | 200 ml yoki 200 g gacha |
+| Ampula | qutida 10 tagacha |
+| Tibbiy buyumlar | 5 donagacha |
+Dorilar **ishlab chiqaruvchi qutisida** bo‘lishi shart, shuning uchun ularni haftalik idishga solib olmang. Bojxona safar muddati va maqsadiga ham qaraydi.
+## Hujjat kerak bo‘ladigan dorilar
+Miqdor ko‘p bo‘lsa, bojxona deklaratsiyasi va tibbiy muassasaning dori nomi, shakli va kurs miqdori yozilgan hujjati kerak. **Giyohvand moddali og‘riq qoldiruvchilar** faqat shunday hujjat bilan, ko‘pi bilan yetti kunlik ehtiyoj miqdorida kiritiladi va albatta deklaratsiya qilinadi. Psixotrop dorilar besh turgacha, har biridan ikki qutigacha hujjatsiz ruxsat etiladi, ammo ular ham deklaratsiya qilinadi.[^lex-med] Uyqu va xavotirga qarshi dorilar shu guruhga kirishi mumkin: shifokoringizdan so‘rang.
+## Dorixonada
+Ta’sir etuvchi moddani lotin harflarida yozib ko‘rsating: savdo nomlari har davlatda har xil. Oddiy og‘riq qoldiruvchi, tuzli eritma va oshqozon dorilari retseptsiz sotiladi, antibiotik uchun shifokorga boring. Narxini so‘rang, chek oling, muhri va muddatini tekshiring. Bozordan yoki qo‘ldan dori olmang.
+## Bepul dorilar
+Sug‘urta tizimida ro‘yxatdagi dorilar shifokorning elektron retsepti bilan dorixonada bepul beriladi, pulini Jamg‘arma to‘laydi.[^lex-smi] Bu oilaviy shifokorga biriktirilganlar uchun.
+#k08-08
+checked: 2026-12-25
+rel: k08-06, k08-02, k09-08
+@tr acil-hizmetler-ve-hasta-haklari
+T: Özbekistan’da Acil Numaralar ve Hasta Hakları: 103, 102
+H: Acil Sağlık Hizmetleri ve Hasta Hakları
+D: Özbekistan’da ambulans numarası kaç, telefonda ne söylenir, hastane acil hastayı geri çevirebilir mi, hastanın yasal hakları ve şikâyet yolu nedir?
+S: Acil ve Hasta Hakları
+L: Acil bir durumda ilk beş dakika en değerli dakikalardır. Özbekistan’da ambulans numarası **103**’tür. Bu sayfayı yolculuktan önce okuyup numaraları telefonunuza kaydetmeniz, sonradan aramaktan iyidir.
+## Numaralar
+| Hizmet | Numara |
+| Ambulans | 103 |
+| Polis | 102 |
+| İtfaiye | 101 |
+| Gaz arızası | 104 |
+Numaralar ulusal turizm sitesinin seyahat bilgilerinden alınmıştır.[^ut-tips]
+## Ararken ne söylemeli
+- Önce yeri söyleyin: şehir, sokak, otel adı, yakındaki bilinen yapı.
+- Ne olduğunu tek cümleyle anlatın: kaza, bayılma, nefes darlığı.
+- Hastanın yaşını ve bilincinin açık olup olmadığını belirtin.
+- Telefonu siz kapatmayın; görevlinin sorularını bekleyin.
+- Dil sorunu varsa yanınızdaki yerel birine telefonu verin.
+## Hastane acil hastayı reddedemez
+Yasa, acil yardımı **her sağlık kurumunda** alınabilecek bir hak sayar. Hekimler ve eczacılar acil yardım vermekle yükümlüdür; bundan kaçınmak sorumluluk doğurur.[^lex-health] Acil müdahale sonrasındaki planlı tedavi ise ayrı değerlendirilir ve yabancılar için ücretli olabilir.
+## Hastanın hakları
+Yasaya göre hasta saygılı davranış görme, hekimini ve kurumunu seçme, ikinci görüş isteme, bilgilerinin gizli tutulması, müdahaleyi kabul ya da reddetme ve sağlık durumu hakkında anlaşılır bilgi alma hakkına sahiptir. Tedaviden doğan zararın karşılanmasını da isteyebilir.[^lex-health]
+## Şikâyet yolu
+Önce kurumun başhekimine yazılı başvurun. Sonuç alamazsanız üst sağlık yönetimine ya da mahkemeye gidebilirsiniz; bu sıralama yasada yer alır.[^lex-health] Tarih, isim, belge ve fotoğraf içeren kısa bir yazı, uzun bir öfke mektubundan daha etkilidir.
+@en emergency-care-and-patient-rights
+T: Emergency Numbers and Patient Rights in Uzbekistan: 103
+H: Emergency Care and Patient Rights
+D: The ambulance number in Uzbekistan, what to say on the phone, whether a hospital can turn away an emergency patient and how to complain.
+S: Emergencies and Rights
+L: In an emergency the first five minutes matter most. The ambulance number in Uzbekistan is **103**. Reading this page before you travel and saving the numbers is better than searching for them later.
+## Numbers
+| Service | Number |
+| Ambulance | 103 |
+| Police | 102 |
+| Fire brigade | 101 |
+| Gas emergency | 104 |
+The numbers come from the travel information of the national tourism site.[^ut-tips]
+## What to say when you call
+- Give the location first: city, street, hotel, a well-known building nearby.
+- Say what happened in one sentence: an accident, fainting, trouble breathing.
+- State the patient’s age and whether they are conscious.
+- Do not hang up; wait for the operator’s questions.
+- If language is a problem, hand the phone to a local person beside you.
+## A hospital may not refuse an emergency
+The law treats emergency help as a right that can be used **in any medical institution**. Medical and pharmaceutical workers are obliged to give it, and avoiding this duty brings liability.[^lex-health] Planned treatment that follows the emergency is a separate matter and may be charged to foreigners.
+## Rights of the patient
+Under the law a patient has the right to respectful treatment, to choose the doctor and institution, to ask for other specialists’ opinions, to confidentiality, to accept or refuse an intervention and to receive clear information about their condition. They may also claim compensation for harm caused by treatment.[^lex-health]
+## How to complain
+Write first to the head of the institution. If that brings no result, you can go to the higher health authority or to court; the law sets out this route.[^lex-health] A short letter with the date, names, documents and photographs works better than a long angry one. Keep a copy with the date on which it was received.
+@ru ekstrennaya-pomoshch-i-prava-patsienta
+T: Экстренные номера и права пациента в Узбекистане: 103
+H: Экстренная помощь и права пациента
+D: Какой номер у скорой помощи в Узбекистане, что говорить по телефону, может ли больница отказать в экстренном случае и куда жаловаться.
+S: Экстренная помощь и права
+L: В экстренном случае важнее всего первые пять минут. Номер скорой помощи в Узбекистане — **103**. Лучше прочитать эту страницу до поездки и сохранить номера, чем искать их потом.
+## Номера
+| Служба | Номер |
+| Скорая помощь | 103 |
+| Полиция | 102 |
+| Пожарная служба | 101 |
+| Аварийная газовая | 104 |
+Номера взяты из сведений для путешественников национального туристического портала.[^ut-tips]
+## Что сказать по телефону
+- Сначала назовите место: город, улицу, отель, заметное здание рядом.
+- Одной фразой скажите, что случилось: авария, обморок, трудно дышать.
+- Сообщите возраст и в сознании ли человек.
+- Не вешайте трубку, дождитесь вопросов оператора.
+- Если мешает язык, передайте телефон местному жителю рядом.
+## Больница не может отказать
+Закон признаёт право на неотложную помощь **в любом медицинском учреждении**. Врачи и фармацевты обязаны её оказать, за уклонение предусмотрена ответственность.[^lex-health] Плановое лечение после этого рассматривают отдельно, и для иностранца оно может быть платным.
+## Права пациента
+По закону пациент вправе рассчитывать на уважительное отношение, выбирать врача и учреждение, просить мнение других специалистов, на сохранение врачебной тайны, согласиться на вмешательство или отказаться и получить понятные сведения о своём состоянии. Он может требовать и возмещения вреда.[^lex-health]
+## Как пожаловаться
+Сначала напишите руководителю учреждения. Если не помогло, обращайтесь в вышестоящий орган или в суд: такой путь указан в законе.[^lex-health] Короткое письмо с датой, именами, документами и фотографиями действует лучше длинного и гневного. Оставьте себе копию с отметкой о получении.
+@uz shoshilinch-yordam-va-bemor-huquqlari
+T: O‘zbekistonda shoshilinch raqamlar va bemor huquqlari: 103
+H: Shoshilinch yordam va bemor huquqlari
+D: O‘zbekistonda tez yordam raqami nechta, telefonda nima deyiladi, shifoxona shoshilinch bemorni qaytarishi mumkinmi, shikoyat qayerga yoziladi?
+S: Shoshilinch yordam, huquqlar
+L: Shoshilinch holatda dastlabki besh daqiqa eng qimmatli. O‘zbekistonda tez yordam raqami — **103**. Bu sahifani safardan oldin o‘qib, raqamlarni telefonga yozib qo‘yish keyin qidirishdan yaxshiroq.
+## Raqamlar
+| Xizmat | Raqam |
+| Tez yordam | 103 |
+| Militsiya, ichki ishlar | 102 |
+| Yong‘in xavfsizligi | 101 |
+| Gaz avariya xizmati | 104 |
+Raqamlar milliy turizm portalining sayohat ma’lumotlaridan olingan.[^ut-tips]
+## Telefonda nima deyish kerak
+- Avval joyni ayting: shahar, ko‘cha, mehmonxona, yaqindagi mashhur bino.
+- Nima bo‘lganini bir gapda ayting: avariya, hushdan ketish, nafas qisishi.
+- Bemorning yoshi va hushida ekanini bildiring.
+- Go‘shakni qo‘ymang, operator savollarini kuting.
+- Til to‘siq bo‘lsa, telefonni yoningizdagi mahalliy kishiga bering.
+## Shifoxona shoshilinch bemorni rad eta olmaydi
+Qonun shoshilinch yordamni **har qanday tibbiy muassasada** olish mumkin bo‘lgan huquq deb biladi. Shifokor va farmatsevtlar uni ko‘rsatishga majbur, bosh tortish javobgarlikka olib keladi.[^lex-health] Undan keyingi rejali davolanish alohida ko‘riladi va chet elliklar uchun pullik bo‘lishi mumkin.
+## Bemor huquqlari
+Qonunga ko‘ra, bemor hurmatli munosabat ko‘rish, shifokor va muassasani tanlash, boshqa mutaxassislar fikrini so‘rash, sir saqlanishi, aralashuvga rozi bo‘lish yoki rad etish va holati haqida tushunarli ma’lumot olish huquqiga ega. Davolash oqibatidagi zararni undirishni ham talab qilishi mumkin.[^lex-health]
+## Shikoyat yo‘li
+Avval muassasa rahbariga yozma murojaat qiling. Natija bo‘lmasa, yuqori turuvchi organga yoki sudga boring: bu yo‘l qonunda ko‘rsatilgan.[^lex-health] Sana, ism, hujjat va surat qo‘shilgan qisqa xat uzun va jahldor xatdan foydaliroq. Qabul qilingan sanasi yozilgan nusxasini o‘zingizda qoldiring.

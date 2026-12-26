@@ -1,0 +1,289 @@
+#k06-03
+checked: 2026-12-25
+rel: k09-03, k05-01, k06-01
+@tr toplu-ulasim
+T: Taşkent’te Toplu Ulaşım: Metro, Otobüs, Taksi ve Ücretler
+H: Toplu Ulaşım: Metro, Otobüs ve Taksi
+D: Taşkent metrosu kaça kadar çalışır, bilet kaç som, taksi nasıl çağrılır? Şehir içi ulaşım, ödeme ve diğer şehirlerde dolaşma rehberi.
+S: Toplu Ulaşım
+L: Taşkent’te metro hem en hızlı ulaşım aracı hem de şehrin en güzel galerilerinden biridir. Otobüs ağı onu tamamlar, taksi uygulamaları ise geç saatlerde ve bagajla kolaylık sağlar.
+## Taşkent metrosu
+Taşkent, Orta Asya’nın ilk metrosuna sahiptir ve dört hattı şehrin farklı bölgelerini bağlar.[^ita-bus] Seferler her gün 06.00 ile 00.00 arasındadır.[^ut-tips] Mermer, mozaik ve avizelerle süslenen durakların her biri ayrı bir tema taşır. Fotoğraf çekmek serbesttir; yine de görevlinin uyarısına uymak gerekir.
+## Ücretler
+| Ödeme | Tek biniş |
+| Kart veya elektronik ödeme | 2.500 som |
+| Nakit | 3.000 som |
+Bu ücretler Taşkent’te 1 Ekim 2026’dan beri uygulanır.[^uzd-fare] Seyahat sitelerinde hâlâ görülen 1.700 som eski ücrettir. Bir saat içindeki aktarmalar için indirimli düzen vardır; güncel koşulu ATTO uygulamasında kontrol edin.
+## Otobüs
+Yeni otobüslerde klima bulunur ve kartla ödeme okuyucuları kapıya yakındır. Güzergâhı harita uygulamasından izlemek, durakta tahminde bulunmaktan kolaydır. Sabah ve akşam iş çıkışında ana caddeler yavaşlar; metroya yakın bir ev bu yüzden zaman kazandırır.
+## Taksi
+Taşkent ve Semerkant’ta Yandex ve MyTaxi uygulamalarıyla araç çağrılabilir.[^ut-tips] Ücret önceden görünür, nakit ya da kartla ödenir. Yoldan geçen özel araçlara binmek eski bir alışkanlıktır, ama fiyat ve güvenlik açısından uygulama daha doğru seçimdir.
+## Diğer şehirlerde
+- **Semerkant ve Buhara:** tarihî merkez yürüyerek gezilir, istasyona taksiyle gidilir.
+- **Vilayetler:** minibüsler sabit güzergâhta çalışır, inmek için sürücüye seslenilir.
+- **Şehirler arası:** hızlı tren en rahat seçenektir; ayrıntılar [demiryolu](k09-03) sayfasında.
+## Kendi aracınızla
+Trafik sağdan akar. Kiralama için pasaport ve sürücü belgesi istenir. Alkollü araç kullanmak yasaktır; kural hiçbir düzeyde esnetilmez. Uzun yolda gece sürüşünden kaçının, bazı yollar aydınlatılmaz.
+@en public-transport
+T: Public Transport in Tashkent: Metro, Bus, Taxi and Fares
+H: Public Transport: Metro, Bus and Taxi
+D: When does the Tashkent metro run, how much is a ticket and how do you call a taxi? City transport, payment and getting around other cities.
+S: Public Transport
+L: In Tashkent the metro is both the fastest way to get around and one of the city’s finest galleries. The bus network completes it, and taxi apps help late at night or with luggage.
+## The Tashkent metro
+Tashkent has the first metro in Central Asia, and four lines connect different parts of the city.[^ita-bus] Trains run daily from 06:00 to 00:00.[^ut-tips] Decorated with marble, mosaics and chandeliers, every station has its own theme. Photography is allowed, but follow the instructions of staff.
+## Fares
+| Payment | Single ride |
+| Card or electronic payment | 2,500 soum |
+| Cash | 3,000 soum |
+These fares have applied in Tashkent since 1 October 2026.[^uzd-fare] The 1,700 soum still shown on travel sites is the old price. Transfers within one hour are cheaper under a separate scheme, so check the current terms in the ATTO app.
+## Buses
+New buses have air conditioning, and card readers are near the doors. Following the route in a map app is easier than guessing at the stop. Main roads slow down in the morning and after work, which is why a home near the metro saves time.
+## Taxis
+In Tashkent and Samarkand you can call a car with the Yandex and MyTaxi apps.[^ut-tips] The price is shown in advance and paid in cash or by card. Riding in private cars that stop on the street is an old habit, but the app is the better choice for both price and safety.
+## In other cities
+- **Samarkand and Bukhara:** walk around the historic centre and take a taxi to the station.
+- **Regions:** minibuses run on fixed routes, and you call out to the driver when you want to get off.
+- **Between cities:** the high-speed train is the most comfortable option; see [railways](k09-03).
+## With your own car
+Traffic keeps to the right. To rent a car you need a passport and a driving licence. Driving after drinking alcohol is prohibited, and there is no tolerance in the rule.
+@ru obshchestvennyy-transport
+T: Транспорт в Ташкенте: метро, автобус, такси и тарифы
+H: Общественный транспорт: метро, автобус и такси
+D: До скольких работает метро Ташкента, сколько стоит проезд и как вызвать такси? Городской транспорт, оплата и поездки в других городах.
+S: Общественный транспорт
+L: Метро в Ташкенте — и самый быстрый транспорт, и одна из красивейших галерей города. Его дополняет сеть автобусов, а приложения такси выручают поздно вечером и с багажом.
+## Ташкентское метро
+В Ташкенте работает первое метро Средней Азии, четыре линии соединяют разные части города.[^ita-bus] Поезда ходят ежедневно с 06:00 до 00:00.[^ut-tips] Станции украшены мрамором, мозаикой и люстрами, у каждой своя тема. Снимать можно, но следуйте указаниям дежурных.
+## Тарифы
+| Оплата | Одна поездка |
+| Карта или электронная оплата | 2500 сумов |
+| Наличные | 3000 сумов |
+Эти тарифы действуют в Ташкенте с 1 октября 2026 года.[^uzd-fare] Цена 1700 сумов, которую ещё показывают туристические сайты, устарела. Пересадки в течение часа обходятся дешевле по отдельной схеме; актуальные условия смотрите в приложении ATTO.
+## Автобусы
+В новых автобусах есть кондиционер, валидаторы стоят у дверей. Следить за маршрутом в приложении с картой проще, чем гадать на остановке. Утром и после работы магистрали замедляются, поэтому жильё у метро экономит время.
+## Такси
+В Ташкенте и Самарканде машину вызывают через Yandex и MyTaxi.[^ut-tips] Цена видна заранее, оплата наличными или картой. Ездить с частниками, которые останавливаются на улице, — старая привычка, но приложение лучше и по цене, и по безопасности.
+## В других городах
+- **Самарканд и Бухара:** исторический центр обходят пешком, на вокзал едут на такси.
+- **Области:** маршрутки идут по постоянному пути, о выходе говорят водителю.
+- **Между городами:** удобнее всего скоростной поезд; подробнее — в [«Железных дорогах»](k09-03).
+## На своей машине
+Движение правостороннее. Для аренды нужны паспорт и водительское удостоверение. Управлять автомобилем после алкоголя запрещено без всяких исключений. Ночью за городом ездить не стоит: некоторые дороги не освещены.
+@uz jamoat-transporti
+T: Toshkentda jamoat transporti: metro, avtobus, taksi, narxlar
+H: Jamoat transporti: metro, avtobus va taksi
+D: Toshkent metrosi soat nechagacha ishlaydi, yo‘l haqi qancha, taksi qanday chaqiriladi? Shahar transporti, to‘lov va boshqa shaharlarda yurish.
+S: Jamoat transporti
+L: Toshkentda metro ham eng tez transport, ham shaharning eng go‘zal galereyalaridan biri. Uni avtobus tarmog‘i to‘ldiradi, taksi ilovalari esa kechqurun va yuk bilan yurganda qo‘l keladi.
+## Toshkent metrosi
+Toshkentda Markaziy Osiyodagi birinchi metro ishlaydi, to‘rtta yo‘nalish shaharning turli qismlarini bog‘laydi.[^ita-bus] Poyezdlar har kuni 06:00 dan 00:00 gacha qatnaydi.[^ut-tips] Marmar, mozaika va qandillar bilan bezatilgan bekatlarning har biri o‘z mavzusiga ega. Suratga olish mumkin, lekin xodimlar ko‘rsatmasiga amal qiling.
+## Narxlar
+| To‘lov | Bir safar |
+| Karta yoki elektron to‘lov | 2500 so‘m |
+| Naqd | 3000 so‘m |
+Bu narxlar Toshkentda 2026-yil 1-oktabrdan amal qiladi.[^uzd-fare] Sayohat saytlarida hali ham uchraydigan 1700 so‘m — eski narx. Bir soat ichida boshqa transportga o‘tish alohida tartibda arzonroq; joriy shartni ATTO ilovasidan tekshiring.
+## Avtobus
+Yangi avtobuslarda konditsioner bor, karta o‘quvchi qurilma eshik yonida. Yo‘nalishni xarita ilovasida kuzatish bekatda taxmin qilishdan oson. Ertalab va ishdan keyin katta ko‘chalarda harakat sekinlashadi, shuning uchun metroga yaqin uy vaqtni tejaydi.
+## Taksi
+Toshkent va Samarqandda mashina Yandex va MyTaxi ilovalari orqali chaqiriladi.[^ut-tips] Narx oldindan ko‘rinadi, naqd yoki karta bilan to‘lanadi. Ko‘chada to‘xtagan shaxsiy mashinaga o‘tirish eski odat, ammo narx va xavfsizlik jihatidan ilova afzal.
+## Boshqa shaharlarda
+- **Samarqand va Buxoro:** tarixiy markaz piyoda aylaniladi, vokzalga taksida boriladi.
+- **Viloyatlar:** marshrutkalar doimiy yo‘nalishda yuradi, tushish uchun haydovchiga aytiladi.
+- **Shaharlararo:** eng qulayi tezyurar poyezd; batafsil [temir yo‘l](k09-03) sahifasida.
+## O‘z mashinangizda
+Harakat o‘ng tomondan. Mashina ijarasi uchun pasport va haydovchilik guvohnomasi so‘raladi. Spirtli ichimlikdan keyin rulga o‘tirish mutlaqo taqiqlangan. Shahar tashqarisida tunda yurishdan saqlaning, ayrim yo‘llar yoritilmagan. Yo‘l jarimalari kameralar orqali qayd etiladi.
+#k06-04
+checked: 2026-12-25
+rel: k11-07, k06-05, k06-08
+@tr telefon-internet-ve-dijital-hizmetler
+T: Özbekistan’da Telefon ve İnternet: SIM, IMEI, Uygulamalar
+H: Telefon, İnternet ve Dijital Hizmetler
+D: Özbekistan’da SIM kart nasıl alınır, yabancı telefon kaydı gerekir mi, internet ne kadar hızlı? Operatörler, hız verileri ve uygulamalar.
+S: Telefon, İnternet, Dijital
+L: Özbekistan’da hayat telefondan yürür: taksi, yemek, fatura ve randevu için uygulama kullanılır. İlk gün yerel hat almak, birçok kapıyı açan en küçük adımdır.
+## Bağlantı düzeyi
+Nüfusun %{n:89.5}’i internet kullanıyor (2024).[^wb-net] ABD Ticaret Bakanlığı’nın rehberine göre mobil internette ortalama indirme hızı {n:54.62} Mbps, sabit genişbantta {n:88.09} Mbps’tir; şehirlerde evden çalışmaya yeterlidir.[^ita-bus] Dağlık bölgelerde ve çölde kapsama zayıflar, çevrimdışı harita indirin.
+## Yerel hat almak
+Ülkede beş mobil operatör hizmet verir; Beeline ve Ucell en büyükleridir.[^ita-bus] Hat, pasaportla operatör mağazasından ya da havalimanındaki bankodan alınır. Şunları sorun:
+- Paketin veri miktarı ve geçerlilik süresi
+- Süre bitince otomatik yenilenip yenilenmediği
+- Uygulamanın İngilizce veya Rusça menüsü
+- eSIM seçeneği
+Uluslararası arama kodu +998’dir.
+## Telefon kaydı: UZIMEI
+Yurt dışından getirilen telefon, yerel hatla kullanılacaksa IMEI numarasıyla sisteme kaydedilmelidir; süre, yerel hattın takılmasından itibaren 30 takvim günüdür ve yabancılar için de geçerlidir. Sonra kaydedilmeyen cihaz mobil şebekeyi kullanamaz, kayıt ücreti de artar. Yalnız yabancı hattınızı dolaşımda kullanıyorsanız ücret alınmaz.[^uzimei]
+## Günlük kullanılan uygulamalar
+| İhtiyaç | Yaygın araç |
+| Mesajlaşma | Telegram |
+| Ödeme ve fatura | Payme, Click, banka uygulamaları |
+| Taksi | Yandex, MyTaxi |
+| Kamu hizmetleri | my.gov.uz |
+Telegram yalnız sohbet için değildir: dükkânlar sipariş alır, kurumlar duyuru yapar, mahalle grupları haberleşir. İş yaparken de e-postadan önce buradan yazılması olağandır.
+## Priz ve elektrik
+Prizler C ve F tipidir, gerilim 220 volttur; Türkiye’den gelenlerin adaptöre ihtiyacı yoktur.[^ita-bus] Kısa süreli elektrik kesintilerine karşı taşınabilir şarj cihazı ve dizüstü bilgisayarı koruyan bir priz faydalıdır. Evden çalışacaksanız kiralamadan önce dairede hız testi yapın ve hangi sağlayıcının binaya fiber çektiğini sorun.
+@en phone-internet-and-digital-services
+T: Phone and Internet in Uzbekistan: SIM, IMEI and Apps
+H: Phone, Internet and Digital Services
+D: How to get a SIM card in Uzbekistan, whether a foreign phone must be registered and how fast the internet is: operators, speeds and useful apps.
+S: Phone, Internet, Digital
+L: Life in Uzbekistan runs on the phone: apps handle taxis, food, bills and appointments. Getting a local number on the first day is a small step that opens many doors.
+## How connected the country is
+Some {n:89.5}% of the population uses the internet (2024).[^wb-net] According to the US Commerce Department’s guide, average download speed is {n:54.62} Mbps on mobile and {n:88.09} Mbps on fixed broadband, enough for working from home in cities.[^ita-bus] Coverage weakens in mountains and desert, so download offline maps.
+## Getting a local number
+Five mobile operators work in the country; Beeline and Ucell are the largest.[^ita-bus] You buy a SIM with your passport at an operator’s shop or at the airport desk. Ask about:
+- the amount of data and how long the package lasts
+- whether it renews automatically
+- an English or Russian menu in the app
+- an eSIM option
+The international dialling code is +998.
+## Registering your phone: UZIMEI
+A phone brought from abroad and used with a local SIM must be entered in the system by its IMEI number; you have 30 calendar days from inserting the local SIM, and the rule covers foreigners too. After that an unregistered device cannot use mobile networks and the fee rises. If you only roam with your foreign number, there is no charge.[^uzimei]
+## Everyday apps
+| Need | Common tool |
+| Messaging | Telegram |
+| Payments and bills | Payme, Click, bank apps |
+| Taxi | Yandex, MyTaxi |
+| Public services | my.gov.uz |
+Telegram is not only for chat: shops take orders, institutions post announcements and neighbourhood groups share news. In business, too, a message here often comes before an email.
+## Sockets and electricity
+Sockets are types C and F at 220 volts, so visitors from continental Europe and Türkiye need no adapter.[^ita-bus] A power bank and a surge-protected socket are useful during short outages. If you plan to work from home, run a speed test in the flat before you rent it.
+@ru telefon-internet-i-tsifrovye-uslugi
+T: Телефон и интернет в Узбекистане: SIM, IMEI, приложения
+H: Телефон, интернет и цифровые услуги
+D: Как купить SIM-карту в Узбекистане, нужно ли регистрировать телефон и какая скорость интернета: операторы, цифры и полезные приложения.
+S: Телефон, интернет, сервисы
+L: Жизнь в Узбекистане идёт через телефон: такси, еда, счета и запись к врачу — всё в приложениях. Местный номер в первый же день — маленький шаг, который открывает много дверей.
+## Насколько страна на связи
+Интернетом пользуются {n:89.5}% жителей (2024 г.).[^wb-net] По справочнику Министерства торговли США, средняя скорость загрузки в мобильной сети — {n:54.62} Мбит/с, в фиксированной — {n:88.09} Мбит/с; в городах этого хватает для удалённой работы.[^ita-bus] В горах и пустыне покрытие слабеет, скачайте офлайн-карты.
+## Местный номер
+В стране пять мобильных операторов, крупнейшие — Beeline и Ucell.[^ita-bus] SIM-карту покупают по паспорту в салоне оператора или у стойки в аэропорту. Уточните:
+- объём данных и срок действия пакета
+- продлевается ли он автоматически
+- есть ли в приложении меню на русском или английском
+- возможна ли eSIM
+Международный код страны — +998.
+## Регистрация телефона: UZIMEI
+Телефон, привезённый из-за рубежа и работающий с местной картой, вносят в систему по номеру IMEI; срок — 30 календарных дней с подключения местной карты, правило действует и для иностранцев. Потом незарегистрированный аппарат отключают от сети, а плата растёт. Если вы пользуетесь только роумингом своего номера, платить не нужно.[^uzimei]
+## Приложения на каждый день
+| Задача | Обычный инструмент |
+| Переписка | Telegram |
+| Платежи и счета | Payme, Click, банковские приложения |
+| Такси | Yandex, MyTaxi |
+| Госуслуги | my.gov.uz |
+Telegram здесь не только для общения: магазины принимают заказы, учреждения публикуют объявления, соседи обмениваются новостями. И в делах сообщение часто приходит раньше письма.
+## Розетки и электричество
+Розетки типов C и F, напряжение 220 вольт.[^ita-bus] На случай коротких отключений пригодятся внешний аккумулятор и сетевой фильтр.
+@uz telefon-internet-va-raqamli-xizmatlar
+T: O‘zbekistonda telefon va internet: SIM, IMEI, ilovalar
+H: Telefon, internet va raqamli xizmatlar
+D: O‘zbekistonda SIM-karta qanday olinadi, chet eldan kelgan telefonni ro‘yxatga qo‘yish kerakmi, internet tezligi qancha? Operator va ilovalar.
+S: Telefon, internet, xizmatlar
+L: O‘zbekistonda hayot telefon orqali kechadi: taksi, ovqat, to‘lov va navbat — hammasi ilovada. Birinchi kunning o‘zida mahalliy raqam olish ko‘p eshikni ochadigan kichik qadamdir.
+## Aloqa darajasi
+Aholining {n:89.5} foizi internetdan foydalanadi (2024).[^wb-net] AQSH Savdo vazirligi qo‘llanmasiga ko‘ra, mobil internetda o‘rtacha yuklab olish tezligi {n:54.62} Mbit/s, simli internetda {n:88.09} Mbit/s; shaharlarda uydan ishlashga yetadi.[^ita-bus] Tog‘ va cho‘lda qamrov zaif, oflayn xarita yuklab oling.
+## Mahalliy raqam olish
+Mamlakatda beshta mobil operator ishlaydi, eng yiriklari — Beeline va Ucell.[^ita-bus] SIM-karta pasport bilan operator do‘konidan yoki aeroportdagi peshtaxtadan olinadi. Quyidagilarni so‘rang:
+- paketdagi internet hajmi va amal qilish muddati
+- u o‘zi yangilanadimi
+- ilovada ingliz yoki rus tilidagi menyu bormi
+- eSIM olish mumkinmi
+Xalqaro telefon kodi — +998.
+## Telefonni ro‘yxatga olish: UZIMEI
+Chet eldan olib kelingan va mahalliy SIM bilan ishlatiladigan telefon IMEI raqami bo‘yicha tizimga kiritilishi kerak; muddat mahalliy SIM ulangan kundan 30 kalendar kun, bu qoida chet elliklarga ham tegishli. Keyin ro‘yxatdan o‘tmagan qurilma tarmoqdan uziladi va to‘lov oshadi. Faqat o‘z raqamingizdan roumingda foydalansangiz, to‘lov olinmaydi.[^uzimei]
+## Kundalik ilovalar
+| Ehtiyoj | Keng tarqalgan vosita |
+| Yozishma | Telegram |
+| To‘lov va hisob-kitob | Payme, Click, bank ilovalari |
+| Taksi | Yandex, MyTaxi |
+| Davlat xizmatlari | my.gov.uz |
+Telegram faqat suhbat uchun emas: do‘konlar buyurtma oladi, idoralar e’lon beradi, mahalla guruhlari xabar almashadi. Ishda ham ko‘pincha elektron xatdan oldin shu yerda yoziladi.
+## Rozetka va elektr
+Rozetkalar C va F turida, kuchlanish 220 volt.[^ita-bus] Qisqa uzilishlar uchun tashqi batareya va himoyali rozetka foydali bo‘ladi. Uydan ishlamoqchi bo‘lsangiz, kvartirani ijaraga olishdan oldin internet tezligini tekshirib ko‘ring.
+#k06-05
+checked: 2026-12-25
+rel: k06-01, k06-06, k09-01
+@tr para-bankacilik-ve-odeme
+T: Özbekistan’da Para ve Banka: Som, Kart, Döviz Bozdurma
+H: Para, Bankacılık ve Ödeme
+D: Özbekistan’ın para birimi som, dolar kabul edilir mi, Visa kart geçer mi, dövizi nerede bozdurmalı? Banka, kart ve QR ödeme verileri.
+S: Para, Bankacılık, Ödeme
+L: Özbekistan’ın para birimi somdur ve ödemeler yasa gereği somla yapılır. Nakit hâlâ gereklidir, fakat kart ve QR kod beklenenden çok daha yaygındır.
+## Som ve kur
+Merkez Bankası’nın 26 Aralık 2026 için ilan ettiği kur 1 ABD doları = {n:12186.46} som, 1 euro = {n:13038.29} somdur.[^cbu-rate] En büyük banknot 200.000 somdur.[^ita-bus] Kur her iş günü değişir; fiyat karşılaştırırken Merkez Bankası sayfasına bakın.
+## Kart mı nakit mi
+| 2025 sonu verisi | Değer |
+| Dolaşımdaki banka kartı | {n:68.2} milyon |
+| Yerel ve uluslararası sistemde çalışan ortak kart | {n:6.5} milyon |
+| Ödeme terminali | 430 bin |
+| ATM ve bankacılık kiosku | 40 binden fazla |
+Kaynak: Merkez Bankası 2025 yıllık raporu.[^cbu-ar] Yerel kart sistemleri Humo ve Uzcard’dır. Otel, restoran ve zincir mağazalar uluslararası kart kabul eder; bazı terminaller yalnız yerel kart okur, ödemeden önce sorun.[^ita-bus] Pazarda, minibüste ve küçük şehirde nakit taşıyın.
+## Döviz bozdurmak
+Döviz banka şubelerinde ve otomatik bozdurma cihazlarında bozdurulur. Sokakta para değiştirmek yasal değildir ve sahte para riski taşır. Eski, yırtık ya da yazılı dolar banknotları kabul edilmeyebilir. Bozdurma fişini çıkışa kadar saklayın.
+## Hesap açmak
+Bankaya göre istenen belgeler değişir; genelde pasaport, ikamet kaydı ve kişisel kimlik numarası (PINFL) sorulur. Yerel kart, uygulamalarla fatura ödemeyi, para göndermeyi ve çevrim içi alışverişi açar. Birkaç bankayı komisyon ve yabancı dil desteği açısından karşılaştırın.
+## Bahşiş ve makbuz
+Restoranlarda hesaba çoğu kez hizmet bedeli eklenir; ayrıca bahşiş zorunlu değildir. İş harcamalarında QR kodlu mali fişi isteyin. Kişisel harcamalarda ise uygulamadan gelen işlem bildirimini saklamak, sonradan çıkabilecek bir itiraz için yeterli bir kayıt sağlar. Seyahatten önce bankanıza haber vermek kart blokajını önler.
+@en money-banking-and-payments
+T: Money in Uzbekistan: the Soum, Cards and Currency Exchange
+H: Money, Banking and Payments
+D: What currency is used in Uzbekistan, are dollars accepted, do Visa cards work and where should you change money? Bank, card and QR payment data.
+S: Money, Banking, Payments
+L: The currency of Uzbekistan is the soum, and by law payments are made in soum. Cash is still needed, but cards and QR codes are far more common than many visitors expect.
+## The soum and the exchange rate
+The rate set by the Central Bank for 26 December 2026 is 1 US dollar = {n:12186.46} soum and 1 euro = {n:13038.29} soum.[^cbu-rate] The largest banknote is 200,000 soum.[^ita-bus] The rate changes every working day, so check the Central Bank page when comparing prices.
+## Card or cash
+| Data at the end of 2025 | Value |
+| Bank cards in circulation | {n:68.2} million |
+| Co-badged cards (local and international) | {n:6.5} million |
+| Payment terminals | 430 thousand |
+| ATMs and banking kiosks | more than 40 thousand |
+Source: Central Bank annual report for 2025.[^cbu-ar] The local card systems are Humo and Uzcard. Hotels, restaurants and chain stores take international cards, but some terminals read only local ones, so ask before you pay.[^ita-bus] Carry cash for bazaars, minibuses and small towns.
+## Changing money
+Change currency at bank branches and exchange machines. Changing money in the street is illegal and carries the risk of forged notes. Old, torn or marked dollar bills may be refused. Keep the exchange receipt until you leave.
+## Opening an account
+The documents required differ by bank; usually a passport, residence registration and a personal identification number (PINFL) are requested. A local card lets you pay bills, send money and shop online through apps. Compare a few banks on fees and foreign-language support.
+## Tips and receipts
+Restaurants often add a service charge to the bill, and an extra tip is not obligatory. For business expenses ask for the fiscal receipt with a QR code. For personal spending, keeping the payment notification from the app gives you a sufficient record if you need to dispute a charge later. Tell your home bank about the trip before you leave, so that a foreign transaction does not block your card.
+@ru dengi-banki-i-platezhi
+T: Деньги в Узбекистане: сум, карты, обмен валюты и банки
+H: Деньги, банки и платежи
+D: Какая валюта в Узбекистане, принимают ли доллары, работают ли карты Visa и где менять деньги? Данные о банках, картах и QR-платежах.
+S: Деньги, банки, платежи
+L: Валюта Узбекистана — сум, и по закону расчёты ведутся в сумах. Наличные ещё нужны, но карты и QR-коды распространены гораздо шире, чем ожидают гости.
+## Сум и курс
+Курс Центрального банка на 26 декабря 2026 года: 1 доллар США = {n:12186.46} сума, 1 евро = {n:13038.29} сума.[^cbu-rate] Самая крупная купюра — 200 000 сумов.[^ita-bus] Курс меняется каждый рабочий день, сверяйтесь со страницей Центрального банка.
+## Карта или наличные
+| Данные на конец 2025 года | Значение |
+| Банковские карты в обращении | {n:68.2} млн |
+| Кобейджинговые карты | {n:6.5} млн |
+| Платёжные терминалы | 430 тыс. |
+| Банкоматы и киоски | более 40 тыс. |
+Источник: годовой отчёт Центрального банка за 2025 год.[^cbu-ar] Местные системы — Humo и Uzcard. Отели, рестораны и сетевые магазины принимают международные карты, но некоторые терминалы читают только местные, поэтому спросите до оплаты.[^ita-bus] Для базаров, маршруток и малых городов берите наличные.
+## Обмен валюты
+Валюту меняют в отделениях банков и автоматах. Обмен на улице незаконен и грозит фальшивыми купюрами. Старые, рваные или исписанные доллары могут не принять. Квитанцию сохраните до выезда.
+## Открыть счёт
+Список документов зависит от банка; обычно просят паспорт, регистрацию и персональный номер (ПИНФЛ). Местная карта позволяет через приложения платить по счетам, переводить деньги и покупать онлайн. Сравните несколько банков по комиссиям и языковой поддержке.
+## Чаевые и чеки
+В счёт ресторана часто включён сервисный сбор, дополнительные чаевые не обязательны. Для деловых расходов просите фискальный чек с QR-кодом. Для личных трат достаточно сохранить уведомление из приложения: оно пригодится, если придётся оспаривать списание. Предупредите свой банк о поездке, чтобы операция за границей не заблокировала карту.
+@uz pul-bank-va-tolovlar
+T: O‘zbekistonda pul va bank: so‘m, karta, valyuta almashtirish
+H: Pul, bank va to‘lovlar
+D: O‘zbekistonda qaysi valyuta ishlatiladi, dollar olinadimi, Visa kartasi ishlaydimi, pulni qayerda almashtirish kerak? Bank va QR to‘lovlar.
+S: Pul, bank, to‘lovlar
+L: O‘zbekistonning pul birligi so‘m, qonunga ko‘ra hisob-kitob ham so‘mda amalga oshiriladi. Naqd pul hali kerak, biroq karta va QR-kod ko‘pchilik kutganidan ancha keng tarqalgan.
+## So‘m va kurs
+Markaziy bankning 2026-yil 26-dekabr uchun kursi: 1 AQSH dollari = {n:12186.46} so‘m, 1 yevro = {n:13038.29} so‘m.[^cbu-rate] Eng yirik banknot — 200 000 so‘m.[^ita-bus] Kurs har ish kuni o‘zgaradi, narxlarni solishtirganda Markaziy bank sahifasiga qarang.
+## Karta yoki naqd
+| 2025-yil oxiri ma’lumoti | Qiymati |
+| Muomaladagi bank kartalari | {n:68.2} mln |
+| Mahalliy va xalqaro tizimda ishlaydigan kartalar | {n:6.5} mln |
+| To‘lov terminallari | 430 ming |
+| Bankomat va bank kiosklari | 40 mingdan ortiq |
+Manba: Markaziy bankning 2025-yilgi hisoboti.[^cbu-ar] Mahalliy karta tizimlari — Humo va Uzcard. Mehmonxona, restoran va tarmoq do‘konlari xalqaro kartani qabul qiladi, ayrim terminallar faqat mahalliy kartani o‘qiydi, to‘lovdan oldin so‘rang.[^ita-bus] Bozor, marshrutka va kichik shaharlar uchun naqd pul oling.
+## Valyuta almashtirish
+Valyuta bank filiallari va avtomatlarda almashtiriladi. Ko‘chada pul almashtirish noqonuniy, soxta pul xavfi ham bor. Eski, yirtilgan yoki yozuvli dollar olinmasligi mumkin. Kvitansiyani ketguningizcha saqlang.
+## Hisob ochish
+Hujjatlar bankka qarab farq qiladi; odatda pasport, turar joy ro‘yxati va shaxsiy raqam (JShShIR) so‘raladi. Mahalliy karta ilovalar orqali to‘lov qilish, pul jo‘natish va onlayn xarid qilish imkonini beradi. Bir necha bankni komissiya va til bo‘yicha solishtiring.
+## Choychaqa va chek
+Restoran hisobiga ko‘pincha xizmat haqi qo‘shiladi, alohida choychaqa majburiy emas. Ish xarajatlari uchun QR-kodli fiskal chek so‘rang. Shaxsiy xarajatlarda ilovadagi to‘lov xabarini saqlash kifoya, keyin e’tiroz bildirish kerak bo‘lsa asqotadi. Safar haqida o‘z bankingizni oldindan ogohlantiring, aks holda chet eldagi to‘lov kartani bloklab qo‘yishi mumkin.

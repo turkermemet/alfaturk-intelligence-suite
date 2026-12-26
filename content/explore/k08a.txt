@@ -1,0 +1,379 @@
+#k08
+checked: 2026-12-25
+@tr
+T: Özbekistan’da Sağlık: Hastane, Sigorta ve Eczane Rehberi
+H: Özbekistan’da Sağlık Sistemi
+D: Özbekistan’da hastaneye nasıl gidilir, yabancılar neyi öder, sigorta kimleri kapsar, yanınızda ne kadar ilaç taşıyabilirsiniz? Güncel rehber.
+L: Özbekistan sağlık sistemini 2024’ten beri kökten yeniliyor. Bu bölüm sistemin nasıl çalıştığını, bir yabancının ne bekleyebileceğini ve acil durumda ne yapılacağını sade bir dille anlatır.
+## Sistem bir bakışta
+| Gösterge, 2025 sonu | Değer |
+| Hastane | 1.987 |
+| Bunların özel olanı | 1.384 |
+| Hastane yatağı | {n:182.1} bin |
+| Ayaktan tedavi kurumu | 8.912 |
+| Doktor | {n:112.4} bin |
+Kaynak: Ulusal İstatistik Komitesi.[^stat-hea]
+## Konular
+- [Sistemin genel yapısı](k08-01): kademeler ve yetkiler
+- [Kamu hastaneleri](k08-02): sevk ve elektronik sıra
+- [Özel hastaneler](k08-03): seçim ve fiyat
+- [Birinci basamak](k08-04): aile hekimi ve poliklinik
+- [Sigorta ve finansman](k08-05): kapsam ve takvim
+- [Yabancılar için sağlık](k08-06): haklar, ödeme, belge
+- [Eczane ve ilaç](k08-07): reçete ve gümrük sınırı
+- [Acil durum ve hasta hakları](k08-08): numaralar, şikâyet
+## Bu sayfalar nasıl kullanılmalı
+Buradaki bilgiler geneldir; tanı ya da tedavi önerisi değildir. Hastaysanız bir hekime, hayati bir durumda 103’e başvurun.[^ut-tips] Yola çıkmadan önce sigortanızın Özbekistan’ı ve tıbbi nakli kapsayıp kapsamadığını kontrol edin, düzenli kullandığınız ilaçların etken madde adlarını yazın. Kronik hastalığı olanlar kısa bir hekim raporunu İngilizce ya da Rusça taşırsa muayene çok daha hızlı ilerler.
+@en
+T: Healthcare in Uzbekistan: Hospitals, Insurance, Pharmacies
+H: The Healthcare System of Uzbekistan
+D: How hospitals work in Uzbekistan, what foreigners pay, whom insurance covers and how much medicine you may bring: an up-to-date guide.
+L: Uzbekistan has been rebuilding its health system since 2024. This section explains in plain language how it works, what a foreigner can expect and what to do in an emergency.
+## The system at a glance
+| Indicator, end of 2025 | Value |
+| Hospitals | 1,987 |
+| of which private | 1,384 |
+| Hospital beds | {n:182.1} thousand |
+| Outpatient facilities | 8,912 |
+| Doctors | {n:112.4} thousand |
+Source: National Statistics Committee.[^stat-hea]
+## Topics
+- [General structure](k08-01): levels and responsibilities
+- [Public hospitals](k08-02): referral and the electronic queue
+- [Private hospitals](k08-03): choice and price
+- [Primary care](k08-04): family doctor and polyclinic
+- [Insurance and financing](k08-05): cover and timetable
+- [Healthcare for foreigners](k08-06): rights, payment, papers
+- [Pharmacies and medicines](k08-07): prescriptions and customs limits
+- [Emergencies and patient rights](k08-08): numbers and complaints
+## How to use these pages
+The information here is general and is not a diagnosis or treatment advice. If you are ill, see a doctor; if life is at risk, call 103.[^ut-tips] Before you travel, check that your insurance covers Uzbekistan and medical transport, and note the active ingredients of the medicines you take regularly. People with a chronic condition will be seen much faster if they carry a short medical report in English or Russian.
+@ru
+T: Здравоохранение в Узбекистане: больницы, страховка, аптеки
+H: Система здравоохранения Узбекистана
+D: Как устроены больницы в Узбекистане, за что платят иностранцы, кого покрывает страхование и сколько лекарств можно ввезти: свежий обзор.
+L: С 2024 года Узбекистан заново строит систему здравоохранения. Раздел простым языком объясняет, как она работает, чего ждать иностранцу и что делать в экстренном случае.
+## Система кратко
+| Показатель, конец 2025 года | Значение |
+| Больницы | 1987 |
+| из них частные | 1384 |
+| Больничные койки | {n:182.1} тыс. |
+| Амбулаторные учреждения | 8912 |
+| Врачи | {n:112.4} тыс. |
+Источник: Национальный комитет по статистике.[^stat-hea]
+## Темы
+- [Общее устройство](k08-01): уровни и полномочия
+- [Государственные больницы](k08-02): направление и электронная очередь
+- [Частные больницы](k08-03): выбор и цена
+- [Первичная помощь](k08-04): семейный врач и поликлиника
+- [Страхование и финансирование](k08-05): охват и сроки
+- [Медицина для иностранцев](k08-06): права, оплата, документы
+- [Аптеки и лекарства](k08-07): рецепт и таможенные нормы
+- [Экстренная помощь и права пациента](k08-08): номера и жалобы
+## Как пользоваться разделом
+Сведения здесь общие и не заменяют диагноз или назначение врача. Если вы заболели, обратитесь к врачу; при угрозе жизни звоните 103.[^ut-tips] До поездки проверьте, покрывает ли страховка Узбекистан и медицинскую перевозку, и запишите действующие вещества постоянных лекарств. При хронической болезни краткая выписка на английском или русском заметно ускорит приём.
+@uz
+T: O‘zbekistonda sog‘liqni saqlash: shifoxona, sug‘urta, dorixona
+H: O‘zbekiston sog‘liqni saqlash tizimi
+D: O‘zbekistonda shifoxonaga qanday boriladi, chet elliklar nimaga to‘laydi, sug‘urta kimni qamraydi, qancha dori olib kirish mumkin?
+L: O‘zbekiston 2024-yildan beri sog‘liqni saqlash tizimini qaytadan qurmoqda. Bu bo‘lim tizim qanday ishlashini, chet ellik nimani kutishi mumkinligini va shoshilinch holatda nima qilishni sodda tilda tushuntiradi.
+## Tizim bir qarashda
+| Ko‘rsatkich, 2025-yil oxiri | Qiymati |
+| Shifoxonalar | 1987 |
+| shundan xususiy | 1384 |
+| Shifoxona o‘rinlari | {n:182.1} ming |
+| Ambulatoriya muassasalari | 8912 |
+| Shifokorlar | {n:112.4} ming |
+Manba: Milliy statistika qo‘mitasi.[^stat-hea]
+## Mavzular
+- [Umumiy tuzilma](k08-01): bosqichlar va vakolatlar
+- [Davlat shifoxonalari](k08-02): yo‘llanma va elektron navbat
+- [Xususiy shifoxonalar](k08-03): tanlov va narx
+- [Birlamchi yordam](k08-04): oilaviy shifokor va poliklinika
+- [Sug‘urta va moliyalashtirish](k08-05): qamrov va muddatlar
+- [Chet elliklar uchun tibbiyot](k08-06): huquq, to‘lov, hujjat
+- [Dorixona va dori](k08-07): retsept va bojxona me’yori
+- [Shoshilinch yordam va bemor huquqlari](k08-08): raqamlar, shikoyat
+## Sahifalardan qanday foydalanish kerak
+Bu yerdagi ma’lumot umumiy bo‘lib, tashxis yoki davolash tavsiyasi emas. Kasal bo‘lsangiz shifokorga, hayot xavf ostida bo‘lsa 103 ga murojaat qiling.[^ut-tips] Safardan oldin sug‘urtangiz O‘zbekistonni va tibbiy tashishni qoplashini tekshiring, doim ichadigan dorilaringizning ta’sir etuvchi moddasini yozib oling. Surunkali kasalligi borlar qisqa tibbiy xulosani ingliz yoki rus tilida olib yursa, ko‘rik tezroq o‘tadi.Qoidalar tez o‘zgarayotgani uchun muhim qaror oldidan rasmiy matnni ham oching.
+#k08-01
+checked: 2026-12-25
+rel: k08-05, k08-02, k08-04
+@tr saglik-sisteminin-genel-yapisi
+T: Özbekistan Sağlık Sistemi Nasıl Çalışır? Yapı ve Reform
+H: Özbekistan Sağlık Sisteminin Genel Yapısı
+D: Özbekistan’da sağlık hizmetini kim yönetir, hastane ve poliklinik kademeleri nasıl işler, kaç doktor var, reform neyi değiştirdi? Özet tablo.
+S: Sistemin Genel Yapısı
+L: Özbekistan’da sağlık, mahalledeki aile hekimiyle başlar ve Taşkent’teki uzmanlık merkezlerine kadar uzanan bir merdiven gibi işler. Merdivenin hangi basamağına nasıl çıkılacağını bilmek, hem zaman hem para kazandırır.
+## Kim yönetiyor
+Kamu sistemi Sağlık Bakanlığı’na, Karakalpakistan Sağlık Bakanlığı’na ve bölge sağlık yönetimlerine bağlıdır. Özel klinikler, eczaneler ve ilaç üreticileri yasada ayrı bir sistem olarak tanımlanır.[^lex-health] Buna son yıllarda üçüncü bir aktör eklendi: hizmeti hastanelerden satın alan **Devlet Sağlık Sigortası Fonu**.
+## Dört kademe
+| Kademe | Kurum | Ne için |
+| Birinci | Aile hekimi, köy ve mahalle noktası | İlk muayene, izlem, aşı |
+| İkinci | İlçe ve şehir hastaneleri | Yaygın hastalıklar, doğum, cerrahi |
+| Üçüncü | Bölge hastaneleri | Uzmanlık isteyen tedavi |
+| Dördüncü | Cumhuriyet uzmanlık merkezleri | Karmaşık ameliyat ve ileri teknoloji |
+## İnsan gücü ve kapasite
+2025 sonunda ülkede {n:112.4} bin doktor ve {n:374.1} bin hemşire ve yardımcı sağlık çalışanı görev yapıyordu. On bin kişiye {n:47.6} yatak düşüyordu.[^stat-hea] Dağılım eşit değildir: uzman hekimler ve ileri cihazlar Taşkent’te toplanır, kırsalda ise ilk başvuru noktası çoğu kez hemşiredir.
+## Reformun üç değişikliği
+- **Sevk zinciri:** ücretsiz uzman muayenesi için aile hekiminin elektronik sevki gerekir.
+- **Ödeme biçimi:** poliklinikler kişi başına, hastaneler kısmen tedavi edilen hasta başına ödeme alır.
+- **Dijital kayıt:** muayene, reçete ve sevk elektronik sağlık sistemine işlenir.[^lex-smi]
+Bu düzen bölgelere aşama aşama geldi; takvim [sigorta sayfasındadır](k08-05).
+## Ziyaretçi için anlamı
+Kısa süreli gelen bir yabancı bu merdivenin dışındadır: doğrudan özel kliniğe gidebilir ya da acil durumda en yakın kuruma başvurabilir. Uzun süre kalan ve vergi mükellefi olan yabancılar ise aile hekimine kaydolabilir. Hangi durumda nereye gideceğinizi önceden bilmek için oturduğunuz yere en yakın polikliniği, özel kliniği ve nöbetçi eczaneyi haritada işaretleyin.
+@en structure-of-the-health-system
+T: How the Uzbek Health System Works: Structure and Reform
+H: General Structure of the Health System
+D: Who runs healthcare in Uzbekistan, how polyclinics and hospitals are layered, how many doctors there are and what the reform changed: an overview.
+S: General Structure
+L: Healthcare in Uzbekistan works like a staircase that starts with the family doctor in the neighbourhood and leads up to the specialised centres in Tashkent. Knowing how to reach each step saves both time and money.
+## Who is in charge
+The public system belongs to the Ministry of Health, the Ministry of Health of Karakalpakstan and the regional health departments. Private clinics, pharmacies and drug makers are defined by law as a separate system.[^lex-health] In recent years a third actor has joined them: the **State Health Insurance Fund**, which buys services from hospitals.
+## Four levels
+| Level | Institution | Purpose |
+| First | family doctor, village and neighbourhood point | first examination, follow-up, vaccination |
+| Second | district and city hospitals | common illnesses, birth, surgery |
+| Third | regional hospitals | treatment that needs specialists |
+| Fourth | republican specialised centres | complex operations and advanced technology |
+## People and capacity
+At the end of 2025 the country had {n:112.4} thousand doctors and {n:374.1} thousand nurses and other mid-level staff. There were {n:47.6} hospital beds per ten thousand people.[^stat-hea] They are not spread evenly: specialists and advanced equipment are concentrated in Tashkent, while in rural areas the first contact is often a nurse.
+## Three changes of the reform
+- **Referral chain:** a free visit to a specialist needs an electronic referral from the family doctor.
+- **Payment:** polyclinics are paid per registered person and hospitals partly per treated patient.
+- **Digital records:** visits, prescriptions and referrals go into the electronic health system.[^lex-smi]
+The new order reached the regions step by step; see the timetable on the [insurance page](k08-05).
+## What it means for a visitor
+A foreigner on a short stay stands outside this staircase: they can go straight to a private clinic or, in an emergency, to the nearest institution. Foreigners who stay long and are tax residents can register with a family doctor. Mark the nearest polyclinic, private clinic and night pharmacy on your map.
+@ru ustroystvo-zdravookhraneniya
+T: Как работает медицина в Узбекистане: устройство и реформа
+H: Общее устройство системы здравоохранения
+D: Кто управляет медициной в Узбекистане, как связаны поликлиники и больницы, сколько в стране врачей и что изменила реформа: краткий обзор.
+S: Общее устройство
+L: Медицина в Узбекистане похожа на лестницу: она начинается с семейного врача в махалле и ведёт к специализированным центрам Ташкента. Если знать, как попасть на каждую ступень, можно сберечь и время, и деньги.
+## Кто управляет
+Государственная система подчинена Министерству здравоохранения, Минздраву Каракалпакстана и областным управлениям. Частные клиники, аптеки и производители лекарств по закону образуют отдельную систему.[^lex-health] В последние годы появился третий участник — **Фонд государственного медицинского страхования**, который закупает услуги у больниц.
+## Четыре уровня
+| Уровень | Учреждение | Для чего |
+| Первый | семейный врач, сельский и махаллинский пункт | первый осмотр, наблюдение, прививки |
+| Второй | районные и городские больницы | частые болезни, роды, хирургия |
+| Третий | областные больницы | лечение у узких специалистов |
+| Четвёртый | республиканские специализированные центры | сложные операции, высокие технологии |
+## Кадры и мощности
+В конце 2025 года в стране работали {n:112.4} тыс. врачей и {n:374.1} тыс. медсестёр и другого среднего персонала. На десять тысяч человек приходилось {n:47.6} койки.[^stat-hea] Распределены они неравномерно: специалисты и сложная техника сосредоточены в Ташкенте, а на селе первой помогает часто медсестра.
+## Три изменения реформы
+- **Направление:** для бесплатного приёма у специалиста нужно электронное направление семейного врача.
+- **Оплата:** поликлиники получают деньги на каждого прикреплённого, больницы частично — за пролеченного пациента.
+- **Электронный учёт:** приёмы, рецепты и направления вносят в систему электронного здравоохранения.[^lex-smi]
+Новый порядок вводили по регионам; сроки — на [странице о страховании](k08-05).
+## Что это значит для приезжего
+Иностранец с короткой поездкой стоит вне этой лестницы: он может сразу пойти в частную клинику, а в экстренном случае — в ближайшее учреждение. Те, кто живёт долго и стал налоговым резидентом, могут прикрепиться к семейному врачу.
+@uz sogliqni-saqlash-tuzilmasi
+T: O‘zbekiston tibbiyoti qanday ishlaydi: tuzilma va islohot
+H: Sog‘liqni saqlash tizimining umumiy tuzilmasi
+D: O‘zbekistonda tibbiyotni kim boshqaradi, poliklinika va shifoxonalar qanday bog‘langan, nechta shifokor bor, islohot nimani o‘zgartirdi?
+S: Umumiy tuzilma
+L: O‘zbekistonda tibbiyot zinapoyaga o‘xshaydi: mahalladagi oilaviy shifokordan boshlanib, Toshkentdagi ixtisoslashgan markazlargacha boradi. Har bir pog‘onaga qanday chiqishni bilish vaqt ham, pul ham tejaydi.
+## Kim boshqaradi
+Davlat tizimi Sog‘liqni saqlash vazirligi, Qoraqalpog‘iston Sog‘liqni saqlash vazirligi va viloyat boshqarmalariga bo‘ysunadi. Xususiy klinikalar, dorixonalar va dori ishlab chiqaruvchilar qonunda alohida tizim deb belgilangan.[^lex-health] So‘nggi yillarda uchinchi ishtirokchi qo‘shildi: shifoxonalardan xizmat sotib oluvchi **Davlat tibbiy sug‘urtasi jamg‘armasi**.
+## To‘rt bosqich
+| Bosqich | Muassasa | Nima uchun |
+| Birinchi | oilaviy shifokor, qishloq va mahalla punkti | ilk ko‘rik, kuzatuv, emlash |
+| Ikkinchi | tuman va shahar shifoxonalari | keng tarqalgan kasallik, tug‘ruq, jarrohlik |
+| Uchinchi | viloyat shifoxonalari | tor mutaxassis davolashi |
+| To‘rtinchi | respublika ixtisoslashgan markazlari | murakkab operatsiya, yuqori texnologiya |
+## Kadrlar va quvvat
+2025-yil oxirida mamlakatda {n:112.4} ming shifokor va {n:374.1} ming hamshira hamda boshqa o‘rta tibbiyot xodimi ishlagan. O‘n ming aholiga {n:47.6} ta o‘rin to‘g‘ri kelgan.[^stat-hea] Taqsimot bir tekis emas: mutaxassislar va zamonaviy uskunalar Toshkentda to‘plangan, qishloqda esa birinchi yordamni ko‘pincha hamshira beradi.
+## Islohotning uch o‘zgarishi
+- **Yo‘llanma:** mutaxassisga bepul borish uchun oilaviy shifokorning elektron yo‘llanmasi kerak.
+- **To‘lov:** poliklinika biriktirilgan har bir kishi uchun, shifoxona qisman davolangan bemor uchun mablag‘ oladi.
+- **Raqamli qayd:** ko‘rik, retsept va yo‘llanma elektron sog‘liqni saqlash tizimiga kiritiladi.[^lex-smi]
+Yangi tartib hududlarga bosqichma-bosqich keldi, muddatlar [sug‘urta sahifasida](k08-05).
+## Sayyoh uchun ma’nosi
+Qisqa muddatga kelgan chet ellik bu zinapoyadan tashqarida: u to‘g‘ri xususiy klinikaga, shoshilinch holatda eng yaqin muassasaga borishi mumkin. Uzoq yashaydigan va soliq rezidenti bo‘lgan chet elliklar oilaviy shifokorga biriktirilishi mumkin. Yashash joyingizga yaqin poliklinika, xususiy klinika va tungi dorixonani xaritada oldindan belgilab qo‘ying, shoshilinch paytda qidirib o‘tirmaysiz.
+#k08-02
+checked: 2026-12-25
+rel: k08-05, k08-03, k08-01
+@tr kamu-hastaneleri
+T: Özbekistan’da Kamu Hastaneleri: Sevk, Sıra ve Yatış
+H: Kamu Hastaneleri
+D: Özbekistan’da devlet hastanesine sevksiz gidilir mi, elektronik sıra nasıl çalışır, ücretsiz yatış kimin hakkı, yanınıza ne almalısınız?
+S: Kamu Hastaneleri
+L: Özbekistan’da hastanelerin yaklaşık üçte biri kamuya aittir, ama karmaşık ameliyatlar ve ağır acil vakalar söz konusu olduğunda ilk akla gelen adres çoğu kez onlardır.
+## Hastane türleri
+Kamu hastaneleri ilçe ve şehir hastaneleri, bölge hastaneleri ve cumhuriyet uzmanlık merkezleri olarak sıralanır. Sonuncular kalp, göz, onkoloji, çocuk sağlığı gibi tek bir alana odaklanır ve ülkenin her yerinden hasta alır. Bölgelerde bunların şubeleri vardır.
+## Ücretsiz planlı yatış
+1 Temmuz 2026’dan itibaren, sigorta düzenine geçmiş bölgelerde planlı yatış **elektronik sıra** ile ücretsiz verilir. Hak sahipleri şunlardır:[^lex-smi]
+- gelir vergisi ya da sosyal vergi ödeyenler,
+- çocuklar, öğrenciler ve hamileler,
+- iki yaşına kadar çocuğa bakanlar,
+- kayıtlı işsizler ve devlet emeklileri,
+- Sosyal Sicil’e kayıtlı aileler.
+Yol, aile hekiminin elektronik sevkinden geçer. Sevk olmadan doğrudan gelen hasta hizmeti ücretli alır; acil vakalar bunun dışındadır.
+## Hastanede ne beklenir
+Muayene erken saatte başlar, öğleden sonra yalnız nöbetçi ekip kalabilir. Refakatçi alışkanlığı yaygındır: aile yemek getirir, temel ihtiyaçları karşılar. Ziyaret saatleri kapıda yazar. Özbekçe ve Rusça geçerlidir; İngilizce bilen hekim uzmanlık merkezlerinde bulunabilir, yine de yanınıza çevirmen alın.
+## Yanınıza alın
+- Pasaport ve kayıt belgesi
+- Sigorta poliçesi ve şirketin telefon numarası
+- Önceki tetkik sonuçları ve ilaç listesi
+- Terlik, havlu, su ve şarj cihazı
+Taburcu olurken epikriz raporunu, tetkik görüntülerini ve ödeme belgesini mutlaka isteyin. Bu belgeler sigorta başvurusunda da, ülkenizde tedaviye devam ederken de gereklidir. İlaç dozlarını ve kontrol tarihini yazılı alın; anlamadığınız bir terimi sormaktan çekinmeyin. Aileniz yurt dışındaysa bir yakınınızın telefonunu hastane dosyasına kaydettirin, böylece ekip gerektiğinde hızla haber verebilir.
+@en public-hospitals
+T: Public Hospitals in Uzbekistan: Referral, Queue, Admission
+H: Public Hospitals
+D: Whether you can visit a public hospital in Uzbekistan without a referral, how the electronic queue works and who has the right to free admission.
+S: Public Hospitals
+L: About a third of the hospitals in Uzbekistan are public, yet they are often the first place people think of for complex operations and serious emergencies.
+## Types of hospital
+Public hospitals range from district and city hospitals to regional hospitals and republican specialised centres. The last group focus on a single field such as the heart, the eyes, oncology or children’s health, and they take patients from the whole country. They have branches in the regions.
+## Free planned admission
+Since 1 July 2026, planned admission has been free through an **electronic queue** in regions that have joined the insurance system. Those entitled are:[^lex-smi]
+- people who pay income tax or social tax,
+- children, students and pregnant women,
+- people caring for a child under two,
+- the registered unemployed and state pensioners,
+- families in the Social Register.
+The route goes through an electronic referral from the family doctor. A patient who arrives without one pays for the service, except in an emergency.
+## What to expect
+Doctors see patients from early morning, and in the afternoon only the duty team may remain. It is common for relatives to stay with a patient, bring food and help with basic needs. Visiting hours are written at the door. Uzbek and Russian are spoken; you may find English-speaking doctors in the specialised centres, but bring an interpreter anyway.
+## What to bring
+- passport and registration slip
+- insurance policy and the phone number of the insurer
+- earlier test results and a list of your medicines
+- slippers, a towel, water and a charger
+When you are discharged, be sure to ask for the discharge summary, the scan images and the payment receipt. You will need them for an insurance claim and for continued treatment at home. Have the doses and the date of the next check written down, and give the hospital a contact number for your family.
+@ru gosudarstvennye-bolnitsy
+T: Государственные больницы Узбекистана: направление и очередь
+H: Государственные больницы
+D: Можно ли попасть в государственную больницу Узбекистана без направления, как работает электронная очередь и кому положена бесплатная госпитализация.
+S: Государственные больницы
+L: Государственных больниц в Узбекистане около трети, но именно о них чаще всего думают, когда речь идёт о сложной операции или тяжёлом экстренном случае.
+## Какие бывают больницы
+Есть районные и городские больницы, областные больницы и республиканские специализированные центры. Последние занимаются одной областью — сердцем, глазами, онкологией, здоровьем детей — и принимают пациентов со всей страны. В регионах у них есть филиалы.
+## Бесплатная плановая госпитализация
+С 1 июля 2026 года в регионах, перешедших на страхование, плановая госпитализация бесплатна по **электронной очереди**. Право имеют:[^lex-smi]
+- плательщики подоходного или социального налога,
+- дети, учащиеся, студенты и беременные,
+- те, кто ухаживает за ребёнком до двух лет,
+- зарегистрированные безработные и получатели госпенсии,
+- семьи из Социального реестра.
+Путь лежит через электронное направление семейного врача. Без него услуга платная, кроме экстренных случаев.
+## Чего ожидать
+Приём начинается рано, после обеда может остаться только дежурная бригада. Родственники часто остаются с больным, приносят еду и помогают в быту. Часы посещений указаны у входа. Говорят по-узбекски и по-русски; в специализированных центрах встречаются врачи с английским, но переводчика лучше взять.
+## Что взять с собой
+- паспорт и талон регистрации
+- полис и телефон страховой компании
+- прежние анализы и список лекарств
+- тапочки, полотенце, воду и зарядку
+При выписке обязательно попросите эпикриз, снимки и платёжный документ. Они понадобятся и для страховой, и для продолжения лечения дома. Дозы и дату следующего осмотра попросите записать, не стесняйтесь спрашивать о непонятных терминах. Если семья за границей, оставьте в истории болезни телефон близкого человека: так бригада сможет быстро сообщить ему новости.
+@uz davlat-shifoxonalari
+T: O‘zbekiston davlat shifoxonalari: yo‘llanma, navbat, yotish
+H: Davlat shifoxonalari
+D: O‘zbekistonda davlat shifoxonasiga yo‘llanmasiz borsa bo‘ladimi, elektron navbat qanday ishlaydi, bepul yotish huquqi kimda bor?
+S: Davlat shifoxonalari
+L: O‘zbekistondagi shifoxonalarning uchdan bir qismi davlatniki, ammo murakkab operatsiya yoki og‘ir shoshilinch holat haqida gap ketganda ko‘pchilikning xayoliga avval aynan ular keladi.
+## Shifoxona turlari
+Tuman va shahar shifoxonalari, viloyat shifoxonalari hamda respublika ixtisoslashgan markazlari bor. Markazlar yurak, ko‘z, onkologiya, bolalar salomatligi kabi bitta sohaga yo‘nalgan va butun mamlakatdan bemor qabul qiladi. Hududlarda ularning filiallari ishlaydi.
+## Bepul rejali yotish
+2026-yil 1-iyuldan sug‘urta tizimiga o‘tgan hududlarda rejali davolanish **elektron navbat** orqali bepul. Huquqi borlar:[^lex-smi]
+- daromad solig‘i yoki ijtimoiy soliq to‘lovchilar,
+- bolalar, o‘quvchi va talabalar, homiladorlar,
+- ikki yoshgacha bolani parvarish qilayotganlar,
+- ro‘yxatdagi ishsizlar va davlat pensiyasi oluvchilar,
+- Ijtimoiy reyestrdagi oilalar.
+Yo‘l oilaviy shifokorning elektron yo‘llanmasidan o‘tadi. Yo‘llanmasiz kelgan bemor xizmatga pul to‘laydi, shoshilinch holat bundan mustasno.
+## Nimani kutish kerak
+Qabul erta boshlanadi, tushdan keyin faqat navbatchi guruh qolishi mumkin. Qarindoshlar bemor yonida qolib, ovqat keltirishi va yordam berishi odatiy hol. Ko‘rish soatlari eshikda yozilgan. O‘zbek va rus tilida gaplashiladi; markazlarda ingliz tilini biladigan shifokor uchraydi, ammo tarjimon olib boring.
+## O‘zingiz bilan oling
+- pasport va ro‘yxat varag‘i
+- sug‘urta polisi va kompaniya telefoni
+- oldingi tahlil natijalari va dorilar ro‘yxati
+- shippak, sochiq, suv va zaryadlagich
+Chiqayotganda epikriz, tasvirlar va to‘lov hujjatini albatta so‘rang. Ular sug‘urta uchun ham, vataningizda davolanishni davom ettirish uchun ham kerak bo‘ladi. Dori miqdori va keyingi ko‘rik sanasini yozdirib oling, tushunmagan atamangizni bemalol so‘rang. Oilangiz chet elda bo‘lsa, yaqin kishingizning telefonini kasallik tarixiga yozdirib qo‘ying: shifokorlar kerak paytda tez xabar bera oladi. Pul to‘laganda chekni saqlang va xizmat nomi to‘g‘ri yozilganini tekshiring.
+#k08-03
+checked: 2026-12-25
+rel: k08-06, k08-02, k08-07
+@tr ozel-hastaneler
+T: Özbekistan’da Özel Hastaneler: Seçim, Fiyat, Sözleşme
+H: Özel Hastaneler
+D: Özbekistan’da kaç özel hastane var, hangi şehirlerde yoğunlar, doğru klinik nasıl seçilir, fiyat ve ödeme için nelere dikkat edilmeli?
+S: Özel Hastaneler
+L: Özbekistan’da her on hastaneden yedisi artık özeldir. Yirmi yataklı bir göz kliniği de, tam donanımlı bir şehir hastanesi de bu sayının içindedir; bu nedenle “özel” sözcüğü tek başına büyüklük ya da kalite anlatmaz.
+## Hızlı büyüme
+| Yıl sonu | Özel hastane | Tüm hastaneler |
+| 2024 | 1.301 | 1.972 |
+| 2025 | 1.384 | 1.987 |
+Özel hastanelerin payı 2025’te %{n:69.7} oldu. Oran Andican’da %{n:85.7} ile en yüksek, Karakalpakistan’da %{n:37.1} ile en düşüktür. Ayaktan tedavi veren kurumlarda Taşkent’in özel payı %{n:86.2}’ye ulaşır.[^stat-hea]
+## Neden tercih ediliyor
+Randevu almak kolaydır, bekleme kısadır, muayene sevk istemez. Büyük şehirlerde Rusça ve İngilizce konuşan hekim bulma olasılığı daha yüksektir. Buna karşılık yoğun bakım, kan merkezi ya da nadir bir uzmanlık gerektiğinde hasta kamu merkezine sevk edilebilir. Planlı ameliyatta bu olasılığı baştan konuşun.
+## Klinik seçerken
+- Lisansı ve hangi dallarda yetkili olduğunu görün.
+- Ameliyatı kimin yapacağını, kaç kez yaptığını sorun.
+- Yoğun bakım ve gece hekimi olup olmadığını öğrenin.
+- Laboratuvar sonuçlarının hangi dilde verileceğini sorun.
+- Aynı şikâyet için ikinci bir hekim görüşü alın.
+## Fiyat ve ödeme
+Fiyat listesi girişte ya da internet sitesinde bulunur; yine de tedaviye başlamadan yazılı bir tutar isteyin. Muayene, tetkik, malzeme ve yatış çoğunlukla ayrı kalemlerdir. Ödeme som ile yapılır, kart yaygındır. Yurt dışı sigortanız doğrudan ödeme yapmıyorsa faturayı, reçeteyi ve raporu alıp sonradan başvurursunuz. Özel kurumlar, devlet sigortası fonuyla sözleşme yaparak kapsamdaki hizmetleri de verebilir.[^lex-smi] Reklamdaki indirim yerine sonucu sorun: hangi hekim, hangi yöntem, hangi izlem planı? Ameliyat sonrası kontrollerin fiyata dahil olup olmadığını da yazılı görün. Şehir dışından geliyorsanız ilk birkaç gün kliniğe yakın kalmayı planlayın.
+@en private-hospitals
+T: Private Hospitals in Uzbekistan: Choosing, Prices, Contract
+H: Private Hospitals
+D: How many private hospitals Uzbekistan has, where they are concentrated, how to choose a clinic and what to check about prices and payment.
+S: Private Hospitals
+L: Seven out of ten hospitals in Uzbekistan are now private. The figure includes a twenty-bed eye clinic as well as a fully equipped city hospital, so the word “private” alone says nothing about size or quality.
+## Rapid growth
+| End of year | Private hospitals | All hospitals |
+| 2024 | 1,301 | 1,972 |
+| 2025 | 1,384 | 1,987 |
+Private hospitals made up {n:69.7}% of the total in 2025. The share is highest in Andijan, at {n:85.7}%, and lowest in Karakalpakstan, at {n:37.1}%. Among outpatient facilities the private share in Tashkent reaches {n:86.2}%.[^stat-hea]
+## Why people choose them
+Appointments are easy, waiting is short and no referral is needed. In large cities you are more likely to find doctors who speak Russian or English. On the other hand, a patient may be transferred to a public centre when intensive care, a blood bank or a rare speciality is required. Discuss this possibility in advance before a planned operation.
+## Choosing a clinic
+- See the licence and the specialities it covers.
+- Ask who will operate and how often they have done it.
+- Find out whether there is intensive care and a doctor at night.
+- Ask in which language laboratory results are issued.
+- Get a second doctor’s opinion on the same complaint.
+## Prices and payment
+Price lists are at the entrance or on the website, but ask for a written amount before treatment begins. The examination, tests, materials and stay are usually separate items. You pay in soums, and cards are widely accepted. If your foreign insurance does not pay directly, collect the invoice, prescription and report and claim later. Private institutions can also provide services covered by the state insurance fund if they have a contract with it.[^lex-smi] Ask about results rather than discounts, and see in writing whether check-ups after surgery are included. If you come from another city, plan to stay near the clinic for the first few days.
+@ru chastnye-bolnitsy
+T: Частные больницы Узбекистана: выбор, цены, договор
+H: Частные больницы
+D: Сколько в Узбекистане частных больниц, где их больше всего, как выбрать клинику и что проверить в ценах и оплате, прежде чем начать лечение.
+S: Частные больницы
+L: Семь из десяти больниц Узбекистана сегодня частные. Сюда входят и глазная клиника на двадцать коек, и полностью оснащённый городской госпиталь, поэтому слово «частная» само по себе ничего не говорит о размере и качестве.
+## Быстрый рост
+| Конец года | Частные больницы | Все больницы |
+| 2024 | 1301 | 1972 |
+| 2025 | 1384 | 1987 |
+В 2025 году доля частных достигла {n:69.7}%. Выше всего она в Андижанской области — {n:85.7}%, ниже всего в Каракалпакстане — {n:37.1}%. Среди амбулаторных учреждений Ташкента частных {n:86.2}%.[^stat-hea]
+## Почему их выбирают
+Записаться просто, ждать недолго, направление не нужно. В больших городах легче найти врача с русским или английским. Но если понадобятся реанимация, банк крови или редкий специалист, пациента могут перевести в государственный центр. Перед плановой операцией обсудите это заранее.
+## Как выбрать клинику
+- Посмотрите лицензию и перечень разрешённых направлений.
+- Спросите, кто оперирует и как часто делал это раньше.
+- Узнайте, есть ли реанимация и ночной врач.
+- Спросите, на каком языке выдают результаты анализов.
+- Получите мнение второго врача по той же жалобе.
+## Цена и оплата
+Прейскурант висит у входа или на сайте, но до начала лечения попросите сумму письменно. Приём, анализы, материалы и палата обычно считаются отдельно. Платят в сумах, карты принимают почти везде. Если зарубежная страховка не платит напрямую, соберите счёт, рецепт и заключение и подайте их позже. Частные учреждения могут оказывать и услуги, покрытые государственным фондом, если заключили с ним договор.[^lex-smi] Спрашивайте не о скидке, а о результате: какой врач, какой метод, какое наблюдение потом? Уточните письменно, входят ли в цену осмотры после операции. Если вы приехали издалека, первые дни лучше жить рядом с клиникой.
+@uz xususiy-shifoxonalar
+T: O‘zbekistonda xususiy shifoxonalar: tanlov, narx, shartnoma
+H: Xususiy shifoxonalar
+D: O‘zbekistonda nechta xususiy shifoxona bor, qaysi hududda ko‘p, klinika qanday tanlanadi, narx va to‘lovda nimalarga e’tibor berish kerak?
+S: Xususiy shifoxonalar
+L: Bugun O‘zbekistondagi har o‘n shifoxonadan yettitasi xususiy. Yigirma o‘rinli ko‘z klinikasi ham, to‘liq jihozlangan shahar shifoxonasi ham shu songa kiradi, shuning uchun “xususiy” so‘zining o‘zi hajm yoki sifatni bildirmaydi.
+## Tez o‘sish
+| Yil oxiri | Xususiy shifoxonalar | Barcha shifoxonalar |
+| 2024 | 1301 | 1972 |
+| 2025 | 1384 | 1987 |
+2025-yilda xususiylar ulushi {n:69.7} foizga yetdi. Eng yuqori ulush Andijonda — {n:85.7} foiz, eng pasti Qoraqalpog‘istonda — {n:37.1} foiz. Toshkentdagi ambulatoriyalarning {n:86.2} foizi xususiy.[^stat-hea]
+## Nega ularni tanlashadi
+Yozilish oson, kutish qisqa, yo‘llanma shart emas. Katta shaharlarda rus yoki ingliz tilini biladigan shifokor topish osonroq. Biroq reanimatsiya, qon banki yoki noyob mutaxassis kerak bo‘lsa, bemor davlat markaziga o‘tkazilishi mumkin. Rejali operatsiyadan oldin buni gaplashib oling.
+## Klinika tanlashda
+- Litsenziyasi va qaysi yo‘nalishlarga ruxsati borligini ko‘ring.
+- Operatsiyani kim qilishini va tajribasini so‘rang.
+- Reanimatsiya va tungi shifokor bor-yo‘qligini biling.
+- Tahlil natijasi qaysi tilda berilishini so‘rang.
+- Xuddi shu shikoyat bo‘yicha ikkinchi shifokor fikrini oling.
+## Narx va to‘lov
+Narxlar kiraverishda yoki saytda bo‘ladi, shunday bo‘lsa ham davolanishdan oldin yozma summa so‘rang. Ko‘rik, tahlil, material va palata odatda alohida hisoblanadi. To‘lov so‘mda, karta keng qabul qilinadi. Chet el sug‘urtangiz bevosita to‘lamasa, hisob, retsept va xulosani olib, keyin murojaat qilasiz. Xususiy muassasalar davlat jamg‘armasi bilan shartnoma tuzsa, qoplanadigan xizmatlarni ham ko‘rsatishi mumkin.[^lex-smi] Chegirma haqida emas, natija haqida so‘rang: qaysi shifokor, qaysi usul, keyin qanday kuzatuv bo‘ladi? Operatsiyadan keyingi ko‘riklar narxga kiradimi yo‘qmi, yozma ko‘ring. Uzoqdan kelgan bo‘lsangiz, dastlabki kunlar klinikaga yaqin joyda turganingiz ma’qul. Tashqi ko‘rinishi chiroyli bino hali yaxshi jihozlangan degani emas.

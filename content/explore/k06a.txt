@@ -1,0 +1,332 @@
+#k06
+checked: 2026-12-25
+@tr
+T: Özbekistan’da Günlük Yaşam: Maliyet, Kira, Ulaşım, İnternet
+H: Özbekistan’da Günlük Yaşam
+D: Özbekistan’da yaşamak nasıl? Maaşlar, kiralar, toplu ulaşım, telefon, banka, alışveriş, komşuluk ve yabancıların kayıt işlemleri bir arada.
+L: Bir ülkeyi gezmek ile orada yaşamak farklı şeylerdir. Bu bölüm, birkaç haftadan uzun kalacaklar için ev, ulaşım, telefon, para ve komşuluk ilişkilerini güncel verilerle anlatır.
+## Dört rakamla günlük hayat
+| Gösterge | Değer |
+| Ortalama aylık ücret, Ocak–Eylül 2026 | {n:7.27} milyon som[^stat-wage] |
+| Taşkent’te ortalama ücret | {n:12.3} milyon som[^stat-wage] |
+| Yıllık enflasyon, Kasım 2026 | %7[^cbu-dec] |
+| İnternet kullananların oranı, 2024 | %{n:89.5}[^wb-net] |
+## Konular
+- [Yaşam maliyeti](k06-01): ücretler, fiyatlar ve bütçe örneği
+- [Konut ve kiralama](k06-02): kira düzeyi, sözleşme ve haklar
+- [Toplu ulaşım](k06-03): metro, otobüs, taksi
+- [Telefon ve internet](k06-04): SIM kart, cihaz kaydı, uygulamalar
+- [Para ve bankacılık](k06-05): som, kartlar, döviz bozdurma
+- [Alışveriş ve pazarlar](k06-06): pazar, süpermarket, pazarlık
+- [Sosyal yaşam](k06-07): misafirlik, mahalle, iletişim
+- [Yerleşim için pratik bilgiler](k06-08): kayıt ve ilk hafta listesi
+## İlk izlenim ile gerçek
+Taşkent, dijital ödeme ve taksi uygulamalarıyla ilk günden kolaylık sağlar. Asıl fark, ilişkilerin yürüyüşündedir: komşu, ev sahibi ve satıcıyla kurulan güven birçok işi formdan önce çözer. Küçük şehirlerde Rusça ya da birkaç Özbekçe cümle işinizi kolaylaştırır. Rakamlar değiştikçe sayfalar güncellenir; bütçe yaparken her sayfadaki tarihe bakın ve kiranızı mutlaka güncel ilanlarla karşılaştırın. Kayıt işlemleri için son söz her zaman resmî kurumundur.
+@en
+T: Daily Life in Uzbekistan: Costs, Housing, Transport, Internet
+H: Daily Life in Uzbekistan
+D: What is it like to live in Uzbekistan? Wages, rent, public transport, phone and internet, banking, shopping, neighbours and registration.
+L: Visiting a country and living in it are different things. For those staying longer than a few weeks, this section explains home, transport, phone, money and neighbours with current data.
+## Daily life in four figures
+| Indicator | Value |
+| Average monthly wage, January–September 2026 | {n:7.27} million soum[^stat-wage] |
+| Average wage in Tashkent | {n:12.3} million soum[^stat-wage] |
+| Annual inflation, November 2026 | 7%[^cbu-dec] |
+| Share of people using the internet, 2024 | {n:89.5}%[^wb-net] |
+## Topics
+- [Cost of living](k06-01): wages, prices and a sample budget
+- [Housing and renting](k06-02): rent levels, contracts and rights
+- [Public transport](k06-03): metro, bus and taxi
+- [Phone and internet](k06-04): SIM cards, device registration, apps
+- [Money and banking](k06-05): the soum, cards, currency exchange
+- [Shopping and bazaars](k06-06): markets, supermarkets, bargaining
+- [Social life](k06-07): hospitality, mahalla, communication
+- [Practical information for settling in](k06-08): registration and a first-week list
+## First impression and reality
+Digital payments and taxi apps make Tashkent easy from the first day. The real difference lies in how relationships work: trust with a neighbour, a landlord or a shopkeeper often solves a problem before any form does. In smaller towns Russian or a few sentences of Uzbek will help you a great deal.
+@ru
+T: Повседневная жизнь в Узбекистане: цены, жильё, транспорт
+H: Повседневная жизнь в Узбекистане
+D: Каково жить в Узбекистане? Зарплаты, аренда жилья, транспорт, связь, банки, покупки, соседи и регистрация иностранцев в одном разделе.
+L: Посетить страну и жить в ней — разные вещи. Для тех, кто остаётся дольше нескольких недель, раздел рассказывает о жилье, транспорте, связи, деньгах и соседях по свежим данным.
+## Повседневность в четырёх цифрах
+| Показатель | Значение |
+| Средняя месячная зарплата, январь–сентябрь 2026 г. | {n:7.27} млн сумов[^stat-wage] |
+| Средняя зарплата в Ташкенте | {n:12.3} млн сумов[^stat-wage] |
+| Годовая инфляция, ноябрь 2026 г. | 7%[^cbu-dec] |
+| Доля пользователей интернета, 2024 г. | {n:89.5}%[^wb-net] |
+## Темы
+- [Стоимость жизни](k06-01): зарплаты, цены и пример бюджета
+- [Жильё и аренда](k06-02): уровень аренды, договор и права
+- [Общественный транспорт](k06-03): метро, автобус, такси
+- [Телефон и интернет](k06-04): SIM-карта, регистрация устройства, приложения
+- [Деньги и банки](k06-05): сум, карты, обмен валюты
+- [Покупки и базары](k06-06): рынок, супермаркет, торг
+- [Общение и быт](k06-07): гостеприимство, махалля, общение
+- [Практические сведения о переезде](k06-08): регистрация и список на первую неделю
+## Первое впечатление и реальность
+Цифровые платежи и приложения такси делают Ташкент удобным с первого дня. Главное отличие — в отношениях: доверие соседа, хозяина квартиры или продавца нередко решает дело раньше любой анкеты. В небольших городах очень помогут русский язык или несколько фраз по-узбекски. Цифры меняются, поэтому обращайте внимание на дату на каждой странице и сверяйте аренду со свежими объявлениями. В вопросах регистрации последнее слово за государственным органом.
+@uz
+T: O‘zbekistonda kundalik hayot: narxlar, uy-joy, transport
+H: O‘zbekistonda kundalik hayot
+D: O‘zbekistonda yashash qanday? Maoshlar, ijara, jamoat transporti, aloqa, bank, xarid, qo‘shnichilik va chet elliklarni ro‘yxatga olish.
+L: Mamlakatga mehmon bo‘lish bilan unda yashash boshqa-boshqa narsa. Bu bo‘lim bir necha haftadan uzoq qoladiganlar uchun uy-joy, transport, aloqa, pul va qo‘shnichilikni yangi ma’lumotlar bilan tushuntiradi.
+## To‘rt raqamda kundalik hayot
+| Ko‘rsatkich | Qiymati |
+| O‘rtacha oylik ish haqi, 2026-yil yanvar–sentabr | {n:7.27} mln so‘m[^stat-wage] |
+| Toshkentda o‘rtacha ish haqi | {n:12.3} mln so‘m[^stat-wage] |
+| Yillik inflyatsiya, 2026-yil noyabr | 7%[^cbu-dec] |
+| Internetdan foydalanuvchilar ulushi, 2024 | {n:89.5}%[^wb-net] |
+## Mavzular
+- [Yashash xarajatlari](k06-01): maoshlar, narxlar va byudjet namunasi
+- [Uy-joy va ijara](k06-02): ijara darajasi, shartnoma va huquqlar
+- [Jamoat transporti](k06-03): metro, avtobus, taksi
+- [Telefon va internet](k06-04): SIM-karta, qurilmani ro‘yxatga olish, ilovalar
+- [Pul va bank](k06-05): so‘m, kartalar, valyuta ayirboshlash
+- [Xarid va bozorlar](k06-06): bozor, supermarket, savdolashish
+- [Ijtimoiy hayot](k06-07): mehmondo‘stlik, mahalla, muomala
+- [Ko‘chib kelganlar uchun amaliy ma’lumot](k06-08): ro‘yxat va birinchi hafta
+## Birinchi taassurot va haqiqat
+Raqamli to‘lovlar va taksi ilovalari Toshkentni birinchi kundanoq qulay qiladi. Asosiy farq munosabatlarda: qo‘shni, uy egasi yoki sotuvchi bilan ishonch ko‘p ishni qog‘ozdan oldin hal qiladi. Kichik shaharlarda rus tili yoki bir necha o‘zbekcha gap ishingizni ancha yengillashtiradi. Raqamlar o‘zgarib turadi, shuning uchun har sahifadagi sanaga qarang va ijarani yangi e’lonlar bilan solishtiring. Ro‘yxatga olish masalasida oxirgi so‘z doim davlat idorasiniki.
+#k06-01
+checked: 2026-12-25
+rel: k06-02, k06-05, k06-03
+@tr yasam-maliyeti
+T: Özbekistan’da Yaşam Maliyeti: Maaşlar, Kira ve Giderler
+H: Özbekistan’da Yaşam Maliyeti
+D: Taşkent’te yaşamak ne kadar tutar? Resmî ücret ve enflasyon verileri, kira düzeyi, ulaşım ücreti ve kendi bütçenizi hesaplama yöntemi.
+S: Yaşam Maliyeti
+L: Özbekistan’da yaşam maliyeti hangi şehirde, nasıl yaşadığınıza göre keskin biçimde değişir. Taşkent’in merkezinde kira bütçenin en büyük kalemidir; vilayetlerde aynı parayla belirgin biçimde rahat yaşanır.
+## Gelir düzeyi: ortalama ve medyan
+Ocak–Eylül 2026’da ortalama aylık ücret {n:7274.1} bin somdur ve bir yılda %18 artmıştır. Bu rakam tarım işletmelerini ve küçük işletmeleri kapsamaz.[^stat-wage]
+| Yer | Ortalama aylık ücret (bin som) |
+| Taşkent şehri | {n:12300.8} |
+| Nevai | {n:8820.5} |
+| Taşkent bölgesi | {n:6889.9} |
+| Semerkant | {n:5373.4} |
+| Kaşkaderya | {n:4969.7} |
+Ortalama, yüksek maaşların etkisiyle yukarı çekilir. Medyan ücret ise Ocak–Ağustos 2026’da {n:4166.3} bin som, Taşkent’te {n:6791.2} bin somdu: çalışanların yarısı bunun altında kazanır. Dönemler farklı olduğundan iki değer birebir karşılaştırılmaz, ama ücret beklentisi için medyan daha gerçekçidir.[^stat-wage]
+## Fiyatlar nasıl değişiyor
+Yıllık enflasyon Kasım 2026’da %7 oldu. Hizmetlerde artış %{n:10.2} ile genel düzeyin üzerindedir. Merkez Bankası orta vadede %5’i hedefliyor.[^cbu-dec] Resmî kur 26 Aralık 2026 için 1 ABD doları = {n:12186.46} somdur.[^cbu-rate]
+## Bilinen iki sabit gider
+- **Kira:** Basına yansıyan Merkez Bankası verisine göre Haziran 2026’da Taşkent’te istenen ortalama kira metrekare başına yaklaşık {n:9.5} dolardı; bu, 50 m² daire için ayda 475 dolar civarı demektir.[^kun-rent]
+- **Şehir içi ulaşım:** Kartla tek biniş 1 Ekim 2026’dan beri 2.500 somdur.[^uzd-fare]
+## Kendi bütçenizi hesaplayın
+Gıda, ısınma ve okul giderleri kişiye göre çok değiştiği için tek bir “aylık maliyet” rakamı yanıltıcıdır. Daha sağlam yol şudur:
+- Semti seçin ve üç ayrı ilandan kira ortalaması alın.
+- Kışın ısıtma, yazın klima faturasını ev sahibine sorun.
+- Bir hafta pazardan, bir hafta süpermarketten alışveriş yapıp karşılaştırın.
+- Özel okul ve sağlık sigortası gerekiyorsa bunları ayrı kalem yazın.
+- Toplamın üzerine beklenmedik giderler için pay ekleyin.
+İthal ürünler, yabancı dilde eğitim veren okullar ve merkezî semtler bütçeyi en hızlı büyüten üç kalemdir.
+@en cost-of-living
+T: Cost of Living in Tashkent and Uzbekistan: Wages and Rent
+H: Cost of Living in Uzbekistan
+D: How much does it cost to live in Tashkent? Official wage and inflation data, rent levels, transport fares and a way to work out your own budget.
+S: Cost of Living
+L: The cost of living in Uzbekistan depends sharply on the city and on how you live. In central Tashkent rent is the largest item in the budget, while in the regions the same money goes noticeably further.
+## Income: average and median
+In January–September 2026 the average monthly wage was {n:7274.1} thousand soum, up 18% in a year. The figure excludes agricultural enterprises and small businesses.[^stat-wage]
+| Place | Average monthly wage (thousand soum) |
+| Tashkent city | {n:12300.8} |
+| Navoi | {n:8820.5} |
+| Tashkent region | {n:6889.9} |
+| Samarkand | {n:5373.4} |
+| Kashkadarya | {n:4969.7} |
+High salaries pull the average up. The median for January–August 2026 was {n:4166.3} thousand soum, and {n:6791.2} thousand in Tashkent: half of employees earn less than this. The periods differ, so the two figures are not directly comparable, but the median is the more realistic guide to pay.[^stat-wage]
+## How prices are changing
+Annual inflation was 7% in November 2026. Services rose by {n:10.2}%, faster than the overall level. The Central Bank is aiming for 5% in the medium term.[^cbu-dec] The official rate for 26 December 2026 is 1 US dollar = {n:12186.46} soum.[^cbu-rate]
+## Two costs that are known
+- **Rent:** according to Central Bank data quoted in the press, the average asking rent in Tashkent was about {n:9.5} dollars per square metre in June 2026. For a 50 m² flat that is around 475 dollars a month.[^kun-rent]
+- **City transport:** a single ride paid by card has cost 2,500 soum since 1 October 2026.[^uzd-fare]
+## Work out your own budget
+Food, heating and school costs differ so much from person to person that a single “monthly cost” is misleading. This method is more reliable:
+- Choose a district and average the rent of three separate listings.
+- Ask the landlord about heating bills in winter and air conditioning in summer.
+- Shop for one week at a bazaar and one week at a supermarket, then compare.
+- List private school and health insurance separately if you need them.
+- Add a margin for unexpected costs.
+Imported goods, schools teaching in a foreign language and central districts are the three things that make a budget grow fastest.
+@ru stoimost-zhizni
+T: Стоимость жизни в Ташкенте и Узбекистане: зарплаты, аренда
+H: Стоимость жизни в Узбекистане
+D: Сколько стоит жить в Ташкенте? Официальные данные о зарплатах и инфляции, уровень аренды, проезд и способ рассчитать свой бюджет.
+S: Стоимость жизни
+L: Стоимость жизни в Узбекистане резко зависит от города и образа жизни. В центре Ташкента главная статья бюджета — аренда, а в областях на те же деньги живут заметно свободнее.
+## Доходы: средние и медианные
+В январе–сентябре 2026 года средняя месячная зарплата составила {n:7274.1} тыс. сумов, за год рост 18%. Показатель не включает сельхозпредприятия и малый бизнес.[^stat-wage]
+| Место | Средняя зарплата (тыс. сумов) |
+| Город Ташкент | {n:12300.8} |
+| Навои | {n:8820.5} |
+| Ташкентская область | {n:6889.9} |
+| Самарканд | {n:5373.4} |
+| Кашкадарья | {n:4969.7} |
+Высокие оклады тянут среднее вверх. Медиана за январь–август 2026 года — {n:4166.3} тыс. сумов, в Ташкенте {n:6791.2} тыс.: половина работников получает меньше. Периоды разные, напрямую сравнивать их нельзя, но медиана реалистичнее показывает уровень оплаты.[^stat-wage]
+## Как меняются цены
+Годовая инфляция в ноябре 2026 года — 7%. Услуги подорожали на {n:10.2}%, быстрее общего уровня. Центральный банк стремится к 5% в среднесрочной перспективе.[^cbu-dec] Официальный курс на 26 декабря 2026 года: 1 доллар США = {n:12186.46} сума.[^cbu-rate]
+## Две известные статьи
+- **Аренда:** по данным Центрального банка, приведённым в прессе, в июне 2026 года средняя запрашиваемая ставка в Ташкенте была около {n:9.5} доллара за квадратный метр. Для квартиры 50 м² это примерно 475 долларов в месяц.[^kun-rent]
+- **Городской транспорт:** поездка по карте с 1 октября 2026 года стоит 2500 сумов.[^uzd-fare]
+## Рассчитайте свой бюджет
+Расходы на еду, отопление и школу у всех разные, поэтому единая цифра «в месяц» вводит в заблуждение. Надёжнее так:
+- Выберите район и усредните аренду по трём объявлениям.
+- Спросите хозяина о счетах за отопление зимой и кондиционер летом.
+- Неделю покупайте на базаре, неделю в супермаркете и сравните.
+- Частную школу и медстраховку, если нужны, запишите отдельно.
+- Добавьте запас на непредвиденное.
+Быстрее всего бюджет увеличивают импортные товары, школы с иностранным языком обучения и центральные районы.
+@uz yashash-xarajatlari
+T: Toshkent va O‘zbekistonda yashash xarajatlari: maosh, ijara
+H: O‘zbekistonda yashash xarajatlari
+D: Toshkentda yashash qancha turadi? Ish haqi va inflyatsiya bo‘yicha rasmiy ma’lumot, ijara darajasi, yo‘l haqi va byudjetni hisoblash usuli.
+S: Yashash xarajatlari
+L: O‘zbekistonda yashash xarajatlari qaysi shaharda va qanday yashashingizga qarab keskin farq qiladi. Toshkent markazida byudjetning eng katta qismi ijara, viloyatlarda esa shu pulga ancha erkin yashash mumkin.
+## Daromad: o‘rtacha va mediana
+2026-yil yanvar–sentabrda o‘rtacha oylik ish haqi {n:7274.1} ming so‘m bo‘lib, bir yilda 18% oshgan. Bu raqamga qishloq xo‘jaligi korxonalari va kichik biznes kirmaydi.[^stat-wage]
+| Joy | O‘rtacha oylik ish haqi (ming so‘m) |
+| Toshkent shahri | {n:12300.8} |
+| Navoiy | {n:8820.5} |
+| Toshkent viloyati | {n:6889.9} |
+| Samarqand | {n:5373.4} |
+| Qashqadaryo | {n:4969.7} |
+Yuqori maoshlar o‘rtachani ko‘taradi. 2026-yil yanvar–avgust uchun mediana {n:4166.3} ming, Toshkentda {n:6791.2} ming so‘m: ishchilarning yarmi bundan kam oladi. Davrlar har xil bo‘lgani uchun ikki raqam bevosita solishtirilmaydi, ammo mediana real darajani yaxshiroq ko‘rsatadi.[^stat-wage]
+## Narxlar qanday o‘zgaryapti
+2026-yil noyabrda yillik inflyatsiya 7% bo‘ldi. Xizmatlar {n:10.2}% qimmatladi, bu umumiy darajadan yuqori. Markaziy bank o‘rta muddatda 5% ni ko‘zlaydi.[^cbu-dec] 2026-yil 26-dekabr uchun rasmiy kurs: 1 AQSH dollari = {n:12186.46} so‘m.[^cbu-rate]
+## Ma’lum bo‘lgan ikki xarajat
+- **Ijara:** matbuotda keltirilgan Markaziy bank ma’lumotiga ko‘ra, 2026-yil iyunda Toshkentda so‘ralgan o‘rtacha ijara kvadrat metriga taxminan {n:9.5} dollar edi. 50 m² kvartira uchun bu oyiga 475 dollar atrofida.[^kun-rent]
+- **Shahar transporti:** 2026-yil 1-oktabrdan karta bilan bir safar 2500 so‘m.[^uzd-fare]
+## O‘z byudjetingizni hisoblang
+Oziq-ovqat, isitish va maktab xarajatlari har kimda har xil, shuning uchun bitta “oylik xarajat” raqami chalg‘itadi. Ishonchliroq yo‘l:
+- Tumanni tanlang va uchta e’londan o‘rtacha ijarani chiqaring.
+- Qishda isitish, yozda konditsioner to‘lovini uy egasidan so‘rang.
+- Bir hafta bozordan, bir hafta supermarketdan xarid qilib solishtiring.
+- Xususiy maktab va tibbiy sug‘urta kerak bo‘lsa, alohida yozing.
+- Kutilmagan xarajat uchun zaxira qo‘shing.
+Import mahsulotlar, chet tilida o‘qitadigan maktablar va markaziy tumanlar byudjetni eng tez oshiradi.
+#k06-02
+checked: 2026-12-25
+rel: k06-01, k06-08, k06-07
+@tr konut-ve-kiralama
+T: Özbekistan’da Ev Kiralama: Kira, Sözleşme ve Yasal Haklar
+H: Özbekistan’da Konut ve Kiralama
+D: Taşkent’te ev nasıl kiralanır, sözleşmede neler olmalı, kira vergi dairesine nasıl kaydedilir? Medeni Kanun’a göre hak ve yükümlülükler.
+S: Konut ve Kiralama
+L: Taşkent’te birkaç günde ev bulunabilir; zor olan, sözleşmeyi doğru yapmaktır. Yazılı ve vergi dairesinde kayıtlı bir sözleşme hem kira hakkınızı hem de ikamet kaydınızı korur.
+## Ev türleri
+- **Sovyet dönemi blokları:** ağaçlı avlular, uygun kira, küçük mutfaklar
+- **Yeni konut siteleri:** asansör, otopark, güvenlik; daha yüksek kira
+- **Havlı:** avlulu geleneksel ev; geniş aileler ve köpek sahipleri için uygun
+İlanlarda oda sayısı mutfak dışındaki bütün odaları sayar; “2 odalı” daire genellikle bir salon ve bir yatak odasıdır.
+## Yasanın söyledikleri
+Medeni Kanun konut kirasını ayrı bir bölümde düzenler:[^lex-civ]
+- Sözleşme yazılı yapılır.
+- Kişiler arasındaki konut kirası vergi dairesinde kayda alınır.
+- Süre en fazla beş yıldır; süre yazılmamışsa sözleşme beş yıllık sayılır.
+- Ev satılsa bile sözleşme yeni malikle aynı koşullarda sürer.
+- Süre bitince kiracının yeni sözleşme için önceliği vardır.
+- Kiracı üç ay önceden yazılı bildirerek sözleşmeyi sonlandırabilir.
+Bir yıldan kısa kiralamalarda bu kuralların bir bölümü uygulanmaz. Ayrılma koşullarını bu yüzden sözleşmeye açıkça yazdırın.
+## Sözleşmede mutlaka olması gerekenler
+| Madde | Neden önemli |
+| Mülk sahibinin kimliği ve tapu bilgisi | Evi kiralama yetkisini gösterir |
+| Kira tutarı, para birimi ve ödeme günü | Kur tartışmasını önler |
+| Depozito ve iade koşulu | Çıkışta anlaşmazlığı azaltır |
+| Faturaları kimin ödeyeceği | Isıtma kışın ciddi bir kalemdir |
+| Eşya listesi ve fotoğraflar | Hasar iddiasına karşı kanıttır |
+| İkamet kaydına onay | Yabancılar için zorunlu adımın parçasıdır |
+## Ev bakarken
+Kışsa kaloriferi, yazsa klimayı çalıştırın. Su basıncını, sıcak suyu ve internet altyapısını sorun. Emlakçı ücretini baştan netleştirin. Evi görmeden kapora göndermeyin.
+> Bu sayfa genel bilgidir. İmzadan önce metni, bildiğiniz dile çevrilmiş hâliyle okuyun.
+@en housing-and-renting
+T: Renting a Home in Uzbekistan: Rent, Contracts and Rights
+H: Housing and Renting in Uzbekistan
+D: How to rent a flat in Tashkent, what the contract should contain and how it is registered with the tax office: rights and duties under the Civil Code.
+S: Housing and Renting
+L: You can find a flat in Tashkent within days; the harder part is getting the contract right. A written contract registered with the tax office protects both your tenancy and your residence registration.
+## Types of home
+- **Soviet-era blocks:** leafy courtyards, moderate rent, small kitchens
+- **New residential complexes:** lift, parking and security at a higher rent
+- **Hovli:** a traditional house with a courtyard, good for large families and dog owners
+Listings count every room except the kitchen, so a “2-room” flat usually has a living room and one bedroom.
+## What the law says
+The Civil Code has a separate chapter on renting homes:[^lex-civ]
+- The contract is made in writing.
+- A contract between private individuals is registered with the tax authority.
+- The maximum term is five years; if no term is written, five years is assumed.
+- If the home is sold, the contract continues with the new owner on the same terms.
+- When the term ends, the tenant has priority for a new contract.
+- The tenant may end the contract with three months’ written notice.
+Some of these rules do not apply to rentals shorter than one year, so have the conditions for leaving written clearly into the contract.
+## What the contract must include
+| Item | Why it matters |
+| Owner’s identity and title details | Shows the right to let the home |
+| Rent, currency and payment day | Prevents arguments about the exchange rate |
+| Deposit and terms of return | Reduces disputes when you leave |
+| Who pays the utilities | Heating is a serious item in winter |
+| Inventory and photographs | Evidence against damage claims |
+| Consent to residence registration | Part of a compulsory step for foreigners |
+## When you view a home
+Switch on the heating in winter or the air conditioning in summer. Ask about water pressure, hot water and the internet line. Settle the agent’s fee at the start, and never send a deposit for a home you have not seen.
+> This page gives general information. Before signing, read the text translated into a language you know.
+@ru zhilyo-i-arenda
+T: Аренда жилья в Узбекистане: цена, договор и права
+H: Жильё и аренда в Узбекистане
+D: Как снять квартиру в Ташкенте, что включить в договор и как поставить его на учёт в налоговой: права и обязанности по Гражданскому кодексу.
+S: Жильё и аренда
+L: Квартиру в Ташкенте можно найти за несколько дней; сложнее правильно оформить договор. Письменный договор, поставленный на учёт в налоговой, защищает и право на жильё, и вашу регистрацию.
+## Виды жилья
+- **Дома советского времени:** зелёные дворы, умеренная аренда, маленькие кухни
+- **Новые жилые комплексы:** лифт, парковка, охрана и более высокая цена
+- **Ховли:** традиционный дом с двором, удобен большим семьям и владельцам собак
+В объявлениях считают все комнаты, кроме кухни: «двухкомнатная» — обычно гостиная и одна спальня.
+## Что говорит закон
+В Гражданском кодексе есть отдельная глава о найме жилья:[^lex-civ]
+- Договор заключается письменно.
+- Договор между гражданами ставится на учёт в налоговом органе.
+- Срок — не более пяти лет; если он не указан, договор считается пятилетним.
+- При продаже жилья договор сохраняется с новым собственником на тех же условиях.
+- По окончании срока наниматель имеет преимущественное право на новый договор.
+- Наниматель может расторгнуть договор, письменно предупредив за три месяца.
+К найму на срок до года часть этих правил не применяется, поэтому условия выезда чётко пропишите в договоре.
+## Что должно быть в договоре
+| Пункт | Почему важен |
+| Личность собственника и данные о праве | Подтверждает право сдавать жильё |
+| Сумма, валюта и день оплаты | Исключает споры о курсе |
+| Залог и условия возврата | Меньше разногласий при выезде |
+| Кто платит за коммунальные услуги | Отопление зимой — заметная статья |
+| Опись вещей и фотографии | Доказательство при претензиях |
+| Согласие на регистрацию | Часть обязательной процедуры для иностранцев |
+## На просмотре
+Зимой включите отопление, летом — кондиционер. Спросите о напоре, горячей воде и интернет-линии. Сразу уточните комиссию посредника и не отправляйте задаток за квартиру, которую не видели.
+> Это общая информация. До подписания прочитайте текст в переводе на понятный вам язык.
+@uz uy-joy-va-ijara
+T: O‘zbekistonda uy ijarasi: narx, shartnoma va huquqlar
+H: O‘zbekistonda uy-joy va ijara
+D: Toshkentda uy qanday ijaraga olinadi, shartnomada nimalar bo‘lishi kerak, soliqda qanday hisobga qo‘yiladi? Fuqarolik kodeksi bo‘yicha huquqlar.
+S: Uy-joy va ijara
+L: Toshkentda uyni bir necha kunda topish mumkin, qiyini — shartnomani to‘g‘ri tuzish. Soliq idorasida hisobga qo‘yilgan yozma shartnoma ham ijara huquqingizni, ham turar joy ro‘yxatingizni himoya qiladi.
+## Uy turlari
+- **Sovet davri uylari:** sersoya hovlilar, o‘rtacha ijara, kichik oshxona
+- **Yangi turar joy majmualari:** lift, avtoturargoh, qo‘riqlash va balandroq narx
+- **Hovli:** an’anaviy uy, katta oila va it boquvchilar uchun qulay
+E’lonlarda oshxonadan boshqa hamma xona sanaladi: “2 xonali” kvartira odatda mehmonxona va bitta yotoqxonadan iborat.
+## Qonun nima deydi
+Fuqarolik kodeksida uy-joy ijarasiga alohida bob ajratilgan:[^lex-civ]
+- Shartnoma yozma tuziladi.
+- Fuqarolar o‘rtasidagi shartnoma soliq organida hisobga qo‘yiladi.
+- Muddat besh yildan oshmaydi; muddat yozilmasa, besh yil deb hisoblanadi.
+- Uy sotilsa ham, shartnoma yangi mulkdor bilan o‘sha shartlarda davom etadi.
+- Muddat tugagach, ijarachi yangi shartnoma tuzishda ustun huquqqa ega.
+- Ijarachi uch oy oldin yozma ogohlantirib, shartnomani bekor qilishi mumkin.
+Bir yildan qisqa ijaraga bu qoidalarning bir qismi qo‘llanmaydi, shuning uchun chiqib ketish shartlarini shartnomaga aniq yozdiring.
+## Shartnomada bo‘lishi shart
+| Band | Nega muhim |
+| Mulkdor shaxsi va mulk hujjati | Uyni ijaraga berish huquqini ko‘rsatadi |
+| Ijara haqi, valyuta va to‘lov kuni | Kurs bo‘yicha bahsning oldini oladi |
+| Garov puli va qaytarish sharti | Chiqishda kelishmovchilik kamayadi |
+| Kommunal to‘lovni kim to‘laydi | Qishda isitish katta xarajat |
+| Buyumlar ro‘yxati va suratlar | Zarar da’vosiga qarshi dalil |
+| Ro‘yxatga qo‘yishga rozilik | Chet elliklar uchun majburiy bosqich qismi |
+## Uy ko‘rganda
+Qishda isitishni, yozda konditsionerni yoqib ko‘ring. Suv bosimi, issiq suv va internet tarmog‘ini so‘rang. Vositachi haqini boshidan aniqlang, ko‘rmagan uyingiz uchun garov puli yubormang.
+> Bu umumiy ma’lumot. Imzolashdan oldin matnni o‘zingiz biladigan tilga tarjimasi bilan o‘qing.

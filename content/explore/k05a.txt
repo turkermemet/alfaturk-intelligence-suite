@@ -1,0 +1,289 @@
+#k05
+checked: 2026-12-25
+@t bol
+{region} | {center} | {pop26}
+{tass} | – | 3212.2
+{tasv} | {c-nura} | 3189.5
+{sama} | {c-sama} | 4413.7
+{jizz} | {c-jizz} | 1579.0
+{buxo} | {c-buxo} | 2117.2
+{navo} | {c-navo} | 1118.5
+{xora} | {c-urga} | 2079.5
+{andi} | {c-andi} | 3545.4
+{nama} | {c-nama} | 3213.6
+{farg} | {c-farg} | 4254.2
+{qash} | {c-qars} | 3745.6
+{surx} | {c-term} | 3037.0
+{qqr} | {c-nukus} | 2061.5
+{sird} | {c-guli} | 952.6
+@tr
+T: Özbekistan Şehirleri ve Bölgeleri: 14 Bölgenin Rehberi
+H: Özbekistan’ın Şehirleri ve Bölgeleri
+D: Taşkent, Semerkant, Buhara, Hive, Fergana, Tirmiz ve Nukus: Özbekistan’ın 14 idari biriminin nüfusu, karakteri ve öne çıkan şehirleri.
+L: Özbekistan 14 idari birimden oluşur: 12 vilayet, başkent Taşkent ve Karakalpakistan Cumhuriyeti. Bu bölüm hepsini, birbirine yakın olanları aynı sayfada toplayarak tanıtır.
+## Bölgeler ve nüfusları
+{{bol}}
+Nüfus bin kişi olarak verilmiştir ve resmî istatistik verisine dayanır.[^stat-pop]
+## Sayfalar nasıl düzenlendi
+- [Taşkent şehri ve bölgesi](k05-01): başkent, iş ve ulaşım merkezi
+- [Semerkant ve Cizzak](k05-02): Timurlu mirası ve Zamin dağları
+- [Buhara ve Nevai](k05-03): eski şehir ile madencilik
+- [Harezm ve Hive](k05-04): surlarla çevrili iç şehir
+- [Fergana Vadisi](k05-05): Andican, Namangan, Fergana
+- [Kaşkaderya ve Surhanderya](k05-06): güneyin tarihi ve enerjisi
+- [Karakalpakistan ve Nukus](k05-07): Aral, çöl ve Savitski Müzesi
+- [Sirderya ve bölgesel bağlantılar](k05-08): yolların kesiştiği ova
+## İlk gezi için hangisi
+Kısa bir tanıma gezisinde Taşkent, Semerkant, Buhara ve Hive hattı yeterlidir. İkinci gezide Fergana Vadisi’nin zanaatları, Tirmiz’in Budist kalıntıları ya da Nukus’un müzesi ülkenin daha az bilinen yüzünü gösterir. İş için gelenlerin çoğu Taşkent’te kalır; sanayi yatırımları ise vilayetlere yayılmıştır.
+@en
+T: Cities and Regions of Uzbekistan: Guide to All 14 Regions
+H: Cities and Regions of Uzbekistan
+D: Tashkent, Samarkand, Bukhara, Khiva, Fergana, Termez and Nukus: population, character and main cities of Uzbekistan’s 14 administrative units.
+L: Uzbekistan has 14 administrative units: 12 regions, the capital Tashkent and the Republic of Karakalpakstan. This section covers all of them, grouping neighbours on the same page.
+## Regions and population
+{{bol}}
+Population is given in thousands and comes from official statistics.[^stat-pop]
+## How the pages are organised
+- [Tashkent city and region](k05-01): capital, business and transport hub
+- [Samarkand and Jizzakh](k05-02): Timurid heritage and the Zaamin mountains
+- [Bukhara and Navoi](k05-03): old city and mining country
+- [Khorezm and Khiva](k05-04): the walled inner town
+- [Fergana Valley](k05-05): Andijan, Namangan, Fergana
+- [Kashkadarya and Surkhandarya](k05-06): history and energy of the south
+- [Karakalpakstan and Nukus](k05-07): the Aral Sea, the desert and the Savitsky Museum
+- [Syrdarya and regional connections](k05-08): the plain where roads meet
+## Where to go first
+For a short first visit the line Tashkent, Samarkand, Bukhara and Khiva is enough. On a second trip the crafts of the Fergana Valley, the Buddhist remains of Termez or the museum in Nukus show a less familiar side of the country. Most business travellers stay in Tashkent, although industrial investment is spread across the regions.
+@ru
+T: Города и регионы Узбекистана: путеводитель по 14 областям
+H: Города и регионы Узбекистана
+D: Ташкент, Самарканд, Бухара, Хива, Фергана, Термез и Нукус: население, характер и главные города 14 территориальных единиц Узбекистана.
+L: В Узбекистане 14 административных единиц: 12 областей, столица Ташкент и Республика Каракалпакстан. Раздел рассказывает обо всех, объединяя соседей на одной странице.
+## Регионы и население
+{{bol}}
+Население указано в тысячах человек по данным официальной статистики.[^stat-pop]
+## Как устроены страницы
+- [Ташкент и Ташкентская область](k05-01): столица, деловой и транспортный центр
+- [Самарканд и Джизак](k05-02): наследие Темуридов и горы Заамина
+- [Бухара и Навои](k05-03): старый город и горнодобывающий край
+- [Хорезм и Хива](k05-04): внутренний город за стенами
+- [Ферганская долина](k05-05): Андижан, Наманган, Фергана
+- [Кашкадарья и Сурхандарья](k05-06): история и энергетика юга
+- [Каракалпакстан и Нукус](k05-07): Арал, пустыня и музей Савицкого
+- [Сырдарья и региональные связи](k05-08): равнина на перекрёстке дорог
+## С чего начать
+Для короткого знакомства хватит линии Ташкент — Самарканд — Бухара — Хива. Во второй приезд менее известную сторону страны покажут ремёсла Ферганской долины, буддийские памятники Термеза или музей Нукуса. Деловые гости чаще остаются в Ташкенте, хотя промышленные инвестиции распределены по областям.
+@uz
+T: O‘zbekiston shaharlari va hududlari: 14 hudud bo‘yicha rehber
+H: O‘zbekistonning shaharlari va hududlari
+D: Toshkent, Samarqand, Buxoro, Xiva, Farg‘ona, Termiz va Nukus: O‘zbekistondagi 14 hududning aholisi, o‘ziga xosligi va asosiy shaharlari.
+L: O‘zbekiston 14 ma’muriy birlikdan iborat: 12 viloyat, poytaxt Toshkent va Qoraqalpog‘iston Respublikasi. Bu bo‘lim ularning hammasini, qo‘shnilarini bir sahifaga jamlab tanishtiradi.
+## Hududlar va aholisi
+{{bol}}
+Aholi soni ming kishida, rasmiy statistika asosida berilgan.[^stat-pop]
+## Sahifalar qanday tuzilgan
+- [Toshkent shahri va viloyati](k05-01): poytaxt, biznes va transport markazi
+- [Samarqand va Jizzax](k05-02): temuriylar merosi va Zomin tog‘lari
+- [Buxoro va Navoiy](k05-03): qadimiy shahar va konchilik o‘lkasi
+- [Xorazm va Xiva](k05-04): devor ichidagi shahar
+- [Farg‘ona vodiysi](k05-05): Andijon, Namangan, Farg‘ona
+- [Qashqadaryo va Surxondaryo](k05-06): janub tarixi va energetikasi
+- [Qoraqalpog‘iston va Nukus](k05-07): Orol, cho‘l va Savitskiy muzeyi
+- [Sirdaryo va hududiy aloqalar](k05-08): yo‘llar tutashgan tekislik
+## Birinchi safarga qayer
+Qisqa tanishuv uchun Toshkent, Samarqand, Buxoro va Xiva yo‘nalishi yetarli. Ikkinchi safarda Farg‘ona vodiysi hunarlari, Termizning buddaviylik yodgorliklari yoki Nukus muzeyi mamlakatning kamroq tanilgan qiyofasini ko‘rsatadi. Ish bilan keluvchilarning ko‘pi Toshkentda qoladi, sanoat sarmoyalari esa viloyatlarga taqsimlangan.
+#k05-01
+checked: 2026-12-25
+rel: k09-02, k06-03, k02-08
+@t tas
+{region} | {center} | {pop26} | {area}
+{tass} | – | 3212.2 | 0.33
+{tasv} | {c-nura} | 3189.5 | 15.6
+@tr taskent-sehri-ve-bolgesi
+T: Taşkent Rehberi: Başkent, Semtler, Müzeler ve Çevresi
+H: Taşkent Şehri ve Taşkent Bölgesi
+D: Taşkent’te nereler görülür, şehir nasıl düzenlenmiştir, bölgede neler var? Başkentin tarihi, semtleri, metrosu ve çevre dağları için rehber.
+S: Taşkent Şehri ve Bölgesi
+L: Taşkent, Özbekistan’ın başkenti ve en büyük kentidir. Geniş bulvarları, süslü metro istasyonları ve eski mahalleleriyle Sovyet planlamasını, modernizmi ve geleneksel şehri bir arada yaşatır.
+## Kısa bilgi
+{{tas}}
+Nüfus bin kişi, yüzölçümü bin km² olarak verilmiştir.[^stat-pop][^ut-regions] Taşkent şehri ile Taşkent vilayeti iki ayrı idari birimdir. Vilayetin merkezi Nurafşan şehridir.
+## Şehrin iki yüzü
+1966 depremi eski dokunun büyük bölümünü yıktı ve şehir yeni bir planla kuruldu. Bu dönemden kalan on yapı ve yapı grubu, 2026’da UNESCO Dünya Mirası Listesi’ne girdi; dokuzu merkezin ana akslarında yer alır.[^whc-tash] Eski Şehir’de ise Çarsu Pazarı, Kukeldaş Medresesi ve dar sokaklı mahalleler korunur.
+## Görülecek yerler
+- **Hazreti İmam külliyesi:** dinî merkez ve değerli Kur’an el yazmaları
+- **Çarsu Pazarı:** büyük kubbenin altında baharat, ekmek ve kuruyemiş
+- **Emir Timur Meydanı** ve Timurlular Tarihi Devlet Müzesi
+- **Uygulamalı Sanatlar Müzesi:** nakış, seramik ve ahşap işçiliği
+- **Metro:** her durağı ayrı bir temayla bezenmiş yer altı galerisi
+Ulusal turizm sitesi şehirdeki bütün yerleri gezmenin birkaç gün süreceğini belirtir.[^ut-tash] İki günü olanlar bir günü Eski Şehir’e, bir günü merkeze ve müzelere ayırabilir.
+## Taşkent bölgesi
+Başkentin doğusunda Çimgan ve Beldersay dağları yükselir. Kışın kayak, yazın Çarvak Barajı kıyısı şehirlilerin kaçış yeridir. Ovada ise Almalık, Angren, Çirçik ve Bekabad gibi sanayi şehirleri bulunur; bakır, kömür, kimya ve çelik üretimi burada yoğunlaşır.
+## İş ve ulaşım açısından
+Bakanlıklar, bankaların genel müdürlükleri ve büyükelçilikler Taşkent’tedir. Uluslararası uçuşların en geniş ağı ve hızlı tren hattının başlangıcı da buradadır. Şehir içi ulaşım bilgisi [toplu ulaşım](k06-03) sayfasında yer alır.
+@en tashkent-city-and-region
+T: Tashkent Guide: The Capital, Its Districts and Surroundings
+H: Tashkent City and Tashkent Region
+D: What to see in Tashkent, how the city is laid out and what lies around it: history, districts, museums, the metro and the nearby mountains.
+S: Tashkent City and Region
+L: Tashkent is the capital and largest city of Uzbekistan. With wide avenues, ornate metro stations and old quarters, it keeps Soviet planning, modernism and the traditional city side by side.
+## At a glance
+{{tas}}
+Population is in thousands and area in thousand km².[^stat-pop][^ut-regions] Tashkent city and Tashkent region are two separate administrative units, and the centre of the region is the town of Nurafshon.
+## Two faces of the city
+The earthquake of 1966 destroyed much of the old fabric, and the city was rebuilt to a new plan. Ten buildings and ensembles from this era entered the UNESCO World Heritage List in 2026, nine of them along the main axes of the centre.[^whc-tash] In the Old City, Chorsu Bazaar, the Kukeldash Madrasah and quarters of narrow lanes survive.
+## Places to see
+- **Khazrati Imam complex:** a religious centre with precious Qur’an manuscripts
+- **Chorsu Bazaar:** spices, bread and dried fruit under a great dome
+- **Amir Temur Square** and the State Museum of the Temurids’ History
+- **Museum of Applied Arts:** embroidery, ceramics and woodwork
+- **The metro:** an underground gallery where every station has its own theme
+The national tourism site notes that visiting all the sights takes several days.[^ut-tash] With two days, spend one in the Old City and the other in the centre and its museums.
+## Tashkent region
+East of the capital rise the Chimgan and Beldersay mountains. City dwellers come here to ski in winter and to the shore of the Charvak reservoir in summer. On the plain are industrial towns such as Almalyk, Angren, Chirchik and Bekabad, where copper, coal, chemicals and steel are concentrated.
+## For business and transport
+Ministries, bank headquarters and embassies are in Tashkent. The city also has the widest network of international flights and is the starting point of the high-speed railway. For getting around, see [public transport](k06-03).
+@ru tashkent-i-tashkentskaya-oblast
+T: Ташкент: столица, районы, музеи и окрестности
+H: Город Ташкент и Ташкентская область
+D: Что посмотреть в Ташкенте, как устроен город и что находится рядом: история столицы, районы, музеи, метро и ближайшие горы.
+S: Ташкент и область
+L: Ташкент — столица и крупнейший город Узбекистана. Широкие проспекты, нарядные станции метро и старые кварталы соединяют здесь советскую планировку, модернизм и традиционный город.
+## Коротко
+{{tas}}
+Население — в тысячах человек, площадь — в тысячах км².[^stat-pop][^ut-regions] Город Ташкент и Ташкентская область — две отдельные административные единицы; центр области — город Нурафшан.
+## Два лица города
+Землетрясение 1966 года разрушило большую часть старой застройки, и город отстроили по новому плану. Десять зданий и ансамблей этой эпохи в 2026 году вошли в список Всемирного наследия ЮНЕСКО, девять из них стоят на главных осях центра.[^whc-tash] В Старом городе сохранились базар Чорсу, медресе Кукельдаш и кварталы с узкими улочками.
+## Что посмотреть
+- **Комплекс Хазрати Имам:** религиозный центр с ценными рукописями Корана
+- **Базар Чорсу:** специи, лепёшки и сухофрукты под огромным куполом
+- **Сквер Амира Темура** и Государственный музей истории Темуридов
+- **Музей прикладного искусства:** вышивка, керамика, резьба по дереву
+- **Метро:** подземная галерея, где у каждой станции своя тема
+Национальный туристический портал отмечает, что на все достопримечательности нужно несколько дней.[^ut-tash] Если дней два, один отдайте Старому городу, другой — центру и музеям.
+## Ташкентская область
+К востоку от столицы поднимаются горы Чимгана и Бельдерсая: зимой здесь катаются на лыжах, летом отдыхают у Чарвакского водохранилища. На равнине расположены промышленные Алмалык, Ангрен, Чирчик и Бекабад с производством меди, угля, химии и стали.
+## Для дела и транспорта
+В Ташкенте находятся министерства, головные офисы банков и посольства. Здесь же самая широкая сеть международных рейсов и начало скоростной железной дороги. О поездках по городу — на странице [«Общественный транспорт»](k06-03).
+@uz toshkent-shahri-va-viloyati
+T: Toshkent bo‘yicha qo‘llanma: poytaxt, muzeylar va atrofi
+H: Toshkent shahri va Toshkent viloyati
+D: Toshkentda nimalarni ko‘rish mumkin, shahar qanday tuzilgan, atrofida nima bor? Poytaxt tarixi, mahallalari, metrosi va yaqin tog‘lari.
+S: Toshkent shahri va viloyati
+L: Toshkent — O‘zbekiston poytaxti va eng katta shahri. Keng xiyobonlari, naqshinkor metro bekatlari va eski mahallalari bilan u sovet rejalashtiruvi, modernizm va an’anaviy shaharni birga saqlaydi.
+## Qisqacha
+{{tas}}
+Aholi ming kishida, maydon ming km² da berilgan.[^stat-pop][^ut-regions] Toshkent shahri va Toshkent viloyati — ikkita alohida ma’muriy birlik; viloyat markazi Nurafshon shahri.
+## Shaharning ikki qiyofasi
+1966-yilgi zilzila eski shaharning katta qismini vayron qildi, shahar yangi reja asosida qayta qurildi. Shu davrning o‘nta binosi va ansambli 2026-yilda YuNESKO Butunjahon merosi ro‘yxatiga kirdi, to‘qqiztasi markazning asosiy ko‘chalarida joylashgan.[^whc-tash] Eski shaharda esa Chorsu bozori, Ko‘kaldosh madrasasi va tor ko‘chali mahallalar saqlangan.
+## Ko‘rishga arziydigan joylar
+- **Hazrati Imom majmuasi:** diniy markaz, nodir Qur’on qo‘lyozmalari
+- **Chorsu bozori:** ulkan gumbaz ostida ziravor, non va quruq meva
+- **Amir Temur xiyoboni** va Temuriylar tarixi davlat muzeyi
+- **Amaliy san’at muzeyi:** kashta, sopol va yog‘och o‘ymakorligi
+- **Metro:** har bekati alohida mavzuda bezatilgan yer osti galereyasi
+Milliy turizm portali shaharning barcha diqqatga sazovor joylarini ko‘rishga bir necha kun ketishini aytadi.[^ut-tash] Ikki kuningiz bo‘lsa, birini Eski shaharga, ikkinchisini markaz va muzeylarga ajrating.
+## Toshkent viloyati
+Poytaxtdan sharqda Chimyon va Beldersoy tog‘lari ko‘tarilgan: qishda chang‘i uchishadi, yozda Chorvoq suv ombori bo‘yida dam olishadi. Tekislikda Olmaliq, Angren, Chirchiq va Bekobod kabi sanoat shaharlari bor; mis, ko‘mir, kimyo va po‘lat ishlab chiqarish shu yerda jamlangan.
+## Biznes va transport uchun
+Vazirliklar, banklarning bosh idoralari va elchixonalar Toshkentda. Xalqaro reyslarning eng keng tarmog‘i va tezyurar temir yo‘l boshi ham shu yerda. Shahar ichida yurish haqida [jamoat transporti](k06-03) sahifasida o‘qing.
+#k05-02
+checked: 2026-12-25
+img: bibihanim
+rel: k02-05, k09-05, k09-06
+@t sem
+{region} | {center} | {pop26} | {area}
+{sama} | {c-sama} | 4413.7 | 16.77
+{jizz} | {c-jizz} | 1579.0 | 21.4
+@tr semerkant-ve-cizzak
+T: Semerkant ve Cizzak: Registan’dan Zamin Dağlarına Rehber
+H: Semerkant ve Cizzak Bölgeleri
+D: Semerkant’ta görülecek yerler, Registan ve Şah-ı Zinde, Cizzak’ta Zamin Millî Parkı: iki komşu bölgenin tarihi, doğası ve ekonomisi.
+S: Semerkant ve Cizzak
+L: Semerkant tarihiyle, Cizzak dağlarıyla tanınır. İki komşu bölge aynı gezide birleştirildiğinde ülkenin en görkemli mimarisi ile en serin yaylaları birkaç saat arayla görülebilir.
+## Kısa bilgi
+{{sem}}
+Nüfus bin kişi, yüzölçümü bin km²’dir.[^stat-pop][^ut-regions] Semerkant, ülkenin en kalabalık vilayetidir.
+## Semerkant’ta mutlaka görülmesi gerekenler
+Şehir 2001’den beri UNESCO Dünya Mirası Listesi’ndedir. Üç ana bölümü vardır: Afrasiyab’daki arkeolojik alan, Timurlu dönemi şehri ve Rus dönemi yerleşimi.[^whc-samarkand]
+- **Registan:** Uluğ Bey, Şirdar ve Tilla Kari medreselerinin çevrelediği meydan
+- **Şah-ı Zinde:** çinileriyle ünlü türbeler dizisi
+- **Gur-i Emir:** Emir Timur’un türbesi
+- **Bibi Hanım Camisi** ve yanındaki Siyob Pazarı
+- **Uluğ Bey Rasathanesi** kalıntıları ve müzesi
+- **İmam Buhari külliyesi:** şehir dışındaki önemli ziyaret yeri
+Konigil köyünde dut kabuğundan kâğıt yapımı izlenebilir. Şehrin havalimanı ve hızlı tren istasyonu vardır, bu yüzden Taşkent’ten günübirlik bile gidilebilir; yine de en az bir gece kalmak gün batımında Registan’ı görmeyi sağlar.
+## Cizzak ve Zamin
+Cizzak, Taşkent ile Semerkant arasındaki geçiş bölgesidir. Zamin, ulusal turizm sitesinin “Özbekistan’ın İsviçresi” diye tanıttığı dağlık alandır: ardıç ormanları, temiz hava ve bir sağlık tesisi bulunur. Yazın bile gece serin olduğundan yanınıza kalın bir giysi alın.[^ut-zaa]
+Bölgenin kuzeyinde Aydarkul Gölü ve Kızılkum’un başlangıcı uzanır. Yurt kampları, deve gezileri ve balıkçılık burada yoğunlaşır.
+## Ekonomi
+Semerkant turizm, gıda, tekstil ve otomotiv parçası üretimiyle; Cizzak otomobil montajı, tekstil ve tarımla öne çıkar. Samsasının büyüklüğüyle ünlü Cizzak’ta mola vermek yolculuğun lezzetli tarafıdır. Hafta sonlarında dağ konaklamalarını önceden ayırtın.
+@en samarkand-and-jizzakh
+T: Samarkand and Jizzakh: From the Registan to Zaamin
+H: Samarkand and Jizzakh Regions
+D: What to see in Samarkand, from the Registan to Shah-i-Zinda, and Zaamin National Park in Jizzakh: history, nature and economy of two regions.
+S: Samarkand and Jizzakh
+L: Samarkand is known for its history and Jizzakh for its mountains. Combine the two neighbours in one trip and the country’s grandest architecture and its coolest highlands are only a few hours apart.
+## At a glance
+{{sem}}
+Population is in thousands and area in thousand km².[^stat-pop][^ut-regions] Samarkand is the most populous region in the country.
+## What not to miss in Samarkand
+The city has been on the UNESCO World Heritage List since 2001. It has three main parts: the archaeological site of Afrosiab, the Timurid city and the quarters of the Russian period.[^whc-samarkand]
+- **Registan:** a square framed by the Ulugh Beg, Sher-Dor and Tilla-Kari madrasahs
+- **Shah-i-Zinda:** a line of mausoleums famous for their tiles
+- **Gur-e-Amir:** the mausoleum of Amir Temur
+- **Bibi-Khanym Mosque** and the Siyob Bazaar next to it
+- **Ulugh Beg Observatory:** remains and museum
+- **Imam al-Bukhari complex:** an important place of pilgrimage outside the city
+In the village of Konigil you can watch paper being made from mulberry bark. Samarkand has an airport and a high-speed railway station, so even a day trip from Tashkent is possible, but one night at least lets you see the Registan at sunset.
+## Jizzakh and Zaamin
+Jizzakh lies between Tashkent and Samarkand. Zaamin, which the national tourism site calls the “Uzbek Switzerland”, is a mountain area with juniper forests, clean air and a health resort. Nights are cool even in summer, so bring something warm.[^ut-zaa]
+In the north of the region lie Lake Aydarkul and the edge of the Kyzylkum. Yurt camps, camel rides and fishing are found here.
+## Economy
+Samarkand stands out for tourism, food, textiles and vehicle parts, and Jizzakh for car assembly, textiles and farming. A stop in Jizzakh, famous for its huge samsa, is the tasty part of the journey.
+@ru samarkand-i-dzhizak
+T: Самарканд и Джизак: от Регистана до гор Заамина
+H: Самаркандская и Джизакская области
+D: Что посмотреть в Самарканде, от Регистана до Шахи-Зинды, и национальный парк Заамин в Джизаке: история, природа и экономика областей.
+S: Самарканд и Джизак
+L: Самарканд известен историей, Джизак — горами. Если объединить двух соседей в одной поездке, самая величественная архитектура страны и её прохладные высокогорья окажутся в нескольких часах друг от друга.
+## Коротко
+{{sem}}
+Население — в тысячах человек, площадь — в тысячах км².[^stat-pop][^ut-regions] Самаркандская область — самая населённая в стране.
+## Что обязательно увидеть в Самарканде
+С 2001 года город входит в список Всемирного наследия ЮНЕСКО. В нём три части: археологический Афрасиаб, темуридский город и кварталы русского периода.[^whc-samarkand]
+- **Регистан:** площадь между медресе Улугбека, Шердор и Тилля-Кари
+- **Шахи-Зинда:** ряд мавзолеев, знаменитых изразцами
+- **Гур-Эмир:** усыпальница Амира Темура
+- **Мечеть Биби-Ханым** и соседний Сиабский базар
+- **Обсерватория Улугбека:** остатки и музей
+- **Комплекс Имама аль-Бухари:** важное место паломничества за городом
+В селении Конигил можно увидеть, как делают бумагу из коры тутовника. В Самарканде есть аэропорт и станция скоростного поезда, поэтому возможна и однодневная поездка из Ташкента, но хотя бы одна ночь позволит увидеть Регистан на закате.
+## Джизак и Заамин
+Джизакская область лежит между Ташкентом и Самаркандом. Заамин, который национальный туристический портал называет «узбекской Швейцарией», — горный край с арчовыми лесами, чистым воздухом и санаторием. Ночи прохладны даже летом, возьмите тёплую одежду.[^ut-zaa]
+На севере области — озеро Айдаркуль и край Кызылкума с юртовыми лагерями, прогулками на верблюдах и рыбалкой.
+## Экономика
+Самарканд выделяется туризмом, пищевой и текстильной отраслью, производством автокомпонентов, Джизак — сборкой автомобилей, текстилем и сельским хозяйством. Остановка в Джизаке ради огромной самсы — самая вкусная часть пути.
+@uz samarqand-va-jizzax
+T: Samarqand va Jizzax: Registondan Zomin tog‘larigacha
+H: Samarqand va Jizzax viloyatlari
+D: Samarqandda Registon va Shohi Zinda, Jizzaxda Zomin milliy bog‘i: ikki qo‘shni viloyatning tarixi, tabiati, iqtisodiyoti va yo‘li.
+S: Samarqand va Jizzax
+L: Samarqand tarixi bilan, Jizzax tog‘lari bilan mashhur. Ikki qo‘shni viloyatni bir safarda birlashtirsangiz, yurtning eng ulug‘vor me’morchiligi va eng salqin yaylovlari bir necha soatlik yo‘lda bo‘ladi.
+## Qisqacha
+{{sem}}
+Aholi ming kishida, maydon ming km² da.[^stat-pop][^ut-regions] Samarqand — mamlakatdagi aholisi eng ko‘p viloyat.
+## Samarqandda albatta ko‘rish kerak
+Shahar 2001-yildan YuNESKO Butunjahon merosi ro‘yxatida. U uch qismdan iborat: Afrosiyob arxeologik hududi, temuriylar shahri va rus davri mahallalari.[^whc-samarkand]
+- **Registon:** Ulug‘bek, Sherdor va Tillakori madrasalari o‘ragan maydon
+- **Shohi Zinda:** koshinlari bilan mashhur maqbaralar qatori
+- **Go‘ri Amir:** Amir Temur maqbarasi
+- **Bibixonim masjidi** va yonidagi Siyob bozori
+- **Ulug‘bek rasadxonasi** qoldiqlari va muzeyi
+- **Imom Buxoriy majmuasi:** shahar tashqarisidagi muhim ziyoratgoh
+Konigil qishlog‘ida tut po‘stlog‘idan qog‘oz tayyorlashni ko‘rish mumkin. Shaharda aeroport va tezyurar poyezd bekati bor, Toshkentdan bir kunga borib kelsa ham bo‘ladi; ammo bir kecha qolsangiz, Registonni quyosh botishida ko‘rasiz.
+## Jizzax va Zomin
+Jizzax Toshkent bilan Samarqand oralig‘ida joylashgan. Milliy turizm portali “O‘zbek Shveysariyasi” deb ataydigan Zomin archazorlari, toza havosi va sanatoriysi bor tog‘li o‘lka. Yozda ham kechasi salqin, issiqroq kiyim oling.[^ut-zaa]
+Viloyat shimolida Aydarko‘l va Qizilqum boshlanadi. O‘tov lagerlari, tuyada sayr va baliq ovi shu yerda.
+## Iqtisodiyot
+Samarqand turizm, oziq-ovqat, to‘qimachilik va avtomobil qismlari bilan, Jizzax avtomobil yig‘ish, to‘qimachilik va dehqonchilik bilan ajralib turadi. Ulkan somsasi bilan nom qozongan Jizzaxda to‘xtab o‘tish — yo‘lning eng mazali qismi. Dam olish kunlari tog‘dagi mehmonxonalar tez band bo‘ladi, shuning uchun joyni oldindan buyurtma qiling va yo‘l holatini tekshiring.
