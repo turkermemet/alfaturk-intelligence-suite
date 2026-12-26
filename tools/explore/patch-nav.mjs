@@ -11,7 +11,19 @@ const bp = (s, l, rm) => { const [a, b, x, y] = rm ? [BP, BP0, V1, V0] : [BP0, B
   return s.replace(`data-navbp="${a}"`, `data-navbp="${b}"`).replace(`home-v3-nav.css?v=${x}" media="(min-width:${a}px)"`, `home-v3-nav.css?v=${y}" media="(min-width:${b}px)"`); };
 // 26.12.2026: Ticaret Heyetleri ve Ulkeler ust menuden kalkti; eski sablon gelse de geri donmez
 const KALKAN = (l) => new RegExp(`<li(?: class="[^"]*")?><a href="/${l}/(?:missions|markets)/"[^>]*>[^<]*</a>(?:</li>|(?:<button[\\s\\S]*?</button>)?<ul class="(?:submenu|hx-sub)"[\\s\\S]*?</ul></li>)`, 'g');
-const sade = (s, l) => s.replace(/<header[\s\S]*?<\/header>/, (h) => h.replace(KALKAN(l), ''));
+// 26.12.2026: Partner Agi acilir alt menu; maddeler Partner Agi sayfasindaki kategorilerle ayni (#kod o kategoriyi suzer)
+const PKOD = ['log', 'cus', 'leg', 'hot', 'tra', 'int', 'sup', 'rep', 'med', 'tec'];
+export const PARTNER = {
+  tr: ['Partner Ağı', 'Partner Ağı alt menüsü', 'Lojistik', 'Gümrük', 'Hukuk ve Mali İşler', 'Otel ve Konaklama', 'Ulaşım', 'Tercümanlık ve Rehberlik', 'Tedarikçiler', 'Ticari Temsilciler', 'Medya ve İletişim', 'Teknoloji ve Yazılım'],
+  en: ['Partner Network', 'Partner Network submenu', 'Logistics', 'Customs', 'Legal &amp; Finance', 'Hotels &amp; Accommodation', 'Transport', 'Interpreting &amp; Guiding', 'Suppliers', 'Commercial Representatives', 'Media &amp; Communications', 'Technology &amp; Software'],
+  ru: ['Партнёрская сеть', 'Подменю: Партнёрская сеть', 'Логистика', 'Таможня', 'Право и финансы', 'Отели и размещение', 'Транспорт', 'Переводчики и гиды', 'Поставщики', 'Торговые представители', 'Медиа и коммуникации', 'Технологии и ПО'],
+  uz: ['Hamkorlar tarmog‘i', 'Hamkorlar tarmog‘i: ichki menyu', 'Logistika', 'Bojxona', 'Huquq va moliya', 'Mehmonxona va joylashtirish', 'Transport', 'Tarjimonlik va yo‘lboshchilik', 'Yetkazib beruvchilar', 'Savdo vakillari', 'Media va kommunikatsiya', 'Texnologiya va dasturiy ta’minot'],
+};
+const partnerLi = (l) => PKOD.map((k, i) => `<li><a href="/${l}/partners/#${k}">${PARTNER[l][i + 2]}</a></li>`).join('');
+export const partner = (h, l) => h.replace(new RegExp(`<li><a href="/${l}/partners/"( aria-current="page")?>[^<]*</a></li>`), (_, c = '') => h.includes('hx-nav')
+  ? `<li class="hx-has"><a href="/${l}/partners/">${PARTNER[l][0]}</a><button type="button" class="hx-subbtn" aria-expanded="false" aria-controls="hx-sub-partners" aria-label="${PARTNER[l][1]}"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2"/></svg></button><ul class="hx-sub" id="hx-sub-partners">${partnerLi(l)}</ul></li>`
+  : `<li class="has-sub"><a href="/${l}/partners/"${c} aria-haspopup="true" aria-expanded="false">${PARTNER[l][0]}</a><ul class="submenu">${partnerLi(l)}</ul></li>`);
+export const sade = (s, l) => s.replace(/<header[\s\S]*?<\/header>/, (h) => partner(h.replace(KALKAN(l), ''), l));
 const RX = /<li class="has-sub sub-explore">.*?<\/ul><\/li>|<li class="hx-has"><a href="[^"]*">[^<]*<\/a><button[^>]*aria-controls="hx-sub-explore".*?<\/ul><\/li>/s;
 export function patch(s, l, remove = false) {
   s = s.replace(RX, ''); if (remove) return bp(s, l, true); s = sade(s, l);
