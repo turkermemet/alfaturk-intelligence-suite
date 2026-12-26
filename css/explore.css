@@ -30,4 +30,9 @@ body.l3 main.xp-dar .phero h1{margin:0;max-width:none;font-size:clamp(1.5rem,2.8
 .article .xp-kaynak ol{margin:0;padding-left:1.6em}
 .article .xp-kaynak li{margin:0;break-inside:avoid}
 .article .xp-kaynak .note{margin:.4rem 0 0;font-size:inherit}
+.xp-gizli{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.xp-dar .xp-ara{margin-bottom:1.2rem}
+.l3 .xp-dar .xp-ara .muted:empty{margin:0;min-height:0}
+.article .xp-b .table-wrap{margin-top:0}
+.article .xp-b table{margin-top:7px}
 @media(min-width:761px){.article .xp-iki{columns:2;column-gap:3rem}.article .xp-kaynak{font-size:8px}.article .xp-kaynak ol{columns:2;column-gap:3rem}}
