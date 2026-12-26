@@ -1,0 +1,309 @@
+#k02-06
+checked: 2026-12-25
+rel: k02-05, k03-08, k07-03
+@tr bilim-insanlari-ve-medeniyet-mirasi
+T: Özbekistan’ın Yetiştirdiği Bilginler: Harezmî, Biruni, İbn Sina
+H: Bilim İnsanları ve Özbekistan’ın Medeniyet Mirası
+D: Harezmî, Biruni, İbn Sina ve Uluğ Bey bugünkü Özbekistan topraklarında doğdu ya da çalıştı. Kim hangi alana ne kattı? Kaynaklı özet.
+S: Bilim İnsanları
+L: “Algoritma” sözcüğü, Harezmli bir matematikçinin adından gelir. Bugünkü Özbekistan toprakları 9. ile 15. yüzyıllar arasında matematikten tıbba, astronomiden hadise pek çok alanda iz bırakan bilginler yetiştirdi.
+## Dört büyük ad
+| Bilgin | Yaşadığı dönem | Alanı | Bölgeyle bağı |
+| Harezmî | yaklaşık 780–850 | Matematik, astronomi | Adı Harezm’e işaret eder; Bağdat’ta çalıştı |
+| Biruni | 973–1048 | Astronomi, coğrafya, tarih | Harezm’de, Kas yakınında doğdu |
+| İbn Sina | 980–1037 | Tıp, felsefe | Buhara yakınındaki Afşana’da doğdu |
+| Uluğ Bey | 1394–1449 | Astronomi | Semerkant’ta hüküm sürdü ve rasathane kurdu |
+### Harezmî
+Bağdat’taki Beytülhikme’de çalıştı. Cebir sözcüğü, onun “Hisab el-cebr ve’l-mukabele” adlı eserinden gelir.[^mac-khw] Doğum yeri kesin bilinmez; adı ailesinin Harezmli olduğunu gösterir.
+### Biruni
+Aral Gölü’ne komşu Harezm’de doğdu.[^mac-bir] Dünya’nın yarıçapını ölçmek için geliştirdiği yöntem ve Hindistan üzerine yazdığı eser en bilinen çalışmalarındandır.
+### İbn Sina
+980’de Buhara yakınındaki Afşana köyünde doğdu.[^pmc-ibn] “Tıp Kanunu” Avrupa üniversitelerinde yüzyıllarca ders kitabı olarak okutuldu.
+### Uluğ Bey
+Rasathanesinde binden çok yıldızın konumu yeniden ölçülüp düzeltildi.[^mcg-ulu] Gözlemevinin kalıntıları 1908’de bulundu, bugün müze olarak gezilir. Yer altında kalan dev sekstantın yayı, ölçümlerin ne kadar büyük bir aletle yapıldığını gösterir.
+## Dinî ilimler
+Hadis derlemesiyle tanınan İmam Buhari Buhara’da, Tirmizî Tirmiz’de doğdu. Kelam bilgini Matüridî Semerkantlıydı; tasavvuf tarihinde önemli yeri olan Bahaeddin Nakşibend Buhara yakınında yaşadı. Bu adlar, ülkedeki ziyaret turizminin de omurgasını oluşturur.
+## Kime ait bir miras
+Bu bilginler Arapça ve Farsça yazdı, farklı hanedanların himayesinde çalıştı ve İran, Tacikistan, Arap ülkeleri ile Türk dünyasında da ortak miras sayılır. “Özbek bilgini” demek yerine “bugünkü Özbekistan topraklarında doğdu” demek daha doğrudur.
+@en scholars-and-heritage-of-civilisation
+T: Scholars from Uzbekistan’s Lands: Al-Khwarizmi to Ulugh Beg
+H: Scholars and the Heritage of Civilisation in Uzbekistan
+D: Al-Khwarizmi, al-Biruni, Ibn Sina and Ulugh Beg were born or worked in the lands of today’s Uzbekistan. What each contributed, with sources.
+S: Scholars and Heritage
+L: The word “algorithm” comes from the name of a mathematician from Khorezm. Between the 9th and 15th centuries, the lands of today’s Uzbekistan produced scholars who left their mark on fields from mathematics and medicine to astronomy and hadith.
+## Four major names
+| Scholar | Lifetime | Field | Link with the region |
+| Al-Khwarizmi | about 780–850 | Mathematics, astronomy | His name points to Khorezm; worked in Baghdad |
+| Al-Biruni | 973–1048 | Astronomy, geography, history | Born in Khorezm, near Kath |
+| Ibn Sina (Avicenna) | 980–1037 | Medicine, philosophy | Born in Afshana near Bukhara |
+| Ulugh Beg | 1394–1449 | Astronomy | Ruled Samarkand and built its observatory |
+### Al-Khwarizmi
+He worked at the House of Wisdom in Baghdad. The word “algebra” comes from his treatise “Hisab al-jabr w’al-muqabala”.[^mac-khw] His exact birthplace is unknown; his name indicates that the family came from Khorezm.
+### Al-Biruni
+He was born in Khorezm, next to the Aral Sea.[^mac-bir] His method for measuring the radius of the Earth and his book on India are among his best-known achievements.
+### Ibn Sina
+He was born in 980 in the village of Afshana near Bukhara.[^pmc-ibn] His “Canon of Medicine” was used as a textbook in European universities for centuries.
+### Ulugh Beg
+At his observatory the positions of more than a thousand stars were measured again and corrected.[^mcg-ulu] Remains of the observatory were found in 1908 and can be visited today as a museum. The surviving underground arc of the giant sextant shows the scale of the instrument.
+## Religious scholarship
+Imam al-Bukhari, known for his collection of hadith, was born in Bukhara and al-Tirmidhi in Termez. The theologian al-Maturidi came from Samarkand, and Bahauddin Naqshband, a key figure in Sufism, lived near Bukhara. These names are also the backbone of pilgrimage tourism in the country.
+## Whose heritage is it
+These scholars wrote in Arabic and Persian, worked under different dynasties and are also claimed as shared heritage in Iran, Tajikistan, Arab countries and the Turkic world. It is more accurate to say “born in the lands of today’s Uzbekistan” than “Uzbek scholar”.
+@ru uchenye-i-nasledie-tsivilizatsii
+T: Учёные земель Узбекистана: Хорезми, Беруни, Ибн Сина
+H: Учёные и цивилизационное наследие Узбекистана
+D: Аль-Хорезми, Беруни, Ибн Сина и Улугбек родились или работали на землях нынешнего Узбекистана. Что каждый из них дал науке.
+S: Учёные и наследие
+L: Слово «алгоритм» происходит от имени математика из Хорезма. С IX по XV век земли нынешнего Узбекистана дали миру учёных, оставивших след в самых разных областях — от математики и медицины до астрономии и хадисоведения.
+## Четыре великих имени
+| Учёный | Годы жизни | Область | Связь с регионом |
+| Аль-Хорезми | около 780–850 | Математика, астрономия | Имя указывает на Хорезм; работал в Багдаде |
+| Беруни | 973–1048 | Астрономия, география, история | Родился в Хорезме, близ Кята |
+| Ибн Сина (Авиценна) | 980–1037 | Медицина, философия | Родился в Афшане под Бухарой |
+| Улугбек | 1394–1449 | Астрономия | Правил Самаркандом, построил обсерваторию |
+### Аль-Хорезми
+Он работал в багдадском «Доме мудрости». Слово «алгебра» происходит от названия его труда «Хисаб аль-джабр ва-ль-мукабала».[^mac-khw] Точное место рождения неизвестно, но имя говорит о том, что семья была родом из Хорезма.
+### Беруни
+Родился в Хорезме, у Аральского моря.[^mac-bir] Среди самых известных его достижений — способ измерения радиуса Земли и книга об Индии.
+### Ибн Сина
+Родился в 980 году в селении Афшана близ Бухары.[^pmc-ibn] Его «Канон врачебной науки» веками служил учебником в университетах Европы.
+### Улугбек
+В его обсерватории заново измерили и уточнили положение более тысячи звёзд.[^mcg-ulu] Остатки обсерватории нашли в 1908 году, сегодня там музей. Уцелевшая подземная дуга гигантского секстанта показывает размах инструмента.
+## Религиозные науки
+Имам аль-Бухари, составитель сборника хадисов, родился в Бухаре, ат-Тирмизи — в Термезе. Богослов аль-Матуриди был родом из Самарканда, а Бахауддин Накшбанд, ключевая фигура суфизма, жил под Бухарой. С этими именами связана и основа паломнического туризма в стране.
+## Чьё это наследие
+Эти учёные писали по-арабски и по-персидски, работали при разных династиях, и их считают общим наследием также в Иране, Таджикистане, арабских странах и тюркском мире. Точнее говорить не «узбекский учёный», а «родился на землях нынешнего Узбекистана».
+@uz allomalar-va-sivilizatsiya-merosi
+T: O‘zbekiston zaminidan chiqqan allomalar: Xorazmiy, Beruniy
+H: Allomalar va O‘zbekistonning sivilizatsiya merosi
+D: Al-Xorazmiy, Beruniy, Ibn Sino va Ulug‘bek hozirgi O‘zbekiston zaminida tug‘ilgan yoki ishlagan. Kim ilm-fanga nima bergan?
+S: Allomalar va meros
+L: “Algoritm” so‘zi xorazmlik matematik nomidan kelib chiqqan. IX–XV asrlarda hozirgi O‘zbekiston zamini matematika va tibbiyotdan astronomiya va hadis ilmigacha ko‘plab sohalarda iz qoldirgan olimlarni yetishtirgan.
+## To‘rt buyuk nom
+| Alloma | Yashagan davri | Sohasi | O‘lka bilan bog‘liqligi |
+| Al-Xorazmiy | taxminan 780–850 | Matematika, astronomiya | Nomi Xorazmga ishora qiladi; Bag‘dodda ishlagan |
+| Beruniy | 973–1048 | Astronomiya, geografiya, tarix | Xorazmda, Kot yaqinida tug‘ilgan |
+| Ibn Sino | 980–1037 | Tibbiyot, falsafa | Buxoro yaqinidagi Afshonada tug‘ilgan |
+| Ulug‘bek | 1394–1449 | Astronomiya | Samarqandda hukm surgan, rasadxona qurdirgan |
+### Al-Xorazmiy
+U Bag‘doddagi “Bayt ul-hikma”da ishlagan. “Algebra” so‘zi uning “Hisob al-jabr val-muqobala” asari nomidan olingan.[^mac-khw] Tug‘ilgan joyi aniq ma’lum emas, nomi esa oilasi xorazmlik bo‘lganini ko‘rsatadi.
+### Beruniy
+Orol dengiziga tutash Xorazmda tug‘ilgan.[^mac-bir] Yer radiusini o‘lchash usuli va Hindiston haqidagi kitobi uning eng mashhur ishlaridandir.
+### Ibn Sino
+980-yilda Buxoro yaqinidagi Afshona qishlog‘ida tug‘ilgan.[^pmc-ibn] Uning “Tib qonunlari” asari Yevropa universitetlarida asrlar davomida darslik bo‘lgan.
+### Ulug‘bek
+Rasadxonasida mingdan ortiq yulduzning o‘rni qayta o‘lchanib, tuzatilgan.[^mcg-ulu] Rasadxona qoldiqlari 1908-yilda topilgan, bugun u yerda muzey ishlaydi. Yer ostida saqlangan ulkan sekstant yoyi asbobning ko‘lamini ko‘rsatadi.
+## Diniy ilmlar
+Hadislar to‘plami bilan mashhur Imom Buxoriy Buxoroda, Imom Termiziy Termizda tug‘ilgan. Kalom olimi Imom Moturidiy samarqandlik edi, tasavvuf tarixida muhim o‘rin tutgan Bahouddin Naqshband Buxoro yaqinida yashagan. Bu nomlar mamlakatdagi ziyorat turizmining ham asosini tashkil etadi.
+## Bu kimning merosi
+Bu allomalar arab va fors tillarida yozgan, turli sulolalar homiyligida ishlagan; ularni Eron, Tojikiston, arab mamlakatlari va turkiy dunyoda ham mushtarak meros deb biladi. “O‘zbek olimi” deyishdan ko‘ra “hozirgi O‘zbekiston zaminida tug‘ilgan” deyish aniqroq.
+#k02-07
+checked: 2026-12-25
+rel: k11-01, k12-01, k01-05
+@tr yakin-donem-tarihi-ve-bagimsizlik
+T: Özbekistan’ın Yakın Tarihi: Sovyet Dönemi ve Bağımsızlık
+H: Özbekistan’ın Yakın Dönem Tarihi ve Bağımsızlığı
+D: 1924’te kurulan cumhuriyetten 1991 bağımsızlığına ve 2023 Anayasası’na Özbekistan’ın yakın tarihi; önemli tarihler ve dönüm noktaları.
+S: Yakın Tarih ve Bağımsızlık
+L: Özbekistan adını taşıyan ilk devlet yapısı 1924’te Sovyetler Birliği içinde kuruldu. Ülke 1991’de bağımsız oldu. Bugünkü sınırlar, şehirler ve kurumlar büyük ölçüde bu iki tarih arasında şekillendi.
+## Dönüm noktaları
+| Tarih | Olay |
+| 27 Ekim 1924 | Özbek Sovyet Sosyalist Cumhuriyeti’nin kurulması |
+| 1930 | Başkentin Semerkant’tan Taşkent’e taşınması |
+| 1936 | Karakalpakistan’ın cumhuriyete bağlanması |
+| 26 Nisan 1966 | Taşkent depremi |
+| 31 Ağustos 1991 | Bağımsızlığın ilanı |
+| 29 Aralık 1991 | İlk cumhurbaşkanlığı seçimi [^wiki-uz] |
+| 8 Aralık 1992 | İlk Anayasa’nın kabulü |
+| 30 Nisan 2023 | Anayasa’nın yeni metninin referandumla onayı |
+Bağımsızlık yasası ve 2023 Anayasası için resmî mevzuat veri tabanı esas alınmıştır.[^lex-ind][^lex-const]
+## Sovyet yılları
+Bu dönemde okuryazarlık, sanayi ve kentleşme hızla arttı. Aynı zamanda ekonomi büyük ölçüde pamuğa bağlandı; aşırı sulama Aral Gölü’nün küçülmesine yol açtı. 1930’ların siyasi baskısında birçok aydın hayatını kaybetti. İkinci Dünya Savaşı sırasında cepheden uzak olan Özbekistan’a fabrikalar ve çok sayıda sivil taşındı.
+1966 depremi Taşkent’in eski dokusunun büyük bölümünü yıktı. Yeniden kurulan şehir merkezindeki on modernist yapı, 2026’da UNESCO Dünya Mirası Listesi’ne girdi.[^whc-tash]
+## Bağımsızlık
+Yüksek Konsey 31 Ağustos 1991’de bağımsızlığı ilan etti, 1 Eylül Bağımsızlık Günü olarak belirlendi.[^lex-ind][^wiki-uz] Türkiye, Özbekistan’ı 16 Aralık 1991’de tanıyan ilk ülke oldu.[^mfa-siy] İlk cumhurbaşkanı İslam Kerimov 2016’daki ölümüne kadar görevde kaldı; yerine Şevket Mirziyoyev geldi.
+## 2016’dan sonra
+Yeni dönemde döviz piyasası serbestleşti, vize kuralları gevşedi ve komşularla sınır geçişleri açıldı. Bu adımlar turizmin ve bölgesel ticaretin önünü açtı. 2023’te kabul edilen Anayasa cumhurbaşkanının görev süresini yedi yıl olarak düzenler ve ülkeyi sosyal devlet diye tanımlar.[^lex-const] Bugünkü kurumlar için [devlet yapısı](k11-01) sayfasına geçebilirsiniz.
+@en modern-history-and-independence
+T: Modern History of Uzbekistan: Soviet Era and Independence
+H: Modern History and Independence of Uzbekistan
+D: The modern history of Uzbekistan from the republic founded in 1924 to independence in 1991 and the 2023 Constitution, with key dates explained.
+S: Modern History and Independence
+L: The first state entity to carry the name Uzbekistan was created within the Soviet Union in 1924, and the country became independent in 1991. Today’s borders, cities and institutions took shape largely between those two dates.
+## Turning points
+| Date | Event |
+| 27 October 1924 | Uzbek Soviet Socialist Republic created |
+| 1930 | Capital moved from Samarkand to Tashkent |
+| 1936 | Karakalpakstan attached to the republic |
+| 26 April 1966 | Tashkent earthquake |
+| 31 August 1991 | Declaration of independence |
+| 29 December 1991 | First presidential election [^wiki-uz] |
+| 8 December 1992 | First Constitution adopted |
+| 30 April 2023 | New text of the Constitution approved by referendum |
+The independence law and the 2023 Constitution are cited from the official legislation database.[^lex-ind][^lex-const]
+## The Soviet years
+Literacy, industry and urbanisation grew quickly in this period. The economy also became heavily dependent on cotton, and excessive irrigation led to the shrinking of the Aral Sea. Many intellectuals died in the political repression of the 1930s. During the Second World War, factories and large numbers of civilians were evacuated to Uzbekistan, far from the front.
+The 1966 earthquake destroyed much of old Tashkent. Ten modernist buildings and ensembles from the rebuilt city entered the UNESCO World Heritage List in 2026.[^whc-tash]
+## Independence
+The Supreme Council declared independence on 31 August 1991, and 1 September was made Independence Day.[^lex-ind][^wiki-uz] Türkiye was the first country to recognise Uzbekistan, on 16 December 1991.[^mfa-siy] The first president, Islam Karimov, stayed in office until his death in 2016 and was succeeded by Shavkat Mirziyoyev.
+## Since 2016
+The new period brought a freer currency market, easier visa rules and open border crossings with neighbours. These steps opened the way for tourism and regional trade. The Constitution adopted in 2023 sets the president’s term at seven years and defines the country as a social state.[^lex-const] For today’s institutions, continue with [state structure](k11-01).
+@ru noveyshaya-istoriya-i-nezavisimost
+T: Новейшая история Узбекистана: советская эпоха, независимость
+H: Новейшая история и независимость Узбекистана
+D: Новейшая история Узбекистана: от республики 1924 года до независимости 1991 года и Конституции 2023 года. Главные даты и поворотные события.
+S: Новейшая история
+L: Первое государственное образование с названием «Узбекистан» возникло в составе СССР в 1924 году, а в 1991-м страна стала независимой. Нынешние границы, города и институты сложились в основном между этими двумя датами.
+## Поворотные события
+| Дата | Событие |
+| 27 октября 1924 г. | Образована Узбекская ССР |
+| 1930 г. | Столица перенесена из Самарканда в Ташкент |
+| 1936 г. | Каракалпакстан вошёл в состав республики |
+| 26 апреля 1966 г. | Ташкентское землетрясение |
+| 31 августа 1991 г. | Провозглашение независимости |
+| 29 декабря 1991 г. | Первые выборы президента [^wiki-uz] |
+| 8 декабря 1992 г. | Принята первая Конституция |
+| 30 апреля 2023 г. | Новая редакция Конституции одобрена на референдуме |
+Закон о независимости и Конституция 2023 года приведены по официальной базе законодательства.[^lex-ind][^lex-const]
+## Советские годы
+В это время быстро росли грамотность, промышленность и города. Одновременно экономика попала в зависимость от хлопка, а чрезмерное орошение привело к обмелению Арала. В репрессиях 1930-х годов погибли многие представители интеллигенции. Во время Второй мировой войны в Узбекистан, далёкий от фронта, эвакуировали заводы и множество мирных жителей.
+Землетрясение 1966 года разрушило значительную часть старого Ташкента. Десять модернистских зданий и ансамблей заново отстроенного города в 2026 году вошли в список Всемирного наследия ЮНЕСКО.[^whc-tash]
+## Независимость
+Верховный Совет провозгласил независимость 31 августа 1991 года, а 1 сентября объявили Днём независимости.[^lex-ind][^wiki-uz] Первой Узбекистан признала Турция — 16 декабря 1991 года.[^mfa-siy] Первый президент Ислам Каримов оставался на посту до своей смерти в 2016 году; его сменил Шавкат Мирзиёев.
+## После 2016 года
+В новый период валютный рынок стал свободнее, визовые правила — мягче, открылись переходы на границах с соседями. Эти шаги дали толчок туризму и региональной торговле. Конституция 2023 года устанавливает президентский срок в семь лет и определяет страну как социальное государство.[^lex-const] О современных институтах — на странице [«Устройство государства»](k11-01).
+@uz yaqin-tarix-va-mustaqillik
+T: O‘zbekistonning yaqin tarixi: sovet davri va mustaqillik
+H: O‘zbekistonning yaqin tarixi va mustaqilligi
+D: 1924-yilda tuzilgan respublikadan 1991-yilgi mustaqillik va 2023-yilgi Konstitutsiyagacha: O‘zbekiston yaqin tarixining muhim sanalari.
+S: Yaqin tarix va mustaqillik
+L: O‘zbekiston nomini olgan ilk davlat tuzilmasi 1924-yilda Sovet Ittifoqi tarkibida tashkil topdi, 1991-yilda esa mamlakat mustaqil bo‘ldi. Bugungi chegaralar, shaharlar va muassasalar asosan shu ikki sana oralig‘ida shakllangan.
+## Burilish nuqtalari
+| Sana | Voqea |
+| 1924-yil 27-oktabr | O‘zbekiston SSR tashkil etildi |
+| 1930-yil | Poytaxt Samarqanddan Toshkentga ko‘chirildi |
+| 1936-yil | Qoraqalpog‘iston respublika tarkibiga kiritildi |
+| 1966-yil 26-aprel | Toshkent zilzilasi |
+| 1991-yil 31-avgust | Mustaqillik e’lon qilindi |
+| 1991-yil 29-dekabr | Birinchi prezidentlik saylovi [^wiki-uz] |
+| 1992-yil 8-dekabr | Birinchi Konstitutsiya qabul qilindi |
+| 2023-yil 30-aprel | Konstitutsiyaning yangi tahriri referendumda ma’qullandi |
+Mustaqillik to‘g‘risidagi qonun va 2023-yilgi Konstitutsiya rasmiy qonunchilik bazasidan olingan.[^lex-ind][^lex-const]
+## Sovet yillari
+Bu davrda savodxonlik, sanoat va urbanizatsiya tez o‘sdi. Ayni paytda iqtisodiyot paxtaga qaram bo‘lib qoldi, haddan tashqari sug‘orish Orol dengizining qurishiga olib keldi. 1930-yillardagi qatag‘onlarda ko‘plab ziyolilar halok bo‘ldi. Ikkinchi jahon urushi yillarida frontdan uzoq O‘zbekistonga zavodlar va ko‘p sonli tinch aholi ko‘chirib keltirildi.
+1966-yilgi zilzila eski Toshkentning katta qismini vayron qildi. Qayta qurilgan shaharning o‘nta modernistik binosi va ansambli 2026-yilda YuNESKOning Butunjahon merosi ro‘yxatiga kirdi.[^whc-tash]
+## Mustaqillik
+Oliy Kengash 1991-yil 31-avgustda mustaqillikni e’lon qildi, 1-sentabr Mustaqillik kuni deb belgilandi.[^lex-ind][^wiki-uz] O‘zbekistonni birinchi bo‘lib 1991-yil 16-dekabrda Turkiya tan oldi.[^mfa-siy] Birinchi prezident Islom Karimov 2016-yilda vafot etgunicha lavozimda qoldi, undan keyin Shavkat Mirziyoyev keldi.
+## 2016-yildan keyin
+Yangi davrda valyuta bozori erkinlashdi, viza qoidalari yumshadi, qo‘shnilar bilan chegara o‘tkazish joylari ochildi. Bu qadamlar turizm va mintaqaviy savdoga keng yo‘l ochdi. 2023-yilda qabul qilingan Konstitutsiya prezidentlik muddatini yetti yil etib belgilaydi va mamlakatni ijtimoiy davlat deb ta’riflaydi.[^lex-const] Bugungi muassasalar haqida [davlat tuzilishi](k11-01) sahifasida o‘qing.
+#k02-08
+checked: 2026-12-25
+rel: k09-07, k02-05, k05-02
+@tr mimari-ve-tarihi-miras
+T: Özbekistan’ın Mimari Mirası: UNESCO Alanları ve Eserler
+H: Özbekistan’ın Mimari ve Tarihî Mirası
+D: Özbekistan’daki UNESCO Dünya Mirası alanları, Registan’dan İçankale’ye başlıca yapılar ve medrese, minare, eyvan gibi mimari terimler.
+S: Mimari ve Tarihî Miras
+L: Mavi kubbeler ülkenin en tanınan görüntüsüdür, ama Özbekistan’ın mimarisi bundan ibaret değildir. Kerpiç kaleler, ahşap direkli camiler ve Sovyet dönemi modernizmi de aynı mirasın parçasıdır.
+## UNESCO Dünya Mirası Listesi’ndeki alanlar
+| Alan | Yıl | Tür |
+| İçankale, Hive | 1990 | Kültürel |
+| Buhara Tarihî Merkezi | 1993 | Kültürel |
+| Şehrisebz Tarihî Merkezi | 2000 | Kültürel |
+| Semerkant, Kültürlerin Kavşağı | 2001 | Kültürel |
+| Batı Tien-Şan | 2016 | Doğal |
+| İpek Yolları: Zerefşan–Karakum Koridoru | 2023 | Kültürel |
+| Turan’ın Soğuk Kış Çölleri | 2023 | Doğal |
+| Taşkent Modernist Mimarisi | 2026 | Kültürel |
+UNESCO ülke sayfasında 8 alan ve 30 geçici liste kaydı bulunur.[^whc-uz] Listenin sınır aşan üç alanı (Batı Tien-Şan, Zerefşan–Karakum ve Turan çölleri) komşu ülkelerle ortaktır.
+## Yapıları okumak için kısa sözlük
+- **Medrese:** avlu çevresinde öğrenci odaları olan okul. Registan’daki üç yapı medresedir.
+- **Pişdak:** dev, kemerli giriş cephesi.
+- **Eyvan:** bir yanı açık, kemerli ya da direkli mekân. Hive evlerinde oymalı ahşap direklerle görülür.
+- **Banna’i:** tuğla ve çinilerin geometrik düzenle dizildiği cephe tekniği.
+- **Hauz:** şehir suyunu biriktiren havuz; Buhara’daki Lebi Havuz gibi.
+## Şehirlerin farklı karakterleri
+Semerkant, Timurlu ölçeğinin ve renginin şehridir. Buhara’da tek tek yapılardan çok, bozulmadan kalan şehir dokusu değer taşır; UNESCO onu Orta Asya’daki ortaçağ şehirlerinin en eksiksiz örneği sayar.[^whc-bukhara] Hive’de 26 hektarlık surlu iç şehirde 51 anıtsal yapı ve 250 ev bulunur; Cuma Camisi’nin iç mekânını 212 ahşap sütun taşır.[^whc-khiva]
+## Koruma sorunları
+UNESCO dosyaları Buhara’da tuzluluk ve yer altı suyunun, Hive’de termitlerin yapılara zarar verdiğini not eder.[^whc-bukhara][^whc-khiva] Yeni yapılaşma baskısı da tartışma konusudur. Ziyaretçinin katkısı basittir: duvarlara dokunmamak, kapalı alanlara girmemek ve yerel rehberle gezmek. Geziyi planlamak için [müzeler ve rotalar](k09-07) sayfası hazırlanmıştır.
+@en architecture-and-historical-heritage
+T: Architecture of Uzbekistan: UNESCO Sites and Key Monuments
+H: Architecture and Historical Heritage of Uzbekistan
+D: UNESCO World Heritage sites in Uzbekistan, key monuments from the Registan to Itchan Kala, and terms such as madrasah, iwan and pishtaq.
+S: Architecture and Heritage
+L: Blue domes are the best-known image of the country, but there is more to its architecture. Mud-brick fortresses, mosques on wooden columns and Soviet-era modernism all belong to the same heritage.
+## Sites on the UNESCO World Heritage List
+| Site | Year | Type |
+| Itchan Kala, Khiva | 1990 | Cultural |
+| Historic Centre of Bukhara | 1993 | Cultural |
+| Historic Centre of Shakhrisyabz | 2000 | Cultural |
+| Samarkand – Crossroad of Cultures | 2001 | Cultural |
+| Western Tien-Shan | 2016 | Natural |
+| Silk Roads: Zarafshan-Karakum Corridor | 2023 | Cultural |
+| Cold Winter Deserts of Turan | 2023 | Natural |
+| Tashkent Modernist Architecture | 2026 | Cultural |
+UNESCO’s country page shows 8 sites and 30 entries on the Tentative List.[^whc-uz] Three of the sites (Western Tien-Shan, Zarafshan-Karakum and the Turan deserts) are shared with neighbouring countries.
+## A short glossary for reading buildings
+- **Madrasah:** a school with student cells around a courtyard. All three buildings on the Registan are madrasahs.
+- **Pishtaq:** a monumental arched entrance façade.
+- **Iwan:** a space open on one side, vaulted or on columns. In Khiva houses it rests on carved wooden posts.
+- **Banna’i:** a façade technique in which bricks and tiles form geometric patterns.
+- **Hauz:** a pool that stored city water, such as Lyabi-Hauz in Bukhara.
+## The character of each city
+Samarkand is the city of Timurid scale and colour. In Bukhara the value lies less in single buildings than in the surviving urban fabric; UNESCO considers it the most complete example of a medieval Central Asian town.[^whc-bukhara] In Khiva, the walled inner town of 26 hectares holds 51 monumental structures and 250 dwellings, and 212 wooden columns support the interior of the Juma Mosque.[^whc-khiva]
+## Conservation challenges
+UNESCO files note damage from salinity and groundwater in Bukhara and from termites in Khiva.[^whc-bukhara][^whc-khiva] Pressure from new construction is also debated. What visitors can do is simple: do not touch the walls, stay out of closed areas and explore with a local guide. To plan a visit, see [museums and routes](k09-07).
+@ru arkhitektura-i-istoricheskoe-nasledie
+T: Архитектура Узбекистана: объекты ЮНЕСКО и памятники
+H: Архитектура и историческое наследие Узбекистана
+D: Объекты Всемирного наследия ЮНЕСКО в Узбекистане, главные памятники от Регистана до Ичан-Калы и словарь: медресе, айван, пештак.
+S: Архитектурное наследие
+L: Голубые купола — самый узнаваемый образ страны, но её архитектура этим не исчерпывается. Глинобитные крепости, мечети на деревянных колоннах и советский модернизм — части того же наследия.
+## Объекты в списке Всемирного наследия ЮНЕСКО
+| Объект | Год | Тип |
+| Ичан-Кала, Хива | 1990 | Культурный |
+| Исторический центр Бухары | 1993 | Культурный |
+| Исторический центр Шахрисабза | 2000 | Культурный |
+| Самарканд — перекрёсток культур | 2001 | Культурный |
+| Западный Тянь-Шань | 2016 | Природный |
+| Шёлковый путь: Зарафшан-Каракумский коридор | 2023 | Культурный |
+| Холодные зимние пустыни Турана | 2023 | Природный |
+| Модернистская архитектура Ташкента | 2026 | Культурный |
+На странице страны на сайте ЮНЕСКО указаны 8 объектов и 30 записей предварительного списка.[^whc-uz] Три объекта (Западный Тянь-Шань, Зарафшан-Каракумский коридор и пустыни Турана) — общие с соседними странами.
+## Короткий словарь
+- **Медресе:** школа с кельями учеников вокруг двора. Все три здания Регистана — медресе.
+- **Пештак:** монументальный арочный портал.
+- **Айван:** помещение, открытое с одной стороны, под сводом или на колоннах. В домах Хивы он стоит на резных деревянных столбах.
+- **Баннаи:** облицовка, в которой кирпич и изразцы складываются в геометрический узор.
+- **Хауз:** водоём для городской воды, например Ляби-Хауз в Бухаре.
+## Характер городов
+Самарканд — город темуридского размаха и цвета. В Бухаре ценны не столько отдельные здания, сколько сохранившаяся ткань города; ЮНЕСКО считает её самым цельным образцом средневекового города Средней Азии.[^whc-bukhara] В Хиве внутренний город за стенами занимает 26 га, в нём 51 монументальное сооружение и 250 жилых домов, а свод Джума-мечети держат 212 деревянных колонн.[^whc-khiva]
+## Проблемы сохранения
+Материалы ЮНЕСКО отмечают, что памятникам Бухары вредят засоление и грунтовые воды, а Хивы — термиты.[^whc-bukhara][^whc-khiva] Спорным остаётся и давление новой застройки. Помочь может каждый гость: не трогать стены, не заходить в закрытые зоны и ходить с местным гидом. Спланировать поездку поможет страница [«Музеи и маршруты»](k09-07).
+@uz memorchilik-va-tarixiy-meros
+T: O‘zbekiston me’morchiligi: YuNESKO obyektlari va obidalar
+H: O‘zbekistonning me’moriy va tarixiy merosi
+D: O‘zbekistondagi YuNESKO Butunjahon merosi obyektlari, Registondan Ichan qal’agacha asosiy obidalar hamda madrasa, ayvon, peshtoq atamalari.
+S: Me’moriy meros
+L: Moviy gumbazlar mamlakatning eng tanish manzarasi, ammo O‘zbekiston me’morchiligi shu bilan cheklanmaydi. Paxsa qal’alar, yog‘och ustunli masjidlar va sovet davri modernizmi ham shu merosning bir qismidir.
+## YuNESKO Butunjahon merosi ro‘yxatidagi obyektlar
+| Obyekt | Yil | Turi |
+| Ichan qal’a, Xiva | 1990 | Madaniy |
+| Buxoro tarixiy markazi | 1993 | Madaniy |
+| Shahrisabz tarixiy markazi | 2000 | Madaniy |
+| Samarqand — madaniyatlar chorrahasi | 2001 | Madaniy |
+| G‘arbiy Tyanshan | 2016 | Tabiiy |
+| Ipak yo‘llari: Zarafshon–Qoraqum yo‘lagi | 2023 | Madaniy |
+| Turonning sovuq qishli cho‘llari | 2023 | Tabiiy |
+| Toshkent modernistik me’morchiligi | 2026 | Madaniy |
+YuNESKOning mamlakat sahifasida 8 ta obyekt va dastlabki ro‘yxatdagi 30 ta yozuv ko‘rsatilgan.[^whc-uz] Uch obyekt (G‘arbiy Tyanshan, Zarafshon–Qoraqum va Turon cho‘llari) qo‘shni davlatlar bilan umumiy.
+## Obidalarni tushunish uchun qisqa lug‘at
+- **Madrasa:** hovli atrofida talabalar hujralari joylashgan o‘quv maskani. Registondagi uchala bino ham madrasa.
+- **Peshtoq:** ulkan ravoqli kirish old tomoni.
+- **Ayvon:** bir tomoni ochiq, ravoqli yoki ustunli joy. Xiva uylarida o‘ymakor yog‘och ustunlarga tayanadi.
+- **Banno’i:** g‘isht va koshinlar geometrik naqsh hosil qiladigan bezak usuli.
+- **Hovuz:** shahar suvi to‘planadigan joy, masalan Buxorodagi Labi Hovuz.
+## Shaharlarning o‘ziga xosligi
+Samarqand — temuriylar ko‘lami va ranglari shahri. Buxoroda alohida binolardan ko‘ra saqlanib qolgan shahar to‘qimasi qadrli; YuNESKO uni Markaziy Osiyo o‘rta asr shaharlarining eng butun namunasi deb biladi.[^whc-bukhara] Xivada 26 gektarlik devor bilan o‘ralgan ichki shaharda 51 ta monumental inshoot va 250 ta uy bor, Juma masjidining ichini 212 ta yog‘och ustun ko‘tarib turadi.[^whc-khiva]
+## Asrash muammolari
+YuNESKO hujjatlarida Buxoroda sho‘rlanish va yer osti suvlari, Xivada termitlar obidalarga zarar yetkazayotgani qayd etilgan.[^whc-bukhara][^whc-khiva] Yangi qurilishlar bosimi ham bahsli mavzu. Mehmonning hissasi oddiy: devorlarga tegmaslik, yopiq joylarga kirmaslik va mahalliy gid bilan yurish. Safarni rejalashtirish uchun [muzeylar va marshrutlar](k09-07) sahifasi bor.

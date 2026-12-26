@@ -1,0 +1,285 @@
+#k04-03
+checked: 2026-12-25
+rel: k04-02, k04-05, k04-08
+@tr manti-hanum-ve-buharda-yemekler
+T: Özbek Mantısı ve Hanum: Buharda Pişen Hamur Yemekleri
+H: Mantı, Hanum ve Buharda Pişen Yemekler
+D: Özbek mantısı Türk mantısından neden farklıdır, hanum nasıl sarılır, mantıkaskan nedir? Buharda pişen yemekler ve sunum önerileri.
+S: Mantı ve Hanum
+L: Türkiye’den gelen biri Özbekistan’da mantı istediğinde küçük bir sürprizle karşılaşır: tabağa onlarca minik parça değil, avuç içi büyüklüğünde, buharda pişmiş dört beş iri mantı gelir.
+## Türk mantısından farkı
+| Özellik | Özbek mantısı | Türk mantısı |
+| Boy | Avuç içi kadar | Çok küçük |
+| Pişirme | Buharda, katlı tencerede | Suda haşlama |
+| İç | Elle doğranmış et ve bol soğan | Kıyma |
+| Üstü | Katık, sirkeli soğan ya da domates sosu | Sarımsaklı yoğurt ve tereyağı |
+Buharda pişirme, **mantıkaskan** ya da kaskan denen çok katlı tencerede yapılır. Hamur suya değmediği için dağılmaz, etin suyu da içeride kalır.
+## Mantının içi
+Klasik mantıda koyun ya da sığır eti, soğan, kuyruk yağı ve kimyon vardır. Sonbaharda **kabaklı mantı** sevilir: tatlı bal kabağı biraz soğan ve karabiberle dengelenir. Patatesli ve otlu türler de yapılır. Etsiz istiyorsanız iç yağı kullanılıp kullanılmadığını ayrıca sorun.
+## Hanum: rulo hâlinde
+**Hanum**, geniş açılmış hamurun üstüne iç malzemenin yayılıp rulo yapılmasıyla hazırlanır, bütün hâlde buharda pişer ve dilimlenerek sunulur. En yaygını patatesli ve soğanlı olanıdır. Üstüne domates sosu ve dereotu gelir. Evde yapması mantıdan daha hızlı olduğu için gündelik sofranın yemeğidir. uzbekistan.travel, hanumu ve mantıyı ülkenin geleneksel hamur yemekleri arasında sayar.[^ut-food]
+## Küçük kardeş: çuçvara
+**Çuçvara**, Türk mantısına en yakın olanıdır: küçük, içi etli ve çoğunlukla et suyunda sunulur. Kaşkaderya mutfağının sevilenleri arasındadır.[^ut-kar] Kızartılmış türü domatesli sosla yenir.
+## Sipariş ve yeme önerileri
+Mantı genellikle tane ile satılır; dört ya da beş tane bir öğün için yeterlidir. Elle alıp bir ucundan ısırmak olağandır, böylece içindeki su tabağa akmaz. Hazırlanması zaman aldığından bazı lokantalar mantıyı yalnızca akşam saatlerinde ya da siparişle yapar.
+@en manti-khanum-and-steamed-dishes
+T: Uzbek Manti and Khanum: Steamed Dumplings and Rolls
+H: Manti, Khanum and Steamed Dishes of Uzbekistan
+D: How do Uzbek manti differ from Turkish ones, how is khanum rolled and what is a mantiqasqon? A guide to steamed dishes and how to eat them.
+S: Manti and Khanum
+L: Anyone who orders manti in Uzbekistan expecting tiny dumplings is in for a surprise. The plate holds four or five large ones, each about the size of a palm and cooked by steam.
+## How they differ from Turkish manti
+| Feature | Uzbek manti | Turkish manti |
+| Size | About the size of a palm | Very small |
+| Cooking | Steamed in a tiered pot | Boiled in water |
+| Filling | Hand-chopped meat with plenty of onion | Minced meat |
+| Topping | Yoghurt, vinegared onion or tomato sauce | Garlic yoghurt and butter |
+Steaming is done in a tiered pot called **mantiqasqon**. Because the dough never touches water it does not fall apart, and the juices of the meat stay inside.
+## What goes inside
+Classic manti contain lamb or beef, onion, tail fat and cumin. In autumn **pumpkin manti** are popular, with sweet pumpkin balanced by a little onion and black pepper. There are potato and herb versions too. If you want a meat-free dish, ask separately whether animal fat has been used.
+## Khanum: the rolled version
+For **khanum** the filling is spread over a wide sheet of dough, which is rolled up, steamed whole and served in slices. The most common filling is potato with onion, topped with tomato sauce and dill. It is quicker to make at home than manti, so it belongs to the everyday table. The national tourism site lists both khanum and manti among the country’s traditional dough dishes.[^ut-food]
+## The smaller relative: chuchvara
+**Chuchvara** are the closest to Turkish manti: small, filled with meat and mostly served in broth. They are among the favourites of Kashkadarya cooking.[^ut-kar] A fried version comes with tomato sauce.
+## Ordering and eating
+Manti are usually sold by the piece, and four or five make a meal. It is normal to pick one up by hand and bite from one end, so that the juice does not run onto the plate. Since they take time to prepare, some restaurants make manti only in the evening or to order.
+@ru manty-khanum-i-blyuda-na-paru
+T: Узбекские манты и ханум: блюда из теста на пару
+H: Манты, ханум и блюда на пару в Узбекистане
+D: Чем узбекские манты отличаются от турецких, как сворачивают ханум и что такое мантыкаскан? Гид по блюдам на пару и их подаче.
+S: Манты и ханум
+L: Тот, кто заказывает в Узбекистане манты и ждёт крошечных пельменей, удивится: на тарелке окажется четыре-пять крупных, с ладонь, приготовленных на пару.
+## Отличие от турецких манты
+| Признак | Узбекские манты | Турецкие манты |
+| Размер | Примерно с ладонь | Очень маленькие |
+| Способ | На пару в многоярусной кастрюле | Варка в воде |
+| Начинка | Рубленое мясо и много лука | Фарш |
+| Подача | Катык, лук в уксусе или томатный соус | Йогурт с чесноком и масло |
+Готовят их в многоярусной кастрюле — **мантыкаскане**. Тесто не касается воды, поэтому не разваривается, а мясной сок остаётся внутри.
+## Что внутри
+В классических мантах — баранина или говядина, лук, курдючный жир и зира. Осенью любят **манты с тыквой**: сладость уравновешивают луком и чёрным перцем. Бывают с картофелем и зеленью. Если нужно блюдо без мяса, отдельно спросите, не добавлен ли животный жир.
+## Ханум — рулет
+Для **ханума** начинку распределяют по большому пласту теста, сворачивают рулетом, готовят на пару целиком и режут на порции. Чаще всего внутри картофель с луком, сверху — томатный соус и укроп. Дома его сделать быстрее, чем манты, поэтому это блюдо на каждый день. Национальный туристический портал называет ханум и манты среди традиционных блюд из теста.[^ut-food]
+## Младший родственник — чучвара
+**Чучвара** ближе всего к турецким манты: маленькая, с мясом, чаще в бульоне. Её особенно любят в Кашкадарье.[^ut-kar] Жареную подают с томатным соусом.
+## Как заказать и есть
+Манты обычно продают поштучно, четырёх-пяти хватает на обед. Их принято брать рукой и надкусывать с края, чтобы сок не вытек на тарелку. Готовятся они долго, поэтому в некоторых заведениях манты есть только вечером или под заказ.
+@uz manti-xonim-va-bugda-pishgan-taomlar
+T: O‘zbek mantisi va xonim: bug‘da pishadigan xamirli taomlar
+H: Manti, xonim va bug‘da pishadigan taomlar
+D: O‘zbek mantisi turk mantisidan nimasi bilan farq qiladi, xonim qanday o‘raladi, mantiqasqon nima? Bug‘da pishadigan taomlar qo‘llanmasi.
+S: Manti va xonim
+L: Turkiyadan kelgan mehmon O‘zbekistonda manti buyursa, biroz hayron qoladi: likopchada o‘nlab mayda bo‘lak emas, kaftdek keladigan, bug‘da pishgan to‘rt-beshta yirik manti turadi.
+## Turk mantisidan farqi
+| Belgisi | O‘zbek mantisi | Turk mantisi |
+| Kattaligi | Kaftdek | Juda mayda |
+| Pishirish | Bug‘da, qavatli qozonda | Suvda qaynatib |
+| Qiymasi | Qo‘lda to‘g‘ralgan go‘sht va mo‘l piyoz | Maydalangan go‘sht |
+| Ustiga | Qatiq, sirkali piyoz yoki pomidor qayla | Sarimsoqli qatiq va sariyog‘ |
+Manti **mantiqasqon** degan qavatli qozonda pishadi. Xamir suvga tegmagani uchun ezilmaydi, go‘sht suvi ham ichida qoladi.
+## Ichiga nima solinadi
+Odatdagi mantida qo‘y yoki mol go‘shti, piyoz, dumba va zira bo‘ladi. Kuzda **oshqovoqli manti** sevib yeyiladi: qovoqning shirinligi piyoz va murch bilan me’yorga keltiriladi. Kartoshkali va ko‘katli turlari ham bor. Go‘shtsiz taom istasangiz, hayvon yog‘i qo‘shilgan-qo‘shilmaganini alohida so‘rang.
+## Xonim — o‘rama turi
+**Xonim** uchun qiyma keng yoyilgan xamir ustiga tekis solinadi, o‘raladi, butunligicha bug‘da pishiriladi va kesib tortiladi. Eng ko‘p uchraydigani kartoshka va piyozli bo‘lib, ustiga pomidor qayla va shivit solinadi. Uyda tayyorlash mantidan tezroq, shuning uchun u kundalik dasturxon taomi. Milliy turizm portali xonim va mantini an’anaviy xamirli taomlar qatorida sanaydi.[^ut-food]
+## Kichik qarindoshi — chuchvara
+**Chuchvara** turk mantisiga eng yaqin taom: mayda, go‘shtli, ko‘pincha sho‘rvada beriladi. Qashqadaryo oshxonasida ayniqsa sevimli.[^ut-kar] Qovurilgan turi pomidor qayla bilan yeyiladi.
+## Buyurtma berish va yeyish
+Manti odatda donalab sotiladi, to‘rt-beshtasi bir kishiga yetadi. Uni qo‘lga olib, bir chetidan tishlash odatiy hol, shunda suvi likopchaga oqib ketmaydi. Tayyorlash vaqt talab qilgani uchun ayrim oshxonalar mantini faqat kechqurun yoki buyurtma asosida pishiradi. Uyda tatib ko‘rmoqchi bo‘lsangiz, mezbonga mantini tugishda yordam berishni taklif qiling.
+#k04-04
+checked: 2026-12-25
+rel: k04-01, k04-07, k04-06
+@tr saslik-ve-et-yemekleri
+T: Özbek Şaşlığı ve Et Yemekleri: Kebap, Tandır, Kazan Kebabı
+H: Şaşlık ve Özbek Et Yemekleri
+D: Özbek şaşlığı nasıl hazırlanır, tandır goşt ve kazan kebabı nedir, at etinden kazı nasıl yenir? Et yemekleri için sipariş rehberi.
+S: Şaşlık ve Et Yemekleri
+L: Akşamüstü bir Özbek mahallesinde duman yükseliyorsa büyük olasılıkla şaşlık pişiyordur. Et, bu mutfakta hem köz hem kazan hem de toprak fırınla tanışır.
+## Şaşlık
+Etin marinesi sadedir: soğan, kimyon, kişniş tohumu, tuz ve biraz sirke ya da maden suyu. Parçaların arasına kuyruk yağı dizilir; eriyen yağ eti kurutmaz. Kömür olarak meyve ağacı ya da saksavul odunu makbuldür. Şişler tane ile sipariş edilir ve yanında sirkeli soğanla ekmek gelir.
+| Şaşlık türü | İçeriği |
+| Parça et | Kuzu ya da dana |
+| Kıyma | Elle yoğrulmuş, baharatlı |
+| Ciğer | Kuyruk yağıyla birlikte |
+| Sebzeli rulo | İnce et dilimine sarılı ot ve sebze |
+| Napoleon | Kat kat dizilmiş büyük parça |
+## Tandır goşt
+Kuzu, kimyon ve ardıç dallarıyla toprak fırında saatlerce ağır ağır pişer. Kaşkaderya’nın en ünlü yemeğidir.[^ut-kar] Surhanderya’da ise uzun süre kendi suyunda pişen kuzuya ve kazan kebabına yer ayrılır.[^ut-ter]
+## Kazan kebabı ve jız
+**Kazan kebap**, önce kızartılan etin aynı kazanda patatesle ağır ateşte pişirilmesidir. **Jız** ise kuyruk yağında kavrulan, bekletilmeden sıcak yenen küçük et parçalarıdır. İkisi de kalabalık sofraların yemeğidir.
+## At eti ve kazı
+At etinden yapılan **kazı**, baharatlanıp bağırsağa doldurulan ve haşlanarak ince dilimlenen bir sucuktur. Pilavın üstünde, norinin içinde ve düğün sofralarında görülür. uzbekistan.travel, at etini koyun ve sığırla birlikte ülkenin yaygın etleri arasında sayar.[^ut-food] Yemek istemiyorsanız sipariş verirken “ot go‘shtisiz” demeniz yeterlidir.
+## Pratik bilgiler
+- Fiyat çoğu yerde şiş başına yazılır; kaç şiş istediğinizi baştan söyleyin.
+- İki ya da üç şiş, salata ve ekmekle bir öğün eder.
+- Kasaplar ve lokantalar genellikle helal et kullanır; şehirlerdeki bazı restoranlarda domuz eti de bulunabilir, menüyü kontrol edin.
+- Yaz sıcağında, etin gözünüzün önünde pişirildiği kalabalık yerleri seçin.
+@en shashlik-and-meat-dishes
+T: Uzbek Shashlik and Meat Dishes: Kebab, Tandoor and Qozon
+H: Shashlik and Meat Dishes of Uzbekistan
+D: How is Uzbek shashlik prepared, what are tandir gosht and qozon kabob, and how is horse-meat qazi eaten? An ordering guide to meat dishes.
+S: Shashlik and Meat Dishes
+L: If smoke is rising in an Uzbek neighbourhood in the late afternoon, someone is probably grilling shashlik. In this cuisine meat meets embers, the cauldron and the clay oven.
+## Shashlik
+The marinade is simple: onion, cumin, coriander seed, salt and a little vinegar or mineral water. Pieces of tail fat are threaded between the meat, and as they melt they keep it moist. Wood from fruit trees or saxaul is prized for the embers. Skewers are ordered one by one and come with vinegared onion and bread.
+| Type of shashlik | What it contains |
+| Pieces of meat | Lamb or beef |
+| Minced | Kneaded by hand with spices |
+| Liver | Together with tail fat |
+| Vegetable roll | Herbs and vegetables wrapped in thin meat |
+| Napoleon | Large pieces arranged in layers |
+## Tandir gosht
+Lamb cooks slowly for hours in a clay oven with cumin and juniper branches. It is the most famous dish of Kashkadarya.[^ut-kar] Surkhandarya is known for lamb stewed for a long time and for cauldron kebab.[^ut-ter]
+## Qozon kabob and jiz
+For **qozon kabob** the meat is first browned and then cooked slowly with potatoes in the same cauldron. **Jiz** are small pieces fried in tail fat and eaten hot, straight away. Both belong to large gatherings.
+## Horse meat and qazi
+**Qazi** is a sausage of seasoned horse meat that is boiled and sliced thin. You will see it on top of palov, in norin and at wedding tables. The national tourism site names horse meat alongside lamb and beef among the meats people eat.[^ut-food] If you prefer to avoid it, say “ot go‘shtisiz” (without horse meat) when you order.
+## Practical notes
+- Prices are usually given per skewer, so say how many you want at the start.
+- Two or three skewers with salad and bread make a meal.
+- Butchers and restaurants mostly use halal meat, but some city restaurants also serve pork, so check the menu.
+- In the summer heat choose busy places where the meat is cooked in front of you.
+@ru shashlyk-i-myasnye-blyuda
+T: Узбекский шашлык и мясо: кебаб, тандыр-гошт, казан-кебаб
+H: Шашлык и мясные блюда Узбекистана
+D: Как готовят узбекский шашлык, что такое тандыр-гошт и казан-кебаб и как едят казы из конины? Подсказки для заказа мясных блюд.
+S: Шашлык и мясные блюда
+L: Если под вечер над узбекской махаллей поднимается дым, скорее всего, жарят шашлык. Мясо здесь готовят и на углях, и в казане, и в глиняной печи.
+## Шашлык
+Маринад прост: лук, зира, семена кориандра, соль и немного уксуса или минеральной воды. Между кусками нанизывают курдючный жир: он тает и не даёт мясу высохнуть. Лучшими считаются угли из фруктовых деревьев и саксаула. Шампуры заказывают поштучно, к ним подают лук в уксусе и лепёшку.
+| Вид шашлыка | Что внутри |
+| Кусковой | Баранина или говядина |
+| Молотый | Фарш, вымешанный вручную со специями |
+| Печень | Вместе с курдюком |
+| Рулет с овощами | Зелень и овощи в тонком ломтике мяса |
+| «Наполеон» | Крупные куски слоями |
+## Тандыр-гошт
+Баранина часами томится в глиняной печи с зирой и ветками арчи. Это самое известное блюдо Кашкадарьи.[^ut-kar] Сурхандарья славится долго тушённой бараниной и казан-кебабом.[^ut-ter]
+## Казан-кебаб и джиз
+Для **казан-кебаба** мясо сначала обжаривают, а потом томят в том же казане с картофелем. **Джиз** — мелкие кусочки, зажаренные в курдюке, их едят сразу, горячими. И то и другое готовят для больших компаний.
+## Конина и казы
+**Казы** — колбаса из приправленной конины; её отваривают и тонко режут. Её кладут на плов, добавляют в нарын, подают на свадьбах. Национальный туристический портал называет конину наряду с бараниной и говядиной среди мяса, которое едят в стране.[^ut-food] Если вы её не едите, при заказе скажите «от гўштисиз» — «без конины».
+## Полезно знать
+- Цена обычно указана за шампур, поэтому сразу назовите количество.
+- Два-три шампура с салатом и лепёшкой — полноценный обед.
+- Мясо в основном халяльное, но в некоторых городских ресторанах есть и свинина: смотрите меню.
+- В летнюю жару выбирайте людные места, где мясо жарят при вас.
+@uz kabob-va-goshtli-taomlar
+T: O‘zbek kabobi va go‘shtli taomlar: tandir go‘sht, qozon kabob
+H: Kabob va o‘zbek go‘shtli taomlari
+D: O‘zbek kabobi qanday tayyorlanadi, tandir go‘sht va qozon kabob nima, qazi qanday yeyiladi? Go‘shtli taomlarni tanlash bo‘yicha maslahatlar.
+S: Kabob va go‘shtli taomlar
+L: Kechga yaqin o‘zbek mahallasida tutun ko‘tarilsa, demak, kimdir kabob pishiryapti. Bu oshxonada go‘sht cho‘g‘da ham, qozonda ham, loy tandirda ham tayyorlanadi.
+## Kabob (shashlik)
+Marinadi oddiy: piyoz, zira, kashnich urug‘i, tuz, ozgina sirka yoki mineral suv. Bo‘laklar orasiga dumba teriladi; erigan yog‘ go‘shtni quritmaydi. Mevali daraxt yoki saksovul cho‘g‘i eng yaxshisi hisoblanadi. Sixlar donalab buyuriladi, yoniga sirkali piyoz va non beriladi.
+| Kabob turi | Tarkibi |
+| Jaz (bo‘lakli) | Qo‘y yoki mol go‘shti |
+| Qiyma | Qo‘lda qorilgan, ziravorli |
+| Jigar | Dumba bilan birga |
+| Sabzavotli o‘rama | Yupqa go‘shtga o‘ralgan ko‘kat va sabzavot |
+| Napoleon | Qavat-qavat terilgan yirik bo‘lak |
+## Tandir go‘sht
+Qo‘zi go‘shti zira va archa shoxlari bilan loy tandirda soatlab dimlanadi. Bu Qashqadaryoning eng mashhur taomi.[^ut-kar] Surxondaryoda esa uzoq vaqt dimlangan qo‘y go‘shti va qozon kabob qadrlanadi.[^ut-ter]
+## Qozon kabob va jiz
+**Qozon kabob**da go‘sht avval qovuriladi, so‘ng o‘sha qozonda kartoshka bilan past olovda pishiriladi. **Jiz** — dumba yog‘ida qovurilib, darrov issig‘ida yeyiladigan mayda go‘sht. Ikkisi ham katta davralar taomi.
+## Ot go‘shti va qazi
+**Qazi** — ziravorlangan ot go‘shti ichakka tiqilib, qaynatib, yupqa kesiladigan taom. Uni palov ustida, norin ichida va to‘y dasturxonida ko‘rasiz. Milliy turizm portali ot go‘shtini qo‘y va mol go‘shti bilan birga mamlakatda yeyiladigan go‘shtlar qatorida sanaydi.[^ut-food] Yemasangiz, buyurtma berayotganda “ot go‘shtisiz” deb ayting.
+## Foydali maslahatlar
+- Narx odatda bir six uchun yoziladi, nechta kerakligini boshidan ayting.
+- Ikki-uch six salat va non bilan bir kishiga yetarli.
+- Go‘sht asosan halol, ammo shahardagi ayrim restoranlarda cho‘chqa go‘shti ham bo‘lishi mumkin; menyuga qarang.
+- Yoz issig‘ida go‘sht ko‘z oldingizda pishiriladigan gavjum joylarni tanlang.
+#k04-05
+checked: 2026-12-25
+rel: k04-03, k04-07, k04-06
+@tr corbalar-ve-ev-mutfagi
+T: Özbek Çorbaları ve Ev Yemekleri: Şurpa, Mastava, Lagman
+H: Özbek Çorbaları ve Ev Mutfağı
+D: Şurpa, mastava, moşhurda, lagman ve dimlama: Özbek evlerinde her gün pişen çorba ve yemeklerin malzemesi, farkları ve mevsimleri.
+S: Çorbalar ve Ev Mutfağı
+L: Turistler pilavı ve şaşlığı tanır, Özbek ailesi ise haftanın çoğunu çorba ve tencere yemekleriyle geçirir. Ülkenin gündelik mutfağını anlamak için kâseye bakmak gerekir.
+## Çorba mı, yemek mi
+Özbek çorbası koyu ve doyurucudur; ekmekle birlikte tek başına öğün olur. Ekmek çoğu zaman kâseye doğranır.
+| Yemek | Temel malzeme | Kısa tanım |
+| Şurpa | Et, patates, havuç, nohut | Berrak et suyu, iri parçalar |
+| Mastava | Pirinç, et, domates | Sulu, katıklı pirinç çorbası |
+| Moşhurda | Maş fasulyesi, pirinç | Koyu ve besleyici |
+| Lagman | El erişte, et, sebze | Sulu ya da kavrulmuş |
+| Çalop | Katık, salatalık, ot | Yaz için soğuk çorba |
+uzbekistan.travel mastava ve moşhurdayı geleneksel pirinç yemekleri arasında sayar.[^ut-food]
+## Şurpanın iki yolu
+**Kaynatma şurpa**da çiğ et doğrudan suda pişer ve su berrak kalır. **Kovurma şurpa**da et ve sebze önce kavrulur, renk koyulaşır. Kaşkaderya’da nohutlu şurpa, bir de ekşi sütten yapılan çalop içeceği sevilir.[^ut-kar]
+## Lagman: uzun eriştenin yolculuğu
+Uygur mutfağından gelen **lagman**ın hamuru elle çekilerek uzatılır. **Çuzma lagman** bol soslu, **kovurma lagman** tavada kavrulmuş biçimidir. Harezm’in dereotuyla yeşillenen **şivit oşi** eriştesi katık ve sebzeli etle sunulur.[^ut-khi]
+## Tencere yemekleri
+**Dimlama**, et ile patates, lahana, havuç ve soğanın kat kat dizilip su eklenmeden kısık ateşte pişirilmesidir; yaz sonunda taze sebzeyle en güzel hâlini alır. **Dolma**, asma yaprağı ya da biberle yapılır ve Türkiye’den gelenlere tanıdık gelir. **Şavla**, pilavın sulu, yumuşak kardeşidir.
+## Nerede tadılır
+Ev yemeği arayanlar “milliy taomlar” (millî yemekler) yazan küçük oshxonalara bakmalıdır. Öğle saatinde günün çorbası hızla biter. Aile yanında konaklayanlar akşam yemeğini genellikle önceden haber vererek isteyebilir; sebze ağırlıklı bir sofra için bir gün önceden söylemek iyi olur.
+@en soups-and-home-cooking
+T: Uzbek Soups and Home Cooking: Shurpa, Mastava, Lagman
+H: Uzbek Soups and Home Cooking
+D: Shurpa, mastava, moshkhurda, lagman and dimlama: what goes into the everyday dishes of Uzbek homes, how they differ and when to eat them.
+S: Soups and Home Cooking
+L: Visitors know palov and shashlik, but an Uzbek family gets through most of the week on soups and stews. To understand everyday cooking, look into the bowl.
+## Soup or main course
+Uzbek soups are thick and filling, and with bread they make a full meal. People often break the bread straight into the bowl.
+| Dish | Main ingredients | In short |
+| Shurpa | Meat, potato, carrot, chickpeas | Clear broth with large pieces |
+| Mastava | Rice, meat, tomato | Rice soup finished with yoghurt |
+| Moshkhurda | Mung beans, rice | Thick and nourishing |
+| Lagman | Hand-pulled noodles, meat, vegetables | Served in broth or fried |
+| Chalop | Yoghurt, cucumber, herbs | Cold soup for summer |
+The national tourism site lists mastava and moshkhurda among the traditional rice dishes.[^ut-food]
+## Two ways to make shurpa
+In **boiled shurpa** raw meat goes straight into the water and the broth stays clear. In **qovurma shurpa** meat and vegetables are fried first and the colour deepens. Kashkadarya is fond of chickpea shurpa and of chalop, a drink of sour milk.[^ut-kar]
+## Lagman: the journey of a long noodle
+The dough of **lagman**, which came from Uyghur cooking, is stretched by hand. **Cho‘zma lagman** comes with plenty of sauce, while **qovurma lagman** is fried in a pan. In Khorezm, **shivit oshi** noodles turn green with dill and are served with yoghurt and meat in vegetable sauce.[^ut-khi]
+## Stews
+For **dimlama**, meat, potatoes, cabbage, carrots and onions are layered and cooked slowly without added water. It is at its best at the end of summer with fresh vegetables. **Do‘lma** is made with vine leaves or peppers. **Shavla** is a softer, wetter relative of palov.
+## Where to try them
+For home-style food, look for small eateries with the sign “milliy taomlar” (national dishes). The soup of the day runs out quickly at lunchtime. If you stay in a family guesthouse you can usually order dinner in advance; for a table with more vegetables, ask the day before.
+@ru supy-i-domashnyaya-kukhnya
+T: Узбекские супы и домашняя кухня: шурпа, мастава, лагман
+H: Узбекские супы и домашняя кухня
+D: Шурпа, мастава, машхурда, лагман и димлама: из чего готовят повседневные блюда узбекского дома, чем они отличаются и когда их едят.
+S: Супы и домашняя кухня
+L: Туристы знают плов и шашлык, а узбекская семья большую часть недели ест супы и тушёные блюда. Чтобы понять повседневную кухню, загляните в касу.
+## Суп или второе
+Узбекский суп густой и сытный, с лепёшкой это полноценная еда. Хлеб часто крошат прямо в касу.
+| Блюдо | Основа | Коротко |
+| Шурпа | Мясо, картофель, морковь, нут | Прозрачный бульон, крупные куски |
+| Мастава | Рис, мясо, томат | Рисовый суп с катыком |
+| Машхурда | Маш, рис | Густая и питательная |
+| Лагман | Тянутая лапша, мясо, овощи | С бульоном или жареный |
+| Чалоп | Катык, огурец, зелень | Холодный суп для лета |
+Национальный туристический портал относит маставу и машхурду к традиционным блюдам из риса.[^ut-food]
+## Два способа варить шурпу
+Для **кайнатма-шурпы** сырое мясо кладут сразу в воду, и бульон остаётся прозрачным. Для **ковурма-шурпы** мясо и овощи сперва обжаривают, цвет становится насыщеннее. В Кашкадарье любят шурпу с нутом и чалоп — напиток из кислого молока.[^ut-kar]
+## Лагман — путешествие длинной лапши
+Тесто для **лагмана**, пришедшего из уйгурской кухни, растягивают руками. **Чузма-лагман** подают с обильной подливой, **ковурма-лагман** жарят на сковороде. В Хорезме готовят **шивит-оши** — лапшу, зелёную от укропа, с катыком и мясом в овощном соусе.[^ut-khi]
+## Тушёные блюда
+Для **димламы** мясо, картофель, капусту, морковь и лук укладывают слоями и томят на слабом огне без воды; лучше всего она в конце лета, с молодыми овощами. **Долму** делают с виноградными листьями или перцем. **Шавля** — мягкий, более влажный родственник плова.
+## Где попробовать
+Домашнюю еду ищите в небольших ошхонах с вывеской «Milliy taomlar» — «Национальные блюда». Суп дня в обед быстро заканчивается. В семейном гостевом доме ужин обычно заказывают заранее; если хочется больше овощей, предупредите за день.
+@uz shorvalar-va-uy-taomlari
+T: O‘zbek sho‘rvalari va uy taomlari: sho‘rva, mastava, lag‘mon
+H: O‘zbek sho‘rvalari va uy oshxonasi
+D: Sho‘rva, mastava, moshxo‘rda, lag‘mon va dimlama: o‘zbek xonadonida har kuni pishadigan taomlar tarkibi, farqi va mavsumi haqida.
+S: Sho‘rvalar va uy taomlari
+L: Sayyohlar palov va kabobni biladi, o‘zbek oilasi esa haftaning ko‘p qismini sho‘rva va dimlangan taomlar bilan o‘tkazadi. Kundalik oshxonani tushunish uchun kosaga qarash kerak.
+## Sho‘rvami yoki asosiy taom
+O‘zbek sho‘rvasi quyuq va to‘yimli, non bilan birga to‘liq ovqat bo‘ladi. Non ko‘pincha kosaga to‘g‘raladi.
+| Taom | Asosiy masalliq | Qisqacha |
+| Sho‘rva | Go‘sht, kartoshka, sabzi, no‘xat | Tiniq qaynatma, yirik bo‘laklar |
+| Mastava | Guruch, go‘sht, pomidor | Qatiq solinadigan guruchli sho‘rva |
+| Moshxo‘rda | Mosh, guruch | Quyuq va quvvatli |
+| Lag‘mon | Cho‘zma xamir, go‘sht, sabzavot | Suvli yoki qovurilgan |
+| Chalop | Qatiq, bodring, ko‘kat | Yozgi sovuq taom |
+Milliy turizm portali mastava va moshxo‘rdani an’anaviy guruchli taomlar qatorida sanaydi.[^ut-food]
+## Sho‘rvaning ikki yo‘li
+**Qaynatma sho‘rva**da xom go‘sht to‘g‘ridan-to‘g‘ri suvga solinadi, suvi tiniq qoladi. **Qovurma sho‘rva**da go‘sht va sabzavot avval qovuriladi, rangi to‘qlashadi. Qashqadaryoda no‘xat sho‘rva va nordon sutdan tayyorlanadigan chalop sevimli.[^ut-kar]
+## Lag‘mon — uzun xamir safari
+Uyg‘ur oshxonasidan kelgan **lag‘mon** xamiri qo‘lda cho‘ziladi. **Cho‘zma lag‘mon** mo‘l qayla bilan beriladi, **qovurma lag‘mon** tovada qovuriladi. Xorazmda shivit bilan yashil tusga kiradigan **shivit oshi** qatiq va sabzavotli go‘sht bilan tortiladi.[^ut-khi]
+## Dimlangan taomlar
+**Dimlama** uchun go‘sht, kartoshka, karam, sabzi va piyoz qavat-qavat terilib, suv qo‘shmasdan past olovda dimlanadi; yoz oxirida yangi sabzavot bilan ayniqsa mazali. **Do‘lma** tok bargi yoki bulg‘or qalampiridan qilinadi. **Shavla** — palovning yumshoq, suvliroq qarindoshi.
+## Qayerda tatib ko‘rish mumkin
+Uy taomini istaganlar “Milliy taomlar” yozuvi bor kichik oshxonalarni izlasin. Tushlik payti kun sho‘rvasi tez tugaydi. Oilaviy mehmon uyida kechki ovqatni odatda oldindan aytib qo‘yish mumkin; sabzavoti ko‘p dasturxon kerak bo‘lsa, bir kun avval aytgan ma’qul.

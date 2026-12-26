@@ -1,0 +1,452 @@
+#k12
+checked: 2026-12-25
+@tr
+T: Türkiye–Özbekistan İlişkileri: Ticaret, Kültür, Ulaşım
+H: Türkiye ile Özbekistan Arasındaki İlişkiler
+D: Türkiye ile Özbekistan arasındaki diplomasi, ticaret, yatırım, kültür, eğitim, turizm ve iş dünyası mekanizmaları; tarih ve kaynaklarıyla.
+L: Türkiye, Özbekistan’ın bağımsızlığını tanıyan ilk ülkedir.[^mfa-siy] Aradan geçen otuz beş yılda ilişki, protokol ziyaretlerinden fabrikalara, tarifeli uçuşlara ve ortak kültür dosyalarına uzandı.
+## Rakamlarla ilişki
+| Gösterge | Değer |
+| Ticaret, Ocak–Eylül 2026 | {n:2247.3} milyon dolar[^stat-ft] |
+| Özbekistan’daki Türk sermayeli işletme, 1 Aralık 2026 | 2.547[^stat-for24] |
+| Türkiye’den gelen turist, Ocak–Ekim 2026 | 169.553[^stat-tour] |
+| Özbekistan’dan Türkiye’ye giden, Ocak–Ekim 2026 | 257.904[^stat-tr257] |
+## Konular
+- [Diplomatik ilişkilerin gelişimi](k12-01)
+- [Ekonomik ve ticari ilişkiler](k12-02)
+- [Karşılıklı yatırımlar](k12-03)
+- [Kültürel bağlar](k12-04)
+- [Eğitim ve akademik iş birliği](k12-05)
+- [Turizm ve ulaşım](k12-06)
+- [Kurumsal mekanizmalar](k12-07)
+- [İş dünyası bağlantıları](k12-08)
+## Veriler neden farklı görünebilir
+İki ülkenin istatistikleri aynı ticareti farklı yöntemle ölçer. Bu bölümde Özbekistan’ın resmî verisini kullandık ve tarihini yazdık; Türkiye verisiyle karşılaştırırken dönemi ve yöntemi eşleştirin. Rakamlar yeni bülten çıktıkça yenilenir; her sayfanın altında son kontrol tarihi vardır. Şirketler için hazırladığımız uygulamalı bilgiler ise [ekonomi bölümünde](k10-03) yer alır.
+@en
+T: Türkiye–Uzbekistan Relations: Trade, Culture, Transport
+H: Relations between Türkiye and Uzbekistan
+D: Diplomacy, trade, investment, culture, education, tourism and business mechanisms between Türkiye and Uzbekistan, with dates and sources.
+L: Türkiye was the first country to recognise the independence of Uzbekistan.[^mfa-siy] In the thirty-five years since then the relationship has grown from official visits to factories, scheduled flights and shared cultural files.
+## The relationship in figures
+| Indicator | Value |
+| Trade, January–September 2026 | {n:2247.3} million US dollars[^stat-ft] |
+| Enterprises with Turkish capital in Uzbekistan, 1 December 2026 | 2,547[^stat-for24] |
+| Tourists from Türkiye, January–October 2026 | 169,553[^stat-tour] |
+| Travellers from Uzbekistan to Türkiye, January–October 2026 | 257,904[^stat-tr257] |
+## Topics
+- [Diplomatic history](k12-01)
+- [Economic and trade relations](k12-02)
+- [Mutual investment](k12-03)
+- [Cultural ties](k12-04)
+- [Education and academic cooperation](k12-05)
+- [Tourism and transport](k12-06)
+- [Institutional mechanisms](k12-07)
+- [Business links](k12-08)
+## Why figures may differ
+The statistics of the two countries measure the same trade by different methods. In this section we use the official data of Uzbekistan and give its date; when you compare it with Turkish data, match the period and the method. Figures are renewed as new bulletins appear; the date of the last check is at the foot of each page. Practical information for companies is in the [economy section](k10-03).
+@ru
+T: Турция и Узбекистан: торговля, культура, транспорт
+H: Отношения Турции и Узбекистана
+D: Дипломатия, торговля, инвестиции, культура, образование, туризм и деловые механизмы между Турцией и Узбекистаном — с датами и источниками.
+L: Турция первой признала независимость Узбекистана.[^mfa-siy] За тридцать пять лет отношения выросли от официальных визитов до заводов, регулярных рейсов и общих культурных номинаций.
+## Отношения в цифрах
+| Показатель | Значение |
+| Торговля, январь–сентябрь 2026 | {n:2247.3} млн долларов[^stat-ft] |
+| Предприятия с турецким капиталом в Узбекистане, 1 декабря 2026 | 2547[^stat-for24] |
+| Туристы из Турции, январь–октябрь 2026 | 169 553[^stat-tour] |
+| Поездки из Узбекистана в Турцию, январь–октябрь 2026 | 257 904[^stat-tr257] |
+## Темы
+- [История дипломатии](k12-01)
+- [Экономика и торговля](k12-02)
+- [Взаимные инвестиции](k12-03)
+- [Культурные связи](k12-04)
+- [Образование и наука](k12-05)
+- [Туризм и транспорт](k12-06)
+- [Институты сотрудничества](k12-07)
+- [Деловые связи](k12-08)
+## Почему данные расходятся
+Статистика двух стран измеряет одну торговлю разными методами. Здесь приведены официальные данные Узбекистана с датой; сравнивая их с турецкими, сверяйте период и метод. Цифры обновляются с выходом новых бюллетеней; дата последней проверки стоит внизу каждой страницы. Практические сведения для компаний собраны в [разделе об экономике](k10-03).
+@uz
+T: Turkiya va O‘zbekiston: savdo, madaniyat, transport
+H: Turkiya va O‘zbekiston munosabatlari
+D: Turkiya va O‘zbekiston o‘rtasidagi diplomatiya, savdo, investitsiya, madaniyat, ta’lim, turizm va ish dunyosi mexanizmlari, sana va manbalar bilan.
+L: Turkiya O‘zbekiston mustaqilligini birinchi bo‘lib tan olgan davlat.[^mfa-siy] O‘ttiz besh yil ichida munosabat rasmiy tashriflardan zavod, muntazam reys va umumiy madaniy nominatsiyalargacha kengaydi.
+## Raqamlarda
+| Ko‘rsatkich | Qiymat |
+| Savdo, 2026-yil yanvar–sentabr | {n:2247.3} million dollar[^stat-ft] |
+| O‘zbekistondagi turk kapitalli korxonalar, 2026-yil 1-dekabr | 2547[^stat-for24] |
+| Turkiyadan kelgan sayyohlar, 2026-yil yanvar–oktabr | 169 553[^stat-tour] |
+| O‘zbekistondan Turkiyaga borganlar, 2026-yil yanvar–oktabr | 257 904[^stat-tr257] |
+## Mavzular
+- [Diplomatiya tarixi](k12-01)
+- [Iqtisodiy va savdo aloqalari](k12-02)
+- [O‘zaro investitsiyalar](k12-03)
+- [Madaniy aloqalar](k12-04)
+- [Ta’lim va ilm-fan](k12-05)
+- [Turizm va transport](k12-06)
+- [Hamkorlik mexanizmlari](k12-07)
+- [Ish dunyosi aloqalari](k12-08)
+## Raqamlar nega farq qiladi
+Ikki mamlakat statistikasi bir savdoni turli usulda o‘lchaydi. Bu yerda O‘zbekistonning rasmiy ma’lumoti uning e’lon qilingan sanasi bilan birga berilgan; Turkiya ma’lumoti bilan solishtirganda davr va usulni moslang. Raqamlar yangi byulleten chiqqanda yangilanadi, har sahifa ostida oxirgi tekshiruv sanasi bor. Korxonalar uchun amaliy ma’lumot [iqtisodiyot bo‘limida](k10-03) berilgan.
+#k12-01
+checked: 2026-12-25
+rel: k12-07, k12-04, k02-07
+@tr diplomatik-iliskilerin-gelisimi
+T: Türkiye–Özbekistan Diplomatik İlişkileri: 1991’den Bugüne
+H: Diplomatik İlişkilerin Tarihî Gelişimi
+D: Türkiye ile Özbekistan arasında 1991’deki tanımadan 2026’daki yeni iş dünyası konseyine kadar diplomatik ilişkilerin tarihleri ve dönüm noktaları.
+S: Diplomatik İlişkiler
+L: 16 Aralık 1991’de Türkiye, bağımsız Özbekistan’ı tanıyan ilk ülke oldu. Diplomatik ilişki ise birkaç ay sonra, 4 Mart 1992’de kuruldu.[^mfa-siy] Aşağıdaki çizelge o günden bugüne ana durakları gösterir.
+## Zaman çizelgesi
+| Tarih | Gelişme |
+| 16 Aralık 1991 | Türkiye bağımsızlığı tanıdı [^mfa-siy] |
+| 4 Mart 1992 | Diplomatik ilişkiler kuruldu [^mfa-siy] |
+| 2017 | İlişkiler stratejik ortaklık düzeyine çıktı [^mfa-siy] |
+| 2018 | Yüksek Düzeyli Stratejik İşbirliği Konseyi oluşturuldu [^mfa-siy] |
+| 24 Mart 2025 | Özbekistan parlamentosunda TBMM ile iş birliği grubu kuruldu [^lex-grp] |
+| 29 Ekim 2026 | İş dünyası için Yüksek Düzeyli Konsey anlaşması imzalandı [^tic-kons] |
+## 2024: yeni düzey
+6 Haziran 2024’te Ankara’daki üçüncü Konsey toplantısında ilişki “Derinleştirilmiş Kapsamlı Stratejik” düzeye yükseltildi. Enerji, ulaştırma, savunma sanayii, tarım ve dijitalleşme, iş birliğinin genişlediği alanlar olarak sayılıyor.[^mfa-siy]
+## Çok taraflı masalar
+İki ülke Birleşmiş Milletler, Türk Devletleri Teşkilatı, İslam İşbirliği Teşkilatı, Ekonomik İşbirliği Teşkilatı ve Asya’da İşbirliği ve Güven Artırıcı Önlemler Konferansı’nda birlikte yer alır.[^mfa-siy]
+## Bu neden günlük hayatı etkiler
+Diplomatik düzey soyut görünür; ama vize kolaylığı, gümrük tavizi ve uçuş izinleri bu masalarda konuşulur. Bir haberi değerlendirirken “imzalandı” ile “yürürlüğe girdi” arasındaki farka dikkat edin: anlaşmalar iç onaydan sonra uygulanır.
+@en history-of-diplomatic-relations
+T: Türkiye–Uzbekistan Diplomatic Relations since 1991
+H: The Development of Diplomatic Relations
+D: Key dates in diplomatic relations between Türkiye and Uzbekistan, from recognition in 1991 to the new council for business in 2026.
+S: Diplomatic Relations
+L: On 16 December 1991 Türkiye became the first country to recognise independent Uzbekistan. Diplomatic relations followed a few months later, on 4 March 1992.[^mfa-siy] The table below shows the main stops since then.
+## Timeline
+| Date | Event |
+| 16 December 1991 | Türkiye recognises independence [^mfa-siy] |
+| 4 March 1992 | diplomatic relations established [^mfa-siy] |
+| 2017 | relations raised to strategic partnership [^mfa-siy] |
+| 2018 | High-Level Strategic Cooperation Council created [^mfa-siy] |
+| 24 March 2025 | group for cooperation with the Turkish parliament formed in the Oliy Majlis [^lex-grp] |
+| 29 October 2026 | agreement on a High-Level Council for business signed [^tic-kons] |
+## 2024: a new level
+At the third meeting of the Council in Ankara on 6 June 2024 relations were raised to an “enhanced comprehensive strategic” level. Energy, transport, the defence industry, agriculture and digitalisation are named as fields in which cooperation is widening.[^mfa-siy]
+## Multilateral tables
+The two countries sit together in the United Nations, the Organization of Turkic States, the Organisation of Islamic Cooperation, the Economic Cooperation Organization and the Conference on Interaction and Confidence-Building Measures in Asia.[^mfa-siy]
+## Why it touches daily life
+The level of diplomacy looks abstract, yet visa rules, customs concessions and flight permits are discussed at these tables. When you read the news, notice the difference between “signed” and “in force”: agreements apply only after domestic approval in both countries.
+@ru istoriya-diplomaticheskikh-otnosheniy
+T: Дипломатические отношения Турции и Узбекистана с 1991 г.
+H: Как развивались дипломатические отношения
+D: Главные даты дипломатических отношений Турции и Узбекистана: от признания в 1991 году до нового совета для бизнеса в 2026 году.
+S: Дипломатические отношения
+L: 16 декабря 1991 года Турция первой признала независимый Узбекистан. Дипломатические отношения установили через несколько месяцев, 4 марта 1992 года.[^mfa-siy] Ниже — главные вехи с тех пор.
+## Хронология
+| Дата | Событие |
+| 16 декабря 1991 | Турция признала независимость [^mfa-siy] |
+| 4 марта 1992 | установлены дипломатические отношения [^mfa-siy] |
+| 2017 | отношения подняты до стратегического партнёрства [^mfa-siy] |
+| 2018 | создан Совет стратегического сотрудничества высокого уровня [^mfa-siy] |
+| 24 марта 2025 | в Олий Мажлисе создана группа по сотрудничеству с парламентом Турции [^lex-grp] |
+| 29 октября 2026 | подписано соглашение о Совете высокого уровня для бизнеса [^tic-kons] |
+## 2024 год: новый уровень
+6 июня 2024 года на третьем заседании Совета в Анкаре отношения подняли до «углублённого всеобъемлющего стратегического» уровня. Среди областей, где сотрудничество расширяется, названы энергетика, транспорт, оборонная промышленность, сельское хозяйство и цифровизация.[^mfa-siy]
+## Многосторонние площадки
+Обе страны вместе работают в ООН, Организации тюркских государств, Организации исламского сотрудничества, Организации экономического сотрудничества и Совещании по взаимодействию и мерам доверия в Азии.[^mfa-siy]
+## Почему это касается каждого
+Дипломатический уровень кажется абстракцией, но именно за этими столами обсуждают визы, таможенные уступки и разрешения на рейсы. Читая новости, различайте «подписано» и «вступило в силу»: соглашения действуют после внутреннего одобрения.
+@uz diplomatik-aloqalar-tarixi
+T: Turkiya–O‘zbekiston diplomatik aloqalari: 1991-yildan
+H: Diplomatik munosabatlarning rivojlanishi
+D: Turkiya va O‘zbekiston diplomatik aloqalarining asosiy sanalari: 1991-yildagi tan olishdan 2026-yildagi ish dunyosi kengashigacha.
+S: Diplomatik aloqalar
+L: 1991-yil 16-dekabrda Turkiya mustaqil O‘zbekistonni birinchi bo‘lib tan oldi. Diplomatik aloqalar bir necha oydan keyin, 1992-yil 4-martda o‘rnatildi.[^mfa-siy] Quyida shundan beri bosib o‘tilgan asosiy bosqichlar.
+## Sanalar
+| Sana | Voqea |
+| 1991-yil 16-dekabr | Turkiya mustaqillikni tan oldi [^mfa-siy] |
+| 1992-yil 4-mart | diplomatik aloqalar o‘rnatildi [^mfa-siy] |
+| 2017 | munosabat strategik sheriklik darajasiga ko‘tarildi [^mfa-siy] |
+| 2018 | Yuqori darajali strategik hamkorlik kengashi tuzildi [^mfa-siy] |
+| 2025-yil 24-mart | Oliy Majlisda Turkiya parlamenti bilan hamkorlik guruhi tuzildi [^lex-grp] |
+| 2026-yil 29-oktabr | ish dunyosi uchun Yuqori darajali kengash bitimi imzolandi [^tic-kons] |
+## 2024-yil: yangi daraja
+2024-yil 6-iyunda Anqaradagi uchinchi Kengash yig‘ilishida munosabat “chuqurlashtirilgan keng qamrovli strategik” darajaga ko‘tarildi. Hamkorlik kengayayotgan sohalar qatorida energetika, transport, mudofaa sanoati, qishloq xo‘jaligi va raqamlashtirish aytilgan.[^mfa-siy]
+## Ko‘p tomonlama maydonlar
+Ikki davlat BMT, Turkiy davlatlar tashkiloti, Islom hamkorlik tashkiloti, Iqtisodiy hamkorlik tashkiloti hamda Osiyoda hamkorlik va ishonch choralari kengashida birga ishlaydi.[^mfa-siy]
+## Bu nega kundalik hayotga tegishli
+Diplomatik daraja mavhum ko‘rinadi, lekin viza, bojxona yengilligi va reys ruxsati shu stollarda muhokama qilinadi. Yangilik o‘qiganda “imzolandi” bilan “kuchga kirdi” farqiga qarang: bitim ikki mamlakatdagi ichki tasdiqdan keyingina ishlay boshlaydi, bungacha eski tartib amal qiladi.
+#k12-02
+checked: 2026-12-25
+svc: trade
+rel: k10-03, k12-03, k12-07
+@tr ekonomik-ve-ticari-iliskiler
+T: Türkiye–Özbekistan Ticareti 2026: Hacim ve Hedefler
+H: İkili Ekonomik ve Ticari İlişkiler
+D: Türkiye–Özbekistan ticaret hacmi 2026’da ne kadar, kim ne kadar satıyor, tercihli ticaret anlaşması ne getiriyor, 10 milyar dolar hedefi nedir?
+S: Ticari İlişkiler
+L: Türkiye, 2026’nın ilk dokuz ayında Özbekistan’ın dördüncü büyük ticaret ortağıydı; önünde yalnız Çin, Rusya ve Kazakistan vardı.[^stat-ft] Hedef ise bugünkü hacmin birkaç katı.
+## Sayılar ne diyor
+| Ocak–Eylül 2026, Özbekistan verisi | Milyon dolar |
+| Türkiye ile toplam ticaret | {n:2247.3} |
+| Özbekistan’ın Türkiye’den ithalatı | {n:1454.8} |
+| Özbekistan’ın Türkiye’ye ihracatı | {n:792.5} |
+Hacim, bir yıl önceki aynı dönemden yaklaşık %4 yüksektir.[^stat-ft] Rakamlar mal ve hizmeti birlikte kapsar.
+## Hedef: önce 5, sonra 10 milyar dolar
+İki cumhurbaşkanının belirlediği hedef, hacmi önce 5 milyar, orta vadede 10 milyar dolara çıkarmaktır. Bunun için 29 Ekim 2026’da iş dünyasına yönelik üst düzey bir konsey kurulması kararlaştırıldı.[^tic-kons]
+## Tercihli ticaret: serbest ticaretten farkı
+Serbest ticaret anlaşması ürünlerin büyük bölümünü kapsar; **tercihli ticaret anlaşması** ise yalnız listedeki ürünlere indirim verir. Listeyi genişleten protokol 29 Ekim 2026’da Ankara’da imzalandı. İki ülkenin iç onayı tamamlanınca yürürlüğe girecek.[^tic-tta]
+## Bir ihracatçının kontrol listesi
+1. Ürünün gümrük kodunu (GTİP) belirleyin.
+2. Kodun taviz listesinde olup olmadığına ve yürürlük tarihine bakın.
+3. Menşe belgesinin şartlarını öğrenin.
+4. İndirimsiz oranla da kâr edip etmediğinizi hesaplayın.
+Bu dört adım, yalnız “anlaşma var” haberine dayanan fiyat hatalarını önler. Adımların ayrıntısı [ihracat sayfamızda](kb:export).
+@en economic-and-trade-relations
+T: Türkiye–Uzbekistan Trade 2026: Volume and Targets
+H: Bilateral Economic and Trade Relations
+D: How large trade between Türkiye and Uzbekistan is in 2026, who sells how much, what the preferential trade agreement brings and the 10 billion target.
+S: Trade Relations
+L: In the first nine months of 2026 Türkiye was the fourth largest trading partner of Uzbekistan, behind only China, Russia and Kazakhstan.[^stat-ft] The target is several times today’s volume.
+## What the numbers say
+| January–September 2026, data of Uzbekistan | Million US dollars |
+| Total trade with Türkiye | {n:2247.3} |
+| Imports of Uzbekistan from Türkiye | {n:1454.8} |
+| Exports of Uzbekistan to Türkiye | {n:792.5} |
+The volume is about 4% higher than in the same period a year earlier.[^stat-ft] The figures cover goods and services together.
+## The target: first 5, then 10 billion dollars
+The two presidents have set the goal of raising trade first to 5 billion and in the medium term to 10 billion dollars. To support it, the creation of a high-level council for business was agreed on 29 October 2026.[^tic-kons]
+## Preferential trade is not free trade
+A free trade agreement covers most products, whereas a **preferential trade agreement** lowers duties only for goods on a list. The protocol that extends this list was signed in Ankara on 29 October 2026. It will take effect once both countries complete their domestic approval.[^tic-tta]
+## A checklist for exporters
+1. Determine the customs code of the product.
+2. See whether the code is on the list of concessions and from which date.
+3. Learn the conditions for the certificate of origin.
+4. Work out whether you still earn a profit at the full rate.
+These four steps prevent pricing mistakes based only on the news that “there is an agreement”. Details are on our [export page](kb:export).
+@ru ekonomicheskie-i-torgovye-svyazi
+T: Торговля Турции и Узбекистана 2026: объём и цели
+H: Двусторонние экономические и торговые отношения
+D: Каков объём торговли Турции и Узбекистана в 2026 году, кто сколько продаёт, что даёт преференциальное соглашение и что за цель в 10 млрд.
+S: Торговые отношения
+L: За девять месяцев 2026 года Турция была четвёртым по величине торговым партнёром Узбекистана — после Китая, России и Казахстана.[^stat-ft] Цель в несколько раз больше нынешнего объёма.
+## О чём говорят цифры
+| Январь–сентябрь 2026, данные Узбекистана | Млн долларов |
+| Вся торговля с Турцией | {n:2247.3} |
+| Импорт Узбекистана из Турции | {n:1454.8} |
+| Экспорт Узбекистана в Турцию | {n:792.5} |
+Объём примерно на 4% выше, чем годом ранее.[^stat-ft] Цифры охватывают и товары, и услуги.
+## Цель: сначала 5, потом 10 млрд долларов
+Президенты двух стран поставили цель поднять торговлю сначала до 5 млрд, а в среднесрочной перспективе до 10 млрд долларов. Для этого 29 октября 2026 года договорились создать совет высокого уровня для бизнеса.[^tic-kons]
+## Преференции — не свободная торговля
+Соглашение о свободной торговле охватывает большинство товаров, а **соглашение о преференциальной торговле** снижает пошлины только на товары из списка. Протокол о расширении списка подписали в Анкаре 29 октября 2026 года. Он вступит в силу после внутреннего одобрения в обеих странах.[^tic-tta]
+## Проверка для экспортёра
+1. Определите таможенный код товара.
+2. Проверьте, есть ли код в списке уступок и с какой даты.
+3. Узнайте условия сертификата происхождения.
+4. Посчитайте, остаётся ли прибыль при полной ставке.
+Эти шаги защищают от ошибок в цене, когда опираются лишь на новость о том, что «соглашение есть». Подробнее — на [странице об экспорте](kb:export).
+@uz iqtisodiy-va-savdo-aloqalari
+T: Turkiya–O‘zbekiston savdosi 2026: hajm va maqsadlar
+H: Ikki tomonlama iqtisodiy va savdo aloqalari
+D: 2026-yilda Turkiya–O‘zbekiston savdosi qancha, kim qancha sotadi, imtiyozli savdo bitimi nima beradi, 10 milliard dollar maqsadi nima?
+S: Savdo aloqalari
+L: 2026-yilning to‘qqiz oyida Turkiya O‘zbekistonning to‘rtinchi yirik savdo hamkori bo‘ldi, undan oldinda faqat Xitoy, Rossiya va Qozog‘iston.[^stat-ft] Maqsad esa bugungi hajmdan bir necha baravar katta.
+## Raqamlar nima deydi
+| 2026-yil yanvar–sentabr, O‘zbekiston ma’lumoti | Mln dollar |
+| Turkiya bilan jami savdo | {n:2247.3} |
+| O‘zbekistonning Turkiyadan importi | {n:1454.8} |
+| O‘zbekistonning Turkiyaga eksporti | {n:792.5} |
+Hajm o‘tgan yilning shu davridan taxminan 4 foiz yuqori.[^stat-ft] Raqamlar tovar va xizmatni birga oladi.
+## Maqsad: avval 5, keyin 10 milliard dollar
+Ikki prezident savdoni avval 5 milliard, o‘rta muddatda 10 milliard dollarga yetkazishni maqsad qilgan. Shu uchun 2026-yil 29-oktabrda ish dunyosi uchun yuqori darajali kengash tuzishga kelishildi.[^tic-kons]
+## Imtiyozli savdo erkin savdo emas
+Erkin savdo bitimi mahsulotlarning ko‘pini qamraydi, **imtiyozli savdo bitimi** esa faqat ro‘yxatdagi tovarlarga bojni kamaytiradi. Ro‘yxatni kengaytiradigan protokol 2026-yil 29-oktabrda Anqarada imzolandi. U ikki mamlakat ichki tasdig‘idan keyin kuchga kiradi.[^tic-tta]
+## Eksportchi uchun tekshiruv
+1. Mahsulotning bojxona kodini aniqlang.
+2. Kod imtiyoz ro‘yxatida bormi va qaysi sanadan, tekshiring.
+3. Kelib chiqish sertifikati shartini biling.
+4. To‘liq stavkada ham foyda qolishini hisoblang.
+Bu to‘rt qadam faqat “bitim bor” degan xabarga tayangan narx xatosidan saqlaydi. Batafsil [eksport sahifamizda](kb:export).
+#k12-03
+checked: 2026-12-25
+svc: invest
+rel: k10-04, k10-06, k12-02
+@tr karsilikli-yatirimlar
+T: Özbekistan’da Türk Yatırımları: Şirket Sayısı ve Yol
+H: Karşılıklı Yatırımlar
+D: Özbekistan’da kaç Türk sermayeli şirket var, Türkiye yabancı yatırımcılar arasında kaçıncı sırada, yatırımdan önce hangi anlaşmalar incelenmeli?
+S: Karşılıklı Yatırımlar
+L: 1 Aralık 2026’da Özbekistan’da Türk sermayeli 2.547 işletme çalışıyordu. Yabancı sermayeli her on işletmeden biri Türkiye bağlantılıdır ve Türkiye, Çin ile Rusya’nın ardından üçüncü sıradadır.[^stat-for24]
+## Ülkelere göre yabancı işletmeler
+| Ülke | İşletme sayısı, 1 Aralık 2026 |
+| Çin | 7.215 |
+| Rusya | 4.137 |
+| Türkiye | 2.547 |
+| Kazakistan | 1.507 |
+| Afganistan | 822 |
+| Güney Kore | 774 |
+Tablo sermaye miktarını değil, işletme sayısını gösterir.[^stat-for24] Büyük bir fabrika da küçük bir ticaret şirketi de “bir” sayılır.
+## Yabancı şirketler hangi işte
+Bütün ülkeler birlikte ele alındığında en kalabalık alan ticarettir; onu sanayi, bilişim ve inşaat izler.[^stat-forc] Türk şirketleri için ayrı bir sektör dağılımı bu yayında verilmemiştir, bu yüzden tahmin yazmıyoruz.
+## Ters yön: Türkiye’deki Özbek yatırımı
+Özbekistan’dan Türkiye’ye yapılan yatırım için güncel ve resmî bir toplam bulamadık, bu yüzden sayı vermiyoruz. Rakam yazan bir sitede önce kaynağı ve tarihi arayın.
+## Yatırımdan önce okunacak belgeler
+- Yatırımların karşılıklı korunması ve çifte vergilendirme anlaşmalarının yürürlükteki metni
+- Özbekistan’ın [yatırım yasası ve özel bölge kuralları](k10-04)
+- Arsa, enerji ve çevre izinlerine ilişkin yerel kararlar
+- Ortaklık sözleşmesinde çıkış, değerleme ve uyuşmazlık maddeleri
+Ortak seçerken resmî sicil kaydını, vergi borcunu ve referansları ayrı ayrı doğrulayın.
+@en mutual-investment
+T: Turkish Investment in Uzbekistan: Companies and Steps
+H: Mutual Investment
+D: How many companies with Turkish capital operate in Uzbekistan, how Türkiye ranks among foreign investors and which agreements to read first.
+S: Mutual Investment
+L: On 1 December 2026 there were 2,547 enterprises with Turkish capital in Uzbekistan. One in ten enterprises with foreign capital has a link to Türkiye, which ranks third after China and Russia.[^stat-for24]
+## Foreign enterprises by country
+| Country | Number of enterprises, 1 December 2026 |
+| China | 7,215 |
+| Russia | 4,137 |
+| Türkiye | 2,547 |
+| Kazakhstan | 1,507 |
+| Afghanistan | 822 |
+| South Korea | 774 |
+The table shows the number of enterprises, not the amount of capital.[^stat-for24] A large factory and a small trading company each count as one.
+## What foreign companies do
+For all countries together, trade is the largest field, followed by industry, IT and construction.[^stat-forc] The publication gives no separate breakdown for Turkish companies, so we offer no estimate.
+## The other direction: Uzbek investment in Türkiye
+We found no current official total for investment from Uzbekistan in Türkiye, so we give no number here. Where a website does, look first for its source and date.
+## Documents to read before investing
+- the texts in force on mutual protection of investments and on double taxation
+- the [investment law and special zone rules](k10-04) of Uzbekistan
+- local decisions on land, energy and environmental permits
+- the exit, valuation and dispute clauses of the partnership agreement
+When choosing a partner, check the official register entry, tax debts and references separately, each at its own source.
+@ru vzaimnye-investitsii
+T: Турецкие инвестиции в Узбекистане: компании и шаги
+H: Взаимные инвестиции
+D: Сколько в Узбекистане компаний с турецким капиталом, какое место занимает Турция среди инвесторов и какие соглашения изучить до вложений.
+S: Взаимные инвестиции
+L: На 1 декабря 2026 года в Узбекистане работало 2547 предприятий с турецким капиталом. Каждое десятое предприятие с иностранным капиталом связано с Турцией; она третья после Китая и России.[^stat-for24]
+## Иностранные предприятия по странам
+| Страна | Число предприятий, 1 декабря 2026 |
+| Китай | 7215 |
+| Россия | 4137 |
+| Турция | 2547 |
+| Казахстан | 1507 |
+| Афганистан | 822 |
+| Южная Корея | 774 |
+В таблице число предприятий, а не объём капитала.[^stat-for24] Крупный завод и маленькая торговая фирма считаются одинаково — за единицу.
+## Чем заняты иностранные компании
+По всем странам вместе на первом месте торговля, затем промышленность, ИТ и строительство.[^stat-forc] Отдельной разбивки по турецким компаниям в публикации нет, поэтому оценок мы не даём.
+## Обратное направление
+Свежего официального итога по инвестициям из Узбекистана в Турцию мы не нашли, поэтому числа не приводим. Если его называет какой-то сайт, сначала ищите источник и дату.
+## Что прочитать до вложений
+- действующие тексты соглашений о защите инвестиций и об избежании двойного налогообложения
+- [закон об инвестициях и правила особых зон](k10-04) Узбекистана
+- местные решения о земле, энергии и экологических разрешениях
+- условия выхода, оценки и споров в договоре с партнёром
+Выбирая партнёра, отдельно проверьте запись в реестре, налоговые долги и рекомендации.
+@uz ozaro-investitsiyalar
+T: O‘zbekistondagi turk investitsiyalari: korxonalar, qadamlar
+H: O‘zaro investitsiyalar
+D: O‘zbekistonda nechta turk kapitalli korxona bor, Turkiya xorijiy investorlar orasida nechanchi o‘rinda, investitsiyadan oldin nimani o‘qish kerak?
+S: O‘zaro investitsiyalar
+L: 2026-yil 1-dekabrda O‘zbekistonda 2547 ta turk kapitalli korxona ishlagan. Xorijiy kapitalli har o‘n korxonadan biri Turkiya bilan bog‘liq, Turkiya Xitoy va Rossiyadan keyin uchinchi o‘rinda.[^stat-for24]
+## Davlatlar bo‘yicha xorijiy korxonalar
+| Davlat | Korxonalar soni, 2026-yil 1-dekabr |
+| Xitoy | 7215 |
+| Rossiya | 4137 |
+| Turkiya | 2547 |
+| Qozog‘iston | 1507 |
+| Afg‘oniston | 822 |
+| Janubiy Koreya | 774 |
+Jadval kapital miqdorini emas, korxonalar sonini ko‘rsatadi.[^stat-for24] Katta zavod ham, kichik savdo firmasi ham bitta deb sanaladi.
+## Xorijiy korxonalar nima bilan band
+Barcha davlatlar birga olinsa, birinchi o‘rinda savdo, keyin sanoat, IT va qurilish turadi.[^stat-forc] Nashrda turk korxonalari bo‘yicha alohida taqsimot yo‘q, shuning uchun taxmin yozmaymiz.
+## Teskari yo‘nalish
+O‘zbekistondan Turkiyaga kiritilgan investitsiya bo‘yicha yangi rasmiy jami raqam topmadik, shuning uchun raqam yozmaymiz. Biror sayt raqam keltirsa, avval manbasi va sanasini qidiring.
+## Investitsiyadan oldin o‘qiladigan hujjatlar
+- investitsiyalarni himoya qilish va ikki yoqlama soliq bo‘yicha amaldagi bitim matnlari
+- O‘zbekistonning [investitsiya qonuni va maxsus zona qoidalari](k10-04)
+- yer, energiya va ekologik ruxsat bo‘yicha mahalliy qarorlar
+- hamkorlik shartnomasidagi chiqish, baholash va nizo bandlari
+Hamkor tanlaganda reyestr yozuvi, soliq qarzi va tavsiyalarni alohida tekshiring.
+#k12-04
+checked: 2026-12-25
+rel: k02-03, k03-08, k05-01
+@tr kulturel-baglar-ve-turk-dunyasi
+T: Türkiye–Özbekistan Kültürel Bağları ve Türk Dünyası
+H: Kültürel Bağlar ve Türk Dünyası
+D: Türkiye ile Özbekistan’ı hangi dil, edebiyat, mutfak ve gelenekler birleştirir, UNESCO listesinde hangi ortak miras vardır, farklar nerede?
+S: Kültürel Bağlar
+L: Taşkent’te bir Türk, “bir, ikki, uch” diye sayan esnafı ilk günde anlar. Yakınlık gerçektir; ama Özbekçe ayrı bir dildir ve aynı sanılan sözcükler bazen şaşırtır.
+## Aynı kökten iki dil
+Türkçe Oğuz, Özbekçe Karluk kolundandır. Sayılar, akrabalık adları ve gündelik fiiller büyük ölçüde benzer; ses yapısı ve bazı anlamlar ayrılır. Ali Şir Nevai’nin yazdığı Çağatay Türkçesini Osmanlı şairleri de denemiş, bu dille şiir yazmıştır.[^iran-cag]
+## UNESCO listesinde ortak dosyalar
+| Unsur | Yıl |
+| Nevruz | 2024 [^ich-02097] |
+| İftar ve gelenekleri | 2023 [^ich-01984] |
+| Tezhip sanatı | 2023 [^ich-01981] |
+| Nasreddin Hoca fıkraları | 2022 [^ich-01705] |
+| İpekböcekçiliği ve ipek üretimi | 2022 [^ich-01890] |
+Bu dosyalarda iki ülke, başka ülkelerle birlikte ortak başvuru yapmıştır. Nasreddin Hoca, Özbekistan’da **Afandi** adıyla tanınır; fıkraları orada da anlatılır.
+## Türk dünyası çerçevesi
+Her iki ülke Türk Devletleri Teşkilatı’nın üyesidir.[^mfa-siy] Teşkilatın 13. zirvesi Ekim 2026’da Türkiye’de, “Dilde, Fikirde, İşte Birlik” temasıyla toplandı.[^tic-tta]
+## Benzerliği doğru okumak
+Ortak miras, her şeyin aynı olduğu anlamına gelmez. Çay ikramı, büyüklere hitap ve düğün düzeni farklı kurallara sahiptir; bunları [selamlaşma ve görgü](k03-03) sayfasında bulursunuz. “Biz zaten aynıyız” demek yerine soru sormak, karşınızdakine daha çok saygı gösterir.
+@en cultural-ties-and-the-turkic-world
+T: Cultural Ties of Türkiye and Uzbekistan: Turkic World
+H: Cultural Ties and the Turkic World
+D: The language, literature and customs that link Türkiye and Uzbekistan, the heritage they share on the UNESCO list, and where they differ.
+S: Cultural Ties
+L: In Tashkent a Turkish visitor understands a trader counting “bir, ikki, uch” on the very first day. The closeness is real, yet Uzbek is a separate language, and words that look identical can surprise you.
+## Two languages from one root
+Turkish belongs to the Oghuz branch and Uzbek to the Karluk branch. Numbers, family terms and everyday verbs are largely alike, while sounds and some meanings differ. Ottoman poets also tried their hand at Chagatai, the language in which Alisher Navoi wrote.[^iran-cag]
+## Shared entries on the UNESCO list
+| Element | Year |
+| Nowruz | 2024 [^ich-02097] |
+| Iftar and its traditions | 2023 [^ich-01984] |
+| Art of illumination | 2023 [^ich-01981] |
+| Anecdotes of Nasreddin Hodja | 2022 [^ich-01705] |
+| Sericulture and silk production | 2022 [^ich-01890] |
+In each of these files the two countries applied jointly with others. In Uzbekistan Nasreddin Hodja is known as **Afandi**, and his stories are told there too.
+## The Turkic framework
+Both countries are members of the Organization of Turkic States.[^mfa-siy] Its 13th summit met in Türkiye in October 2026 under the theme “Unity in Language, Thought and Action”.[^tic-tta]
+## Reading the similarity correctly
+A common heritage does not mean that everything is the same. Serving tea, addressing elders and holding a wedding follow different rules, described under [greetings and etiquette](k03-03). Asking a question shows more respect than saying “we are the same anyway”.
+@ru kulturnye-svyazi-i-tyurkskiy-mir
+T: Культурные связи Турции и Узбекистана, тюркский мир
+H: Культурные связи и тюркский мир
+D: Какой язык, литература и обычаи связывают Турцию и Узбекистан, какое общее наследие есть в списке ЮНЕСКО и в чём различия.
+S: Культурные связи
+L: В Ташкенте турок в первый же день понимает торговца, который считает «бир, икки, уч». Близость настоящая, но узбекский — отдельный язык, и одинаковые на вид слова порой удивляют.
+## Два языка из одного корня
+Турецкий относится к огузской ветви, узбекский — к карлукской. Числа, слова родства и обиходные глаголы во многом похожи, а звуки и часть значений расходятся. На чагатайском, языке Алишера Навои, пробовали писать стихи и османские поэты.[^iran-cag]
+## Общие элементы в списке ЮНЕСКО
+| Элемент | Год |
+| Навруз | 2024 [^ich-02097] |
+| Ифтар и его традиции | 2023 [^ich-01984] |
+| Искусство орнаментации рукописей | 2023 [^ich-01981] |
+| Анекдоты о Ходже Насреддине | 2022 [^ich-01705] |
+| Шелководство и производство шёлка | 2022 [^ich-01890] |
+Каждую заявку две страны подавали вместе с другими государствами. В Узбекистане Ходжу Насреддина зовут **Афанди**.
+## Тюркский мир
+Обе страны входят в Организацию тюркских государств.[^mfa-siy] Её 13-й саммит прошёл в Турции в октябре 2026 года под девизом «Единство в языке, мысли и деле».[^tic-tta]
+## Как понимать сходство
+Общее наследие не значит, что всё одинаково. Подача чая, [обращение к старшим](k03-03) и свадьба подчиняются разным правилам. Задать вопрос — уважительнее, чем сказать: «мы и так одинаковые».
+@uz madaniy-aloqalar-va-turkiy-dunyo
+T: Turkiya va O‘zbekiston madaniy aloqalari, turkiy dunyo
+H: Madaniy aloqalar va turkiy dunyo
+D: Turkiya va O‘zbekistonni qaysi til, adabiyot va urf-odat bog‘laydi, YuNESKO ro‘yxatida qanday umumiy meros bor, farqlar qayerda?
+S: Madaniy aloqalar
+L: Istanbul bozorida sotuvchi birdan o‘ngacha sanasa, o‘zbekistonlik mehmon birinchi kuniyoq tushunadi. Yaqinlik haqiqiy, lekin turkcha alohida til, bir xil ko‘ringan so‘zlar ba’zan hayron qoldiradi.
+## Bir ildizdan ikki til
+Turk tili o‘g‘uz, o‘zbek tili qarluq tarmog‘iga kiradi. Sonlar, qarindoshlik nomlari va kundalik fe’llar ko‘p jihatdan o‘xshash, tovushlar va ayrim ma’nolar farq qiladi. Alisher Navoiy yozgan chig‘atoy tilida usmonli shoirlar ham she’r bitgan.[^iran-cag]
+## YuNESKO ro‘yxatidagi umumiy meros
+| Element | Yil |
+| Navro‘z | 2024 [^ich-02097] |
+| Iftor va an’analari | 2023 [^ich-01984] |
+| Zarhalkorlik san’ati | 2023 [^ich-01981] |
+| Nasriddin Afandi latifalari | 2022 [^ich-01705] |
+| Pillachilik va ipak ishlab chiqarish | 2022 [^ich-01890] |
+Har bir nominatsiyani ikki davlat boshqa mamlakatlar bilan birga topshirgan. Turkiyada Afandi **Nasreddin Hoca** nomi bilan mashhur, latifalari u yerda ham aytiladi.
+## Turkiy dunyo doirasi
+Ikki davlat ham Turkiy davlatlar tashkiloti a’zosi.[^mfa-siy] Tashkilotning 13-sammiti 2026-yil oktabrda Turkiyada “Tilda, fikrda, ishda birlik” shiori ostida o‘tdi.[^tic-tta]
+## O‘xshashlikni to‘g‘ri tushunish
+Umumiy meros hamma narsa bir xil degani emas. Choy uzatish, kattalarga murojaat va to‘y tartibi turlicha, bu haqda [salomlashish va odob](k03-03) sahifasida. “Biz baribir bir xilmiz” deyishdan ko‘ra savol berish ko‘proq hurmat bildiradi.

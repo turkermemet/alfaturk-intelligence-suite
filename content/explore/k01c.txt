@@ -1,0 +1,265 @@
+#k01-05
+checked: 2026-12-25
+rel: k03-02, k02-07, k11-01
+@tr bayrak-arma-ve-milli-simgeler
+T: Özbekistan Bayrağı, Arması ve Millî Marşı: Anlamları
+H: Özbekistan’ın Bayrağı, Arması ve Millî Simgeleri
+D: Özbekistan bayrağındaki renkler, hilal ve on iki yıldız ne anlama gelir? Arma, marş ve kabul tarihleriyle devlet simgeleri rehberi.
+S: Bayrak, Arma ve Simgeler
+L: Özbekistan’ın üç devlet simgesi vardır: bayrak, arma ve marş. Üçü de bağımsızlığın ilk iki yılında kabul edildi ve ülkenin tarihine, doğasına ve inanç kültürüne gönderme yapar.
+## Bayrak
+Devlet bayrağı yasası 18 Kasım 1991’de, Yüksek Konsey’in sekizinci oturumunda kabul edildi.[^const-sym] Bayrak; mavi, beyaz ve yeşil üç yatay şeritten oluşur, şeritleri iki ince kırmızı çizgi ayırır. Sol üstte beyaz bir hilal ve on iki yıldız bulunur.
+| Öğe | Resmî açıklamadaki anlamı |
+| Mavi | Gökyüzü ve su; Emir Timur’un bayrağının rengiyle de ilişkilendirilir |
+| Beyaz | Barış ve iyi talih; “oq yo‘l” (ak yol) dileği |
+| Yeşil | Doğa, yeni hayat ve bereketli hasat |
+| Kırmızı çizgiler | Yaşam gücü |
+| Hilal | Yeni doğan bağımsız cumhuriyet |
+| On iki yıldız | Tarihî gelenekler ve eski güneş takvimi |
+Tablodaki yorumlar anayasa portalındaki resmî açıklamaya dayanır.[^const-sym]
+## Devlet arması
+Arma 2 Temmuz 1992’de onaylandı. Çiçek açmış bir vadinin üzerinde doğan güneşi gösterir; vadiden geçen iki nehir Amuderya ile Sirderya’dır. Çevresini sağda buğday başakları, solda pamuk dalları sarar. Ortadaki kanatları açık efsanevi kuş Semurg (Humo) ulusal yeniden doğuşu simgeler. Üstteki sekiz köşeli yıldızın içinde hilal ve yıldız, alttaki şeritte ise ülkenin adı yer alır.[^const-sym]
+## Millî marş
+Marş yasası 10 Aralık 1992’de kabul edildi. Sözler Abdulla Oripov’a, beste Mutal Burhonov’a aittir.[^const-sym] Beste, Sovyet dönemindeki cumhuriyet marşının ezgisini sürdürür; değişen, sözlerdir.
+## Simgelerin kullanımı
+Anayasa’nın 5. maddesi devletin yasayla onaylanmış bayrak, arma ve marşa sahip olduğunu belirtir.[^const] Bu nedenle bayrak ve özellikle arma serbest bir süs öğesi değildir. Ürün ambalajında, reklamda ya da şirket logosunda kullanmadan önce ilgili yasaların güncel metnine bakmak gerekir.
+Günlük hayatta bir de resmî olmayan simgeler vardır: pamuk çiçeği desenli porselen, doppi denilen başlık ve Registan Meydanı. Bunlar [geleneksel kıyafetler](k03-04) ve [mimari miras](k02-08) sayfalarında ele alınır.
+@en flag-emblem-and-national-symbols
+T: Uzbekistan Flag, Emblem and Anthem: What They Mean
+H: The Flag, Emblem and National Symbols of Uzbekistan
+D: What the colours, crescent and twelve stars on the flag of Uzbekistan mean, plus the state emblem, the anthem and their adoption dates.
+S: Flag, Emblem and Symbols
+L: Uzbekistan has three state symbols: the flag, the emblem and the anthem. All were adopted in the first two years of independence, and they refer to the country’s history, landscape and faith.
+## The flag
+The law on the state flag was adopted on 18 November 1991 at the eighth session of the Supreme Council.[^const-sym] The flag has three horizontal stripes, blue, white and green, separated by two thin red lines. A white crescent and twelve stars sit in the upper left corner.
+| Element | Meaning in the official description |
+| Blue | Sky and water; also linked with the colour of Amir Temur’s banner |
+| White | Peace and good luck, as in the wish “oq yo‘l” (a white road) |
+| Green | Nature, new life and a good harvest |
+| Red lines | The power of life |
+| Crescent | The newly independent republic |
+| Twelve stars | Historical traditions and the ancient solar calendar |
+These readings follow the official text on the constitution portal.[^const-sym]
+## The state emblem
+The emblem was approved on 2 July 1992. It shows the sun rising over a flourishing valley crossed by two rivers, the Amu Darya and the Syr Darya. Ears of wheat frame it on the right and cotton branches on the left. At the centre the mythical bird Semurg (Humo) spreads its wings as a symbol of national revival. An eight-pointed star containing a crescent and star stands at the top, and a ribbon below carries the name of the country.[^const-sym]
+## The national anthem
+The anthem law was adopted on 10 December 1992. The words are by Abdulla Oripov and the music by Mutal Burhonov.[^const-sym] The melody continues that of the Soviet-era republican anthem; it was the words that changed.
+## Using the symbols
+Article 5 of the Constitution states that the flag, emblem and anthem are approved by law.[^const] The flag, and the emblem in particular, are therefore not free decorative motifs. Check the current text of the relevant laws before using them on packaging, in advertising or in a company logo.
+Everyday life has unofficial symbols too: porcelain with the cotton-flower pattern, the doppi skullcap and Registan Square. They are covered under [traditional clothing](k03-04) and [architectural heritage](k02-08).
+@ru flag-gerb-i-natsionalnye-simvoly
+T: Флаг, герб и гимн Узбекистана: что они означают
+H: Флаг, герб и национальные символы Узбекистана
+D: Что означают цвета, полумесяц и двенадцать звёзд на флаге Узбекистана, как устроен герб, кто написал гимн и когда приняты символы.
+S: Флаг, герб и символы
+L: У Узбекистана три государственных символа: флаг, герб и гимн. Все они приняты в первые два года независимости и отсылают к истории, природе и вере страны.
+## Флаг
+Закон о государственном флаге принят 18 ноября 1991 года на восьмой сессии Верховного Совета.[^const-sym] Полотнище состоит из трёх горизонтальных полос — синей, белой и зелёной, разделённых двумя тонкими красными линиями. В левом верхнем углу изображены белый полумесяц и двенадцать звёзд.
+| Элемент | Значение в официальном описании |
+| Синий | Небо и вода; связывается и с цветом знамени Амира Темура |
+| Белый | Мир и удача, пожелание «оқ йўл» — светлого пути |
+| Зелёный | Природа, новая жизнь и хороший урожай |
+| Красные линии | Жизненная сила |
+| Полумесяц | Рождение независимой республики |
+| Двенадцать звёзд | Исторические традиции и древний солнечный календарь |
+Толкования приведены по официальному тексту на портале Конституции.[^const-sym]
+## Государственный герб
+Герб утверждён 2 июля 1992 года. На нём солнце восходит над цветущей долиной, по которой текут две реки — Амударья и Сырдарья. Справа композицию обрамляют колосья пшеницы, слева — ветви хлопчатника. В центре раскинула крылья мифическая птица Семург (Хумо), символ национального возрождения. Вверху — восьмиконечная звезда с полумесяцем и звездой, внизу на ленте написано название страны.[^const-sym]
+## Гимн
+Закон о гимне принят 10 декабря 1992 года. Слова написал Абдулла Арипов, музыку — Мутал Бурханов.[^const-sym] Мелодия перешла от республиканского гимна советского времени, изменился текст.
+## Как можно использовать символы
+Статья 5 Конституции говорит, что флаг, герб и гимн утверждаются законом.[^const] Поэтому флаг и особенно герб — не свободные декоративные мотивы. Прежде чем размещать их на упаковке, в рекламе или логотипе, проверьте действующую редакцию соответствующих законов.
+Есть и неофициальные символы повседневной жизни: фарфор с узором «пахта» (коробочка хлопка), тюбетейка-дуппи и площадь Регистан. О них — на страницах [«Традиционная одежда»](k03-04) и [«Архитектурное наследие»](k02-08).
+@uz bayroq-gerb-va-milliy-ramzlar
+T: O‘zbekiston bayrog‘i, gerbi va madhiyasi: ma’nosi
+H: O‘zbekistonning bayrog‘i, gerbi va milliy ramzlari
+D: O‘zbekiston bayrog‘idagi ranglar, yarim oy va o‘n ikki yulduz nimani anglatadi? Gerb, madhiya va ular qabul qilingan sanalar.
+S: Bayroq, gerb va ramzlar
+L: O‘zbekistonning uchta davlat ramzi bor: bayroq, gerb va madhiya. Ularning barchasi mustaqillikning dastlabki ikki yilida qabul qilingan bo‘lib, mamlakat tarixi, tabiati va e’tiqodini aks ettiradi.
+## Bayroq
+Davlat bayrog‘i to‘g‘risidagi qonun 1991-yil 18-noyabrda Oliy Kengashning sakkizinchi sessiyasida qabul qilingan.[^const-sym] Bayroq moviy, oq va yashil rangli uchta gorizontal yo‘ldan iborat, yo‘llarni ikkita ingichka qizil chiziq ajratib turadi. Chap yuqori burchakda oq yarim oy va o‘n ikkita yulduz tasvirlangan.
+| Unsur | Rasmiy tavsifdagi ma’nosi |
+| Moviy | Osmon va suv; Amir Temur bayrog‘i rangi bilan ham bog‘lanadi |
+| Oq | Tinchlik va omad; “oq yo‘l” tilagi |
+| Yashil | Tabiat, yangi hayot va mo‘l hosil |
+| Qizil chiziqlar | Hayotiy kuch |
+| Yarim oy | Yangi tug‘ilgan mustaqil respublika |
+| O‘n ikki yulduz | Tarixiy an’analar va qadimiy quyosh taqvimi |
+Izohlar Konstitutsiya portalidagi rasmiy matnga asoslangan.[^const-sym]
+## Davlat gerbi
+Gerb 1992-yil 2-iyulda tasdiqlangan. Unda gullagan vodiy uzra ko‘tarilayotgan quyosh va vodiydan oqib o‘tayotgan ikki daryo — Amudaryo va Sirdaryo tasvirlangan. O‘ng tomonni bug‘doy boshoqlari, chap tomonni chanog‘i ochilgan g‘o‘za shoxlari hoshiyalaydi. Markazdagi qanot yoygan Humo (Semurg‘) qushi milliy tiklanish ramzidir. Yuqorida ichiga yarim oy va yulduz joylashtirilgan sakkiz qirrali yulduz, pastdagi lentada esa mamlakat nomi yozilgan.[^const-sym]
+## Davlat madhiyasi
+Madhiya to‘g‘risidagi qonun 1992-yil 10-dekabrda qabul qilingan. So‘zi Abdulla Oripovniki, musiqasi Mutal Burhonovniki.[^const-sym] Kuy sovet davridagi respublika madhiyasidan saqlab qolingan, matni esa yangilangan.
+## Ramzlardan foydalanish
+Konstitutsiyaning 5-moddasiga ko‘ra, bayroq, gerb va madhiya qonun bilan tasdiqlanadi.[^const] Demak, bayroq va ayniqsa gerb erkin bezak unsuri emas. Ularni qadoq, reklama yoki kompaniya logotipida ishlatishdan oldin tegishli qonunlarning amaldagi matnini tekshirish zarur.
+Kundalik hayotda norasmiy ramzlar ham bor: paxta gulli chinni idishlar, do‘ppi va Registon maydoni. Ular haqida [an’anaviy kiyimlar](k03-04) va [me’moriy meros](k02-08) sahifalarida o‘qing.
+#k01-06
+checked: 2026-12-25
+rel: k05, k11-06, k01-03
+@t adm
+{region} | {center} | {area}
+{qqr} | {c-nukus} | 166.6
+{andi} | {c-andi} | 4.24
+{buxo} | {c-buxo} | 40.3
+{jizz} | {c-jizz} | 21.4
+{qash} | {c-qars} | 28.6
+{navo} | {c-navo} | 110.99
+{nama} | {c-nama} | 7.44
+{sama} | {c-sama} | 16.77
+{surx} | {c-term} | 20.1
+{sird} | {c-guli} | 4.3
+{tasv} | {c-nura} | 15.6
+{farg} | {c-farg} | 6.76
+{xora} | {c-urga} | 6.05
+{tass} | – | 0.33
+@tr idari-yapi-ve-bolgeler
+T: Özbekistan’ın Bölgeleri: 14 İdari Birim ve Merkezleri
+H: Özbekistan’ın İdari Yapısı ve Bölgeleri
+D: Özbekistan kaç bölgeden oluşur, merkezleri hangi şehirlerdir? 12 bölge, Karakalpakistan Cumhuriyeti ve Taşkent şehri için tablo ve açıklama.
+S: İdari Yapı ve Bölgeler
+L: Özbekistan 14 üst düzey idari birimden oluşur: 12 bölge, Karakalpakistan Cumhuriyeti ve bölge statüsündeki Taşkent şehri. Yerel yönetimle ya da ticari dağıtımla ilgilenen herkes için bu ayrım temel haritadır.
+## 14 idari birim
+{{adm}}
+Yüzölçümleri anayasa portalındaki resmî listeden alınmıştır.[^const-geo] Aynı liste Taşkent bölgesinin merkezi olarak hâlâ Taşkent şehrini gösterir; bölge yönetiminin merkezi ise 2017’den beri Nurafşan’dır. Ülkenin turizm portalı da 14 idari birimi doğrular.[^ut-regions]
+En büyük birim olan Karakalpakistan, tek başına ülke topraklarının üçte birinden fazlasını kaplar. Nevai ile birlikte ikisi ülkenin yaklaşık %62’sini oluşturur, ama nüfusun küçük bir bölümünü barındırır. Andican ise en küçük bölgelerden biri olmasına karşın en yoğun nüfuslu yerlerdendir; nüfus tablosu [demografi sayfasındadır](k01-03).
+## Karakalpakistan’ın özel konumu
+Anayasa, Karakalpakistan’ı Özbekistan’ın parçası olan egemen bir cumhuriyet olarak tanımlar. Kendi anayasası vardır, bu anayasa Özbekistan Anayasası’na uygun olmak zorundadır.[^lex-const] Uygulamada kendi parlamentosu ve hükümeti bulunur; dış politika, para ve savunma ise merkezî devletin yetkisindedir.
+## Bölgenin altında ne var
+Bölgeler tuman denilen ilçelere ve şehirlere ayrılır. Bölge, ilçe ve şehirlerin başında **hâkim** (hokim) bulunur. Mahalleler ise devlet organı sayılmayan, sakinlerin öz yönetim birimleridir.[^lex-const] Bir adres genellikle bölge, ilçe, mahalle ve sokak sırasıyla yazılır.
+## Adları karıştırmamak için
+- **Taşkent şehri** ile **Taşkent bölgesi** iki ayrı idari birimdir; başvuru yapılacak kurum da farklıdır.
+- **Hive**, Harezm bölgesindedir ama bölge merkezi Ürgenç’tir.
+- **Şehrisebz**, Kaşkaderya bölgesindedir; bölge merkezi Karşı’dır.
+Her bölgenin ekonomisi ve gezilecek yerleri [şehirler ve bölgeler](k05) kategorisinde, hâkimliklerin işleyişi [yerel yönetim](k11-06) sayfasında anlatılır.
+@en administrative-structure-and-regions
+T: Regions of Uzbekistan: 14 Administrative Units and Capitals
+H: Administrative Structure and Regions of Uzbekistan
+D: How many regions Uzbekistan has and where their centres are: a table of the 12 regions, the Republic of Karakalpakstan and Tashkent city.
+S: Administrative Structure
+L: Uzbekistan consists of 14 top-level units: 12 regions, the Republic of Karakalpakstan and Tashkent city, which has the status of a region. It is the basic map for anyone dealing with local government or planning distribution.
+## The 14 administrative units
+{{adm}}
+Areas come from the official list on the constitution portal.[^const-geo] That list still names Tashkent city as the centre of Tashkent region, although the regional administration has been based in Nurafshon since 2017. The national tourism portal confirms the count of 14 units.[^ut-regions]
+Karakalpakstan, the largest unit, covers more than a third of the country on its own. Together with Navoi it makes up about 62% of the territory but holds a small share of the population. Andijan, by contrast, is one of the smallest regions and one of the most densely settled; the population table is on the [demographics page](k01-03).
+## The special status of Karakalpakstan
+The Constitution describes Karakalpakstan as a sovereign republic that is part of Uzbekistan. It has its own constitution, which must be in accordance with the Constitution of Uzbekistan.[^lex-const] In practice it has its own parliament and government, while foreign policy, currency and defence belong to the central state.
+## Below the regional level
+Regions are divided into districts, called tuman, and cities. A **khokim** (governor or mayor) heads each region, district and city. Mahallas are self-governing neighbourhood bodies of residents and are not part of the state authorities.[^lex-const] An address is usually written in the order region, district, mahalla, street.
+## Names that are easy to confuse
+- **Tashkent city** and **Tashkent region** are separate units, with separate offices for applications.
+- **Khiva** is in Khorezm region, but the regional centre is Urgench.
+- **Shakhrisabz** is in Kashkadarya region, whose centre is Karshi.
+The economy and sights of each region are covered in [cities and regions](k05), and the work of khokimiyats in [local government](k11-06).
+@ru administrativnoe-ustroystvo-i-regiony
+T: Области Узбекистана: 14 регионов и их центры
+H: Административное устройство и регионы Узбекистана
+D: Сколько областей в Узбекистане и где их центры: таблица 12 областей, Республики Каракалпакстан и города Ташкента с пояснениями.
+S: Административное устройство
+L: Узбекистан состоит из 14 регионов верхнего уровня: 12 областей, Республики Каракалпакстан и города Ташкента, приравненного к области. Это основная карта для всех, кто работает с местной властью или планирует сбыт.
+## 14 регионов
+{{adm}}
+Площади взяты из официального списка на портале Конституции.[^const-geo] В нём центром Ташкентской области всё ещё назван Ташкент, хотя областная администрация с 2017 года находится в Нурафшане. Национальный туристический портал также подтверждает число 14.[^ut-regions]
+Каракалпакстан, крупнейший регион, один занимает более трети страны. Вместе с Навоийской областью он составляет около 62 % территории, но живёт там малая часть населения. Андижанская область, напротив, одна из самых маленьких и густонаселённых; таблица населения — на [странице о демографии](k01-03).
+## Особый статус Каракалпакстана
+Конституция называет Каракалпакстан суверенной республикой в составе Узбекистана. У неё есть собственная конституция, которая должна соответствовать Конституции Узбекистана.[^lex-const] На практике республика имеет свой парламент и правительство, а внешняя политика, валюта и оборона относятся к ведению центральной власти.
+## Что ниже областного уровня
+Области делятся на районы (туманы) и города. Во главе области, района и города стоит **хоким**. Махалли — органы самоуправления жителей, они не входят в систему государственной власти.[^lex-const] Адрес обычно пишут в порядке: область, район, махалля, улица.
+## Что легко перепутать
+- **Город Ташкент** и **Ташкентская область** — разные регионы, и обращаться нужно в разные ведомства.
+- **Хива** находится в Хорезмской области, но областной центр — Ургенч.
+- **Шахрисабз** расположен в Кашкадарьинской области, центр которой — Карши.
+Об экономике и достопримечательностях регионов рассказывает раздел [«Города и регионы»](k05), о работе хокимиятов — страница [«Местное управление»](k11-06).
+@uz mamuriy-tuzilma-va-hududlar
+T: O‘zbekiston viloyatlari: 14 ta hudud va markazlari
+H: O‘zbekistonning ma’muriy tuzilishi va hududlari
+D: O‘zbekistonda nechta viloyat bor va markazlari qayerda? 12 viloyat, Qoraqalpog‘iston Respublikasi va Toshkent shahri bo‘yicha jadval.
+S: Ma’muriy tuzilma
+L: O‘zbekiston yuqori darajadagi 14 ta hududdan iborat: 12 viloyat, Qoraqalpog‘iston Respublikasi va viloyat maqomidagi Toshkent shahri. Mahalliy hokimiyat bilan ishlaydigan yoki savdo tarmog‘ini rejalashtirayotganlar uchun bu asosiy xarita.
+## 14 ta ma’muriy hudud
+{{adm}}
+Maydonlar Konstitutsiya portalidagi rasmiy ro‘yxatdan olingan.[^const-geo] Ro‘yxatda Toshkent viloyati markazi sifatida hanuz Toshkent shahri ko‘rsatilgan, viloyat hokimligi esa 2017-yildan beri Nurafshonda joylashgan. Milliy sayyohlik portali ham 14 ta hudud borligini tasdiqlaydi.[^ut-regions]
+Eng yirik hudud — Qoraqalpog‘istonning o‘zi mamlakatning uchdan bir qismidan ko‘prog‘ini egallaydi. Navoiy viloyati bilan birga ular hududning qariyb 62 % ini tashkil etadi, ammo aholining oz qismi shu yerda yashaydi. Andijon esa eng kichik va eng zich viloyatlardan biri; aholi jadvali [demografiya sahifasida](k01-03).
+## Qoraqalpog‘istonning alohida maqomi
+Konstitutsiyaga ko‘ra, Qoraqalpog‘iston O‘zbekiston tarkibidagi suveren respublikadir. Uning o‘z konstitutsiyasi bor va u O‘zbekiston Konstitutsiyasiga muvofiq bo‘lishi shart.[^lex-const] Amalda respublikaning o‘z parlamenti va hukumati mavjud, tashqi siyosat, pul birligi va mudofaa esa markaziy davlat vakolatida.
+## Viloyatdan quyi daraja
+Viloyatlar tuman va shaharlarga bo‘linadi. Viloyat, tuman va shaharni **hokim** boshqaradi. Mahallalar davlat hokimiyati tizimiga kirmaydigan, aholining o‘zini o‘zi boshqarish organlaridir.[^lex-const] Manzil odatda viloyat, tuman, mahalla, ko‘cha tartibida yoziladi.
+## Adashtirmaslik uchun
+- **Toshkent shahri** va **Toshkent viloyati** — alohida hududlar, murojaat qilinadigan idoralar ham boshqa.
+- **Xiva** Xorazm viloyatida joylashgan, lekin viloyat markazi — Urganch.
+- **Shahrisabz** Qashqadaryo viloyatida, viloyat markazi esa Qarshi.
+Har bir hudud iqtisodiyoti va diqqatga sazovor joylari [shaharlar va hududlar](k05) bo‘limida, hokimliklar faoliyati [mahalliy boshqaruv](k11-06) sahifasida yoritilgan.
+#k01-07
+checked: 2026-12-25
+rel: k01-02, k05-07, k10-02
+@t mnr
+{min} | {out24}
+{m-gas} | {u-bcm}
+{m-coal} | {n:8.2} {u-mt}
+{m-oil} | {n:0.7} {u-mt}
+{m-cop} | {n:150000} {u-t}
+{m-gold} | {n:120} {u-t}
+{m-ura} | {n:3800} {u-t}
+@tr dogal-kaynaklar-ve-cevre
+T: Özbekistan’ın Doğal Kaynakları ve Çevre: Altın, Gaz, Su
+H: Özbekistan’ın Doğal Kaynakları ve Çevre Sorunları
+D: Özbekistan’da hangi madenler var, su neden kıt, Aral Gölü’ne ne oldu? Altın, doğal gaz, su kullanımı ve korunan alanlara dair veriler.
+S: Doğal Kaynaklar ve Çevre
+L: Özbekistan altın, doğal gaz, bakır ve uranyum bakımından zengin, su bakımından ise kırılgan bir ülkedir. Bu iki gerçek hem ekonomiyi hem de çevre politikasını biçimlendirir.
+## Yer altı kaynakları
+{{mnr}}
+Üretim rakamları ABD Uluslararası Ticaret İdaresi’nin ülke rehberindendir; uranyum değeri 2023’e, diğerleri 2024’e aittir.[^ita-min] Aynı kaynak doğal gaz rezervini 1,84 trilyon m³ olarak verir. Buna rağmen artan talep ve azalan üretim yüzünden ülke 2023’te gaz ihracatçısı olmaktan çıkıp ithalatçı konumuna geçmiştir.[^ita-min]
+Anayasa’ya göre toprak, yer altı kaynakları, su, bitki ve hayvan varlığı ulusal servettir ve devletin koruması altındadır.[^lex-const]
+## Su: en kritik kaynak
+2025’te su kaynaklarından 45,5 milyar m³ su çekildi; bu, 2024’ten %0,6 fazladır.[^stat-water] Dünya Bankası’na göre çekilen tatlı suyun yaklaşık %92’si tarımda kullanılır (2022).[^wb-water] Suyun büyük bölümü ülke dışında doğan Amuderya ve Sirderya’dan gelir; bu yüzden su yönetimi komşularla iş birliği gerektirir.
+## Aral Gölü
+1960’lardan itibaren iki nehrin suyunun büyük ölçekte sulamaya yönlendirilmesi, Aral Gölü’nün küçülmesine yol açtı. Eski bir balıkçı limanı olan Moynak bugün kıyıdan uzakta, kurumuş göl tabanının kenarındadır. Açığa çıkan tuzlu zemin toz fırtınalarına neden olur; ülke bu alanda saksaul gibi dayanıklı bitkiler dikmektedir. Bölge hakkında [Karakalpakistan](k05-07) sayfasında daha fazla bilgi bulabilirsiniz.
+## Korunan alanlar ve ormanlar
+1 Ocak 2026’da korunan alanların toplamı 5.359,3 bin hektardı; 2010’a göre 6,5 kat artmıştır. Bunun %69,2’si Karakalpakistan’dadır.[^stat-prot] Orman alanı ise ülke yüzölçümünün yaklaşık %8,8’idir (2024).[^wb-forest] Korunan alan artışı, ormanlaşmadan çok çöl ve bozkır ekosistemlerinin koruma altına alınmasıyla ilgilidir.
+@en natural-resources-and-environment
+T: Uzbekistan’s Natural Resources and Environment: Gold, Gas, Water
+H: Natural Resources and Environment of Uzbekistan
+D: Which minerals Uzbekistan has, why water is scarce and what happened to the Aral Sea, with data on gold, gas, water use and protected areas.
+S: Natural Resources
+L: Uzbekistan is rich in gold, natural gas, copper and uranium but vulnerable when it comes to water. Both facts shape its economy and its environmental policy.
+## Mineral resources
+{{mnr}}
+Output figures come from the country guide of the U.S. International Trade Administration; the uranium value is for 2023 and the rest are for 2024.[^ita-min] The same source puts natural gas reserves at 1.84 trillion m³. Even so, rising demand and falling output turned the country from a gas exporter into an importer in 2023.[^ita-min]
+Under the Constitution, land, minerals, water, flora and fauna are national wealth and are protected by the state.[^lex-const]
+## Water: the critical resource
+In 2025 a total of 45.5 billion m³ was withdrawn from water sources, 0.6% more than in 2024.[^stat-water] According to the World Bank, agriculture takes about 92% of freshwater withdrawals (2022).[^wb-water] Most of that water comes from the Amu Darya and the Syr Darya, which rise outside the country, so water management depends on cooperation with neighbours.
+## The Aral Sea
+From the 1960s, large-scale diversion of the two rivers for irrigation caused the Aral Sea to shrink. Muynak, once a fishing port, now stands at the edge of the dried seabed, far from the shore. The exposed salty ground feeds dust storms, and the country is planting hardy species such as saxaul to hold it in place. More about the area is on the [Karakalpakstan](k05-07) page.
+## Protected areas and forests
+On 1 January 2026 protected areas covered 5,359.3 thousand hectares, 6.5 times more than in 2010. Karakalpakstan accounts for 69.2% of the total.[^stat-prot] Forests cover about 8.8% of the land area (2024).[^wb-forest] The growth in protected land therefore reflects desert and steppe ecosystems brought under protection more than new forest.
+@ru prirodnye-resursy-i-ekologiya
+T: Природные ресурсы и экология Узбекистана: золото, газ, вода
+H: Природные ресурсы и экология Узбекистана
+D: Какие полезные ископаемые есть в Узбекистане, почему не хватает воды и что случилось с Аральским морем: данные о добыче и охране природы.
+S: Природные ресурсы
+L: Узбекистан богат золотом, природным газом, медью и ураном, но уязвим из-за нехватки воды. Эти два обстоятельства определяют и экономику, и экологическую политику страны.
+## Полезные ископаемые
+{{mnr}}
+Данные о добыче взяты из странового справочника Управления международной торговли США; по урану — за 2023 год, по остальным ресурсам — за 2024-й.[^ita-min] Запасы природного газа там же оцениваются в 1,84 трлн м³. Тем не менее из-за роста спроса и падения добычи страна в 2023 году превратилась из экспортёра газа в импортёра.[^ita-min]
+По Конституции земля, недра, вода, растительный и животный мир являются общенациональным богатством и охраняются государством.[^lex-const]
+## Вода — самый уязвимый ресурс
+В 2025 году из источников забрали 45,5 млрд м³ воды, на 0,6 % больше, чем в 2024-м.[^stat-water] По данным Всемирного банка, около 92 % забираемой пресной воды идёт на сельское хозяйство (2022 год).[^wb-water] Большая часть воды поступает из Амударьи и Сырдарьи, истоки которых находятся за пределами страны, поэтому управлять водой приходится вместе с соседями.
+## Аральское море
+С 1960-х годов воду двух рек в больших объёмах направляли на орошение, и Арал начал мелеть. Муйнак, бывший рыболовецкий порт, теперь стоит у края высохшего дна, далеко от берега. Обнажившийся солёный грунт поднимается пыльными бурями; чтобы закрепить его, страна высаживает саксаул и другие стойкие растения. Подробнее о регионе — на странице [«Каракалпакстан»](k05-07).
+## Охраняемые территории и леса
+На 1 января 2026 года охраняемые территории занимали 5359,3 тыс. га — в 6,5 раза больше, чем в 2010 году. На Каракалпакстан приходится 69,2 % этой площади.[^stat-prot] Леса покрывают около 8,8 % суши (2024 год).[^wb-forest] То есть рост охраняемых земель связан прежде всего с пустынными и степными экосистемами, а не с новыми лесами.
+@uz tabiiy-boyliklar-va-atrof-muhit
+T: O‘zbekistonning tabiiy boyliklari: oltin, gaz, suv, ekologiya
+H: O‘zbekistonning tabiiy boyliklari va atrof-muhiti
+D: O‘zbekistonda qanday foydali qazilmalar bor, suv nega tanqis, Orol dengiziga nima bo‘ldi? Oltin, gaz, suv va muhofaza hududlari.
+S: Tabiiy boyliklar
+L: O‘zbekiston oltin, tabiiy gaz, mis va uranga boy, suv masalasida esa zaif mamlakat. Bu ikki holat uning iqtisodiyotini ham, ekologik siyosatini ham belgilaydi.
+## Yer osti boyliklari
+{{mnr}}
+Qazib olish raqamlari AQSh Xalqaro savdo boshqarmasining mamlakat qo‘llanmasidan olingan; uran bo‘yicha 2023-yil, qolganlari bo‘yicha 2024-yil ma’lumoti berilgan.[^ita-min] Shu manbada tabiiy gaz zaxirasi 1,84 trln m³ deb ko‘rsatilgan. Shunga qaramay, talab oshib, qazib olish kamaygani sababli mamlakat 2023-yilda gaz eksportchisidan importchiga aylandi.[^ita-min]
+Konstitutsiyaga ko‘ra yer, yer osti boyliklari, suv, o‘simlik va hayvonot dunyosi umummilliy boylik bo‘lib, davlat muhofazasidadir.[^lex-const]
+## Suv — eng nozik masala
+2025-yilda suv manbalaridan 45,5 mlrd m³ suv olingan, bu 2024-yildagidan 0,6 % ko‘p.[^stat-water] Jahon banki ma’lumotiga ko‘ra, olinadigan chuchuk suvning 92 % ga yaqini qishloq xo‘jaligiga sarflanadi (2022).[^wb-water] Suvning katta qismi boshlanishi mamlakatdan tashqarida bo‘lgan Amudaryo va Sirdaryodan keladi, shuning uchun suvni boshqarish qo‘shnilar bilan hamkorlikni talab qiladi.
+## Orol dengizi
+1960-yillardan boshlab ikki daryo suvining katta miqdorda sug‘orishga yo‘naltirilishi Orol dengizining qurishiga olib keldi. Bir paytlar baliqchilar porti bo‘lgan Mo‘ynoq endi qirg‘oqdan uzoqda, qurigan dengiz tubining chetida turibdi. Ochilib qolgan sho‘r yer chang bo‘ronlarini keltirib chiqaradi; mamlakat uni mustahkamlash uchun saksovul kabi chidamli o‘simliklar ekmoqda. Hudud haqida [Qoraqalpog‘iston](k05-07) sahifasida batafsil o‘qing.
+## Muhofaza hududlari va o‘rmonlar
+2026-yil 1-yanvar holatiga muhofaza etiladigan hududlar 5359,3 ming gektarni tashkil etgan, bu 2010-yildagidan 6,5 barobar ko‘p. Uning 69,2 % i Qoraqalpog‘istonda.[^stat-prot] O‘rmonlar quruqlik maydonining 8,8 % ga yaqinini egallaydi (2024).[^wb-forest] Demak, o‘sish yangi o‘rmonlardan ko‘ra cho‘l va dasht ekotizimlari muhofazaga olingani bilan bog‘liq.

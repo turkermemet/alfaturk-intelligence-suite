@@ -1,0 +1,177 @@
+#k01-03
+checked: 2026-12-25
+rel: k01-04, k01-06, k03-07
+@t pop
+{region} | {pop26} | {growth}
+{sama} | 4413.7 | 1.8
+{farg} | 4254.2 | 1.8
+{qash} | 3745.6 | 2.0
+{andi} | 3545.4 | 1.6
+{nama} | 3213.6 | 1.7
+{tass} | 3212.2 | 2.1
+{tasv} | 3189.5 | 1.8
+{surx} | 3037.0 | 2.1
+{buxo} | 2117.2 | 1.3
+{xora} | 2079.5 | 1.7
+{qqr} | 2061.5 | 1.0
+{jizz} | 1579.0 | 1.8
+{navo} | 1118.5 | 1.4
+{sird} | 952.6 | 1.5
+{uzb} | 38519.5 | 1.7
+@tr nufus-ve-demografik-yapi
+T: Özbekistan Nüfusu 2026: Bölgeler, Yaş ve Kentleşme
+H: Özbekistan’ın Nüfusu ve Demografik Yapısı
+D: Özbekistan nüfusu 2026’da kaç, hangi bölge en kalabalık, nüfus ne kadar genç? Resmî istatistik ve sayım ön sonuçlarıyla demografik yapı.
+S: Nüfus ve Demografi
+L: Özbekistan, Orta Asya’nın en kalabalık ülkesidir ve nüfusu hâlâ hızlı artar. Resmî kayıtlara göre 1 Temmuz 2026’da ülkede 38.519,5 bin kişi yaşıyordu; bir yıl önceye göre artış %1,7’dir.[^stat-demo]
+## Kayıt verisi ile sayım arasındaki fark
+2026’nın başında bağımsızlık sonrası ilk nüfus sayımı yapıldı. Ön sonuçlara göre 15 Ocak 2026’daki nüfus 39.047.321’dir.[^stat-census] Aynı ay için idari kayıtlara dayanan tahmin 38.236.704’tü.[^stat-pop] Kesin sayım sonuçlarının 1 Temmuz 2027’ye kadar hazırlanması öngörülüyor; o tarihe kadar iki veri dizisini tek seri gibi kullanmamak gerekir.[^stat-demo]
+## Bölgelere göre nüfus
+{{pop}}
+Tablo idari kayıtlara dayanır.[^stat-demo] Beş kişiden biri Semerkant ya da Fergana’dadır. Yüzölçümü en büyük birim olan Karakalpakistan’da ise nüfus, ülke toplamının yalnızca yaklaşık %5’idir. Ülke genelinde kilometrekareye 85,8 kişi düşer, ama bu ortalama çöl ile Fergana Vadisi arasındaki büyük farkı gizler.[^stat-demo]
+## Kent ve kır
+Kayıtlara göre nüfusun %50,9’u kentlerde, %49,1’i kırsal kesimdedir.[^stat-demo] Sayımın ön sonuçlarında kent payı %54,5 çıkmıştır.[^stat-census] En kentli bölge, tamamı kent sayılan Taşkent şehri dışında Namangan’dır (%66,2); en kırsal bölge %61,9 ile Harezm’dir.[^stat-census]
+## Genç bir toplum
+Dünya Bankası’na göre 2025’te nüfusun %31,3’ü 0–14 yaşındadır.[^wb-age] Yine de doğum sayısı azalmaktadır: 2026’nın ilk yarısında 373,4 bin bebek doğdu, bu sayı 2025’in aynı döneminden 32,1 bin daha düşüktür. Aynı dönemde 86,9 bin ölüm kaydedildi, doğal artış 286,5 bin oldu.[^stat-demo]
+## Etnik yapı
+Sayımın ön sonuçlarına göre nüfusun yaklaşık %89’u Özbek’tir. En kalabalık diğer topluluklar Tacikler (1.276.941), Karakalpaklar (841.397), Kazaklar (707.329) ve Ruslardır (606.526).[^stat-census] Karakalpaklar neredeyse tümüyle kendi cumhuriyetlerinde, Rusların yarısı ise Taşkent şehrinde yaşar. Dil dağılımı için [resmî dil ve konuşulan diller](k01-04) sayfasına bakın.
+@en population-and-demographics
+T: Uzbekistan Population 2026: Regions, Age, Urbanisation
+H: Population and Demographics of Uzbekistan
+D: How many people live in Uzbekistan in 2026, which regions are largest and how young is the country? Official records and preliminary census data.
+S: Population and Demographics
+L: Uzbekistan is the most populous country in Central Asia and is still growing quickly. Official records show 38,519.5 thousand residents on 1 July 2026, 1.7% more than a year earlier.[^stat-demo]
+## Why records and the census differ
+In early 2026 the country held its first census since independence. The preliminary result is 39,047,321 people as of 15 January 2026.[^stat-census] The estimate for the same month based on administrative records was 38,236,704.[^stat-pop] Final census results are due by 1 July 2027, and until then the two datasets should not be read as one series.[^stat-demo]
+## Population by region
+{{pop}}
+The table uses administrative records.[^stat-demo] More than one person in five lives in Samarkand or Fergana region. Karakalpakstan, the largest unit by area, holds only about 5% of the national total. Average density is 85.8 people per square kilometre, but that average hides the huge gap between the desert and the Fergana Valley.[^stat-demo]
+## Town and country
+According to the records, 50.9% of residents live in urban areas and 49.1% in rural ones.[^stat-demo] The preliminary census puts the urban share at 54.5%.[^stat-census] Apart from Tashkent city, which counts as fully urban, Namangan is the most urbanised region (66.2%), while Khorezm is the most rural (61.9% rural).[^stat-census]
+## A young society
+World Bank data show that 31.3% of the population was aged 0–14 in 2025.[^wb-age] Births are nevertheless falling: 373.4 thousand children were born in the first half of 2026, 32.1 thousand fewer than in the same months of 2025. With 86.9 thousand deaths, natural growth came to 286.5 thousand.[^stat-demo]
+## Ethnic composition
+In the preliminary census results about 89% of residents are Uzbeks. The next largest groups are Tajiks (1,276,941), Karakalpaks (841,397), Kazakhs (707,329) and Russians (606,526).[^stat-census] Almost all Karakalpaks live in their own republic, and half of all Russians live in Tashkent city. For language use, see [official and spoken languages](k01-04).
+@ru naselenie-i-demografiya
+T: Население Узбекистана в 2026 году: регионы, возраст, города
+H: Население и демография Узбекистана
+D: Сколько людей живёт в Узбекистане в 2026 году, какие регионы самые населённые и насколько молода страна: статистика и итоги переписи.
+S: Население и демография
+L: Узбекистан — самая населённая страна Средней Азии, и её население продолжает быстро расти. По официальному учёту, на 1 июля 2026 года здесь жили 38 519,5 тыс. человек, на 1,7 % больше, чем годом ранее.[^stat-demo]
+## Почему учёт и перепись расходятся
+В начале 2026 года прошла первая перепись за годы независимости. По предварительным итогам, на 15 января 2026 года в стране насчитали 39 047 321 человека.[^stat-census] Оценка по административным реестрам на тот же месяц составляла 38 236 704.[^stat-pop] Окончательные итоги должны подготовить к 1 июля 2027 года; до этого два набора данных нельзя считать одним рядом.[^stat-demo]
+## Население по регионам
+{{pop}}
+Таблица построена на данных административного учёта.[^stat-demo] Более пятой части жителей приходится на Самаркандскую и Ферганскую области. В Каракалпакстане, крупнейшем по площади регионе, живёт лишь около 5 % населения. Средняя плотность — 85,8 человека на км², но за этой цифрой скрыт огромный разрыв между пустыней и Ферганской долиной.[^stat-demo]
+## Город и село
+По данным учёта, в городах живут 50,9 % населения, в сёлах — 49,1 %.[^stat-demo] Предварительные итоги переписи дают городскую долю 54,5 %.[^stat-census] Если не считать Ташкент, который целиком относится к городской местности, самая урбанизированная область — Наманганская (66,2 %), а самая сельская — Хорезмская (61,9 % сельских жителей).[^stat-census]
+## Молодое общество
+По данным Всемирного банка, в 2025 году дети до 14 лет составляли 31,3 % населения.[^wb-age] Рождаемость при этом снижается: за первое полугодие 2026 года родилось 373,4 тыс. детей, на 32,1 тыс. меньше, чем годом ранее. Умерло 86,9 тыс. человек, естественный прирост составил 286,5 тыс.[^stat-demo]
+## Этнический состав
+По предварительным итогам переписи, около 89 % жителей — узбеки. Далее следуют таджики (1 276 941), каракалпаки (841 397), казахи (707 329) и русские (606 526).[^stat-census] Почти все каракалпаки живут в своей республике, а половина русских — в Ташкенте. О языках читайте на странице [«Государственный язык и языки общения»](k01-04).
+@uz aholi-va-demografik-tuzilma
+T: O‘zbekiston aholisi 2026: hududlar, yosh va urbanizatsiya
+H: O‘zbekiston aholisi va demografik tuzilmasi
+D: 2026-yilda O‘zbekiston aholisi qancha, qaysi hudud eng gavjum, aholi qanchalik yosh? Rasmiy statistika va aholini ro‘yxatga olish natijalari.
+S: Aholi va demografiya
+L: O‘zbekiston Markaziy Osiyodagi eng ko‘p aholili davlat bo‘lib, aholisi hamon tez o‘smoqda. Rasmiy hisobga ko‘ra, 2026-yil 1-iyulda mamlakatda 38 519,5 ming kishi yashagan, bu bir yil avvalgidan 1,7 % ko‘p.[^stat-demo]
+## Hisob va ro‘yxatga olish nega farq qiladi
+2026-yil boshida mustaqillik davridagi ilk aholini ro‘yxatga olish o‘tkazildi. Dastlabki natijaga ko‘ra, 2026-yil 15-yanvar holatiga aholi soni 39 047 321 kishi.[^stat-census] Ma’muriy reyestrlar asosida shu oy uchun berilgan baho 38 236 704 edi.[^stat-pop] Yakuniy natijalar 2027-yil 1-iyulgacha tayyorlanishi kerak; ungacha ikki ma’lumot to‘plamini bitta qator deb o‘qimaslik lozim.[^stat-demo]
+## Hududlar bo‘yicha aholi
+{{pop}}
+Jadval ma’muriy hisob ma’lumotlariga asoslangan.[^stat-demo] Har besh kishidan bittasidan ko‘prog‘i Samarqand yoki Farg‘ona viloyatida yashaydi. Maydoni eng katta Qoraqalpog‘istonda esa aholining atigi 5 % ga yaqini istiqomat qiladi. O‘rtacha zichlik har km² ga 85,8 kishi, biroq bu raqam cho‘l bilan Farg‘ona vodiysi orasidagi katta farqni ko‘rsatmaydi.[^stat-demo]
+## Shahar va qishloq
+Hisobga ko‘ra, aholining 50,9 % i shaharlarda, 49,1 % i qishloqlarda yashaydi.[^stat-demo] Ro‘yxatga olishning dastlabki natijasida shahar aholisi ulushi 54,5 % chiqqan.[^stat-census] To‘liq shahar hisoblanadigan Toshkentdan tashqari eng urbanizatsiyalashgan hudud — Namangan (66,2 %), qishloq aholisi ulushi eng yuqori hudud — Xorazm (61,9 %).[^stat-census]
+## Yosh jamiyat
+Jahon banki ma’lumotiga ko‘ra, 2025-yilda aholining 31,3 % ini 0–14 yoshdagilar tashkil etgan.[^wb-age] Shunga qaramay, tug‘ilish kamaymoqda: 2026-yilning birinchi yarmida 373,4 ming bola tug‘ilgan, bu 2025-yilning shu davridan 32,1 mingga kam. Shu davrda 86,9 ming kishi vafot etgan, tabiiy o‘sish 286,5 mingni tashkil qilgan.[^stat-demo]
+## Etnik tarkib
+Ro‘yxatga olishning dastlabki natijalariga ko‘ra, aholining 89 % ga yaqini o‘zbeklar. Keyingi yirik guruhlar — tojiklar (1 276 941), qoraqalpoqlar (841 397), qozoqlar (707 329) va ruslar (606 526).[^stat-census] Qoraqalpoqlarning deyarli barchasi o‘z respublikasida, ruslarning yarmi Toshkent shahrida yashaydi. Tillar haqida [davlat tili va so‘zlashuv tillari](k01-04) sahifasida o‘qing.
+#k01-04
+checked: 2026-12-25
+rel: k01-03, k07-08, k12-04
+@t lng
+{lang} | {ppl} | {share}
+{l-uz} | 35654647 | 91.3
+{l-kk} | 910462 | 2.3
+{l-tg} | 851326 | 2.2
+{l-ru} | 787493 | 2.0
+{l-kz} | 561316 | 1.4
+{l-tk} | 114274 | 0.3
+{l-kg} | 79559 | 0.2
+{l-ot} | 88244 | 0.2
+@tr resmi-dil-ve-konusulan-diller
+T: Özbekistan’da Hangi Dil Konuşulur? Resmî Dil ve Alfabe
+H: Özbekistan’ın Resmî Dili ve Konuşulan Diller
+D: Özbekistan’da hangi dil konuşulur, Rusça ne kadar yaygın, Türkçe bilen anlaşabilir mi? Sayım verileri ve dil yasasıyla açıklama.
+S: Resmî Dil ve Diller
+L: Özbekistan’ın devlet dili Özbekçedir. Rusça şehirlerde ve iş hayatında yaygın bir iletişim dili olarak varlığını sürdürür; bazı bölgelerde Tacikçe, Karakalpakça ve Kazakça da günlük dildir.
+## Özbekçenin yasal konumu
+Anayasa’nın 4. maddesi devlet dilinin Özbekçe olduğunu belirtir ve ülkede yaşayan bütün halkların dil, gelenek ve göreneklerine saygı gösterileceğini güvence altına alır.[^const] Devlet dili yasası ilk kez 21 Ekim 1989’da, yani bağımsızlıktan önce kabul edilmiş, 21 Aralık 1995’te yeni biçimini almıştır. Yasaya göre şehir, köy, meydan ve sokak adlarının tek bir ulusal biçimi vardır ve bu biçim devlet dilindedir.[^lex-lang]
+## 2026 sayımında ana diller
+{{lng}}
+Rakamlar, sayımın ön sonuçlarında kişilerin temel iletişim dili olarak bildirdiği dili gösterir; paylar toplam 39.047.321 kişi üzerinden hesaplanmıştır.[^stat-census] Tablo yalnızca ana dili sayar. Rusçayı ikinci dil olarak kullananlar burada görünmediği için, tablo Rusçanın iş hayatındaki gerçek ağırlığını olduğundan düşük gösterir.
+## Hangi alfabe kullanılır
+Özbekçe bugün Latin ve Kiril alfabeleriyle yan yana yazılır. Okullar, resmî siteler ve yeni tabelalar ağırlıkla Latin harflerini kullanır. Gazetelerde, eski belgelerde ve ileri yaştaki kişilerin yazışmalarında Kiril harflerine sık rastlanır. Latin alfabesindeki o‘ ve g‘ harfleri Özbekçeye özgüdür; ilki Türkçedeki “ö” ve “o” arasındaki bir sesi, ikincisi “ğ”ye yakın bir sesi karşılar.
+## Türkçe bilen biri anlaşabilir mi
+Özbekçe ile Türkçe aynı dil ailesindendir ve çok sayıda ortak sözcüğe sahiptir: su, ekmek anlamındaki “non” gibi farklı kelimelerin yanında “bir”, “ikki”, “besh”, “bozor” ve “mehmon” hemen tanınır. Ancak Özbekçe Karluk, Türkçe Oğuz koludur. Günlük basit konuşmalar kısmen anlaşılsa da iş görüşmesi, sözleşme ve resmî işlem için nitelikli çeviri gerekir.
+## Uygulamada dil seçimi
+- **Resmî başvuru:** belgelerin Özbekçe hazırlanması ya da onaylı çevirisi istenebilir.
+- **İş yazışması:** Taşkent’te Rusça ve İngilizce yaygındır; ilk iletişimde karşı tarafın dilini sormak en güvenli yoldur.
+- **Seyahat:** Semerkant ve Buhara’da Tacikçe, Nukus’ta Karakalpakça da duyarsınız.
+@en official-and-spoken-languages
+T: What Languages Are Spoken in Uzbekistan? Uzbek and Russian
+H: Official and Spoken Languages of Uzbekistan
+D: Which languages are spoken in Uzbekistan, how common Russian is and which alphabet is used, based on the language law and 2026 census data.
+S: Official and Spoken Languages
+L: Uzbek is the state language of Uzbekistan. Russian remains a common working language in cities and business, while Tajik, Karakalpak and Kazakh are everyday languages in some regions.
+## The legal status of Uzbek
+Article 4 of the Constitution names Uzbek as the state language and commits the state to respect the languages, customs and traditions of all peoples living in the country.[^const] The State Language Law was first adopted on 21 October 1989, before independence, and received its current wording on 21 December 1995. Under the law, towns, villages, squares and streets each have a single national form of their name, given in the state language.[^lex-lang]
+## Mother tongues in the 2026 census
+{{lng}}
+The figures show the main language of communication reported in the preliminary census results; shares are calculated from the total of 39,047,321 people.[^stat-census] The table counts mother tongue only. People who use Russian as a second language are not visible in it, so it understates the role Russian plays in business.
+## Which alphabet is used
+Uzbek is written in both the Latin and the Cyrillic alphabet. Schools, official websites and new signs mostly use Latin letters, while Cyrillic is still common in newspapers, older documents and the correspondence of older people. The Latin letters o‘ and g‘ are specific to Uzbek: the first is a rounded vowel close to the “o” in “tote”, the second a soft sound made at the back of the throat.
+## Can a Turkish speaker get by
+Uzbek and Turkish belong to the same family and share many words. Numbers such as “bir”, “ikki” and “besh”, or words like “bozor” (market) and “mehmon” (guest), are instantly recognisable. Uzbek, however, belongs to the Karluk branch and Turkish to the Oghuz branch. Simple everyday talk is partly understandable, but meetings, contracts and official procedures require qualified translation.
+## Choosing a language in practice
+- **Official applications:** documents may have to be prepared in Uzbek or submitted with a certified translation.
+- **Business correspondence:** Russian and English are common in Tashkent; asking which language the other side prefers is the safest start.
+- **Travel:** you will also hear Tajik in Samarkand and Bukhara and Karakalpak in Nukus.
+@ru gosudarstvennyy-yazyk-i-yazyki-obshcheniya
+T: На каком языке говорят в Узбекистане: узбекский и русский
+H: Государственный язык Узбекистана и языки общения
+D: На каких языках говорят в Узбекистане, насколько распространён русский и какой алфавит используется: закон о языке и данные переписи 2026 года.
+S: Язык и языки общения
+L: Государственный язык Узбекистана — узбекский. Русский остаётся распространённым рабочим языком в городах и бизнесе, а в отдельных регионах в быту говорят на таджикском, каракалпакском и казахском.
+## Правовой статус узбекского
+Статья 4 Конституции закрепляет узбекский как государственный язык и гарантирует уважение к языкам, обычаям и традициям всех народов страны.[^const] Закон о государственном языке впервые приняли 21 октября 1989 года, ещё до независимости, а действующую редакцию он получил 21 декабря 1995 года. По закону у городов, кишлаков, площадей и улиц есть единственное национальное название на государственном языке.[^lex-lang]
+## Родные языки по переписи 2026 года
+{{lng}}
+Цифры показывают основной язык общения, который люди указали при переписи (предварительные итоги); доли рассчитаны от общей численности 39 047 321 человек.[^stat-census] В таблице учтён только родной язык. Те, для кого русский — второй язык, в ней не видны, поэтому она занижает его реальную роль в деловой жизни.
+## Какой алфавит используется
+По-узбекски пишут и латиницей, и кириллицей. В школах, на официальных сайтах и новых вывесках преобладает латиница; кириллица обычна в газетах, старых документах и переписке людей старшего возраста. Буквы o‘ и g‘ есть только в узбекской латинице: первая соответствует кириллической «ў», вторая — «ғ».
+## Поймёт ли узбекский тот, кто знает турецкий
+Узбекский и турецкий — родственные языки с большим общим словарём: «bir», «ikki», «besh» (один, два, пять), «bozor» (рынок), «mehmon» (гость) узнаются сразу. Но узбекский относится к карлукской ветви, а турецкий — к огузской. Простую бытовую речь можно понять частично, а для переговоров, договоров и официальных процедур нужен квалифицированный перевод.
+## Какой язык выбрать на практике
+- **Официальные обращения:** документы могут потребовать на узбекском либо с заверенным переводом.
+- **Деловая переписка:** в Ташкенте распространены русский и английский; надёжнее всего сразу спросить, какой язык удобен партнёру.
+- **Поездки:** в Самарканде и Бухаре вы услышите и таджикский, в Нукусе — каракалпакский.
+@uz davlat-tili-va-sozlashuv-tillari
+T: O‘zbekistonda qaysi tillarda gaplashiladi? Davlat tili
+H: O‘zbekistonning davlat tili va so‘zlashuv tillari
+D: O‘zbekistonda qaysi tillarda so‘zlashiladi, rus tili qanchalik keng tarqalgan, qaysi alifbo ishlatiladi? Til qonuni va 2026-yil ma’lumotlari.
+S: Davlat tili va tillar
+L: O‘zbekistonning davlat tili — o‘zbek tili. Rus tili shaharlarda va biznesda keng qo‘llanadigan muloqot tili bo‘lib qolmoqda, ayrim hududlarda esa tojik, qoraqalpoq va qozoq tillarida so‘zlashiladi.
+## O‘zbek tilining huquqiy maqomi
+Konstitutsiyaning 4-moddasiga ko‘ra davlat tili o‘zbek tilidir; davlat mamlakatda yashovchi barcha millat va elatlarning tili, urf-odati va an’analariga hurmatni ta’minlaydi.[^const] Davlat tili haqidagi qonun dastlab 1989-yil 21-oktabrda, ya’ni mustaqillikdan oldin qabul qilingan va 1995-yil 21-dekabrda yangi tahrirda tasdiqlangan. Qonunga ko‘ra, shahar, qishloq, maydon va ko‘chalar yagona milliy nomga ega bo‘lib, davlat tilida ataladi.[^lex-lang]
+## 2026-yilgi ro‘yxatda ona tillari
+{{lng}}
+Raqamlar ro‘yxatga olishning dastlabki natijalarida odamlar asosiy muloqot tili deb ko‘rsatgan tilni bildiradi; ulushlar jami 39 047 321 kishiga nisbatan hisoblangan.[^stat-census] Jadvalda faqat ona tili hisobga olingan. Rus tilini ikkinchi til sifatida ishlatadiganlar unda ko‘rinmaydi, shuning uchun jadval bu tilning ish hayotidagi haqiqiy o‘rnini to‘liq aks ettirmaydi.
+## Qaysi alifbo ishlatiladi
+O‘zbek tilida bugun lotin va kirill yozuvlari yonma-yon qo‘llanadi. Maktablar, rasmiy saytlar va yangi peshlavhalarda asosan lotin yozuvi ishlatiladi. Gazetalar, eski hujjatlar va yoshi katta kishilar yozishmalarida kirill yozuvi ko‘p uchraydi. Chet elliklar uchun eng notanish harflar o‘ va g‘ bo‘lib, kirillchada ular ў va ғ ga mos keladi.
+## Turk tilini bilgan kishi tushuna oladimi
+O‘zbek va turk tillari bir oilaga mansub va umumiy so‘zlari ko‘p: “bir”, “ikki”, “besh”, “bozor”, “mehmon” kabi so‘zlar darhol taniladi. Biroq o‘zbek tili qarluq, turk tili o‘g‘uz tarmog‘iga kiradi. Oddiy kundalik suhbat qisman tushunarli bo‘lsa-da, muzokara, shartnoma va rasmiy ishlar uchun malakali tarjima kerak.
+## Amalda qaysi tilni tanlash kerak
+- **Rasmiy murojaat:** hujjatlarni o‘zbek tilida tayyorlash yoki tasdiqlangan tarjimasini ilova qilish talab etilishi mumkin.
+- **Ish yozishmalari:** Toshkentda rus va ingliz tillari keng tarqalgan; hamkordan qaysi til qulayligini so‘rash eng to‘g‘ri yo‘l.
+- **Sayohat:** Samarqand va Buxoroda tojikcha, Nukusda qoraqalpoqcha so‘zlashuvni ham eshitasiz.

@@ -1,0 +1,385 @@
+#k11-05
+checked: 2026-12-25
+rel: k11-02, k11-06, k10-06
+@tr bakanliklar-ve-kamu-kurumlari
+T: Özbekistan’da Bakanlıklar: Hangi Kurum Neye Bakar
+H: Bakanlıklar ve Kamu Kurumları
+D: Özbekistan’da yatırım, vergi, gümrük, sağlık, eğitim ve ulaştırma işlerine hangi bakanlık bakar, Ekim 2026’da hangi kurumlar birleştirildi?
+S: Bakanlıklar
+L: Özbekistan’da bir kurumun adını iki yıl önceki belgeden kopyalamak hataya yol açabilir. 2023’teki büyük yeniden yapılanmada bakanlıklar birleştirildi, 2026’da bir birleşme daha yaşandı.
+## İş dünyasının en çok karşılaştığı kurumlar
+| Konu | Kurum |
+| Yatırım, dış ticaret, sanayi | Yatırım, Sanayi ve Ticaret Bakanlığı |
+| Bütçe, ekonomi politikası | Ekonomi ve Maliye Bakanlığı |
+| Şirket ve mevzuat işleri | Adalet Bakanlığı |
+| Vize ve diplomatik işler | Dışişleri Bakanlığı |
+| Kayıt ve oturma | İçişleri Bakanlığı |
+| Kara, hava ve demiryolu | Ulaştırma Bakanlığı |
+| İnşaat ve konut hizmetleri | İnşaat ve Konut-Kamu Hizmetleri Bakanlığı |
+| Dijital hizmetler | Dijital Teknolojiler Bakanlığı |
+| İlaç, hastane, tıbbi cihaz | Sağlık Bakanlığı |
+Liste, Ocak 2023 kararnamesinin güncel metnine göre hazırlanmıştır.[^lex-up14]
+## Ekim 2026: eğitim tek çatı altında
+3 Ekim 2026 kararnamesiyle Okul Öncesi ve Okul Eğitimi Bakanlığı ile Yükseköğretim, Bilim ve İnovasyon Bakanlığı birleştirildi; yerlerine **Eğitim ve Bilim Bakanlığı** kuruldu.[^lex-minedu] Eski adları taşıyan sayfa ve formlarla hâlâ karşılaşabilirsiniz.
+## Bakanlık, komite, ajans, müfettişlik
+Bakanlık politika belirler. Komite ve ajans belirli bir işi yürütür; örneğin vergi ve gümrük ayrı komitelerin işidir. Müfettişlik ise denetler. Yazınızı doğru kuruma göndermek için önce konunun politika mı, izin mi, denetim mi olduğunu ayırın.
+## Yazışma için kısa öneriler
+- Kurumun tam resmî adını kullanın.
+- Dilekçeyi Özbekçe ya da Rusça hazırlayın.
+- Gelen evrak numarasını isteyin ve saklayın.
+@en ministries-and-public-bodies
+T: Ministries of Uzbekistan: Which Body Handles What
+H: Ministries and Public Bodies
+D: Which ministry of Uzbekistan deals with investment, tax, customs, health, education and transport, and which bodies were merged in October 2026.
+S: Ministries
+L: In Uzbekistan, copying the name of an institution from a document two years old can lead to mistakes. Ministries were merged in the large reorganisation of 2023, and another merger followed in 2026.
+## Bodies that businesses meet most
+| Subject | Institution |
+| Investment, foreign trade, industry | Ministry of Investments, Industry and Trade |
+| Budget, economic policy | Ministry of Economy and Finance |
+| Company and legal matters | Ministry of Justice |
+| Visas and diplomatic matters | Ministry of Foreign Affairs |
+| Registration and residence | Ministry of Internal Affairs |
+| Road, air and rail | Ministry of Transport |
+| Construction and housing services | Ministry of Construction, Housing and Communal Services |
+| Digital services | Ministry of Digital Technologies |
+| Medicines, hospitals, medical devices | Ministry of Health |
+The list follows the current text of the decree of January 2023.[^lex-up14]
+## October 2026: education under one roof
+A decree of 3 October 2026 merged the Ministry of Preschool and School Education with the Ministry of Higher Education, Science and Innovation, and created the **Ministry of Education and Science**.[^lex-minedu] You may still meet pages and forms with the old names.
+## Ministry, committee, agency, inspectorate
+A ministry sets policy. A committee or an agency runs a particular field; tax and customs, for example, belong to separate committees. An inspectorate checks compliance. To send your letter to the right place, first decide whether your question concerns policy, a permit or an inspection.
+## Short advice for correspondence
+- Use the full official name of the institution.
+- Write the application in Uzbek or Russian.
+- Ask for the registration number of your letter and keep it.
+@ru ministerstva-i-vedomstva
+T: Министерства Узбекистана: какое ведомство за что отвечает
+H: Министерства и государственные органы
+D: Какое министерство Узбекистана ведает инвестициями, налогами, таможней, здоровьем, образованием и транспортом и что объединили в октябре 2026.
+S: Министерства
+L: В Узбекистане опасно копировать название ведомства из документа двухлетней давности. В 2023 году министерства объединили в ходе большой реформы, а в 2026 году последовало ещё одно слияние.
+## С кем чаще всего имеет дело бизнес
+| Вопрос | Ведомство |
+| Инвестиции, внешняя торговля, промышленность | Министерство инвестиций, промышленности и торговли |
+| Бюджет, экономическая политика | Министерство экономики и финансов |
+| Компании и правовые вопросы | Министерство юстиции |
+| Визы и дипломатия | Министерство иностранных дел |
+| Регистрация и проживание | Министерство внутренних дел |
+| Дороги, авиация, железная дорога | Министерство транспорта |
+| Стройка и жилищные услуги | Министерство строительства и ЖКХ |
+| Цифровые услуги | Министерство цифровых технологий |
+| Лекарства, больницы, медтехника | Министерство здравоохранения |
+Список составлен по действующему тексту указа от января 2023 года.[^lex-up14]
+## Октябрь 2026: образование под одной крышей
+Указом от 3 октября 2026 года объединили Министерство дошкольного и школьного образования и Министерство высшего образования, науки и инноваций; появилось **Министерство образования и науки**.[^lex-minedu] Страницы и бланки со старыми названиями ещё встречаются.
+## Министерство, комитет, агентство, инспекция
+Министерство определяет политику. Комитет и агентство ведут конкретное дело: например, налогами и таможней занимаются отдельные комитеты. Инспекция проверяет. Прежде чем писать письмо, решите, о чём вопрос: о политике, разрешении или проверке.
+## Короткие советы по переписке
+- Указывайте полное официальное название ведомства.
+- Пишите заявление на узбекском или русском.
+- Попросите входящий номер и сохраните его.
+@uz vazirliklar-va-davlat-idoralari
+T: O‘zbekiston vazirliklari: qaysi idora nimaga javobgar
+H: Vazirliklar va davlat idoralari
+D: O‘zbekistonda investitsiya, soliq, bojxona, sog‘liq, ta’lim va transport bilan qaysi vazirlik shug‘ullanadi, 2026-yil oktabrda nima birlashtirildi?
+S: Vazirliklar
+L: O‘zbekistonda idora nomini ikki yil oldingi hujjatdan ko‘chirish xatoga olib kelishi mumkin. 2023-yilgi katta islohotda vazirliklar birlashtirildi, 2026-yilda yana bir birlashish bo‘ldi.
+## Tadbirkor ko‘p duch keladigan idoralar
+| Mavzu | Idora |
+| Investitsiya, tashqi savdo, sanoat | Investitsiyalar, sanoat va savdo vazirligi |
+| Byudjet, iqtisodiy siyosat | Iqtisodiyot va moliya vazirligi |
+| Korxona va huquqiy masalalar | Adliya vazirligi |
+| Viza va diplomatiya | Tashqi ishlar vazirligi |
+| Ro‘yxat va yashash | Ichki ishlar vazirligi |
+| Yo‘l, havo va temir yo‘l | Transport vazirligi |
+| Qurilish va uy-joy xizmatlari | Qurilish va uy-joy kommunal xo‘jaligi vazirligi |
+| Raqamli xizmatlar | Raqamli texnologiyalar vazirligi |
+| Dori, shifoxona, tibbiy texnika | Sog‘liqni saqlash vazirligi |
+Ro‘yxat 2023-yil yanvar farmonining amaldagi matni asosida tuzilgan.[^lex-up14]
+## 2026-yil oktabr: ta’lim bir tom ostida
+2026-yil 3-oktabr farmoni bilan Maktabgacha va maktab ta’limi vazirligi hamda Oliy ta’lim, fan va innovatsiyalar vazirligi birlashtirilib, **Ta’lim va fan vazirligi** tuzildi.[^lex-minedu] Eski nomli sahifa va blankalar hali uchrab turadi.
+## Vazirlik, qo‘mita, agentlik, inspeksiya
+Vazirlik siyosatni belgilaydi. Qo‘mita va agentlik aniq ishni yuritadi: masalan, soliq va bojxona alohida qo‘mitalar ishi. Inspeksiya tekshiradi. Xat yozishdan oldin savolingiz siyosat, ruxsatnoma yoki tekshiruvga tegishli ekanini ajratib oling.
+## Yozishma uchun qisqa maslahat
+- Idoraning to‘liq rasmiy nomini yozing.
+- Arizani o‘zbek yoki rus tilida tayyorlang.
+- Kirish raqamini so‘rang va saqlab qo‘ying.
+#k11-06
+checked: 2026-12-25
+rel: k11-05, k11-07, k01-06
+@tr yerel-yonetim-ve-idari-kurumlar
+T: Özbekistan’da Yerel Yönetim: Hokim, Kengaş ve Mahalle
+H: Yerel Yönetim ve İdari Kurumlar
+D: Hokim kimdir ve nasıl atanır, halk vekilleri Kengaşı ne yapar, mahalle hangi işlere bakar, arsa ya da izin için hangi kapıya gidilir?
+S: Yerel Yönetim
+L: Taşkent’te alınan karar, bir ilçede hokimin masasında somut hâle gelir. Arsa, yol, pazar yeri ya da yerel izin söz konusuysa yolunuz yerel yönetimden geçer.
+## Üç katman
+| Katman | Yönetici | Seçilmiş organ |
+| Bölge ve Taşkent şehri | Hokim | Bölge Kengaşı |
+| İlçe ve şehir | Hokim | İlçe veya şehir Kengaşı |
+| Mahalle | Seçilmiş başkan | Vatandaşlar toplantısı |
+Mahalle bir devlet organı değil, vatandaşların kendi kendini yönetme biçimidir.[^lex-const]
+## Hokim
+Bölge ve Taşkent şehri hokimini cumhurbaşkanı atar. İlçe hokimini bölge hokimi atar, ilgili Kengaş onaylar. Görev beş yıldır; aynı kişi aynı yerde üst üste ikiden fazla görev yapamaz. Hokim, Kengaş başkanlığını aynı anda yürütemez.[^lex-const]
+## Kengaş ve yeni denetim araçları
+Halk vekilleri Kengaşı yerel bütçeyi ve kalkınma programını onaylar, uygulamayı izler. 12 Kasım 2026’da yürürlüğe giren yasa, Kengaş başkan yardımcılığını, bir Prezidyum’u ve **“Kengaş saati”**ni getirdi: vekiller soru sorar, yerel yürütme yöneticileri yanıt verir.[^lex-loc]
+## Mahalle ne işe yarar
+Mahalle, bir evin gerçekten kullanılıp kullanılmadığını bilen, komşular arasındaki sorunu çözen ve sosyal yardıma yönlendiren ilk kapıdır. Kiraladığınız evin mahalle temsilcisini tanımak, gündelik sorunlarda çok işe yarar. Günlük hayattaki yeri için [aile ve mahalle](k03-07) sayfasına bakın.
+## Yatırımcı için
+Arsa ve altyapı görüşmelerinde söz değil belge isteyin: hokim kararı, parsel numarası ve bağlantı koşulları yazılı olsun.
+@en local-government
+T: Local Government in Uzbekistan: Khokim, Kengash, Mahalla
+H: Local Government and Administrative Bodies
+D: Who a khokim is and how the post is filled, what the Kengash of deputies does, which matters the mahalla handles and where to go for land or a permit.
+S: Local Government
+L: A decision made in Tashkent takes shape on the desk of a district khokim. If your question concerns land, a road, a market place or a local permit, your path leads through local government.
+## Three levels
+| Level | Head | Elected body |
+| Region and Tashkent city | khokim | regional Kengash |
+| District and city | khokim | district or city Kengash |
+| Mahalla | elected chairperson | assembly of citizens |
+The mahalla is not a state body but a form of self-government by citizens.[^lex-const]
+## The khokim
+The president appoints the khokims of the regions and of Tashkent city. A district khokim is appointed by the regional khokim and approved by the Kengash concerned. The term is five years, and nobody may hold the same post more than twice in a row. A khokim cannot chair the Kengash at the same time.[^lex-const]
+## The Kengash and its new tools
+The Kengash of people’s deputies approves the local budget and development programme and monitors how they are carried out. A law in force since 12 November 2026 introduced a deputy chairperson, a Presidium and the **“Kengash hour”**, in which deputies ask questions and local executives answer.[^lex-loc]
+## What the mahalla is for
+The mahalla is the first door: it knows who really lives in a house, settles disputes between neighbours and directs people to social support. Getting to know the mahalla representative of the flat you rent helps with everyday problems. For its place in daily life see [family and mahalla](k03-07).
+## For investors
+In talks on land and utilities ask for documents, not promises: the khokim’s decision, the plot number and the connection terms should all be in writing.
+@ru mestnaya-vlast
+T: Местная власть Узбекистана: хоким, Кенгаш и махалля
+H: Местное управление и административные органы
+D: Кто такой хоким и как его назначают, что делает Кенгаш депутатов, чем занимается махалля и куда идти за участком или разрешением.
+S: Местная власть
+L: Решение, принятое в Ташкенте, становится делом на столе районного хокима. Если вопрос касается земли, дороги, места на рынке или местного разрешения, путь лежит через местную власть.
+## Три уровня
+| Уровень | Руководитель | Выборный орган |
+| Область и город Ташкент | хоким | областной Кенгаш |
+| Район и город | хоким | районный или городской Кенгаш |
+| Махалля | выборный председатель | сход граждан |
+Махалля — не государственный орган, а форма самоуправления граждан.[^lex-const]
+## Хоким
+Хокимов областей и Ташкента назначает президент. Хокима района назначает хоким области, а утверждает соответствующий Кенгаш. Срок — пять лет, больше двух раз подряд занимать ту же должность нельзя. Возглавлять Кенгаш хоким одновременно не может.[^lex-const]
+## Кенгаш и новые инструменты
+Кенгаш народных депутатов утверждает местный бюджет и программу развития и следит за их исполнением. Закон, действующий с 12 ноября 2026 года, ввёл должность заместителя председателя, Президиум и **«Час Кенгаша»**: депутаты спрашивают, руководители местной исполнительной власти отвечают.[^lex-loc]
+## Зачем нужна махалля
+Махалля — первая дверь: там знают, кто живёт в доме, мирят соседей и подсказывают, где получить социальную помощь. Познакомьтесь с представителем махалли, где снимаете жильё: в быту это помогает. О её роли в жизни — на странице [«Семья и махалля»](k03-07).
+## Инвестору
+В переговорах об участке и коммуникациях просите не обещания, а документы: решение хокима, номер участка и условия подключения.
+@uz mahalliy-hokimiyat
+T: O‘zbekistonda mahalliy hokimiyat: hokim, Kengash, mahalla
+H: Mahalliy boshqaruv va ma’muriy idoralar
+D: Hokim kim va qanday tayinlanadi, xalq deputatlari Kengashi nima qiladi, mahalla nima bilan shug‘ullanadi, yer yoki ruxsat uchun qayerga boriladi?
+S: Mahalliy hokimiyat
+L: Toshkentda qabul qilingan qaror tuman hokimi stolida amaliy ishga aylanadi. Yer, yo‘l, bozordagi joy yoki mahalliy ruxsat kerak bo‘lsa, yo‘l mahalliy hokimiyatdan o‘tadi.
+## Uch pog‘ona
+| Pog‘ona | Rahbar | Saylangan organ |
+| Viloyat va Toshkent shahri | hokim | viloyat Kengashi |
+| Tuman va shahar | hokim | tuman yoki shahar Kengashi |
+| Mahalla | saylangan rais | fuqarolar yig‘ini |
+Mahalla davlat organi emas, fuqarolarning o‘zini o‘zi boshqarish shaklidir.[^lex-const]
+## Hokim
+Viloyat va Toshkent shahri hokimini prezident tayinlaydi. Tuman hokimini viloyat hokimi tayinlaydi, tegishli Kengash tasdiqlaydi. Muddat besh yil, bir kishi shu lavozimni ketma-ket ikki martadan ortiq egallay olmaydi. Hokim ayni paytda Kengash raisi bo‘la olmaydi.[^lex-const]
+## Kengash va yangi nazorat usullari
+Xalq deputatlari Kengashi mahalliy byudjet va rivojlanish dasturini tasdiqlaydi, ijrosini kuzatadi. 2026-yil 12-noyabrda kuchga kirgan qonun Kengash raisi o‘rinbosari lavozimini, Prezidiumni va **“Kengash soati”**ni joriy etdi: deputatlar savol beradi, mahalliy ijro rahbarlari javob qaytaradi.[^lex-loc]
+## Mahalla nega kerak
+Mahalla — birinchi eshik: uyda kim yashashini biladi, qo‘shnilarni murosaga keltiradi, ijtimoiy yordamga yo‘naltiradi. Ijaraga olgan uyingiz mahallasi vakili bilan tanishib qo‘ying, kundalik muammolarda yordam beradi. Hayotdagi o‘rni haqida [oila va mahalla](k03-07) sahifasini o‘qing.
+## Investor uchun
+Yer va kommunikatsiya bo‘yicha muzokarada va’da emas, hujjat so‘rang: hokim qarori, uchastka raqami va ulanish shartlari yozma bo‘lsin.
+#k11-07
+checked: 2026-12-25
+rel: k11-08, k10-06, k06-04
+@tr elektronik-devlet-ve-kamu-hizmetleri
+T: Özbekistan’da E-Devlet: Tek Portal ve Kamu Hizmetleri
+H: Elektronik Devlet ve Kamu Hizmetleri
+D: Özbekistan’da çevrim içi kamu hizmetleri nasıl çalışır, tek portal ve devlet hizmetleri merkezi ne işe yarar, elektronik imza ne zaman gerekir?
+S: Elektronik Devlet
+L: Özbekistan’da birçok işlem artık kuyruk yerine ekranda başlıyor. Yine de yabancı için çevrim içi yol her zaman açık değildir: kimlik numarası, yerel telefon hattı ya da elektronik imza istenebilir.
+## Yasadaki dört ilke
+- **Tek pencere:** Kurum, başka bir kurumda bulunan belgeyi sizden istemez, kendisi alır.
+- **Ortak kimlik:** Hizmetler tek bir kişi tanımlayıcısıyla birbirine bağlanır.
+- **Eşit değer:** Elektronik yanıt, kâğıt yanıtla aynı hukuki değerdedir.
+- **İtiraz:** Elektronik hizmette verilen karara üst kurumda ya da mahkemede itiraz edilebilir.[^lex-egov]
+## Nereden başlanır
+| Kanal | Ne zaman uygun |
+| Tek etkileşimli devlet hizmetleri portalı | Hesabınız ve kimlik numaranız varsa |
+| Devlet hizmetleri merkezi | Belge teslimi, yardım ve kimlik doğrulama için |
+| Kurumun kendi sitesi | Vergi, gümrük gibi özel konular |
+Portal, kurumların sunduğu çevrim içi hizmetler için tek giriş noktasıdır.[^lex-egov]
+## Elektronik imza
+Yabancı kurucusu olan şirketin kayıt başvurusu, bu kişilerin elektronik imzasıyla imzalanır.[^lex-reg66] İmza anahtarını başkasına bırakmayın: onunla yapılan işlem sizin adınıza yapılmış sayılır.
+## Güvenli kullanım
+Aramalarda resmî portala benzeyen siteler çıkabilir. Adresi kurumun kendi belgesinden alın, tek kullanımlık şifreyi kimseye söylemeyin ve ödeme makbuzunu indirin. Çevrim içi vize için de yalnız resmî sistemi kullanın; bilgiler [vize ve giriş](k09-01) sayfasındadır.
+@en electronic-government
+T: E-Government in Uzbekistan: One Portal, Public Services
+H: Electronic Government and Public Services
+D: How online public services work in Uzbekistan, what the single portal and public service centres are for, and when an electronic signature is needed.
+S: Electronic Government
+L: Many procedures in Uzbekistan now begin on a screen rather than in a queue. For a foreigner, however, the online route is not always open: an identification number, a local phone line or an electronic signature may be required.
+## Four principles in the law
+- **One window:** an institution does not ask you for a document that another institution holds; it obtains it itself.
+- **Common identifier:** services are linked through a single identifier for each person.
+- **Equal value:** an electronic reply has the same legal force as a paper one.
+- **Appeal:** a decision on an electronic service can be challenged before a higher body or in court.[^lex-egov]
+## Where to begin
+| Channel | When it suits |
+| Single portal of interactive public services | if you have an account and an identification number |
+| Public service centre | for handing in papers, help and identification |
+| Website of the institution | for special fields such as tax and customs |
+The portal is the single point of access to the online services of public bodies.[^lex-egov]
+## Electronic signature
+When a company has a foreign founder, its registration request is signed with that person’s electronic signature.[^lex-reg66] Do not leave the key with anyone else: whatever is signed with it counts as signed by you.
+## Safe use
+Search results may show sites that look like the official portal. Take the address from the institution’s own documents, never tell anyone a one-time code and download the payment receipt. For an online visa, too, use only the official system; see [visas and entry](k09-01).
+@ru elektronnoe-pravitelstvo
+T: Электронное правительство Узбекистана: портал и услуги
+H: Электронное правительство и государственные услуги
+D: Как работают государственные онлайн-услуги Узбекистана, зачем нужны единый портал и центр госуслуг, когда требуется электронная подпись.
+S: Электронное правительство
+L: Многие процедуры в Узбекистане начинаются теперь на экране, а не в очереди. Но иностранцу онлайн-путь открыт не всегда: могут понадобиться личный номер, местный телефон или электронная подпись.
+## Четыре принципа закона
+- **Одно окно:** ведомство не просит у вас документ, который есть у другого ведомства, а получает его само.
+- **Единый идентификатор:** услуги связаны одним номером человека.
+- **Равная сила:** электронный ответ равен бумажному.
+- **Обжалование:** решение по электронной услуге можно обжаловать в вышестоящем органе или суде.[^lex-egov]
+## С чего начать
+| Канал | Когда подходит |
+| Единый портал интерактивных госуслуг | если есть учётная запись и личный номер |
+| Центр государственных услуг | сдать бумаги, получить помощь, подтвердить личность |
+| Сайт ведомства | особые темы, например налоги и таможня |
+Портал — единая точка доступа к онлайн-услугам государственных органов.[^lex-egov]
+## Электронная подпись
+Если среди учредителей компании есть иностранец, заявление о регистрации подписывают его электронной подписью.[^lex-reg66] Не оставляйте ключ другим: всё, что им подписано, считается подписанным вами.
+## Безопасность
+В поиске встречаются сайты, похожие на официальный портал. Берите адрес из документов самого ведомства, никому не сообщайте одноразовый код и скачивайте квитанцию об оплате. Электронную визу тоже оформляйте только в официальной системе; подробнее — [«Виза и въезд»](k09-01).
+@uz elektron-hukumat
+T: O‘zbekistonda elektron hukumat: yagona portal va xizmatlar
+H: Elektron hukumat va davlat xizmatlari
+D: O‘zbekistonda onlayn davlat xizmatlari qanday ishlaydi, yagona portal va davlat xizmatlari markazi nega kerak, elektron imzo qachon so‘raladi?
+S: Elektron hukumat
+L: O‘zbekistonda ko‘p ish endi navbatda emas, ekranda boshlanadi. Lekin chet ellik uchun onlayn yo‘l har doim ham ochiq emas: shaxsiy raqam, mahalliy telefon yoki elektron imzo so‘ralishi mumkin.
+## Qonundagi to‘rt tamoyil
+- **Yagona darcha:** idora boshqa idorada bor hujjatni sizdan so‘ramaydi, o‘zi oladi.
+- **Yagona identifikator:** xizmatlar kishining bitta raqami orqali bog‘lanadi.
+- **Teng kuch:** elektron javob qog‘oz javob bilan teng.
+- **Shikoyat:** elektron xizmat bo‘yicha qaror ustidan yuqori idoraga yoki sudga shikoyat qilish mumkin.[^lex-egov]
+## Qayerdan boshlash kerak
+| Kanal | Qachon mos |
+| Yagona interaktiv davlat xizmatlari portali | hisobingiz va shaxsiy raqamingiz bo‘lsa |
+| Davlat xizmatlari markazi | hujjat topshirish, yordam, shaxsni tasdiqlash uchun |
+| Idoraning o‘z sayti | soliq va bojxona kabi alohida mavzular |
+Portal davlat organlari onlayn xizmatlariga yagona kirish nuqtasidir.[^lex-egov]
+## Elektron imzo
+Korxona ta’sischilari orasida chet ellik bo‘lsa, ro‘yxatdan o‘tish arizasi uning elektron imzosi bilan imzolanadi.[^lex-reg66] Kalitni boshqaga qoldirmang: u bilan imzolangan har narsa siz imzolagan hisoblanadi.
+## Xavfsiz foydalanish
+Qidiruvda rasmiy portalga o‘xshash saytlar chiqishi mumkin. Manzilni idoraning o‘z hujjatidan oling, bir martalik kodni hech kimga aytmang, to‘lov chekini yuklab oling. Onlayn viza uchun ham faqat rasmiy tizimdan foydalaning, batafsil [viza va kirish](k09-01) sahifasida.
+#k11-08
+checked: 2026-12-25
+svc: local
+rel: k11-07, k06-08, k09-01
+@tr yabancilar-icin-basvuru-kanallari
+T: Özbekistan’da Yabancılar İçin Resmî Başvuru Kanalları
+H: Yabancıların Kamu İşlemleri İçin Genel Başvuru Kanalları
+D: Özbekistan’da yabancı hangi işlem için nereye başvurur, dilekçe hangi dilde yazılır, kurum kaç günde yanıt verir, yanıt gelmezse ne yapılır?
+S: Yabancılar İçin Başvuru
+L: Özbekistan yasası yabancıya açık bir hak tanır: devlet kurumlarına dilekçe, öneri ve şikâyetle başvurabilir, kamu hizmetlerinden yararlanabilir.[^lex-for] Asıl mesele doğru kapıyı bulmaktır.
+## Hangi iş, hangi kapı
+| İşlem | İlk başvuru yeri |
+| Vize | Konsolosluk ya da resmî e-vize sistemi |
+| Geçici kayıt | Otel ya da ev sahibi, sonra içişleri birimi |
+| Şirket kaydı | Devlet hizmetleri merkezi veya elektronik sistem |
+| Diploma tanıma | Devlet hizmetleri merkezi veya portal |
+| Vergi kaydı | Yerel vergi dairesi |
+| Kayıp pasaport | Polis, ardından kendi ülkenizin konsolosluğu |
+## Yanıt süreleri
+| Başvuru türü | Süre |
+| Dilekçe ya da şikâyet | 15 gün |
+| Ek inceleme gerekiyorsa | 1 aya kadar |
+| Özel durumda uzatma | En çok 1 ay daha, haber verilerek |
+| Öneri | 1 aya kadar |
+Süre, başvurunun konuyu çözmekle görevli kuruma ulaştığı günden işler.[^lex-app]
+## Geçerli bir dilekçe
+Ad, soyad, adres ve imza bulunmalıdır; adı ya da adresi olmayan başvuru isimsiz sayılır ve incelenmez. Dilekçe Özbekçe dışındaki dillerde de verilebilir.[^lex-app] Uygulamada Özbekçe ya da Rusça metin işi hızlandırır. Temsilci başvuruyorsa yetki belgesini ekleyin.
+## Yanıt gelmezse
+Önce kayıt numarasıyla durumu sorun, sonra üst kuruma yazın. İdari karara karşı mahkeme yolu da açıktır. Tutuklanma ya da ciddi bir sorun durumunda hemen kendi ülkenizin konsolosluğuna haber verilmesini isteyin.
+> Kurumların telefonları değiştiği için burada numara vermiyoruz; güncel numarayı resmî siteden alın.
+@en application-channels-for-foreigners
+T: Uzbekistan: Official Application Channels for Foreigners
+H: Where Foreigners Apply for Public Procedures in Uzbekistan
+D: Where a foreigner applies for each procedure in Uzbekistan, in which language to write, how soon an authority must reply and what to do if it does not.
+S: Applications by Foreigners
+L: The law of Uzbekistan gives foreigners a clear right: they may address public bodies with requests, proposals and complaints and may use public services.[^lex-for] The real task is finding the right door.
+## Which matter, which door
+| Procedure | Where to go first |
+| Visa | consulate or the official e-visa system |
+| Temporary registration | hotel or host, then the internal affairs office |
+| Company registration | public service centre or the electronic system |
+| Recognition of a diploma | public service centre or the portal |
+| Tax registration | local tax office |
+| Lost passport | police, then the consulate of your own country |
+## How soon they must reply
+| Type of application | Time limit |
+| Request or complaint | 15 days |
+| If further study is needed | up to 1 month |
+| Extension in special cases | at most 1 more month, with notice |
+| Proposal | up to 1 month |
+The time runs from the day the application reaches the body responsible for the matter.[^lex-app]
+## A valid application
+It needs your name, address and signature; an application without a name or address counts as anonymous and is not examined. It may be written in languages other than Uzbek.[^lex-app] In practice a text in Uzbek or Russian speeds things up. If a representative applies, attach the authorisation.
+## If there is no reply
+First ask about progress using the registration number, then write to the higher body. An administrative decision can also be taken to court. In case of detention or another serious problem, ask at once for the consulate of your own country to be informed.
+> We give no telephone numbers here because they change; take the current one from the official website.
+@ru kuda-obrashchatsya-inostrantsam
+T: Куда обращаться иностранцу в Узбекистане: каналы и сроки
+H: Куда обращаться иностранцам по государственным вопросам
+D: Куда идти иностранцу в Узбекистане с каждым вопросом, на каком языке писать заявление, за сколько дней отвечает ведомство и что делать, если молчит.
+S: Обращения иностранцев
+L: Закон Узбекистана даёт иностранцу ясное право: он может подавать государственным органам заявления, предложения и жалобы и пользоваться государственными услугами.[^lex-for] Главное — найти нужную дверь.
+## Какой вопрос — какая дверь
+| Процедура | Куда сначала |
+| Виза | консульство или официальная система электронных виз |
+| Временная регистрация | гостиница или хозяин жилья, затем отдел внутренних дел |
+| Регистрация компании | центр госуслуг или электронная система |
+| Признание диплома | центр госуслуг или портал |
+| Налоговый учёт | местная налоговая инспекция |
+| Потерян паспорт | милиция, потом консульство своей страны |
+## Сроки ответа
+| Вид обращения | Срок |
+| Заявление или жалоба | 15 дней |
+| Если нужно изучить дополнительно | до 1 месяца |
+| Продление в особых случаях | не больше чем на 1 месяц, с уведомлением |
+| Предложение | до 1 месяца |
+Срок идёт со дня, когда обращение поступило в орган, который обязан решить вопрос.[^lex-app]
+## Правильное заявление
+Нужны имя, адрес и подпись; обращение без имени или адреса считают анонимным и не рассматривают. Писать можно и не на узбекском.[^lex-app] На практике текст на узбекском или русском ускоряет дело. Если обращается представитель, приложите доверенность.
+## Если ответа нет
+Сначала спросите о ходе дела по входящему номеру, затем напишите в вышестоящий орган. Решение ведомства можно обжаловать и в суде. При задержании или другой серьёзной беде сразу просите сообщить в консульство своей страны.
+> Телефонов здесь нет намеренно: они меняются. Берите действующий номер на официальном сайте.
+@uz chet-elliklar-uchun-murojaat-kanallari
+T: O‘zbekistonda chet elliklar qayerga murojaat qiladi
+H: Chet elliklarning davlat idoralariga murojaat yo‘llari
+D: O‘zbekistonda chet ellik qaysi ish bilan qayerga boradi, ariza qaysi tilda yoziladi, idora necha kunda javob beradi, javob kelmasa nima qilish kerak?
+S: Chet elliklar murojaati
+L: O‘zbekiston qonuni chet ellikka aniq huquq beradi: u davlat idoralariga ariza, taklif va shikoyat bilan murojaat qilishi, davlat xizmatidan foydalanishi mumkin.[^lex-for] Asosiysi, to‘g‘ri eshikni topish.
+## Qaysi ish, qaysi eshik
+| Ish | Avval qayerga |
+| Viza | konsullik yoki rasmiy elektron viza tizimi |
+| Vaqtincha ro‘yxat | mehmonxona yoki uy egasi, keyin ichki ishlar bo‘limi |
+| Korxona ro‘yxati | davlat xizmatlari markazi yoki elektron tizim |
+| Diplomni tan oldirish | davlat xizmatlari markazi yoki portal |
+| Soliq hisobi | mahalliy soliq idorasi |
+| Yo‘qolgan pasport | militsiya, so‘ng o‘z davlatingiz konsulligi |
+## Javob muddati
+| Murojaat turi | Muddat |
+| Ariza yoki shikoyat | 15 kun |
+| Qo‘shimcha o‘rganish kerak bo‘lsa | 1 oygacha |
+| Alohida holatda uzaytirish | ko‘pi bilan yana 1 oy, xabar berib |
+| Taklif | 1 oygacha |
+Muddat murojaat masalani hal qilishi shart bo‘lgan idoraga kelib tushgan kundan boshlanadi.[^lex-app]
+## To‘g‘ri yozilgan ariza
+Ism, manzil va imzo bo‘lishi kerak; ismi yoki manzili yo‘q murojaat anonim sanaladi va ko‘rilmaydi. Ariza o‘zbek tilidan boshqa tilda ham berilishi mumkin.[^lex-app] Amalda o‘zbekcha yoki ruscha matn ishni tezlashtiradi. Vakil murojaat qilsa, ishonchnomani ilova qiling.
+## Javob kelmasa
+Avval kirish raqami bo‘yicha ish holatini so‘rang, keyin yuqori idoraga yozing. Idora qarori ustidan sudga ham borish mumkin. Ushlab turilgan yoki jiddiy muammo bo‘lgan holatda o‘z davlatingiz konsulligiga xabar berishni darhol so‘rang.
+> Telefon raqamlari o‘zgarib turgani uchun bu yerda berilmagan; amaldagi raqamni rasmiy saytdan oling.

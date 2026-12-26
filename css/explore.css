@@ -1,0 +1,41 @@
+/* Özbekistan’ı Keşfedin: yalnız mevcut bileşenlerin yerleşimi (yeni tasarım dili yok; ölçüler fuar aramasından) */
+.xp-ara{margin:0 0 1.4rem}
+.xp-ara label{display:block;margin-bottom:.35rem;font-size:.9375rem;font-weight:600}
+.xp-satir{display:flex;gap:.6rem}
+.xp-ara :is(input,select){min-height:48px;padding:.6rem .85rem;border:1px solid #8794A6;border-radius:4px;background:#fff;color:var(--ink);font:inherit;font-size:1rem;min-width:0;max-width:100%}
+.xp-satir input{flex:1}
+.xp-filtre{display:flex;flex-wrap:wrap;gap:.5rem .8rem;align-items:center;margin-top:.8rem}
+.xp-filtre[hidden]{display:none}
+.xp-filtre label{margin:0}
+.l3 .xp-ara .muted{color:#4a5f75;margin:.6rem 0;min-height:1.5em}
+.xp-oneri{border:0;background:none;padding:.2rem;font:inherit;color:#0e5a8a;text-decoration:underline;cursor:pointer}
+.article .table-wrap{overflow-x:auto}
+.article ol{overflow-wrap:anywhere}
+.article sup{line-height:0}
+.article sup a{padding:.2rem}
+.sec-body>.wrap>.grid3{margin-bottom:2rem}
+@media(max-width:480px){.xp-satir{flex-direction:column}.xp-filtre select{width:100%}}
+[data-xp-search] button[type=submit]{justify-content:center;text-align:center}
+.article sup,.phero .lead sup{white-space:nowrap}
+/* Kategori sayfalari: dar ust bant, iki sutunlu metin, kucuk kaynakca */
+body.l3 main.xp-dar .phero.phero{padding:1.4rem 0 1.1rem}
+body.l3 main.xp-dar .phero .crumbs{margin-bottom:.45rem}
+body.l3 main.xp-dar .phero h1{margin:0;max-width:none;font-size:clamp(1.5rem,2.8vw,2.4rem);line-height:1.2}
+.article.xp-genis{max-width:none;font-size:1rem;line-height:1.65}
+.xp-dar .article+h2{margin:1.8rem 0 .8rem;font-size:1.4rem}
+.article .xp-giris{margin:0 0 1.2rem;font-size:1.06rem}
+.article .xp-iki figure{margin:0 0 1.5rem;break-inside:avoid}
+.article .xp-b{break-inside:avoid;padding-bottom:1.5rem}
+.article .xp-b h2{margin:0 0 .6rem;font-size:1.4rem}
+.article .xp-b>:last-child{margin-bottom:0}
+.article .xp-kaynak{font-size:10px;line-height:1.4;font-style:italic}
+.article .xp-kaynak h2{margin:.4rem 0 .25rem;font-size:1.4em}
+.article .xp-kaynak ol{margin:0;padding-left:1.6em}
+.article .xp-kaynak li{margin:0;break-inside:avoid}
+.article .xp-kaynak .note{margin:.4rem 0 0;font-size:inherit}
+.xp-gizli{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.xp-dar .xp-ara{margin-bottom:1.2rem}
+.l3 .xp-dar .xp-ara .muted:empty{margin:0;min-height:0}
+.article .xp-b .table-wrap{margin-top:0}
+.article .xp-b table{margin-top:7px}
+@media(min-width:761px){.article .xp-iki{columns:2;column-gap:3rem}.article .xp-kaynak{font-size:8px}.article .xp-kaynak ol{columns:2;column-gap:3rem}}

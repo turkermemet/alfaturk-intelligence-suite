@@ -1,0 +1,16 @@
+
+/* Ana sayfa üst menüsü iç sayfalarla aynı boyutta (26.12.2026): 54 px şerit, 1320 px yerleşim, 12 px yazı, oksuz */
+.hx .hx-head .hx-bar.hx-bar{height:54px;max-width:1352px;padding-inline:16px;gap:20px}
+.hx .hx-head .hx-brand :is(img,svg){height:30px;width:auto}
+.hx .hx-head .hx-panel.hx-panel{gap:20px}
+.hx .hx-head .hx-nav.hx-nav>ul{gap:clamp(6.4px,calc(2.4vw - 19.2px),17.6px)}
+.hx .hx-head .hx-nav.hx-nav>ul>li>a{padding:9px 2.4px;font-size:12px;font-weight:400;letter-spacing:.012em;line-height:20px;min-height:0}
+.hx .hx-head .hx-subbtn,.hx .hx-head .hx-langbtn svg{display:none}
+.hx .hx-head .hx-sub.hx-sub{left:-13px;min-width:0;width:max-content;max-width:340px;padding:4px 0!important;background:rgba(7,28,42,.97);border-color:rgba(255,255,255,.16);border-radius:8px}
+.hx .hx-head .hx-sub.hx-sub a{padding:7.2px 15.2px;font-size:12.8px;line-height:20px;min-height:0;color:#cfdbe8}
+.hx .hx-head .hx-sub.hx-sub a:hover{color:#fff}
+.hx .hx-head .hx-tools.hx-tools{gap:12.8px}
+.hx .hx-head .hx-tools.hx-tools .hx-btn{min-height:39px;padding:8px 16px;font-size:13px;border-radius:999px}
+.hx .hx-head .hx-langs{order:2}
+.hx .hx-head .hx-langbtn{height:30px;min-height:0;min-width:37px;padding:4px 9.6px;justify-content:center;font-size:10.9px;letter-spacing:.08em;border:1px solid rgba(255,255,255,.14);border-radius:999px;background:rgba(8,34,51,.35)}
+@media(max-width:1300px){.hx .hx-head .hx-tools.hx-tools .hx-btn{display:none}}

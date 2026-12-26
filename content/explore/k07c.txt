@@ -1,0 +1,257 @@
+#k07-06
+checked: 2026-12-25
+rel: k07-04, k07-05, k12-05
+@tr turkiye-ile-diploma-denkligi
+T: Özbekistan Diploması Türkiye’de Geçerli mi? YÖK Denkliği
+H: Türkiye ile Diploma Denkliği
+D: Özbekistan’da alınan diploma Türkiye’de nasıl denk sayılır, tanıma ile denklik farkı nedir, Türk diploması Özbekistan’da nasıl tanınır?
+S: Türkiye ile Denklik
+L: Özbekistan’da okumayı düşünen Türk öğrencinin en önemli sorusu diplomanın dönüşte işe yarayıp yaramayacağıdır. Yanıt “evet” ya da “hayır” değil, “hangi üniversite, hangi bölüm, hangi yıl” sorularına bağlıdır.
+## Tanıma ve denklik aynı şey değildir
+Tanıma, YÖK’ün bir üniversiteyi yükseköğretim kurumu olarak kabul etmesidir. Denklik ise kişinin diplomasının Türkiye’deki bir programa eş sayılmasıdır ve mezuniyetten sonra kişi bazında incelenir. Tanınan bir üniversiteden mezun olmak denkliği kendiliğinden getirmez.
+## Kayıt öncesinde kontrol
+- Üniversitenin tanınıp tanınmadığını YÖK’ün denklik sisteminden sorgulayın.
+- Üniversitenin, kaydolacağınız yılki uluslararası sıralamasını belgeleyin.
+- Tıp, diş hekimliği, eczacılık, hukuk ve öğretmenlik gibi alanlarda ek başarı şartı olup olmadığına bakın.
+- Eğitimin örgün olduğunu yazılı doğrulatın; uzaktan eğitim ayrı kurallara tabidir.
+- Ülkede geçirdiğiniz süreyi gösteren pasaport kayıtlarını saklayın.
+Koşullar yıldan yıla değişebilir. Kararınızı yalnız YÖK’ün Tanıma ve Denklik biriminin güncel metnine dayandırın; başvuru YÖK sitesindeki bağlantıdan yapılır.[^yok-den]
+> Hiçbir okul ya da aracı denklik garantisi veremez. Böyle bir söz, tek başına dikkatli olmanız için yeterli nedendir.
+## Ters yön: Türk diploması Özbekistan’da
+Özbekistan’da yabancı diplomalar tek bir usulle tanınır. Başvuru kamu hizmetleri merkezinden ya da çevrim içi kamu hizmetleri portalından yapılır; diploma, eki ve noter onaylı Özbekçe çevirisi istenir. Lise ve mesleki eğitim belgeleri sınavsız tanınır. Üniversite diplomalarında, öğrenim boyunca QS, THE ya da ARWU sıralamasında ilk 1.000’de yer alan kurumlar sınavsız tanınan gruplardan biridir.[^lex-rec] Diğer durumlarda bilgi sınavı istenebilir. Sınavın konusu ve tarihi başvurudan sonra bildirilir; sonuca itiraz hakkı vardır. Çeviri ve belgeleri birkaç nüsha hazırlamak süreci hızlandırır.
+@en recognition-of-diplomas-in-turkiye
+T: Is an Uzbek Degree Valid in Türkiye? YÖK Recognition
+H: Diploma Recognition between Uzbekistan and Türkiye
+D: How a degree from Uzbekistan is recognised in Türkiye, how recognition differs from equivalence and how Turkish diplomas are accepted in Uzbekistan.
+S: Recognition in Türkiye
+L: For a student from Türkiye who is thinking of studying in Uzbekistan, the key question is whether the diploma will count at home. The answer is not a simple yes or no; it depends on which university, which programme and which year.
+## Recognition and equivalence are different
+Recognition means that YÖK, the Council of Higher Education of Türkiye, accepts a university as a higher education institution. Equivalence means that a person’s own diploma is treated as equal to a programme in Türkiye, and it is examined individually after graduation. A degree from a recognised university does not bring equivalence automatically.
+## Check before you enrol
+- Look up the university in the YÖK equivalence system.
+- Keep proof of its international ranking in the year you enrol.
+- For medicine, dentistry, pharmacy, law and teaching, see whether additional achievement conditions apply.
+- Get written confirmation that the programme is full-time and on campus; distance study has separate rules.
+- Keep passport records that show how long you were in the country.
+The conditions can change from year to year. Base your decision only on the current text of YÖK’s Recognition and Equivalence department; applications start from the link on the YÖK website.[^yok-den]
+> No school or agent can guarantee equivalence. Such a promise is reason enough to be careful.
+## The other direction: Turkish diplomas in Uzbekistan
+Uzbekistan recognises foreign diplomas under one procedure. You apply at a public service centre or through the online services portal with the diploma, its supplement and a notarised Uzbek translation. School and vocational certificates are recognised without an examination. For university degrees, institutions in the top 1,000 of the QS, THE or ARWU rankings throughout the period of study are one of the groups recognised without tests.[^lex-rec] In other cases a knowledge test may be required.
+@ru priznanie-diplomov-v-turtsii
+T: Действует ли узбекский диплом в Турции? Признание YÖK
+H: Признание дипломов между Узбекистаном и Турцией
+D: Как признают в Турции диплом из Узбекистана, чем признание вуза отличается от эквивалентности и как принимают турецкие дипломы в Узбекистане.
+S: Признание дипломов в Турции
+L: Для студента из Турции, который думает об учёбе в Узбекистане, главный вопрос — пригодится ли диплом дома. Ответ не сводится к «да» или «нет»: всё зависит от вуза, программы и года поступления.
+## Признание и эквивалентность — не одно и то же
+Признание означает, что YÖK, Совет по высшему образованию Турции, считает университет высшим учебным заведением. Эквивалентность — это приравнивание диплома конкретного человека к турецкой программе; её рассматривают индивидуально после выпуска. Диплом признанного вуза сам по себе эквивалентности не даёт.
+## Что проверить до поступления
+- Найдите университет в системе эквивалентности YÖK.
+- Сохраните подтверждение его места в мировых рейтингах в год поступления.
+- Для медицины, стоматологии, фармации, права и педагогики узнайте о дополнительных требованиях.
+- Получите письменное подтверждение очной формы: для дистанционной правила другие.
+- Храните отметки в паспорте о времени пребывания в стране.
+Условия могут меняться каждый год. Опирайтесь только на действующий текст отдела признания и эквивалентности YÖK; заявление подают по ссылке на сайте YÖK.[^yok-den]
+> Ни вуз, ни посредник не могут гарантировать эквивалентность. Такое обещание — уже повод насторожиться.
+## В обратную сторону: турецкий диплом в Узбекистане
+Иностранные дипломы в Узбекистане признают по единому порядку. Заявление подают в центре госуслуг или на портале, прилагая диплом, приложение и нотариальный перевод на узбекский. Школьные и профессиональные документы признают без экзамена. Среди вузов без испытаний признают, в частности, те, что весь период учёбы входили в первую тысячу рейтингов QS, THE или ARWU.[^lex-rec] В других случаях могут назначить тест. На решение можно подать жалобу; подготовьте несколько копий перевода.
+@uz turkiyada-diplom-tan-olinishi
+T: O‘zbekiston diplomi Turkiyada tan olinadimi? Tartib
+H: O‘zbekiston va Turkiya o‘rtasida diplom tan olinishi
+D: O‘zbekistonda olingan diplom Turkiyada qanday tan olinadi, tan olish va ekvivalentlik farqi nima, turk diplomi O‘zbekistonda qanday o‘tadi?
+S: Turkiyada diplom tan olinishi
+L: O‘zbekistonda o‘qishni o‘ylayotgan turkiyalik talaba uchun eng muhim savol — diplom vatanida ishga yaraydimi. Javob oddiy “ha” yoki “yo‘q” emas: hammasi qaysi universitet, qaysi yo‘nalish va qaysi yil ekaniga bog‘liq.
+## Tan olish va ekvivalentlik bir narsa emas
+Tan olish — Turkiya Oliy ta’lim kengashi (YÖK) universitetni oliy ta’lim tashkiloti deb qabul qilishi. Ekvivalentlik esa muayyan shaxs diplomining Turkiyadagi dasturga tenglashtirilishi, u bitirgandan keyin alohida ko‘rib chiqiladi. Tan olingan universitetni bitirish ekvivalentlikni o‘z-o‘zidan bermaydi.
+## Kirishdan oldin tekshiring
+- Universitetni YÖK ekvivalentlik tizimidan qidirib ko‘ring.
+- Kirgan yilingizdagi xalqaro reyting o‘rnini hujjat bilan saqlang.
+- Tibbiyot, stomatologiya, farmatsiya, huquq va pedagogikada qo‘shimcha shart bor-yo‘qligini biling.
+- Ta’lim kunduzgi ekanini yozma tasdiqlating; masofaviy ta’lim uchun qoida boshqacha.
+- Mamlakatda bo‘lgan vaqtingizni ko‘rsatuvchi pasport belgilarini saqlang.
+Shartlar yildan yilga o‘zgarishi mumkin. Faqat YÖKning tan olish va ekvivalentlik bo‘limidagi amaldagi matnga tayaning; ariza YÖK saytidagi havoladan boshlanadi.[^yok-den]
+> Hech bir o‘quv yurti yoki vositachi ekvivalentlikni kafolatlay olmaydi. Bunday va’daning o‘zi ehtiyot bo‘lishga yetarli sabab.
+## Teskari yo‘nalish: turk diplomi O‘zbekistonda
+O‘zbekistonda xorijiy diplomlar yagona tartibda tan olinadi. Davlat xizmatlari markaziga yoki onlayn portalga diplom, ilovasi va o‘zbekcha notarial tarjimasi bilan murojaat qilinadi. Maktab va kasbiy ta’lim hujjatlari sinovsiz tan olinadi. Butun o‘qish davrida QS, THE yoki ARWU reytingining birinchi 1000 taligida bo‘lgan universitetlar ham sinovsiz tan olinadigan guruhlardan biridir.[^lex-rec] Boshqa hollarda bilim sinovi talab qilinishi mumkin. Qaror ustidan shikoyat qilish huquqi bor. Tarjima va hujjatlarni bir necha nusxada tayyorlasangiz, ish tezroq bitadi; barcha ariza raqamlarini yozib qo‘ying.
+#k07-07
+checked: 2026-12-25
+rel: k07-01, k10-02, k07-03
+@tr mesleki-ve-teknik-egitim
+T: Özbekistan’da Mesleki Eğitim: Teknikumlar ve İkili Model
+H: Mesleki ve Teknik Eğitim
+D: Özbekistan’da teknikum nedir, mesleki eğitim kaç yıl sürer, ikili (dual) model nasıl işler, yabancılar ne zaman başvurur? 2026 kuralları.
+S: Mesleki ve Teknik Eğitim
+L: Sanayisi büyüyen bir ülkede iyi bir kaynakçı, elektrikçi ya da aşçı en az mühendis kadar aranır. Özbekistan bu yüzden mesleki eğitimi baştan düzenledi ve 29 Eylül 2026’da sistemin yeni yönetmeliklerini onayladı.
+## Teknikum: tek çatı
+Yeni düzenlemede temel kurum **teknikum**dur. Teknikumlar başlangıç, orta ve orta özel mesleki eğitim programlarını yürütebilir; yabancı kurumlarla iki ülkede de tanınan ortak programlar açabilir.[^lex-prof]
+| Düzey | Kimler girer | Süre |
+| Başlangıç mesleki | 9. sınıfı bitirenler | 2 yıl |
+| Orta mesleki | Lise düzeyini bitirenler | En çok 2 yıl |
+| Orta özel mesleki | Lise düzeyini bitirenler | En az 2 yıl |
+Süreler Eğitim Yasası’na dayanır; başlangıç düzeyi ücretsizdir.[^lex-edu]
+## İkili model: okulda kuram, işte uygulama
+İkili modelde ders teknikumda, uygulama işyerinde yapılır. Öğrenci işverenle sözleşme imzalar ve yıl boyunca, giriş sınavı olmadan kabul edilebilir.[^lex-prof] İşveren açısından bu model, makineyi kendi fabrikasında öğrenmiş bir çalışan demektir. Öğrenci ise mezun olduğunda iş deneyimi kazanmış olur.
+## Yabancılar için başvuru
+Yabancı adaylar teknikuma 5 Haziran–25 Ağustos arasında doğrudan başvurur ve sözleşmeli, yani ücretli okur. İstenen belgeler başvuru dilekçesi, notlu öğrenim belgesinin aslı, sağlık raporu, pasaport ve fotoğraftır. Teknikum dosyayı beş gün içinde inceler; ardından yetkili ajans adayla görüşme yapar.[^lex-prof]
+## Hangi alanlar
+Tekstil, inşaat, otomotiv, tarım makineleri, turizm ve bilişim iş gücünün en çok arandığı alanlardandır. Yatırım yapan firmalar için yakın teknikumla erken temas kurmak, ilk vardiyayı yetişmiş ekiple başlatmanın pratik yoludur. Sektörlerin genel görünümü [başlıca sektörler](k10-02) sayfasındadır. Okulu ziyaret edip atölyelerin makine parkını görmek, programın gerçekten uygulamalı olup olmadığını anlamanın en kısa yoludur.
+@en vocational-education
+T: Vocational Education in Uzbekistan: Technicums, Dual Model
+H: Vocational and Technical Education
+D: What a technicum is in Uzbekistan, how long vocational programmes last, how dual training works and when foreigners can apply under 2026 rules.
+S: Vocational Education
+L: In a country with growing industry, a good welder, electrician or cook is wanted as much as an engineer. Uzbekistan has therefore reorganised vocational education and approved new regulations for the system on 29 September 2026.
+## The technicum: one roof
+In the new rules the main institution is the **technicum**. Technicums can run initial, secondary and secondary specialised vocational programmes, and they can open joint programmes with foreign institutions that are recognised in both countries.[^lex-prof]
+| Level | Who can enter | Length |
+| Initial vocational | after grade 9 | 2 years |
+| Secondary vocational | after upper secondary level | up to 2 years |
+| Secondary specialised vocational | after upper secondary level | at least 2 years |
+The lengths come from the Law “On Education”; the initial level is free.[^lex-edu]
+## The dual model: theory at school, practice at work
+In the dual model lessons take place at the technicum and practice at the workplace. The student signs a contract with an employer and can be admitted at any time of the year without an entrance examination.[^lex-prof] For the employer this means a worker who has learned the machine in the company’s own plant. The student, in turn, graduates with work experience.
+## How foreigners apply
+Foreign applicants apply directly to the technicum between 5 June and 25 August and study on a paid contract. They submit an application, the original school certificate with grades, a medical certificate, a passport and photographs. The technicum reviews the file within five days, and then the responsible agency interviews the applicant.[^lex-prof]
+## Which fields
+Textiles, construction, the car industry, farm machinery, tourism and computing are among the fields where skilled people are sought most. For a company that invests, early contact with a nearby technicum is a practical way to start the first shift with a trained team. For the wider picture see [main sectors](k10-02).
+@ru professionalnoe-obrazovanie
+T: Профессиональное образование в Узбекистане: техникумы
+H: Профессиональное и техническое образование
+D: Что такое техникум в Узбекистане, сколько длится обучение, как работает дуальная модель и когда подают документы иностранцы: правила 2026 года.
+S: Профессиональное образование
+L: В стране с растущей промышленностью хороший сварщик, электрик или повар нужен не меньше инженера. Поэтому Узбекистан перестроил профессиональное образование и 29 сентября 2026 года утвердил новые положения.
+## Техникум: одна крыша
+По новым правилам основное учреждение — **техникум**. Он ведёт программы начального, среднего и среднего специального профессионального образования и может открывать совместные программы с зарубежными учреждениями, признаваемые в обеих странах.[^lex-prof]
+| Уровень | Кто поступает | Срок |
+| Начальное профессиональное | после 9 класса | 2 года |
+| Среднее профессиональное | после полной средней ступени | до 2 лет |
+| Среднее специальное профессиональное | после полной средней ступени | не менее 2 лет |
+Сроки взяты из закона «Об образовании»; начальный уровень бесплатный.[^lex-edu]
+## Дуальная модель: теория в техникуме, практика на работе
+Уроки проходят в техникуме, практика — на предприятии. Учащийся заключает договор с работодателем, и его могут принять в любое время года без вступительных экзаменов.[^lex-prof] Работодатель получает сотрудника, который освоил станок прямо в его цеху, а выпускник — опыт работы.
+## Как подать документы иностранцу
+Иностранцы обращаются прямо в техникум с 5 июня по 25 августа и учатся по платному контракту. Нужны заявление, оригинал документа об образовании с оценками, медицинская справка, паспорт и фотографии. Техникум изучает документы за пять дней, затем уполномоченное агентство проводит собеседование.[^lex-prof]
+## Какие направления
+Больше всего специалистов ищут в текстиле, строительстве, автопроме, сельхозтехнике, туризме и IT. Компании, которая открывает производство, стоит заранее связаться с ближайшим техникумом: так первая смена начнётся с обученной командой. Общая картина — на странице [«Основные отрасли»](k10-02). Посетите мастерские техникума: оборудование сразу покажет, насколько обучение практическое.
+@uz kasbiy-va-texnik-talim
+T: O‘zbekistonda kasbiy ta’lim: texnikumlar va dual model
+H: Kasbiy va texnik ta’lim
+D: O‘zbekistonda texnikum nima, kasbiy ta’lim necha yil, dual model qanday ishlaydi, chet elliklar qachon hujjat topshiradi? 2026-yil qoidalari.
+S: Kasbiy va texnik ta’lim
+L: Sanoati o‘sayotgan mamlakatda yaxshi payvandchi, elektrik yoki oshpaz muhandisdan kam qidirilmaydi. Shu sababli O‘zbekiston kasbiy ta’limni qayta tashkil etdi va 2026-yil 29-sentabrda yangi nizomlarni tasdiqladi.
+## Texnikum: yagona tom
+Yangi qoidalarda asosiy tashkilot — **texnikum**. U boshlang‘ich, o‘rta va o‘rta maxsus kasbiy ta’lim dasturlarini olib boradi, xorijiy tashkilotlar bilan ikki davlatda ham tan olinadigan qo‘shma dasturlar ochishi mumkin.[^lex-prof]
+| Daraja | Kim kiradi | Muddat |
+| Boshlang‘ich kasbiy | 9-sinfdan keyin | 2 yil |
+| O‘rta kasbiy | to‘liq o‘rta ta’limdan keyin | 2 yilgacha |
+| O‘rta maxsus kasbiy | to‘liq o‘rta ta’limdan keyin | kamida 2 yil |
+Muddatlar “Ta’lim to‘g‘risida”gi Qonundan olingan; boshlang‘ich daraja bepul.[^lex-edu]
+## Dual model: nazariya texnikumda, amaliyot ishda
+Darslar texnikumda, amaliyot korxonada o‘tadi. O‘quvchi ish beruvchi bilan shartnoma tuzadi va yil davomida kirish imtihonisiz qabul qilinishi mumkin.[^lex-prof] Ish beruvchi dastgohni o‘z sexida o‘rgangan xodimga ega bo‘ladi, bitiruvchi esa tayyor ish tajribasi bilan chiqadi.
+## Chet elliklar qanday hujjat topshiradi
+Chet ellik abituriyentlar 5-iyundan 25-avgustgacha bevosita texnikumga murojaat qiladi va to‘lov-shartnoma asosida o‘qiydi. Ariza, baholari ko‘rsatilgan ma’lumot hujjatining asl nusxasi, tibbiy xulosa, pasport va suratlar kerak. Texnikum hujjatlarni besh kunda o‘rganadi, so‘ng vakolatli agentlik suhbat o‘tkazadi.[^lex-prof]
+## Qaysi yo‘nalishlar
+To‘qimachilik, qurilish, avtosanoat, qishloq xo‘jaligi texnikasi, turizm va axborot texnologiyalarida malakali mutaxassis eng ko‘p qidiriladi. Ishlab chiqarish ochayotgan kompaniya yaqin texnikum bilan erta bog‘lansa, birinchi smenani tayyor jamoa bilan boshlaydi. Umumiy manzara [asosiy tarmoqlar](k10-02) sahifasida. Texnikum ustaxonalariga borib, dastgohlarni o‘z ko‘zingiz bilan ko‘ring: ta’lim haqiqatan amaliy yoki yo‘qligi shunda ma’lum bo‘ladi. Bitiruvchilar qayerda ishlayotganini, amaliyot necha oy davom etishini, korxona haq to‘lashini ham so‘rang.
+#k07-08
+checked: 2026-12-25
+rel: k07-05, k06-02, k06-07
+@tr ogrenci-yasami-ve-egitim-dili
+T: Özbekistan’da Öğrenci Olmak: Dil, Yurt, Günlük Hayat
+H: Öğrenci Yaşamı ve Eğitim Dili
+D: Özbekistan’da dersler hangi dilde, yurt mu kiralık oda mı, öğrenciler nerede vakit geçirir? Yeni öğrenciler için gerçekçi bir rehber.
+S: Öğrenci Yaşamı, Dil
+L: Taşkent’te sabah metrosu öğrenci doludur: kulaklıkla kelime ezberleyen, notlarını karıştıran, arkadaşına yer ayıran gençler. Öğrenci hayatı burada kalabalık, hareketli ve başka birçok başkente göre hesaplıdır.
+## Dersler hangi dilde
+Dil yasası yükseköğretimde devlet dili Özbekçenin yanında Rusça eğitimi güvence altına alır; koşullar uygunsa başka diller de kullanılabilir.[^lex-lang] Pratikte tablo şöyledir:
+| Dil | Nerede yaygın |
+| Özbekçe | Devlet üniversitelerinin çoğu |
+| Rusça | Taşkent’teki devlet kurumları, Rus üniversitelerinin şubeleri |
+| İngilizce | Yabancı kampüsler, tıp ve işletme programları |
+| Karakalpakça | Nukus’taki kurumlar |
+Programın adı İngilizce diye derslerin hepsinin İngilizce olacağını varsaymayın. Haftalık ders programını ve kaynak listesini isteyin.
+## Yurt mu, oda mı
+Yurtlar ucuzdur ama yer sınırlıdır ve giriş saatleri katı olabilir. Oda arkadaşıyla ev tutmak daha özgürdür; bu durumda sözleşmenin vergi kaydı yapılmış olmalı, çünkü yabancı öğrencinin ikamet kaydı buna dayanır.[^lex-reg] Kiralama adımları [konut sayfasındadır](k06-02).
+## Bir öğrencinin haftası
+Dersler çoğunlukla sabah başlar. Öğle yemeği kantinde ya da köşedeki **oshxona**da yenir. Akşamları kütüphaneler, dil kulüpleri, futbol sahaları ve çay evleri dolar. Nevruz’da kampüslerde sümelek kazanları kurulur; davet edilirseniz mutlaka gidin.
+## İlk ay için öneriler
+- Özbekçe selamlaşmayı ve sayıları öğrenin; esnaf ve sınıf arkadaşlarınız hemen yakınlaşır.
+- Üniversitenin yabancı öğrenci biriminin telefonunu kaydedin.
+- Kışa hazırlıklı gelin, yazlar ise çok sıcaktır.
+- Sağlık sigortanızın hangi klinikte geçtiğini sorun.
+- Çalışmak istiyorsanız önce vizenizin buna izin verip vermediğini doğrulatın.
+Aylık bütçenizi kira, yemek, ulaşım, internet ve ders materyali olarak beşe ayırın; ilk ay beklenenden pahalı geçer, çünkü depozito, kayıt harcı ve ev eşyası aynı anda ödenir. İkinci aydan itibaren harcamalar düzene girer. Beklenmedik sağlık ve bilet giderleri için ayrı bir pay bırakın.
+@en student-life-and-language
+T: Student Life in Uzbekistan: Language, Housing, Daily Routine
+H: Student Life and Language of Study
+D: Which languages are used in class in Uzbekistan, dormitory or rented room, and how students spend their time: a realistic guide for newcomers.
+S: Student Life and Language
+L: In the morning the Tashkent metro is full of students: some learn words through their headphones, some leaf through notes, some keep a seat for a friend. Student life here is crowded, lively and affordable compared with many other capitals.
+## Languages in class
+The language law guarantees higher education in the state language, Uzbek, and in Russian, and other languages may be used where conditions allow.[^lex-lang] In practice the picture is as follows:
+| Language | Where it is common |
+| Uzbek | most state universities |
+| Russian | state institutions in Tashkent, branches of Russian universities |
+| English | foreign campuses, medical and business programmes |
+| Karakalpak | institutions in Nukus |
+Do not assume that all classes are in English because the name of the programme is. Ask for the weekly timetable and the reading list.
+## Dormitory or room
+Dormitories are cheap, but places are limited and entry hours can be strict. Sharing a flat gives more freedom; in that case the contract must be recorded with the tax office, because the residence registration of a foreign student rests on it.[^lex-reg] The steps are on the [housing page](k06-02).
+## A student’s week
+Classes usually start in the morning. Lunch is eaten in the canteen or at the **oshxona**, the simple eatery on the corner. In the evening libraries, language clubs, football pitches and tea houses fill up. At Navruz, cauldrons of sumalak are set up on campuses; if you are invited, do go.
+## Tips for the first month
+- Learn greetings and numbers in Uzbek; shopkeepers and classmates warm to you at once.
+- Save the phone number of the international student office.
+- Come prepared for winter, and expect very hot summers.
+- Ask which clinics accept your health insurance.
+- If you want to work, first confirm that your visa allows it.
+Plan your budget under rent, food, transport, internet and study materials. The first month is the most expensive one.
+@ru studencheskaya-zhizn-i-yazyk
+T: Студенческая жизнь в Узбекистане: язык, жильё, быт
+H: Студенческая жизнь и язык обучения
+D: На каких языках учат в Узбекистане, что выбрать — общежитие или комнату, как студенты проводят время: честный путеводитель для новичков.
+S: Студенческая жизнь и язык
+L: Утром в ташкентском метро много студентов: кто-то учит слова в наушниках, кто-то листает конспект, кто-то держит место для друга. Студенческая жизнь здесь людная, живая и недорогая по сравнению со многими столицами.
+## На каком языке учат
+Закон о языке гарантирует высшее образование на государственном узбекском и на русском языке, а при наличии условий и на других.[^lex-lang] На практике картина такая:
+| Язык | Где распространён |
+| Узбекский | большинство государственных вузов |
+| Русский | государственные вузы Ташкента, филиалы российских университетов |
+| Английский | зарубежные кампусы, медицинские и бизнес-программы |
+| Каракалпакский | вузы Нукуса |
+Если программа называется по-английски, это не значит, что все занятия идут на английском. Попросите расписание и список литературы.
+## Общежитие или комната
+Общежития дешёвые, но мест мало, а вход вечером бывает ограничен. Снимать квартиру вместе свободнее; тогда договор должен быть учтён в налоговой, ведь на нём основана регистрация иностранного студента.[^lex-reg] Шаги описаны на [странице о жилье](k06-02).
+## Неделя студента
+Занятия обычно начинаются утром. Обедают в столовой или в ближайшей ошхоне. Вечером заполняются библиотеки, языковые клубы, футбольные поля и чайханы. На Навруз в кампусах варят сумаляк в больших казанах; если вас позовут, обязательно идите.
+## Советы на первый месяц
+- Выучите приветствия и числа по-узбекски: продавцы и однокурсники сразу потеплеют.
+- Сохраните телефон отдела по работе с иностранцами.
+- Приготовьтесь к холодной зиме и очень жаркому лету.
+- Узнайте, в каких клиниках действует ваша страховка.
+- Если хотите работать, сначала уточните, разрешает ли это виза.
+Разделите месячный бюджет на жильё, еду, транспорт, интернет и учебные материалы. Первый месяц дороже остальных: залог, пошлина и вещи для дома оплачиваются сразу.
+@uz talabalar-hayoti-va-talim-tili
+T: O‘zbekistonda talabalar hayoti: til, yotoqxona, turmush
+H: Talabalar hayoti va ta’lim tili
+D: O‘zbekistonda darslar qaysi tilda, yotoqxona yaxshimi yoki ijara xona, talabalar vaqtini qanday o‘tkazadi? Yangi kelganlar uchun qo‘llanma.
+S: Talabalar hayoti va til
+L: Ertalab Toshkent metrosi talabalarga to‘la: kimdir quloqchinda so‘z yodlaydi, kimdir daftarini varaqlaydi, kimdir do‘stiga joy olib turadi. Bu yerda talabalik gavjum, jonli va ko‘p poytaxtlarga nisbatan hamyonbop.
+## Darslar qaysi tilda
+Til to‘g‘risidagi qonun oliy ta’limni davlat tili bo‘lgan o‘zbek tilida va rus tilida kafolatlaydi, sharoit bo‘lsa boshqa tillarda ham o‘qitiladi.[^lex-lang] Amalda manzara shunday:
+| Til | Qayerda keng tarqalgan |
+| O‘zbek | davlat universitetlarining ko‘pi |
+| Rus | Toshkentdagi davlat universitetlari, Rossiya universitetlari filiallari |
+| Ingliz | xorijiy kampuslar, tibbiyot va biznes dasturlari |
+| Qoraqalpoq | Nukusdagi universitetlar |
+Dastur nomi inglizcha bo‘lgani hamma dars ingliz tilida degani emas. Haftalik jadval va adabiyotlar ro‘yxatini so‘rang.
+## Yotoqxona yoki xona
+Yotoqxona arzon, ammo joy cheklangan, kechki kirish vaqti qat’iy bo‘lishi mumkin. Birgalikda kvartira olish erkinroq; bunda shartnoma soliqda hisobga qo‘yilishi kerak, chunki chet ellik talabaning ro‘yxati shunga asoslanadi.[^lex-reg] Bosqichlar [uy-joy sahifasida](k06-02).
+## Talabaning bir haftasi
+Darslar odatda ertalab boshlanadi. Tushlik oshxonada yeyiladi. Kechqurun kutubxona, til klublari, futbol maydonlari va choyxonalar to‘ladi. Navro‘zda kampuslarda qozon qurilib, sumalak pishiriladi; taklif qilishsa, albatta boring.
+## Birinchi oy uchun maslahatlar
+- O‘zbekcha salomlashish va sonlarni o‘rganing: sotuvchi ham, kursdosh ham darrov yaqinlashadi.
+- Xalqaro talabalar bo‘limi telefonini yozib oling.
+- Sovuq qish va juda issiq yozga tayyor bo‘lib keling.
+- Sug‘urtangiz qaysi klinikada o‘tishini so‘rang.
+- Ishlamoqchi bo‘lsangiz, avval vizangiz bunga ruxsat berishini aniqlang.
+Oylik byudjetni ijara, ovqat, transport, internet va o‘quv materiallariga bo‘ling. Birinchi oy qimmatroq o‘tadi, chunki kafolat puli, davlat boji va uy anjomlari bir vaqtda to‘lanadi. Ikkinchi oydan xarajat tartibga tushadi. Kutilmagan davolanish va chipta xarajatlari uchun ham alohida mablag‘ qoldiring.

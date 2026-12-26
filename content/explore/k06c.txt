@@ -1,0 +1,325 @@
+#k06-06
+checked: 2026-12-25
+rel: k04-05, k06-05, k03-04
+@tr alisveris-pazarlar-ve-perakende
+T: Özbekistan’da Alışveriş: Pazarlar, Marketler ve Pazarlık
+H: Alışveriş, Pazarlar ve Perakende
+D: Özbekistan’da pazarlık nasıl yapılır, hangi pazara gidilir, marketler kaçta açılır? Pazar, süpermarket, hediyelik ve gümrük sınırları.
+S: Alışveriş, Pazarlar
+L: Özbekistan’da alışverişin kalbi hâlâ pazarda atar. Süpermarketler ve alışveriş merkezleri hızla çoğalsa da taze ürün, baharat ve komşu sohbeti için herkes tezgâhların arasına döner.
+## Pazarda bir sabah
+Pazarlar erken açılır; en iyi seçim sabah saatlerindedir. Ürünler türüne göre sıralanır: bir bölümde kuru meyve, ötekinde peynir ve yoğurt, başka bir köşede ekmek. Tatmak olağandır. Satıcı size bir dilim kavun ya da bir tutam üzüm uzatırsa bu, satın alma zorunluluğu doğurmaz.
+Taşkent’te Çarsu, Semerkant’ta Siyob, Buhara’da Toki Zargaron hediyelik ve yiyecek için ulusal turizm sitesinin önerdiği yerlerdir.[^ut-tips]
+## Pazarlık adabı
+- Önce birkaç tezgâhın fiyatını öğrenin.
+- Gülümseyerek sorun; makul bir indirim istemek saygısızlık sayılmaz.
+- Anlaştıktan sonra vazgeçmek hoş karşılanmaz.
+- Gıdada indirim payı azdır, hediyelikte daha geniştir.
+- Etiketli mağazada ve süpermarkette pazarlık yapılmaz.
+## Süpermarket ve alışveriş merkezi
+Büyük şehirlerde zincir marketler, alışveriş merkezleri ve çevrim içi market uygulamaları yaygındır. Ticaret merkezleri genellikle 08.00–23.00 arasında açıktır.[^ut-tips] İthal ürünler burada bulunur, fiyatı yerli üründen yüksektir. Çevrim içi pazar yerleri birçok şehre teslimat yapar.
+## Ne alınır, nereden
+| Ürün | En iyi yer |
+| Seramik | Riştan ve Gicduvan atölyeleri |
+| İpek kumaş, ikat | Margilan |
+| Suzani | Buhara, Nurata, Şehrisebz |
+| Bıçak ve doppi | Çust |
+| Kuru meyve, baharat | Çarsu ve Siyob pazarları |
+Zanaatların öyküsü [el sanatları](k03-04) sayfasındadır.
+## Çıkışta gümrük
+Ulusal turizm sitesine göre 3.000 dolara kadar eşya beyan edilmeden çıkarılabilir; tahıl, ham ipek ve Kızıl Kitap’taki canlı türlerinin ihracı yasaktır.[^ut-tips] Antika görünümlü eşyalarda satıcıdan belge isteyin ve fişi saklayın. Yaş ve kuru gıdada gideceğiniz ülkenin kurallarını da kontrol edin; bazı ülkeler et ve süt ürününü kabul etmez.
+@en shopping-bazaars-and-retail
+T: Shopping in Uzbekistan: Bazaars, Supermarkets, Bargaining
+H: Shopping, Bazaars and Retail
+D: How to bargain in Uzbekistan, which bazaar to visit and when shops open: markets, supermarkets, souvenirs and what you may take home.
+S: Shopping and Bazaars
+L: The heart of shopping in Uzbekistan still beats in the bazaar. Supermarkets and malls are multiplying quickly, yet for fresh produce, spices and a chat with neighbours everyone returns to the stalls.
+## A morning at the bazaar
+Bazaars open early, and the best choice is in the morning. Goods are grouped by type: dried fruit in one section, cheese and yoghurt in another, bread in a corner of its own. Tasting is normal. If a seller hands you a slice of melon or a few grapes, you are not obliged to buy.
+The national tourism site recommends Chorsu in Tashkent, Siab in Samarkand and Toki Zargaron in Bukhara for gifts and food.[^ut-tips]
+## How to bargain
+- Learn the price at several stalls first.
+- Ask with a smile; requesting a reasonable reduction is not rude.
+- Backing out after agreeing is not well received.
+- There is little room on food and more on souvenirs.
+- Do not bargain in shops with price tags or in supermarkets.
+## Supermarkets and malls
+Chain stores, malls and grocery apps are common in large cities. Shopping centres usually open from 08:00 to 23:00.[^ut-tips] Imported goods are sold here at higher prices than local ones. Online marketplaces deliver to many cities.
+## What to buy and where
+| Product | Best place |
+| Ceramics | workshops in Rishtan and Gijduvan |
+| Silk and ikat | Margilan |
+| Suzani embroidery | Bukhara, Nurata, Shakhrisabz |
+| Knives and caps | Chust |
+| Dried fruit and spices | Chorsu and Siab bazaars |
+For the story behind these crafts see [handicrafts](k03-04).
+## Customs when you leave
+According to the national tourism site, goods worth up to 3,000 dollars can be taken out without a declaration, while grain, raw silk and species in the Red Book may not be exported.[^ut-tips] For anything that looks antique, ask the seller for a document and keep the receipt. Check the food rules of your destination as well.
+@ru pokupki-bazary-i-roznitsa
+T: Покупки в Узбекистане: базары, супермаркеты и торг
+H: Покупки, базары и розничная торговля
+D: Как торговаться в Узбекистане, на какой базар идти, когда открыты магазины: рынки, супермаркеты, сувениры и таможенные ограничения.
+S: Покупки и базары
+L: Сердце торговли в Узбекистане по-прежнему бьётся на базаре. Супермаркетов и торговых центров всё больше, но за свежими продуктами, специями и беседой с соседями все возвращаются к прилавкам.
+## Утро на базаре
+Базары открываются рано, лучший выбор — утром. Товары сгруппированы: в одном ряду сухофрукты, в другом сыр и кислое молоко, в отдельном углу хлеб. Пробовать принято. Если продавец протянул ломтик дыни или виноград, покупать вы не обязаны.
+Для подарков и продуктов национальный туристический портал советует Чорсу в Ташкенте, Сиаб в Самарканде и Токи-Заргарон в Бухаре.[^ut-tips]
+## Как торговаться
+- Сначала узнайте цену у нескольких прилавков.
+- Спрашивайте с улыбкой: просить разумную скидку не стыдно.
+- Отказаться после того, как ударили по рукам, — дурной тон.
+- На продукты скидка мала, на сувениры больше.
+- В магазинах с ценниками и супермаркетах не торгуются.
+## Супермаркеты и торговые центры
+В больших городах много сетевых магазинов, торговых центров и приложений доставки. Торговые центры обычно работают с 08:00 до 23:00.[^ut-tips] Здесь есть импортные товары, но дороже местных. Маркетплейсы доставляют во многие города.
+## Что и где покупать
+| Товар | Лучшее место |
+| Керамика | мастерские Риштана и Гиждувана |
+| Шёлк и икат | Маргилан |
+| Сюзане | Бухара, Нурата, Шахрисабз |
+| Ножи и тюбетейки | Чуст |
+| Сухофрукты и специи | базары Чорсу и Сиаб |
+История этих ремёсел — на странице [«Ремёсла»](k03-04).
+## Таможня при выезде
+По данным национального туристического портала, товары до 3000 долларов вывозят без декларации, а зерно, шёлк-сырец и виды из Красной книги вывозить запрещено.[^ut-tips] Для вещей, похожих на антиквариат, просите у продавца документ и храните чек. Проверьте и правила страны, куда едете.
+@uz xarid-bozorlar-va-savdo
+T: O‘zbekistonda xarid: bozorlar, supermarket va savdolashish
+H: Xarid, bozorlar va chakana savdo
+D: O‘zbekistonda qanday savdolashiladi, qaysi bozorga boriladi, do‘konlar qachon ochiq? Bozor, supermarket, sovg‘alar va bojxona cheklovlari.
+S: Xarid va bozorlar
+L: O‘zbekistonda savdoning yuragi hamon bozorda uradi. Supermarket va savdo markazlari ko‘payayotgan bo‘lsa ham, yangi mahsulot, ziravor va qo‘shni bilan gurung uchun hamma rastalarga qaytadi.
+## Bozorda bir tong
+Bozorlar erta ochiladi, eng yaxshi tanlov ertalab bo‘ladi. Mahsulotlar turiga qarab joylashgan: bir rastada quruq meva, boshqasida pishloq va qatiq, alohida burchakda non. Tatib ko‘rish odatiy hol. Sotuvchi bir tilim qovun yoki uzum uzatsa, bu sotib olishga majbur qilmaydi.
+Milliy turizm portali sovg‘a va oziq-ovqat uchun Toshkentda Chorsu, Samarqandda Siyob, Buxoroda Toqi Zargaronni tavsiya qiladi.[^ut-tips]
+## Savdolashish odobi
+- Avval bir necha rastadan narxni bilib oling.
+- Jilmayib so‘rang; o‘rinli chegirma so‘rash uyat emas.
+- Kelishib bo‘lgach voz kechish yaxshi ko‘rilmaydi.
+- Oziq-ovqatda chegirma kam, sovg‘a buyumlarida ko‘proq.
+- Narxi yozilgan do‘kon va supermarketda savdolashilmaydi.
+## Supermarket va savdo markazlari
+Katta shaharlarda tarmoq do‘konlari, savdo markazlari va yetkazib berish ilovalari ko‘p. Savdo markazlari odatda 08:00 dan 23:00 gacha ochiq.[^ut-tips] Import mahsulotlar shu yerda, narxi mahalliynikidan yuqori. Onlayn bozorlar ko‘p shaharlarga yetkazib beradi.
+## Nimani qayerdan olish kerak
+| Mahsulot | Eng yaxshi joy |
+| Sopol | Rishton va G‘ijduvon ustaxonalari |
+| Ipak, atlas va adras | Marg‘ilon |
+| So‘zana | Buxoro, Nurota, Shahrisabz |
+| Pichoq va do‘ppi | Chust |
+| Quruq meva, ziravor | Chorsu va Siyob bozorlari |
+Bu hunarlar tarixi [hunarmandchilik](k03-04) sahifasida.
+## Chiqishda bojxona
+Milliy turizm portaliga ko‘ra, 3000 dollargacha buyumni deklaratsiyasiz olib chiqish mumkin; don, xom ipak va Qizil kitobdagi turlarni olib chiqish taqiqlangan.[^ut-tips] Qadimiyga o‘xshagan buyumlar uchun sotuvchidan hujjat so‘rang, chekni saqlang. Boradigan davlatingizning oziq-ovqat qoidalarini ham tekshiring; ayrim mamlakatlar go‘sht va sut mahsulotlarini qabul qilmaydi.
+#k06-07
+checked: 2026-12-25
+rel: k03-02, k03-01, k10-05
+@tr sosyal-yasam-ve-yerel-iletisim
+T: Özbekistan’da Sosyal Yaşam: Misafirlik, Mahalle, İletişim
+H: Sosyal Yaşam ve Yerel İletişim
+D: Özbek evine giderken ne götürülür, nasıl selam verilir, mahalle nasıl işler? Yeni gelenler için sosyal yaşam ve iletişim rehberi.
+S: Sosyal Yaşam ve İletişim
+L: Özbekistan’da yalnız kalmak kolay değildir. İlk hafta kapınızı çalan komşu size bir tabak palov uzatabilir; o tabağı boş geri vermemek, burada sosyal hayata girişin ilk dersidir.
+## Selamlaşma
+Erkekler tokalaşır ve sağ elini kalbinin üstüne koyar. Kadınlara önce baş selamı verin, elini uzatırsa tokalaşın. Yaşlıya önce selam verilir. “Yaxshimisiz?” sorusu geçiştirilmez; aile, iş ve sağlık kısaca konuşulur. Yaşça büyüklere adın yanına **aka** (ağabey) ya da **opa** (abla) eklenir.
+## Eve davet
+- Kapıda ayakkabılar çıkarılır.
+- Tatlı, meyve ya da çocuklara küçük bir hediye götürülür.
+- Çiçek alıyorsanız sayısı tek olsun; çift sayı yalnız cenazeye götürülür.[^ita-bus]
+- Baş köşe, yani **to‘r**, konuğa ayrılır.
+- Ekmek ters çevrilmez, yere bırakılmaz.
+- Çay fincanı az doldurulur; bu cimrilik değil, sık sık ikram etme isteğidir.
+## Mahalle
+Mahalle hem komşuluk çevresi hem de resmî bir öz yönetim birimidir. Düğün, taziye ve ortak temizlikte herkes katkı verir. Yeni taşındıysanız kendinizi yan komşuya tanıtmak, sorun çıktığında çok işe yarar. Ayrıntılar [aile ve mahalle](k03-02) sayfasındadır.
+## Hangi dilde
+Taşkent’te Rusça ve Özbekçe iç içedir, gençler arasında İngilizce artıyor. Türkçe bilenler kısa sürede temel sözcükleri seçer, ama benzer sözcükler bazen farklı anlama gelir; resmî işte tercüman kullanın.
+| Özbekçe | Anlamı |
+| Assalomu alaykum | Selam |
+| Rahmat | Teşekkürler |
+| Qancha turadi? | Ne kadar? |
+| Mumkinmi? | Olur mu, izin var mı? |
+| Xayr | Hoşça kalın |
+## Dolaylı “hayır”
+Doğrudan reddetmek kaba bulunabilir. “Bakarız” ya da “inşallah” çoğu zaman nazik bir hayırdır. Sessizliği de dinleyin. Siyaset, gelir ve aile sorunları ilk tanışmada açılmaz; yemek, şehir ve çocuklar güvenli konulardır. Bir şeyi anlamadığınızda sormak ise her zaman hoş karşılanır.
+@en social-life-and-communication
+T: Social Life in Uzbekistan: Hospitality, Mahalla, Manners
+H: Social Life and Local Communication
+D: What to bring to an Uzbek home, how to greet people and how the mahalla works: a guide to social life and communication for newcomers.
+S: Social Life and Communication
+L: It is not easy to stay alone in Uzbekistan. In your first week a neighbour may knock and hand you a plate of palov; not returning that plate empty is the first lesson in local social life.
+## Greetings
+Men shake hands and place the right hand over the heart. With women, nod first and shake hands if she offers hers. Older people are greeted first. The question “Yaxshimisiz?” is not brushed aside; family, work and health are touched on briefly. When speaking to someone older, add **aka** (older brother) or **opa** (older sister) to the name.
+## Invited to a home
+- Shoes come off at the door.
+- Bring sweets, fruit or a small present for the children.
+- If you bring flowers, choose an odd number; even numbers are only for funerals.[^ita-bus]
+- The seat of honour, the **to‘r**, is kept for the guest.
+- Bread is not placed upside down or on the floor.
+- The tea cup is filled only a little; this is not meanness but a wish to serve you often.
+## The mahalla
+The mahalla is both a circle of neighbours and an official body of self-government. Everyone contributes to weddings, mourning and shared cleaning. If you have just moved in, introducing yourself next door is a great help when a problem comes up. See [family and mahalla](k03-02).
+## Which language
+In Tashkent Russian and Uzbek are used side by side, and English is growing among the young. Use an interpreter for official matters.
+| Uzbek | Meaning |
+| Assalomu alaykum | Hello, peace be upon you |
+| Rahmat | Thank you |
+| Qancha turadi? | How much is it? |
+| Mumkinmi? | May I? Is it possible? |
+| Xayr | Goodbye |
+## The indirect “no”
+Refusing directly can seem rude. “We will see” or “inshallah” is often a polite no, and silence has meaning too. Politics, income and family problems are not raised at a first meeting; food, the city and children are safe subjects.
+@ru obshchenie-i-byt
+T: Жизнь в обществе в Узбекистане: гости, махалля, этикет
+H: Общение и повседневный этикет
+D: Что взять с собой в узбекский дом, как здороваться и как устроена махалля: путеводитель по общению для тех, кто недавно приехал.
+S: Общение и этикет
+L: Остаться одному в Узбекистане непросто. В первую же неделю сосед может постучать и протянуть тарелку плова; не возвращать её пустой — первый урок здешнего общения.
+## Приветствие
+Мужчины пожимают руки и кладут правую ладонь на сердце. Женщине сначала кивните, а руку пожмите, если она её подала. Старших приветствуют первыми. На вопрос «Yaxshimisiz?» не отмахиваются: коротко говорят о семье, работе, здоровье. К имени старшего добавляют **ака** (старший брат) или **опа** (старшая сестра).
+## Если вас позвали в дом
+- У двери снимают обувь.
+- Приносят сладости, фрукты или мелочь для детей.
+- Цветов должно быть нечётное число, чётное — только на похороны.[^ita-bus]
+- Почётное место (по-узбекски to‘r) оставляют гостю.
+- Хлеб не кладут вверх дном и на пол.
+- Чая наливают понемногу: это не скупость, а желание чаще угощать.
+## Махалля
+Махалля — и круг соседей, и официальный орган самоуправления. На свадьбах, поминках и общей уборке участвуют все. Если вы только переехали, представьтесь соседям: это очень выручит, когда возникнет проблема. Подробнее — в [«Семье и махалле»](k03-02).
+## На каком языке
+В Ташкенте русский и узбекский звучат рядом, среди молодёжи растёт английский. Для официальных дел берите переводчика.
+| По-узбекски | Значение |
+| Assalomu alaykum | Здравствуйте |
+| Rahmat | Спасибо |
+| Qancha turadi? | Сколько стоит? |
+| Mumkinmi? | Можно? |
+| Xayr | До свидания |
+## Непрямое «нет»
+Прямой отказ может показаться грубым. «Посмотрим» или «иншалла» часто означает вежливое «нет», и молчание тоже ответ. О политике, доходах и семейных бедах при первой встрече не говорят; еда, город и дети — безопасные темы. А вот спросить, если вы чего-то не поняли, можно всегда: вам охотно объяснят, а искренний интерес к местным обычаям здесь ценят больше безупречных манер.
+@uz ijtimoiy-hayot-va-muomala
+T: O‘zbekistonda ijtimoiy hayot: mehmondorchilik, mahalla
+H: Ijtimoiy hayot va mahalliy muomala
+D: O‘zbek xonadoniga nima bilan boriladi, qanday salomlashiladi, mahalla qanday ishlaydi? Yangi kelganlar uchun muomala qo‘llanmasi.
+S: Ijtimoiy hayot va muomala
+L: O‘zbekistonda yolg‘iz qolish oson emas. Birinchi haftadayoq qo‘shningiz eshik qoqib, bir lagan osh uzatishi mumkin; o‘sha laganni bo‘sh qaytarmaslik — bu yerdagi muomalaning birinchi sabog‘i.
+## Salomlashish
+Erkaklar qo‘l berib ko‘rishadi va o‘ng qo‘lini ko‘ksiga qo‘yadi. Ayollarga avval bosh irg‘ab salom bering, qo‘l uzatsa, ko‘rishing. Kattalarga birinchi bo‘lib salom beriladi. “Yaxshimisiz?” degan savolga shoshilib javob berilmaydi: oila, ish va sog‘liq qisqacha so‘raladi. Yoshi kattaning ismiga **aka** yoki **opa** qo‘shiladi.
+## Uyga taklif
+- Eshik oldida poyabzal yechiladi.
+- Shirinlik, meva yoki bolalarga kichik sovg‘a olib boriladi.
+- Gul olsangiz, soni toq bo‘lsin; juft son faqat ta’ziyaga olib boriladi.[^ita-bus]
+- Uyning **to‘ri** mehmonga beriladi.
+- Non teskari qo‘yilmaydi, yerga tashlanmaydi.
+- Choy piyolaga oz quyiladi: bu xasislik emas, tez-tez uzatish istagidir.
+## Mahalla
+Mahalla ham qo‘shnilar davrasi, ham rasmiy o‘zini o‘zi boshqarish organi. To‘y, ta’ziya va hasharda hamma ishtirok etadi. Yangi ko‘chib kelgan bo‘lsangiz, yon qo‘shniga o‘zingizni tanishtiring, muammo chiqqanda juda asqotadi. Batafsil [oila va mahalla](k03-02) sahifasida.
+## Qaysi tilda
+Toshkentda rus va o‘zbek tillari yonma-yon ishlatiladi, yoshlar orasida ingliz tili ko‘paymoqda. Rasmiy ishlarda tarjimon bilan boring.
+| Vaziyat | Nima deyiladi |
+| Salomlashish | Assalomu alaykum |
+| Minnatdorlik | Rahmat |
+| Narx so‘rash | Qancha turadi? |
+| Ruxsat so‘rash | Mumkinmi? |
+| Xayrlashish | Xayr, salomat bo‘ling |
+## Bilvosita “yo‘q”
+Ochiq rad etish qo‘pollik bo‘lib tuyulishi mumkin. “Ko‘ramiz” yoki “xudo xohlasa” ko‘pincha muloyim “yo‘q” degani, sukut ham javob. Siyosat, daromad va oilaviy muammolar birinchi tanishuvda ochilmaydi; taom, shahar va bolalar — xavfsiz mavzu. Biror narsani tushunmasangiz, bemalol so‘rang: sizga bajonidil tushuntirishadi, urf-odatlarga samimiy qiziqish bu yerda benuqson odobdan ham yuqori baholanadi. Xato qilsangiz, kulib qo‘yish kifoya.
+#k06-08
+checked: 2026-12-25
+rel: k06-02, k11-08, k09-01
+@tr yerlesim-icin-pratik-bilgiler
+T: Özbekistan’a Yerleşmek: Kayıt, Belgeler ve İlk Hafta
+H: Yerleşim İçin Pratik Bilgiler
+D: Yabancılar Özbekistan’da kaç gün içinde kayıt yaptırmalı, kaydı kim yapar, kimler muaftır? 2 Aralık 2026 kuralları ve ilk hafta listesi.
+S: Yerleşim İçin Pratik Bilgiler
+L: Özbekistan’a birkaç günden uzun süreliğine gelen yabancının ilk resmî işi, kaldığı adrese kayıt olmaktır. Kurallar 2 Aralık 2026’da yenilendi; eski gezi sayfalarındaki bilgiler artık eksik olabilir.
+## Kayıt: temel kural
+1 Aralık 2026 tarihli PF-255 sayılı kararnameye göre ülkede geçici kalan yabancılar, girişten sonra **üç iş günü** içinde bulundukları yere kaydedilir. Süre, sınırdan girişin ertesi günü 00.01’de başlar.[^lex-reg]
+| Nerede kalıyorsunuz | Kaydı kim yapar |
+| Otel, konukevi, yurt kampı | Tesis, girişte E-mehmon sistemiyle |
+| Hastane veya sanatoryum | Kurumun yönetimi |
+| Kiralık ev, tanıdık evi | Ev sahibi ya da davet eden kişi/kurum |
+| Çadır veya karavan | Üç iş günü içinde turizm danışma merkezi ya da yakın bir otel |
+## Kimler muaf
+On altı yaşından küçükler ve üç iş gününe kadar kalıp ayrılanlar kayıttan muaftır. Gezginler de her bölgede üç günü aşmadıkça muaftır; ancak bulundukları yeri fiş, bilet ya da fotoğrafla gösterebilmelidir.[^lex-reg] Kayıtlı adresinden üç günden uzun ayrılıp yeni yerde kaydolmamak ihlal sayılır.
+> Kuralların ihlali, sınır dışı edilme ve bir ila üç yıl giriş yasağıyla sonuçlanabilir. Vize ya da vizesiz kalış süreniz ayrıca geçerlidir; kayıt bu süreyi uzatmaz.
+## İlk hafta listesi
+- Kayıt belgesini telefonunuza ve kâğıda alın.
+- Yerel hat açtırın, telefonunuzun cihaz kaydını sorun.
+- Kira sözleşmesini vergi dairesi kaydıyla tamamlayın.
+- Kimlik numarası (PINFL) için kamu hizmetleri merkezine danışın.
+- Banka ve ödeme uygulamasını kurun.
+- En yakın eczane, klinik ve büyükelçilik adresini kaydedin.
+## Uzun süreli kalış
+Çalışma, öğrenim ve yatırım için ayrı vize ve izin türleri vardır; koşullar sık değişir. Güncel işlemi içişleri organlarının göç birimi ya da kamu hizmetleri merkezinden doğrulayın. Başvuru kanalları [yabancıların kamu işlemleri](k11-08) sayfasındadır.
+@en settling-in
+T: Moving to Uzbekistan: Registration, Documents, First Week
+H: Practical Information for Settling In
+D: How soon must foreigners register in Uzbekistan, who does it and who is exempt? The rules of 2 December 2026 and a first-week checklist.
+S: Practical Information for Settling In
+L: For a foreigner staying more than a few days, the first official task in Uzbekistan is registering at the address of stay. The rules were renewed on 2 December 2026, so older travel pages may be incomplete.
+## Registration: the basic rule
+Under Presidential Decree PF-255 of 1 December 2026, foreigners staying temporarily are registered at their place of stay within **three working days** of arrival. The period starts at 00:01 on the day after you cross the border.[^lex-reg]
+| Where you stay | Who registers you |
+| Hotel, guest house, yurt camp | The property, on arrival, through the E-mehmon system |
+| Hospital or sanatorium | The administration of the institution |
+| Rented flat or a friend’s home | The owner, or the person or company that invited you |
+| Tent or camper van | A tourist information centre or nearby hotel, within three working days |
+## Who is exempt
+Children under 16 and people who leave within three working days are exempt. Travellers are also exempt while they spend no more than three days in each region, but they must be able to show where they were with a receipt, ticket or photograph.[^lex-reg] Living away from the registered address for more than three days without registering at the new one is a violation.
+> Breaking the rules can lead to removal from the country and an entry ban of one to three years. Your visa or visa-free period applies separately; registration does not extend it.
+## First-week checklist
+- Keep the registration slip on your phone and on paper.
+- Get a local SIM and ask about registering your device.
+- Complete the rental contract with its tax registration.
+- Ask a public service centre about a personal number (PINFL).
+- Set up a bank account and a payment app.
+- Save the address of the nearest pharmacy, clinic and your embassy.
+## Longer stays
+Work, study and investment have their own visas and permits, and conditions change often. Confirm the current procedure with the migration unit of the interior authorities or a public service centre. The channels are listed under [public services for foreigners](k11-08).
+@ru prakticheskie-svedeniya-o-pereezde
+T: Переезд в Узбекистан: регистрация, документы, первая неделя
+H: Практические сведения о переезде
+D: За сколько дней иностранец должен зарегистрироваться в Узбекистане, кто это делает и кто освобождён? Правила со 2 декабря 2026 года.
+S: Практические сведения о переезде
+L: Если иностранец приехал в Узбекистан дольше чем на несколько дней, его первое официальное дело — регистрация по адресу пребывания. Правила обновились 2 декабря 2026 года, и старые страницы о поездках могут быть неполными.
+## Регистрация: основное правило
+По указу УП-255 от 1 декабря 2026 года временно пребывающих иностранцев регистрируют по месту пребывания в течение **трёх рабочих дней** после въезда. Срок отсчитывается с 00:01 следующего дня.[^lex-reg]
+| Где вы живёте | Кто регистрирует |
+| Отель, гостевой дом, юртовый лагерь | Сам объект при заселении через систему E-mehmon |
+| Больница или санаторий | Администрация учреждения |
+| Съёмная квартира, дом знакомых | Собственник либо пригласившее лицо или компания |
+| Палатка или автодом | Туристско-информационный центр или ближайший отель за три рабочих дня |
+## Кто освобождён
+Освобождены дети до 16 лет и те, кто уезжает в пределах трёх рабочих дней. Путешественники тоже, пока проводят в каждом регионе не больше трёх дней, но место пребывания нужно подтвердить чеком, билетом или фотографией.[^lex-reg] Жить больше трёх дней вне адреса регистрации, не оформив новый, — нарушение.
+> Нарушение правил может закончиться выдворением и запретом на въезд от года до трёх лет. Срок визы или безвизового пребывания действует отдельно, регистрация его не продлевает.
+## Список на первую неделю
+- Сохраните талон регистрации в телефоне и на бумаге.
+- Купите местную SIM-карту, уточните регистрацию устройства.
+- Оформите договор аренды с учётом в налоговой.
+- Спросите в центре госуслуг о персональном номере (ПИНФЛ).
+- Откройте счёт и установите платёжное приложение.
+- Запишите адреса ближайшей аптеки, клиники и посольства.
+## Долгое пребывание
+Для работы, учёбы и инвестиций есть свои визы и разрешения, условия часто меняются. Действующий порядок уточняйте в подразделении миграции органов внутренних дел или в центре госуслуг. Каналы — на странице [«Госуслуги для иностранцев»](k11-08).
+@uz kochib-kelganlar-uchun-amaliy-malumot
+T: O‘zbekistonga ko‘chib kelish: ro‘yxat, hujjat, ilk hafta
+H: Ko‘chib kelganlar uchun amaliy ma’lumot
+D: Chet el fuqarosi O‘zbekistonda necha kunda ro‘yxatdan o‘tishi kerak, buni kim qiladi, kim ozod? 2026-yil 2-dekabrdan amaldagi qoidalar.
+S: Ko‘chib kelganlar uchun ma’lumot
+L: O‘zbekistonga bir necha kundan ko‘proqqa kelgan chet el fuqarosining birinchi rasmiy ishi — turgan joyi bo‘yicha ro‘yxatdan o‘tish. Qoidalar 2026-yil 2-dekabrda yangilandi, eski sayohat sahifalari to‘liq bo‘lmasligi mumkin.
+## Ro‘yxat: asosiy qoida
+2026-yil 1-dekabrdagi PF-255-son Farmonga ko‘ra, vaqtincha turgan chet elliklar kirib kelganidan keyin **uch ish kuni** ichida turgan joyi bo‘yicha ro‘yxatga olinadi. Muddat chegaradan o‘tgan kunning ertasiga soat 00:01 dan boshlanadi.[^lex-reg]
+| Qayerda turibsiz | Kim ro‘yxatga qo‘yadi |
+| Mehmonxona, mehmon uyi, o‘tov lageri | Joyning o‘zi, kelganda E-mehmon tizimi orqali |
+| Shifoxona yoki sanatoriy | Muassasa ma’muriyati |
+| Ijara uy, tanish xonadoni | Uy egasi yoki taklif qilgan shaxs, tashkilot |
+| Chodir yoki avtouy | Uch ish kunida turistik axborot markazi yoki yaqin mehmonxona |
+## Kimlar ozod
+O‘n olti yoshgacha bo‘lgan bolalar va uch ish kuni ichida chiqib ketadiganlar ozod. Sayyohlar ham har bir hududda uch kundan oshmasa ozod, ammo qayerda bo‘lganini chek, chipta yoki surat bilan ko‘rsata olishi kerak.[^lex-reg] Ro‘yxatdagi manzildan uch kundan ortiq boshqa joyda yashab, u yerda ro‘yxatdan o‘tmaslik qoidabuzarlikdir.
+> Qoidani buzish mamlakatdan chiqarib yuborish va bir yildan uch yilgacha kirish taqiqi bilan tugashi mumkin. Viza yoki vizasiz muddat alohida amal qiladi, ro‘yxat uni uzaytirmaydi.
+## Birinchi hafta ro‘yxati
+- Qayd varag‘ini telefonda va qog‘ozda saqlang.
+- Mahalliy SIM oling, qurilmani ro‘yxatga qo‘yishni so‘rang.
+- Ijara shartnomasini soliqda hisobga qo‘ydiring.
+- Shaxsiy raqam (JShShIR) bo‘yicha davlat xizmatlari markaziga murojaat qiling.
+- Bank hisobi va to‘lov ilovasini sozlang.
+- Yaqin dorixona, klinika va elchixona manzilini yozib oling.
+## Uzoq muddatli turish
+Ishlash, o‘qish va investitsiya uchun alohida viza va ruxsatnomalar bor, shartlar tez-tez o‘zgaradi. Amaldagi tartibni ichki ishlar organlarining migratsiya bo‘linmasidan yoki davlat xizmatlari markazidan aniqlang. Murojaat yo‘llari [chet elliklar uchun davlat xizmatlari](k11-08) sahifasida.

@@ -1,0 +1,511 @@
+#k10
+checked: 2026-12-25
+svc: local
+@tr
+T: Özbekistan Ekonomisi ve İş Dünyası: Güncel Rehber
+H: Özbekistan’da Ekonomi ve İş Dünyası
+D: Özbekistan ekonomisi, öne çıkan sektörler, dış ticaret, yatırım koşulları, şirket kurma, dağıtım ve lojistik: resmî verilere dayalı rehber.
+L: Özbekistan’da Aralık 2026 başında {n:678.3} bin işletme ve kuruluş çalışıyordu; bu, bir yıl öncesinden %{n:20.9} fazladır.[^stat-ent] Bu bölüm o hareketliliğin arkasındaki kuralları ve sayıları anlatır.
+## Bir bakışta
+| Gösterge | Değer |
+| GSYH, 2025 (revize) | {n:2126.8} trilyon som |
+| Reel büyüme, 2025 | %{n:7.8} |
+| Dış ticaret, Ocak–Eylül 2026 | {n:65.4} milyar dolar |
+| Yabancı sermayeli işletme, 1 Aralık 2026 | 24.670 |
+| Yıllık enflasyon, Kasım 2026 | %7 |
+Kaynaklar: istatistik komitesi ve merkez bankası.[^stat-gdp][^stat-ft][^stat-for24][^cbu-dec]
+## Konular
+- [Ekonominin yapısı](k10-01): neyle büyüyor
+- [Sektörler ve sanayi](k10-02): kim ne üretiyor
+- [Dış ticaret](k10-03): kiminle, ne alınıp satılıyor
+- [Yatırım ve özel bölgeler](k10-04): güvenceler ve kolaylıklar
+- [İş kültürü](k10-05): toplantı, güven, takip
+- [Şirket kurma](k10-06): adımlar ve sermaye
+- [Dağıtım ve pazara giriş](k10-07): kanal seçimi
+- [Lojistik](k10-08): denize kapalı bir ülkeye yol
+## Okurken
+Rakamlar açıklandığı tarihe aittir ve sonradan revize edilebilir. Bu sayfalar genel bilgidir; imza atmadan önce güncel mevzuatı bir hukukçu ve mali müşavirle doğrulayın.
+@en
+T: Economy and Business in Uzbekistan: An Up-to-Date Guide
+H: Economy and Business in Uzbekistan
+D: The economy of Uzbekistan, leading sectors, foreign trade, investment terms, company registration, distribution and logistics, with official data.
+L: At the start of December 2026 there were {n:678.3} thousand enterprises and organisations operating in Uzbekistan, {n:20.9}% more than a year earlier.[^stat-ent] This section explains the rules and the numbers behind that activity.
+## At a glance
+| Indicator | Value |
+| GDP, 2025 (revised) | {n:2126.8} trillion soum |
+| Real growth, 2025 | {n:7.8}% |
+| Foreign trade, January–September 2026 | {n:65.4} billion US dollars |
+| Enterprises with foreign capital, 1 December 2026 | 24,670 |
+| Annual inflation, November 2026 | 7% |
+Sources: the statistics committee and the central bank.[^stat-gdp][^stat-ft][^stat-for24][^cbu-dec]
+## Topics
+- [Structure of the economy](k10-01): what drives growth
+- [Sectors and industry](k10-02): who makes what
+- [Foreign trade](k10-03): partners and goods
+- [Investment and special zones](k10-04): guarantees and incentives
+- [Business culture](k10-05): meetings, trust, follow-up
+- [Setting up a company](k10-06): steps and capital
+- [Distribution and market entry](k10-07): choosing a channel
+- [Logistics](k10-08): reaching a landlocked country
+## Before you rely on it
+Figures belong to the date on which they were published and may be revised later. These pages give general information; check the current law with a lawyer and an accountant before you sign anything.
+@ru
+T: Экономика и бизнес в Узбекистане: актуальный путеводитель
+H: Экономика и деловой мир Узбекистана
+D: Экономика Узбекистана, ведущие отрасли, внешняя торговля, условия для инвестиций, открытие компании, дистрибуция и логистика по официальным данным.
+L: На начало декабря 2026 года в Узбекистане работало {n:678.3} тыс. предприятий и организаций, на {n:20.9}% больше, чем годом раньше.[^stat-ent] Здесь собраны правила и цифры, которые стоят за этим ростом.
+## Коротко
+| Показатель | Значение |
+| ВВП, 2025 (уточнённый) | {n:2126.8} трлн сумов |
+| Реальный рост, 2025 | {n:7.8}% |
+| Внешняя торговля, январь–сентябрь 2026 | {n:65.4} млрд долларов |
+| Предприятия с иностранным капиталом, 1 декабря 2026 | 24 670 |
+| Годовая инфляция, ноябрь 2026 | 7% |
+Источники: комитет по статистике и центральный банк.[^stat-gdp][^stat-ft][^stat-for24][^cbu-dec]
+## Темы
+- [Структура экономики](k10-01): на чём держится рост
+- [Отрасли и промышленность](k10-02): кто что производит
+- [Внешняя торговля](k10-03): партнёры и товары
+- [Инвестиции и особые зоны](k10-04): гарантии и льготы
+- [Деловая культура](k10-05): встречи и доверие
+- [Открытие компании](k10-06): шаги и капитал
+- [Дистрибуция и выход на рынок](k10-07): выбор канала
+- [Логистика](k10-08): путь в страну без моря
+## Как пользоваться
+Цифры относятся к дате публикации и могут уточняться. Это общие сведения: прежде чем подписывать документы, проверьте действующие нормы с юристом и бухгалтером.
+@uz
+T: O‘zbekiston iqtisodiyoti va biznes: yangilangan qo‘llanma
+H: O‘zbekistonda iqtisodiyot va ish dunyosi
+D: O‘zbekiston iqtisodiyoti, asosiy tarmoqlar, tashqi savdo, investitsiya sharti, korxona ochish, distribyutsiya va logistika: rasmiy raqamlar.
+L: 2026-yil dekabr boshida O‘zbekistonda {n:678.3} ming korxona va tashkilot ishlayotgan edi, bu bir yil oldingidan {n:20.9} foiz ko‘p.[^stat-ent] Ushbu bo‘lim shu harakat ortidagi qoida va raqamlarni tushuntiradi.
+## Bir qarashda
+| Ko‘rsatkich | Qiymat |
+| YAIM, 2025 (qayta hisoblangan) | {n:2126.8} trillion so‘m |
+| Real o‘sish, 2025 | {n:7.8} foiz |
+| Tashqi savdo, 2026-yil yanvar–sentabr | {n:65.4} milliard dollar |
+| Xorijiy kapitalli korxonalar, 2026-yil 1-dekabr | 24 670 |
+| Yillik inflyatsiya, 2026-yil noyabr | 7 foiz |
+Manbalar: statistika qo‘mitasi va markaziy bank.[^stat-gdp][^stat-ft][^stat-for24][^cbu-dec]
+## Mavzular
+- [Iqtisodiyot tuzilishi](k10-01): o‘sish nimaga tayanadi
+- [Tarmoqlar va sanoat](k10-02): kim nima ishlab chiqaradi
+- [Tashqi savdo](k10-03): hamkorlar va tovarlar
+- [Investitsiya va maxsus zonalar](k10-04): kafolat va imtiyoz
+- [Ish madaniyati](k10-05): uchrashuv va ishonch
+- [Korxona ochish](k10-06): qadamlar va kapital
+- [Distribyutsiya va bozorga kirish](k10-07): kanal tanlash
+- [Logistika](k10-08): dengizsiz mamlakatga yo‘l
+## Foydalanishdan oldin
+Raqamlar e’lon qilingan sanaga tegishli va keyin o‘zgarishi mumkin. Bu umumiy ma’lumot: hujjat imzolashdan oldin amaldagi qonunni yurist va buxgalter bilan tekshiring.
+#k10-01
+checked: 2026-12-25
+svc: intel
+rel: k10-02, k10-03, k06-05
+@tr ekonominin-genel-yapisi
+T: Özbekistan Ekonomisi: GSYH, Büyüme, Enflasyon 2026
+H: Özbekistan Ekonomisinin Genel Yapısı
+D: Özbekistan ekonomisi ne kadar büyük, neyle büyüyor, enflasyon ve faiz kaç, bölgeler arasında gelir farkı ne düzeyde? Güncel resmî veriler.
+S: Ekonominin Yapısı
+L: Özbekistan ekonomisi yıllarca altın, pamuk ve doğal gazla anıldı. Bugün büyümeyi hizmetler, imalat sanayi, inşaat ve yurt dışında çalışanların gönderdiği para birlikte taşıyor.
+## Büyüklük ve hız
+İstatistik komitesi 2026’da geçmiş yılların GSYH verisini revize etti: 2025 için rakam {n:2126.8} trilyon som, reel büyüme %{n:7.8} oldu.[^stat-gdp] 2026’nın ilk dokuz ayında kişi başına GSYH {n:44.7} milyon somdu ve reel olarak %{n:6.4} arttı.[^stat-gdpc] Eski raporlardaki rakamlar daha düşüktür; karşılaştırırken hangi seriyi kullandığınıza bakın.
+## Fiyatlar ve faiz
+Kasım 2026’da yıllık enflasyon %7’ye indi. Merkez Bankası politika faizini %14’te tuttu; orta vadeli hedefi %5’tir.[^cbu-dec] Yüksek faiz kredi maliyetini artırır, bu yüzden küçük şirketlerin çoğu öz kaynakla ya da tedarikçi vadesiyle çalışır.
+## Bölgeler arasındaki fark
+| Bölge | Kişi başına bölgesel hasıla, Ocak–Eylül 2026 (milyon som) |
+| Nevai | {n:140.0} |
+| Taşkent şehri | {n:114.5} |
+| Taşkent bölgesi | {n:47.6} |
+| Semerkant | {n:26.8} |
+| Fergana | {n:24.5} |
+| Surhanderya | {n:21.6} |
+Nevai’nin başta gelmesi madencilikle ilgilidir; bu, oradaki hane gelirinin aynı oranda yüksek olduğu anlamına gelmez.[^stat-gdpc]
+## Bir girişimci bundan ne çıkarmalı
+- Nüfus genç, talep her yıl genişliyor.
+- Alım gücü Taşkent’te yoğunlaşır, ama rekabet de oradadır.
+- Fiyat listesini yılda en az iki kez gözden geçirmek gerekir.
+- Kur ve faiz varsayımını sözleşmeye açık yazmak riski azaltır.
+@en structure-of-the-economy
+T: The Economy of Uzbekistan: GDP, Growth, Inflation in 2026
+H: The Structure of Uzbekistan’s Economy
+D: How large the economy of Uzbekistan is, what drives its growth, current inflation and interest rates, and the income gap between regions.
+S: Structure of the Economy
+L: For years the economy of Uzbekistan was associated with gold, cotton and natural gas. Today growth is carried by services, manufacturing, construction and the money sent home by people working abroad.
+## Size and speed
+In 2026 the statistics committee revised GDP for past years: the figure for 2025 became {n:2126.8} trillion soum, with real growth of {n:7.8}%.[^stat-gdp] In the first nine months of 2026 GDP per person was {n:44.7} million soum, {n:6.4}% higher in real terms.[^stat-gdpc] Older reports show lower numbers, so check which series you are using when you compare.
+## Prices and interest rates
+Annual inflation fell to 7% in November 2026. The Central Bank kept its policy rate at 14%; its medium-term target is 5%.[^cbu-dec] High rates make credit expensive, which is why many small companies work with their own funds or with supplier credit.
+## Differences between regions
+| Region | Regional product per person, January–September 2026 (million soum) |
+| Navoi | {n:140.0} |
+| Tashkent city | {n:114.5} |
+| Tashkent region | {n:47.6} |
+| Samarkand | {n:26.8} |
+| Fergana | {n:24.5} |
+| Surkhandarya | {n:21.6} |
+Navoi leads because of mining; it does not mean that household income there is higher in the same proportion.[^stat-gdpc]
+## What an entrepreneur can take from this
+- The population is young and demand widens every year.
+- Purchasing power is concentrated in Tashkent, and so is competition.
+- A price list needs reviewing at least twice a year.
+- Writing exchange-rate and interest assumptions into the contract reduces risk.
+@ru struktura-ekonomiki
+T: Экономика Узбекистана 2026: ВВП, рост, инфляция
+H: Общая структура экономики Узбекистана
+D: Каков размер экономики Узбекистана, что её двигает, какова инфляция и ставка, насколько различаются доходы регионов: свежие официальные данные.
+S: Структура экономики
+L: Долгие годы экономику Узбекистана связывали с золотом, хлопком и газом. Сегодня рост держится на услугах, обрабатывающей промышленности, строительстве и переводах тех, кто работает за границей.
+## Размер и темп
+В 2026 году комитет по статистике пересчитал ВВП прошлых лет: за 2025 год получилось {n:2126.8} трлн сумов, реальный рост составил {n:7.8}%.[^stat-gdp] За девять месяцев 2026 года ВВП на человека достиг {n:44.7} млн сумов и в реальном выражении вырос на {n:6.4}%.[^stat-gdpc] В старых отчётах цифры ниже, поэтому при сравнении смотрите, какой ряд используется.
+## Цены и ставка
+В ноябре 2026 года годовая инфляция снизилась до 7%. Центральный банк оставил ставку на уровне 14%, среднесрочная цель — 5%.[^cbu-dec] Кредиты остаются дорогими, поэтому небольшие компании часто работают на свои средства или с отсрочкой от поставщика.
+## Разница между регионами
+| Регион | Региональный продукт на человека, январь–сентябрь 2026 (млн сумов) |
+| Навои | {n:140.0} |
+| город Ташкент | {n:114.5} |
+| Ташкентская область | {n:47.6} |
+| Самарканд | {n:26.8} |
+| Фергана | {n:24.5} |
+| Сурхандарья | {n:21.6} |
+Навои впереди благодаря добыче металлов; это не значит, что доходы семей там выше во столько же раз.[^stat-gdpc]
+## Что из этого следует предпринимателю
+- Население молодое, спрос с каждым годом шире.
+- Покупательная способность сосредоточена в Ташкенте, но там же и конкуренция.
+- Прайс-лист стоит пересматривать хотя бы дважды в год.
+- Курс и ставку лучше прямо прописать в договоре, это снижает риск.
+@uz iqtisodiyot-tuzilishi
+T: O‘zbekiston iqtisodiyoti 2026: YAIM, o‘sish, inflyatsiya
+H: O‘zbekiston iqtisodiyotining umumiy tuzilishi
+D: O‘zbekiston iqtisodiyoti qanchalik katta, uni nima o‘stiradi, inflyatsiya va stavka qancha, hududlar daromadi qanday farq qiladi?
+S: Iqtisodiyot tuzilishi
+L: O‘zbekiston iqtisodiyoti uzoq yillar oltin, paxta va gaz bilan bog‘lab kelingan. Bugun o‘sish xizmatlar, qayta ishlash sanoati, qurilish va chet elda ishlayotganlar yuborgan pulga tayanadi.
+## Hajmi va sur’ati
+2026-yilda statistika qo‘mitasi o‘tgan yillar YAIMini qayta hisobladi: 2025-yil uchun {n:2126.8} trillion so‘m, real o‘sish {n:7.8} foiz chiqdi.[^stat-gdp] 2026-yilning to‘qqiz oyida aholi jon boshiga YAIM {n:44.7} million so‘m bo‘lib, real {n:6.4} foiz o‘sdi.[^stat-gdpc] Eski hisobotlarda raqamlar pastroq, solishtirganda qaysi qator olinganiga qarang.
+## Narx va stavka
+2026-yil noyabrda yillik inflyatsiya 7 foizga tushdi. Markaziy bank asosiy stavkani 14 foizda qoldirdi, o‘rta muddatli maqsadi 5 foiz.[^cbu-dec] Kredit qimmat, shuning uchun kichik korxonalar ko‘pincha o‘z mablag‘i yoki yetkazib beruvchining nasiyasi bilan ishlaydi.
+## Hududlar farqi
+| Hudud | Jon boshiga hududiy mahsulot, 2026-yil yanvar–sentabr (mln so‘m) |
+| Navoiy | {n:140.0} |
+| Toshkent shahri | {n:114.5} |
+| Toshkent viloyati | {n:47.6} |
+| Samarqand | {n:26.8} |
+| Farg‘ona | {n:24.5} |
+| Surxondaryo | {n:21.6} |
+Navoiy konchilik tufayli oldinda; bu u yerda oilalar daromadi ham shuncha baravar yuqori degani emas.[^stat-gdpc]
+## Tadbirkor uchun xulosa
+- Aholi yosh, talab har yili kengaymoqda.
+- Xarid quvvati Toshkentda to‘plangan, raqobat ham o‘sha yerda.
+- Narxlar ro‘yxatini yiliga kamida ikki marta ko‘rib chiqing.
+- Kurs va stavka shartini shartnomaga aniq yozish xavfni kamaytiradi.
+#k10-02
+checked: 2026-12-25
+svc: intel
+rel: k10-01, k10-03, k01-07
+@tr baslica-sektorler-ve-sanayi
+T: Özbekistan’da Sanayi: Tekstil, Metal, Otomotiv, Bilişim
+H: Başlıca Sektörler ve Sanayi
+D: Özbekistan’ın önde gelen sektörleri hangileri, tekstil ve otomotiv üretimi ne kadar, metalurji nerede toplanıyor, bilişim ihracatı kaç dolar?
+S: Sektörler ve Sanayi
+L: Özbekistan’da bir fabrika haritası çizseniz dört renk öne çıkar: Nevai’de metal, Fergana Vadisi’nde tekstil, Asaka’da otomobil ve Taşkent’te hizmetler. Gıda işletmeleri ise her yerdedir.
+## Sanayinin boyutu
+Ocak–Ekim 2026’da {n:1221.4} trilyon somluk sanayi ürünü üretildi; reel artış %8 oldu. Ülkede {n:71.1} bin sanayi işletmesi var.[^stat-ind]
+| Alan | İşletme payı, 1 Kasım 2026 (%) |
+| Gıda | {n:20.4} |
+| Yapı malzemesi (metal dışı mineral) | {n:13.9} |
+| Hazır giyim | {n:10.7} |
+| Metal eşya | {n:8.3} |
+| Mobilya | {n:6.9} |
+| Tekstil | {n:6.0} |
+Tablo işletme sayısını gösterir, üretim değerini değil.[^stat-inde]
+## Öne çıkan alanlar
+- **Metalurji:** On ayda {n:292.3} trilyon som; bunun {n:189.3} trilyonu Nevai’den gelir.[^stat-metal]
+- **Tekstil:** Dokuz ayda {n:79.4} trilyon som, reel artış %{n:12.9}. En büyük pay Fergana ve Andican’ındır.[^stat-tex]
+- **Otomotiv:** Dokuz ayda 356 bin binek otomobil; Chevrolet modellerinin yanına BYD, Kia, Chery ve Haval eklendi.[^stat-car]
+- **Bilişim:** IT Park üyelerinin hizmet ihracatı dokuz ayda {n:623.2} milyon dolara ulaştı.[^stat-it]
+## Hizmetler
+Piyasa hizmetlerinin hacmi on ayda {n:1133.1} trilyon somu buldu ve reel olarak %{n:16.6} büyüdü.[^stat-serv] Yani hizmetler sanayiden daha hızlı genişliyor.
+## Hangi boşluklara bakmalı
+Yerli üreticiler makine, yedek parça, ambalaj, kimyasal katkı ve soğuk depolama gibi alanlarda dışarıdan destek arar. Kendi alanınızın bugünkü üreticilerini listelemeden yatırım kararı vermeyin; sanayi envanterini [sektörler sayfamızda](kb:sectors) da bulabilirsiniz.
+@en main-sectors-and-industry
+T: Industry in Uzbekistan: Textiles, Metals, Cars, IT
+H: Main Sectors and Industry
+D: The leading sectors of Uzbekistan, the size of textile and car production, where metallurgy is concentrated and how much IT services earn abroad.
+S: Sectors and Industry
+L: If you drew a map of factories in Uzbekistan, four colours would stand out: metals in Navoi, textiles in the Fergana Valley, cars in Asaka and services in Tashkent. Food companies are everywhere.
+## The size of industry
+In January–October 2026 industrial goods worth {n:1221.4} trillion soum were produced, a real increase of 8%. The country has {n:71.1} thousand industrial enterprises.[^stat-ind]
+| Field | Share of enterprises, 1 November 2026 (%) |
+| Food | {n:20.4} |
+| Building materials (non-metallic minerals) | {n:13.9} |
+| Clothing | {n:10.7} |
+| Metal goods | {n:8.3} |
+| Furniture | {n:6.9} |
+| Textiles | {n:6.0} |
+The table counts enterprises, not the value of what they make.[^stat-inde]
+## Fields that stand out
+- **Metallurgy:** {n:292.3} trillion soum in ten months, of which {n:189.3} trillion came from Navoi.[^stat-metal]
+- **Textiles:** {n:79.4} trillion soum in nine months, up {n:12.9}% in real terms. Fergana and Andijan have the largest shares.[^stat-tex]
+- **Cars:** 356 thousand passenger cars in nine months; BYD, Kia, Chery and Haval have joined the Chevrolet models.[^stat-car]
+- **IT:** members of IT Park exported services worth {n:623.2} million US dollars in nine months.[^stat-it]
+## Services
+Market services reached {n:1133.1} trillion soum in ten months and grew by {n:16.6}% in real terms.[^stat-serv] Services are therefore expanding faster than industry.
+## Where to look for gaps
+Local manufacturers look abroad for machinery, spare parts, packaging, chemical additives and cold storage. Do not decide on an investment before listing today’s producers in your own field; our [sectors page](kb:sectors) is a starting point.
+@ru otrasli-i-promyshlennost
+T: Промышленность Узбекистана: текстиль, металлы, авто, ИТ
+H: Основные отрасли и промышленность
+D: Какие отрасли ведут экономику Узбекистана, сколько выпускают текстиля и машин, где сосредоточена металлургия и сколько приносит экспорт ИТ-услуг.
+S: Отрасли и промышленность
+L: Если нарисовать карту заводов Узбекистана, выделятся четыре цвета: металлы в Навои, текстиль в Ферганской долине, автомобили в Асаке и услуги в Ташкенте. А пищевые предприятия есть везде.
+## Масштаб промышленности
+За январь–октябрь 2026 года произведено промышленной продукции на {n:1221.4} трлн сумов, реальный рост 8%. В стране {n:71.1} тыс. промышленных предприятий.[^stat-ind]
+| Сфера | Доля предприятий, 1 ноября 2026 (%) |
+| Продукты питания | {n:20.4} |
+| Стройматериалы (неметаллические минералы) | {n:13.9} |
+| Одежда | {n:10.7} |
+| Металлоизделия | {n:8.3} |
+| Мебель | {n:6.9} |
+| Текстиль | {n:6.0} |
+В таблице число предприятий, а не стоимость продукции.[^stat-inde]
+## Что выделяется
+- **Металлургия:** {n:292.3} трлн сумов за десять месяцев, из них {n:189.3} трлн дала Навоийская область.[^stat-metal]
+- **Текстиль:** {n:79.4} трлн сумов за девять месяцев, реальный рост {n:12.9}%. Впереди Фергана и Андижан.[^stat-tex]
+- **Автомобили:** 356 тыс. легковых машин за девять месяцев; к моделям Chevrolet добавились BYD, Kia, Chery и Haval.[^stat-car]
+- **ИТ:** участники IT Park экспортировали услуг на {n:623.2} млн долларов за девять месяцев.[^stat-it]
+## Услуги
+Объём рыночных услуг за десять месяцев достиг {n:1133.1} трлн сумов, реальный рост {n:16.6}%.[^stat-serv] Услуги растут быстрее промышленности.
+## Где искать ниши
+Местные производители ищут за рубежом станки, запчасти, упаковку, химические добавки и решения для холодного хранения. Не принимайте решение, пока не составите список нынешних производителей в своей сфере; начать можно с нашей [страницы об отраслях](kb:sectors).
+@uz asosiy-tarmoqlar-va-sanoat
+T: O‘zbekiston sanoati: to‘qimachilik, metall, avto, IT
+H: Asosiy tarmoqlar va sanoat
+D: O‘zbekistonning yetakchi tarmoqlari qaysi, to‘qimachilik va avtomobil ishlab chiqarish hajmi, metallurgiya qayerda, IT eksporti qancha?
+S: Tarmoqlar va sanoat
+L: O‘zbekiston zavodlari xaritasini chizsak, to‘rt rang ajralib turadi: Navoiyda metall, Farg‘ona vodiysida to‘qimachilik, Asakada avtomobil, Toshkentda xizmatlar. Oziq-ovqat korxonalari esa hamma joyda bor.
+## Sanoat hajmi
+2026-yil yanvar–oktabrda {n:1221.4} trillion so‘mlik sanoat mahsuloti ishlab chiqarildi, real o‘sish 8 foiz. Mamlakatda {n:71.1} ming sanoat korxonasi bor.[^stat-ind]
+| Soha | Korxonalar ulushi, 2026-yil 1-noyabr (%) |
+| Oziq-ovqat | {n:20.4} |
+| Qurilish materiallari (nometall mineral) | {n:13.9} |
+| Kiyim | {n:10.7} |
+| Metall buyumlar | {n:8.3} |
+| Mebel | {n:6.9} |
+| To‘qimachilik | {n:6.0} |
+Jadvalda korxonalar soni berilgan, mahsulot qiymati emas.[^stat-inde]
+## Ajralib turgan sohalar
+- **Metallurgiya:** o‘n oyda {n:292.3} trillion so‘m, shundan {n:189.3} trillioni Navoiy viloyatida.[^stat-metal]
+- **To‘qimachilik:** to‘qqiz oyda {n:79.4} trillion so‘m, real o‘sish {n:12.9} foiz. Farg‘ona va Andijon oldinda.[^stat-tex]
+- **Avtomobil:** to‘qqiz oyda 356 ming yengil mashina; Chevrolet modellari yoniga BYD, Kia, Chery va Haval qo‘shildi.[^stat-car]
+- **IT:** IT Park a’zolari to‘qqiz oyda {n:623.2} million dollarlik xizmat eksport qildi.[^stat-it]
+## Xizmatlar
+Bozor xizmatlari o‘n oyda {n:1133.1} trillion so‘mga yetdi va real {n:16.6} foiz o‘sdi.[^stat-serv] Demak, xizmatlar sanoatdan tezroq kengaymoqda.
+## Bo‘sh joyni qayerdan izlash kerak
+Mahalliy ishlab chiqaruvchilar dastgoh, ehtiyot qism, qadoq, kimyoviy qo‘shimcha va sovuq ombor yechimini chetdan izlaydi. O‘z sohangizdagi bugungi ishlab chiqaruvchilar ro‘yxatini tuzmasdan qaror qilmang; [tarmoqlar sahifamiz](kb:sectors) yaxshi boshlanish bo‘ladi.
+#k10-03
+checked: 2026-12-25
+svc: trade
+rel: k10-02, k10-08, k12-02
+@tr dis-ticaret-ve-ihracat
+T: Özbekistan Dış Ticareti 2026: Ortaklar ve İhracat Yapısı
+H: Dış Ticaret ve İhracat Yapısı
+D: Özbekistan en çok hangi ülkelerle ticaret yapıyor, ne satıyor, ne alıyor, altın neden rakamları değiştiriyor? Ocak–Eylül 2026 verileri.
+S: Dış Ticaret
+L: Özbekistan’ın ihracat rakamını tek bir satır değiştirebilir: altın. 2026’nın ilk dokuz ayında toplam ihracat geriledi, ama altın çıkarıldığında mal ihracatı üçte birden biraz az arttı. İki rakamı birlikte okumak gerekir.
+## Dokuz ayın tablosu
+| Ocak–Eylül 2026 | Milyar dolar | Değişim (%) |
+| Dış ticaret | {n:65.4} | {n:6.3} |
+| İhracat | {n:25.8} | {n:-5.5} |
+| İthalat | {n:39.6} | {n:15.7} |
+| Altın hariç mal ihracatı | {n:13.3} | {n:31.6} |
+Dış ticaret açığı {n:13.7} milyar dolardır.[^stat-ft]
+## Kiminle ticaret yapıyor
+| Ülke | Hacim (milyon dolar) |
+| Çin | {n:15166.5} |
+| Rusya | {n:10473.1} |
+| Kazakistan | {n:4252.6} |
+| Türkiye | {n:2247.3} |
+| Afganistan | {n:1592.8} |
+| Güney Kore | {n:1425.2} |
+## Ne satıyor
+Hizmetler ihracatın %{n:37.6}’sını oluşturur; ulaşım ve turizm burada sayılır. Sanayi malları {n:3.8} milyar, kimya {n:2} milyar, gıda {n:2} milyar dolardır.[^stat-ft] Aynı dönemde {n:1.56} milyon ton meyve ve sebze satıldı.[^stat-veg]
+## Anlaşmalar
+Eski Sovyet ülkelerinden on tanesiyle serbest ticaret anlaşması vardır. Avrupa Birliği 2021’de Özbekistan’ı GSP+ düzenine aldı; bu düzen birçok ürüne gümrüksüz giriş sağlar. Ülke Dünya Ticaret Örgütü üyeliği için görüşmelerini sürdürüyor.[^ita-agr]
+## Rakamı okurken
+Özbekistan ve ortak ülke aynı ticareti farklı ölçebilir: menşe, sevk ülkesi ve navlun ayrı sayılır. Pazar büyüklüğü hesaplarken iki tarafın verisine de bakın.
+@en foreign-trade-and-exports
+T: Uzbekistan’s Foreign Trade 2026: Partners and Exports
+H: Foreign Trade and the Structure of Exports
+D: Which countries trade most with Uzbekistan, what it sells and buys, and why gold changes the picture: figures for January–September 2026.
+S: Foreign Trade
+L: A single line can change Uzbekistan’s export figures: gold. In the first nine months of 2026 total exports fell, yet goods exports without gold rose by a little under a third. The two numbers have to be read together.
+## Nine months in a table
+| January–September 2026 | Billion US dollars | Change (%) |
+| Foreign trade | {n:65.4} | {n:6.3} |
+| Exports | {n:25.8} | {n:-5.5} |
+| Imports | {n:39.6} | {n:15.7} |
+| Goods exports without gold | {n:13.3} | {n:31.6} |
+The trade deficit was {n:13.7} billion dollars.[^stat-ft]
+## Trading partners
+| Country | Volume (million dollars) |
+| China | {n:15166.5} |
+| Russia | {n:10473.1} |
+| Kazakhstan | {n:4252.6} |
+| Türkiye | {n:2247.3} |
+| Afghanistan | {n:1592.8} |
+| South Korea | {n:1425.2} |
+## What it sells
+Services make up {n:37.6}% of exports, transport and tourism among them. Manufactured goods brought {n:3.8} billion dollars, chemicals {n:2} billion and food {n:2} billion.[^stat-ft] In the same period {n:1.56} million tonnes of fruit and vegetables were sold abroad.[^stat-veg]
+## Agreements
+Uzbekistan has free trade agreements with ten countries, all of them former Soviet republics. In 2021 the European Union admitted it to the GSP+ scheme, which removes duties on many products. Talks on joining the World Trade Organization continue.[^ita-agr]
+## Reading the numbers
+Uzbekistan and its partner may measure the same trade differently: origin, country of dispatch and freight are counted in different ways. When you estimate the size of a market, look at the data of both sides.
+@ru vneshnyaya-torgovlya
+T: Внешняя торговля Узбекистана 2026: партнёры и экспорт
+H: Внешняя торговля и структура экспорта
+D: С кем больше всего торгует Узбекистан, что продаёт и покупает, почему золото меняет картину: данные за январь–сентябрь 2026 года.
+S: Внешняя торговля
+L: Экспорт Узбекистана может изменить одна строка — золото. За девять месяцев 2026 года общий экспорт сократился, а экспорт товаров без золота вырос почти на треть. Эти цифры нужно читать вместе.
+## Девять месяцев в таблице
+| Январь–сентябрь 2026 | Млрд долларов | Изменение (%) |
+| Внешняя торговля | {n:65.4} | {n:6.3} |
+| Экспорт | {n:25.8} | {n:-5.5} |
+| Импорт | {n:39.6} | {n:15.7} |
+| Экспорт товаров без золота | {n:13.3} | {n:31.6} |
+Дефицит торговли составил {n:13.7} млрд долларов.[^stat-ft]
+## С кем торгует
+| Страна | Оборот (млн долларов) |
+| Китай | {n:15166.5} |
+| Россия | {n:10473.1} |
+| Казахстан | {n:4252.6} |
+| Турция | {n:2247.3} |
+| Афганистан | {n:1592.8} |
+| Южная Корея | {n:1425.2} |
+## Что продаёт
+Услуги дают {n:37.6}% экспорта, сюда входят перевозки и туризм. Промышленные товары принесли {n:3.8} млрд долларов, химия {n:2} млрд, продовольствие {n:2} млрд.[^stat-ft] За то же время за рубеж продали {n:1.56} млн тонн фруктов и овощей.[^stat-veg]
+## Соглашения
+Соглашения о свободной торговле действуют с десятью странами бывшего СССР. В 2021 году Евросоюз включил Узбекистан в систему GSP+, которая снимает пошлины со многих товаров. Переговоры о вступлении в ВТО продолжаются.[^ita-agr]
+## Как читать цифры
+Узбекистан и страна-партнёр могут считать одну и ту же торговлю по-разному: происхождение, страна отправки и фрахт учитываются отдельно. Оценивая рынок, смотрите данные обеих сторон.
+@uz tashqi-savdo-va-eksport
+T: O‘zbekiston tashqi savdosi 2026: hamkorlar va eksport
+H: Tashqi savdo va eksport tuzilishi
+D: O‘zbekiston eng ko‘p kim bilan savdo qiladi, nima sotadi va oladi, oltin nega raqamni o‘zgartiradi? 2026-yil yanvar–sentabr ma’lumotlari.
+S: Tashqi savdo
+L: O‘zbekiston eksportini bitta qator o‘zgartirib yuborishi mumkin: oltin. 2026-yilning to‘qqiz oyida jami eksport kamaydi, oltinsiz tovar eksporti esa qariyb uchdan birga oshdi. Ikki raqamni birga o‘qish kerak.
+## To‘qqiz oy jadvalda
+| 2026-yil yanvar–sentabr | Mlrd dollar | O‘zgarish (%) |
+| Tashqi savdo | {n:65.4} | {n:6.3} |
+| Eksport | {n:25.8} | {n:-5.5} |
+| Import | {n:39.6} | {n:15.7} |
+| Oltinsiz tovar eksporti | {n:13.3} | {n:31.6} |
+Savdo taqchilligi {n:13.7} milliard dollar bo‘ldi.[^stat-ft]
+## Kim bilan savdo qiladi
+| Davlat | Hajmi (mln dollar) |
+| Xitoy | {n:15166.5} |
+| Rossiya | {n:10473.1} |
+| Qozog‘iston | {n:4252.6} |
+| Turkiya | {n:2247.3} |
+| Afg‘oniston | {n:1592.8} |
+| Janubiy Koreya | {n:1425.2} |
+## Nima sotadi
+Eksportning {n:37.6} foizini xizmatlar tashkil etadi, transport va turizm shunga kiradi. Sanoat tovarlari {n:3.8} milliard, kimyo {n:2} milliard, oziq-ovqat {n:2} milliard dollar keltirdi.[^stat-ft] Shu davrda {n:1.56} million tonna meva-sabzavot sotildi.[^stat-veg]
+## Kelishuvlar
+Sobiq ittifoqning o‘n davlati bilan erkin savdo kelishuvi bor. 2021-yilda Yevropa Ittifoqi O‘zbekistonni GSP+ tizimiga qabul qildi, u ko‘p tovarga bojsiz kirish imkonini beradi. Jahon savdo tashkilotiga kirish muzokaralari davom etmoqda.[^ita-agr]
+## Raqamni o‘qiyotganda
+O‘zbekiston va hamkor davlat bitta savdoni turlicha hisoblashi mumkin: kelib chiqishi, jo‘natilgan davlat va yuk haqi alohida olinadi. Bozor hajmini baholaganda ikki tomon ma’lumotini ham ko‘ring.
+#k10-04
+checked: 2026-12-25
+svc: invest
+rel: k10-06, k10-02, k12-03
+@tr yatirim-ortami-ve-ozel-ekonomik-bolgeler
+T: Özbekistan’da Yatırım: Güvenceler ve Özel Ekonomik Bölge
+H: Yatırım Ortamı ve Özel Ekonomik Bölgeler
+D: Özbekistan’da yabancı yatırımcının yasal güvenceleri, 32 özel ekonomik bölgenin gümrük ve KDV kolaylıkları, dikkat edilmesi gereken riskler.
+S: Yatırım ve Özel Bölgeler
+L: Özbekistan’da Aralık 2026 başında 24.670 yabancı sermayeli işletme vardı ve sayıları bir yılda %{n:37.8} arttı.[^stat-for24] Yatırımcıyı çeken şey yalnız büyüyen pazar değil, yasaya yazılmış birkaç güvencedir.
+## Yasadaki güvenceler
+- **Para transferi:** Vergisini ödeyen yatırımcı kârını, satış gelirini ve sermayesini dövizle serbestçe çıkarabilir.
+- **On yıllık istikrar:** Yeni bir yasa koşulları kötüleştirirse yatırım tarihindeki yasa on yıl boyunca uygulanır; lehte olan yeni hükümden yararlanmak serbesttir.
+- **Geriye yürümezlik:** Yatırımcıya zarar veren düzenlemeler geçmişe uygulanmaz.[^lex-inv]
+İflas, alacaklı haklarının ihlali ya da suç hâlinde transferin durdurulabileceği de aynı yasada yazar.
+## Özel ekonomik bölgeler
+1 Ekim 2026’da 32 özel ekonomik bölge, 401 küçük sanayi bölgesi ve 29 teknopark vardı. Özel ekonomik bölgelerde 1.186 işletme çalışıyordu.[^stat-zone] Bölgeler otuz yıllığına kurulur.[^lex-sez]
+| Kolaylık | Kapsam |
+| Gümrük vergisi muafiyeti | Ülkede üretilmeyen inşaat malzemesi ve listedeki teknolojik donanım |
+| İhracat için ham madde | Gümrük ödemesi yok |
+| İthalatta KDV | 120 güne kadar erteleme |
+| Diğer vergi indirimleri | Vergi Kanunu’ndaki koşullara göre |
+Muafiyetlerden yararlanmak için yatırım anlaşması imzalamak ve taahhüdü yerine getirmek gerekir.[^lex-sez]
+## Para nereye gidiyor
+Ocak–Eylül 2026’da {n:584.2} trilyon somluk sabit sermaye yatırımı yapıldı; ilk sırada {n:160.8} trilyonla imalat sanayi vardır.[^stat-inv]
+## Riskleri de yazın
+Kamu bankalarının ağırlığı, sık değişen düzenlemeler ve fikrî mülkiyet uygulaması yabancı şirketlerin sık andığı zorluklardır.[^ita-cha] Arsa, elektrik ve su bağlantısını sözleşmeden önce yerinde kontrol edin; teşvikin bitiş tarihini iş planına koyun.
+@en investment-climate-and-special-economic-zones
+T: Investing in Uzbekistan: Guarantees and Economic Zones
+H: The Investment Climate and Special Economic Zones
+D: Legal guarantees for foreign investors in Uzbekistan, customs and VAT relief in its 32 special economic zones, and the risks to take into account.
+S: Investment and Special Zones
+L: At the start of December 2026 there were 24,670 enterprises with foreign capital in Uzbekistan, {n:37.8}% more than a year earlier.[^stat-for24] What attracts investors is not only a growing market but also a few guarantees written into law.
+## Guarantees in the law
+- **Transfer of funds:** an investor who has paid taxes may freely take out profit, sale proceeds and capital in foreign currency.
+- **Ten years of stability:** if a new law worsens the conditions, the law in force on the date of investment applies for ten years; the investor may still choose new provisions that are more favourable.
+- **No retroactive effect:** rules that harm the investor are not applied to the past.[^lex-inv]
+The same law states that transfers may be suspended in cases of insolvency, violation of creditors’ rights or crime.
+## Special economic zones
+On 1 October 2026 there were 32 special economic zones, 401 small industrial zones and 29 technoparks. The special economic zones hosted 1,186 enterprises.[^stat-zone] A zone is created for thirty years.[^lex-sez]
+| Relief | What it covers |
+| Exemption from customs duty | building materials not made in the country and listed technological equipment |
+| Raw materials for export goods | no customs payments |
+| VAT on imports | deferral of up to 120 days |
+| Other tax relief | under the conditions of the Tax Code |
+To use the exemptions you must sign an investment agreement and keep its commitments.[^lex-sez]
+## Where the money goes
+In January–September 2026 fixed capital investment reached {n:584.2} trillion soum; manufacturing came first with {n:160.8} trillion.[^stat-inv]
+## Write down the risks too
+The weight of state banks, frequent changes in regulation and the enforcement of intellectual property are difficulties that foreign companies often mention.[^ita-cha] Check land, electricity and water connections on site before the contract, and put the end date of any incentive into your business plan.
+@ru investitsionnyy-klimat-i-osobye-zony
+T: Инвестиции в Узбекистан: гарантии и экономические зоны
+H: Инвестиционный климат и особые экономические зоны
+D: Гарантии иностранному инвестору в Узбекистане, таможенные льготы и отсрочка НДС в 32 экономических зонах и риски, которые нужно учесть.
+S: Инвестиции и особые зоны
+L: В начале декабря 2026 года в Узбекистане было 24 670 предприятий с иностранным капиталом, за год их стало больше на {n:37.8}%.[^stat-for24] Инвесторов привлекает не только растущий рынок, но и несколько гарантий, записанных в законе.
+## Гарантии в законе
+- **Перевод средств:** заплатив налоги, инвестор свободно выводит прибыль, выручку от продажи и капитал в валюте.
+- **Десять лет стабильности:** если новый закон ухудшает условия, десять лет действует закон на дату вложения; более выгодные новые нормы можно применять по выбору.
+- **Нет обратной силы:** нормы, вредящие инвестору, не распространяются на прошлое.[^lex-inv]
+Там же сказано, что перевод могут приостановить при неплатёжеспособности, нарушении прав кредиторов или преступлении.
+## Особые экономические зоны
+На 1 октября 2026 года работали 32 специальные экономические зоны, 401 малая промышленная зона и 29 технопарков. В экономических зонах было 1186 предприятий.[^stat-zone] Зону создают на тридцать лет.[^lex-sez]
+| Льгота | На что распространяется |
+| Освобождение от таможенных платежей | стройматериалы, которых нет в стране, и оборудование из перечня |
+| Сырьё для экспортной продукции | без таможенных платежей |
+| НДС при импорте | отсрочка до 120 дней |
+| Другие налоговые льготы | по условиям Налогового кодекса |
+Чтобы ими пользоваться, нужно подписать инвестиционное соглашение и выполнять обязательства.[^lex-sez]
+## Куда идут деньги
+За январь–сентябрь 2026 года в основной капитал вложили {n:584.2} трлн сумов; на первом месте обрабатывающая промышленность — {n:160.8} трлн.[^stat-inv]
+## Запишите и риски
+Большая доля государственных банков, частые изменения правил и защита интеллектуальной собственности — трудности, о которых часто говорят иностранные компании.[^ita-cha] До договора проверьте на месте участок, электричество и воду, а срок окончания льготы внесите в бизнес-план.
+@uz investitsiya-muhiti-va-maxsus-zonalar
+T: O‘zbekistonga investitsiya: kafolat va iqtisodiy zonalar
+H: Investitsiya muhiti va maxsus iqtisodiy zonalar
+D: O‘zbekistonda xorijiy investorning qonuniy kafolatlari, 32 ta maxsus iqtisodiy zonadagi bojxona va QQS yengilligi hamda hisobga olinadigan xavflar.
+S: Investitsiya va maxsus zonalar
+L: 2026-yil dekabr boshida O‘zbekistonda 24 670 ta xorijiy kapitalli korxona bor edi, bir yilda ular {n:37.8} foiz ko‘paydi.[^stat-for24] Investorni faqat o‘sayotgan bozor emas, qonunga yozilgan bir necha kafolat ham jalb qiladi.
+## Qonundagi kafolatlar
+- **Mablag‘ o‘tkazish:** soliqni to‘lagan investor foyda, sotuv tushumi va kapitalini valyutada erkin olib chiqadi.
+- **O‘n yillik barqarorlik:** yangi qonun shartni yomonlashtirsa, o‘n yil davomida investitsiya kiritilgan kundagi qonun qo‘llanadi; foydaliroq yangi qoidadan foydalanish investor ixtiyorida.
+- **Orqaga qaytmaslik:** investorga zarar yetkazadigan qoida o‘tmishga tatbiq etilmaydi.[^lex-inv]
+Shu qonunda to‘lovga qobiliyatsizlik, kreditorlar huquqi buzilishi yoki jinoyat holatida o‘tkazma to‘xtatilishi mumkinligi ham yozilgan.
+## Maxsus iqtisodiy zonalar
+2026-yil 1-oktabrda 32 ta maxsus iqtisodiy zona, 401 ta kichik sanoat zonasi va 29 ta texnopark bor edi. Maxsus zonalarda 1186 ta korxona ishlagan.[^stat-zone] Zona o‘ttiz yilga tuziladi.[^lex-sez]
+| Yengillik | Nimaga tegishli |
+| Bojxona to‘lovidan ozod etish | mamlakatda ishlab chiqarilmaydigan qurilish materiali va ro‘yxatdagi uskuna |
+| Eksport mahsuloti xomashyosi | bojxona to‘lovisiz |
+| Importdagi QQS | 120 kungacha kechiktirish |
+| Boshqa soliq yengilligi | Soliq kodeksi shartlariga ko‘ra |
+Imtiyoz uchun investitsiya bitimini imzolash va majburiyatni bajarish kerak.[^lex-sez]
+## Pul qayerga ketmoqda
+2026-yil yanvar–sentabrda asosiy kapitalga {n:584.2} trillion so‘m kiritildi, birinchi o‘rinda {n:160.8} trillion bilan qayta ishlash sanoati turadi.[^stat-inv]
+## Xavfni ham yozib qo‘ying
+Davlat banklari ulushining kattaligi, qoidalarning tez o‘zgarishi va intellektual mulk himoyasi xorijiy kompaniyalar ko‘p tilga oladigan qiyinchiliklardir.[^ita-cha] Shartnomadan oldin yer, elektr va suvni joyida tekshiring, imtiyoz tugaydigan sanani biznes-rejaga kiriting.

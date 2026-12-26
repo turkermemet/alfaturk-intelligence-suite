@@ -1,0 +1,307 @@
+#k04-06
+checked: 2026-12-25
+rel: k04-02, k03-03, k04-08
+@tr ekmek-kulturu-ve-tandir
+T: Özbek Ekmeği (Non) ve Tandır: Semerkant Ekmeğinin Sırrı
+H: Özbekistan’da Ekmek Kültürü ve Tandır
+D: Özbek ekmeği neden kutsal sayılır, Semerkant nonu neden bayatlamaz denir, tandır nasıl çalışır? Ekmek türleri, damgalar ve sofra kuralları.
+S: Ekmek Kültürü ve Tandır
+L: Özbekistan’da **non**, yemeğin yanındaki bir ek değil, sofranın başlangıcıdır. Misafir taze ekmek ve bir kâse sıcak çayla karşılanır.[^ut-tea]
+## Tandır nasıl çalışır
+Tandır, kil ve yünle karılan kalın duvarlı bir fırındır. İçinde odun yakılır, duvarlar kızınca kor bir kenara çekilir. Fırıncı hamuru yuvarlak bir yastığın üstüne koyar ve kolunu içeri uzatarak duvara yapıştırır. Ekmek birkaç dakikada pişer. UNESCO’nun seramik dosyası da tandırları köy hayatının büyük kil ürünleri arasında sayar.[^ich-01989]
+## Damga: çekiç
+Ekmeğin ortasındaki desen, **çekiç** denen iğneli tahta damgayla yapılır. Süs olduğu kadar işlevi de vardır: ortanın kabarmasını önler, kenar yumuşak kalırken orta çıtır olur. Her fırıncının deseni kendine özgüdür.
+## Ekmek çeşitleri
+| Tür | Özelliği |
+| Obi non | Un, su, maya; gündelik ekmek |
+| Patır | Yağlı, katmanlı; düğünlerde sevilir |
+| Şirmoy non | Nohut ve anason mayasıyla, hafif tatlı |
+| Katlama | Kat kat, tavada ya da tandırda |
+| Zağora non | Mısır unundan |
+uzbekistan.travel non, patır, şirmoy ve katlamayı geleneksel ekmekler olarak listeler.[^ut-food] Hokand patırlarıyla övünür; şehirde, vadideki ekmekleri Hokandlı ustaların pişirdiği anlatılır.[^ut-kok]
+## Semerkant ekmeğinin efsanesi
+Semerkant nonu ağır, parlak ve dayanıklıdır. Anlatıya göre Buhara emiri aynı ekmeği kendi şehrinde yaptırmak için önce Semerkant’tan un, sonra su, kil ve usta getirtmiş, yine de tadı tutturamamıştır.[^ut-sam] Halk arasında farkı yaratanın Semerkant’ın havası olduğu söylenir. Bu bir efsanedir ama şehirden ayrılan pek çok yolcunun elinde ekmek görmeniz gerçektir.
+## Ekmeğe saygı
+- Ekmek elle bölünür, bıçakla kesilmez.
+- Yere düşen parça alınır, yüksek bir yere konur.
+- Yola çıkan ya da askere giden kişi ekmekten bir ısırık alır; kalan, dönünceye kadar saklanır.
+Bu âdet, eve sağ salim dönme dileğinin simgesidir.
+@en bread-culture-and-the-tandoor
+T: Uzbek Bread (Non) and the Tandoor: Samarkand’s Secret
+H: Bread Culture and the Tandoor in Uzbekistan
+D: Why is bread treated as sacred in Uzbekistan, why is Samarkand non said never to go stale and how does a tandoor work? Types, stamps and customs.
+S: Bread and the Tandoor
+L: In Uzbekistan **non** is not something served beside the meal. It is where the meal begins, and a guest is welcomed with fresh bread and a bowl of hot tea.[^ut-tea]
+## How a tandoor works
+The tandoor is a thick-walled oven made of clay mixed with wool. Wood is burned inside, and when the walls are hot the embers are pushed aside. The baker lays the dough on a round cushion, reaches in and presses it against the wall. It bakes in a few minutes. UNESCO’s file on ceramics also names tandoors among the large clay objects of village life.[^ich-01989]
+## The stamp: chekich
+The pattern in the middle is made with a **chekich**, a wooden stamp with pins. It is decorative but also useful: it stops the centre from rising, so the middle turns crisp while the rim stays soft. Every baker has a pattern of their own.
+## Types of bread
+| Type | Character |
+| Obi non | Flour, water, yeast; everyday bread |
+| Patir | Rich with fat and layered, loved at weddings |
+| Shirmoy non | Leavened with chickpea and anise, slightly sweet |
+| Katlama | Many layers, from the pan or the tandoor |
+| Zog‘ora non | Made from maize flour |
+The national tourism site lists non, patir, shirmoy and katlama as traditional breads.[^ut-food] Kokand is proud of its patir, and people there say that the breads of the whole valley are baked by men from Kokand.[^ut-kok]
+## The legend of Samarkand bread
+Samarkand non is heavy, glossy and long-lasting. According to the story, an emir of Bukhara wanted the same bread at home and sent for Samarkand flour, water, clay and finally a baker, yet the taste could not be matched.[^ut-sam] People say the difference lies in the air of Samarkand. That is a legend, but the loaves you see in the hands of departing travellers are real.
+## Respect for bread
+- Bread is broken by hand, not cut with a knife.
+- A piece that falls is picked up and put somewhere high.
+- Someone leaving on a journey or for military service takes one bite, and the rest is kept until they return.
+@ru khlebnaya-kultura-i-tandyr
+T: Узбекская лепёшка (нон) и тандыр: секрет Самарканда
+H: Хлебная культура и тандыр в Узбекистане
+D: Почему хлеб в Узбекистане считают святым, отчего самаркандский нон «не черствеет» и как устроен тандыр? Виды лепёшек и обычаи.
+S: Хлеб и тандыр
+L: В Узбекистане **нон** — не дополнение к еде, а её начало: гостя встречают свежей лепёшкой и пиалой горячего чая.[^ut-tea]
+## Как работает тандыр
+Тандыр — печь с толстыми стенками из глины, смешанной с шерстью. Внутри жгут дрова, а когда стенки раскалятся, угли сдвигают в сторону. Пекарь кладёт тесто на круглую подушку, опускает руку внутрь и прижимает его к стенке. Лепёшка готова через несколько минут. ЮНЕСКО в досье о керамике тоже упоминает тандыры среди крупных глиняных изделий сельского быта.[^ich-01989]
+## Штамп — чекич
+Узор в середине наносят **чекичем** — деревянным штампом с иголками. Он не только украшает: середина не поднимается и становится хрустящей, а край остаётся мягким. У каждого пекаря свой рисунок.
+## Виды хлеба
+| Вид | Особенность |
+| Оби-нон | Мука, вода, дрожжи; хлеб на каждый день |
+| Патыр | Сдобный, слоистый, любим на свадьбах |
+| Ширмой-нон | На закваске из нута и аниса, чуть сладкий |
+| Катлама | Много слоёв, со сковороды или из тандыра |
+| Загора-нон | Из кукурузной муки |
+Национальный туристический портал называет нон, патыр, ширмой и катламу традиционными видами хлеба.[^ut-food] Коканд гордится своим патыром: там говорят, что хлеб всей долины пекут кокандские мастера.[^ut-kok]
+## Легенда о самаркандской лепёшке
+Самаркандский нон тяжёлый, блестящий и долго хранится. По преданию, бухарский эмир захотел печь такой же у себя: привозили самаркандскую муку, воду, глину, наконец пекаря, но вкус не повторился.[^ut-sam] В народе говорят, что дело в воздухе Самарканда. Это легенда, но лепёшки в руках уезжающих путешественников — чистая правда.
+## Уважение к хлебу
+- Лепёшку ломают руками, а не режут ножом.
+- Упавший кусок поднимают и кладут повыше.
+- Уезжающий в дальний путь или в армию откусывает кусочек, остальное хранят до его возвращения.
+@uz non-madaniyati-va-tandir
+T: O‘zbek noni va tandir: Samarqand nonining siri nimada
+H: O‘zbekistonda non madaniyati va tandir
+D: Non nega aziz sanaladi, Samarqand noni nega qotmaydi deyishadi, tandir qanday ishlaydi? Non turlari, chekich naqshi va non odobi haqida.
+S: Non madaniyati va tandir
+L: O‘zbekistonda **non** taomga qo‘shimcha emas, dasturxonning boshidir. Mehmon issiq non va bir piyola choy bilan kutib olinadi.[^ut-tea]
+## Tandir qanday ishlaydi
+Tandir — jun qo‘shilgan loydan yasaladigan qalin devorli pech. Ichida o‘tin yoqiladi, devorlar qizigach, cho‘g‘ chetga suriladi. Novvoy xamirni dumaloq yengcha ustiga qo‘yib, qo‘lini ichkariga uzatadi va devorga yopadi. Non bir necha daqiqada pishadi. YuNESKOning kulolchilik haqidagi hujjatida ham tandir qishloq hayotidagi yirik loy buyumlar qatorida tilga olinadi.[^ich-01989]
+## Chekich naqshi
+Nonning o‘rtasidagi naqsh **chekich** — ignali yog‘och muhr bilan solinadi. U faqat bezak emas: o‘rtasi ko‘pchimay qarsildoq bo‘ladi, cheti esa yumshoq qoladi. Har bir novvoyning o‘z naqshi bor.
+## Non turlari
+| Turi | Xususiyati |
+| Obi non | Un, suv, xamirturush; kundalik non |
+| Patir | Yog‘li, qavatli; to‘ylarda sevimli |
+| Shirmoy non | No‘xat va arpabodiyon xamirturushli, biroz shirin |
+| Qatlama | Qavat-qavat, tovada yoki tandirda |
+| Zog‘ora non | Makkajo‘xori unidan |
+Milliy turizm portali non, patir, shirmoy va qatlamani an’anaviy nonlar sifatida sanaydi.[^ut-food] Qo‘qon patiri bilan faxrlanadi: u yerda vodiy nonini qo‘qonlik novvoylar yopadi, deyishadi.[^ut-kok]
+## Samarqand noni haqidagi rivoyat
+Samarqand noni og‘ir, yaltiroq va uzoq saqlanadi. Rivoyatga ko‘ra, Buxoro amiri xuddi shunday nonni o‘zida yoptirmoqchi bo‘lib, Samarqanddan un, suv, loy, oxirida novvoyning o‘zini keltirtirgan, ammo ta’mi baribir chiqmagan.[^ut-sam] Xalq “gap Samarqandning havosida” deydi. Bu rivoyat, biroq shahardan qaytayotgan yo‘lovchilar qo‘lidagi nonlar — haqiqat.
+## Nonga hurmat
+- Non qo‘lda sindiriladi, pichoqda kesilmaydi.
+- Yerga tushgan bo‘lak olinib, balandroq joyga qo‘yiladi.
+- Safarga yoki harbiy xizmatga ketayotgan kishi nondan bir tishlaydi, qolgani u qaytguncha saqlanadi.
+Bu odat uyga sog‘-omon qaytish tilagini bildiradi va hozir ham ko‘p oilalarda saqlanib qolgan.
+#k04-07
+checked: 2026-12-25
+rel: k04-01, k05-04, k05-05
+@tr yoresel-mutfaklar
+T: Özbekistan’ın Yöresel Mutfakları: Harezm’den Fergana’ya
+H: Özbekistan’da Yöresel Mutfaklar
+D: Harezm’in yumurtalı mantısı, Fergana’nın devzira pilavı, Kaşkaderya’nın tandır kuzusu: Özbekistan’ın bölge bölge yemek haritası.
+S: Yöresel Mutfaklar
+L: Aynı yemeği iki şehirde yerseniz iki ayrı yemek yemiş gibi olursunuz. İklim, su ve komşular her bölgenin kazanını başka türlü kaynatır.
+## Bölge bölge tadılacaklar
+| Bölge | Öne çıkan lezzet |
+| Harezm | Tuhum barak, şivit oşi, balık [^ut-khi] |
+| Karakalpakistan | Balık, at ve deve eti [^ut-nuk] |
+| Buhara | Oşi sofi, halisa [^ut-buk] |
+| Semerkant | Katmanlı pilav, non, helva [^ut-sam] |
+| Kaşkaderya | Tandır goşt, nohut şurpası [^ut-kar] |
+| Surhanderya | Uzun pişen kuzu, kazan kebabı [^ut-ter] |
+| Fergana Vadisi | Devzira pilavı, meyve, patır [^ut-fer][^ut-kok] |
+| Taşkent | Düğün pilavı, norin, lagman |
+## Harezm: suyun ve çölün sofrası
+**Tuhum barak**, içine çiğ yumurta doldurulan ve akmadan kaynar suya atılan ince hamurdur. Yemeğin zorluğu hızdadır. Dereotu suyuyla yeşillenen şivit oşi eriştesi katık ve sebzeli etle gelir. Amuderya balığı da bölge sofrasının değişmezidir.[^ut-khi]
+## Karakalpakistan: bozkırın izi
+Mutfak Kazak ve Türkmen mutfaklarına yakındır; at ve deve eti, balık, patates ve tahıl yaygındır.[^ut-nuk] Darı ve sorgumdan yapılan ekmek ve hamur yemekleri zorlu iklime uyumun ürünüdür.
+## Buhara ve Semerkant: şehir incelikleri
+Buhara’nın oşi sofisi bakır kazanda pişer ve karıştırılmaz.[^ut-buk] İki şehirde de Tacik ve Yahudi topluluklarının etkisi görülür: otlu pilavlar ve yavaş pişen Şabat yemekleri bu mirastandır.
+## Güney: ateş ve kuzu
+Kaşkaderya’da kuzu, kimyon ve ardıçla tandırda pişer. Surhanderya’da et çok uzun süre pişirilir, kuyruk yağı ayrıca ikram edilir.[^ut-ter] Her iki bölgede de kurt ve ekşi sütlü içecekler sıcak günlerin yardımcısıdır.
+## Fergana Vadisi: bereketin sofrası
+Kırmızımsı devzira pirinci, bütün sarımsak ve bol meyve vadinin imzasıdır.[^ut-fer] Hokand helvası ayrıca ünlüdür. Yaz ortasında kayısı ve şeftali, sonbaharda nar ve kavun tadılmalıdır. Şehirler ve ulaşım için [şehirler ve bölgeler](k05) sayfasından yararlanabilirsiniz.
+@en regional-cuisines
+T: Regional Cuisines of Uzbekistan: From Khorezm to Fergana
+H: Regional Cuisines of Uzbekistan
+D: Egg dumplings in Khorezm, devzira palov in Fergana, tandoor lamb in Kashkadarya: a food map of Uzbekistan, region by region.
+S: Regional Cuisines
+L: Eat the same dish in two cities and it will feel like two dishes. Climate, water and neighbours make every region’s cauldron boil in its own way.
+## What to try, region by region
+| Region | Signature taste |
+| Khorezm | Tukhum barak, shivit oshi, fish [^ut-khi] |
+| Karakalpakstan | Fish, horse and camel meat [^ut-nuk] |
+| Bukhara | Oshi sofi, halisa [^ut-buk] |
+| Samarkand | Layered palov, non, halva [^ut-sam] |
+| Kashkadarya | Tandir gosht, chickpea shurpa [^ut-kar] |
+| Surkhandarya | Slow-cooked lamb, qozon kabob [^ut-ter] |
+| Fergana Valley | Devzira palov, fruit, patir [^ut-fer][^ut-kok] |
+| Tashkent | Wedding palov, norin, lagman |
+## Khorezm: a table of water and desert
+**Tukhum barak** are thin dough pockets filled with raw egg and dropped into boiling water before the filling can run out. Speed is the hard part. Shivit oshi, noodles turned green with dill, come with yoghurt and meat in vegetable sauce. Fish from the Amu Darya is a constant of the local table.[^ut-khi]
+## Karakalpakstan: traces of the steppe
+The cuisine is close to Kazakh and Turkmen cooking, with horse and camel meat, fish, potatoes and grains.[^ut-nuk] Breads and doughs made from millet and sorghum grew out of the harsh climate.
+## Bukhara and Samarkand: urban refinement
+Bukhara’s oshi sofi is cooked in a copper cauldron and is not stirred.[^ut-buk] In both cities the influence of Tajik and Jewish communities can be tasted: herb pilafs and slow-cooked Sabbath dishes come from this heritage.
+## The south: fire and lamb
+In Kashkadarya lamb is baked in the tandoor with cumin and juniper. In Surkhandarya meat is cooked for a very long time and the tail fat is offered as a treat of its own.[^ut-ter] Qurt and sour-milk drinks help people through hot days in both regions.
+## The Fergana Valley: a table of plenty
+Reddish devzira rice, whole garlic and abundant fruit are the valley’s signature.[^ut-fer] Kokand is also famous for halva. Try apricots and peaches in midsummer, and pomegranates and melons in autumn. For the cities themselves and how to reach them, see [cities and regions](k05).
+@ru regionalnye-kukhni
+T: Региональные кухни Узбекистана: от Хорезма до Ферганы
+H: Региональные кухни Узбекистана
+D: Хорезмские пельмени с яйцом, ферганский плов из девзиры, кашкадарьинский ягнёнок из тандыра: гастрономическая карта Узбекистана.
+S: Региональные кухни
+L: Попробуйте одно и то же блюдо в двух городах — и покажется, что это два разных. Климат, вода и соседи заставляют казан каждого региона кипеть по-своему.
+## Что попробовать в каждом регионе
+| Регион | Главный вкус |
+| Хорезм | Тухум-барак, шивит-оши, рыба [^ut-khi] |
+| Каракалпакстан | Рыба, конина и верблюжатина [^ut-nuk] |
+| Бухара | Оши софи, халиса [^ut-buk] |
+| Самарканд | Плов слоями, нон, халва [^ut-sam] |
+| Кашкадарья | Тандыр-гошт, шурпа с нутом [^ut-kar] |
+| Сурхандарья | Томлёная баранина, казан-кебаб [^ut-ter] |
+| Ферганская долина | Плов из девзиры, фрукты, патыр [^ut-fer][^ut-kok] |
+| Ташкент | Свадебный плов, нарын, лагман |
+## Хорезм: стол воды и пустыни
+**Тухум-барак** — тонкие кармашки из теста с сырым яйцом, которые бросают в кипяток, пока начинка не вытекла. Вся трудность в скорости. Шивит-оши, лапшу, зелёную от укропа, подают с катыком и мясом в овощном соусе. Рыба из Амударьи — постоянный гость местного стола.[^ut-khi]
+## Каракалпакстан: след степи
+Кухня близка к казахской и туркменской: конина и верблюжатина, рыба, картофель, крупы.[^ut-nuk] Хлеб и блюда из просяной и сорговой муки родились из сурового климата.
+## Бухара и Самарканд: городская утончённость
+Бухарский оши софи готовят в медном казане и не перемешивают.[^ut-buk] В обоих городах чувствуется влияние таджикской и еврейской общин: от них остались плов с зеленью и томлёные субботние блюда.
+## Юг: огонь и баранина
+В Кашкадарье ягнёнка запекают в тандыре с зирой и арчой. В Сурхандарье мясо томят очень долго, а курдюк подают как отдельное угощение.[^ut-ter] Курт и напитки из кислого молока выручают в жару в обеих областях.
+## Ферганская долина: стол изобилия
+Красноватый рис девзира, целый чеснок и множество фруктов — почерк долины.[^ut-fer] Коканд славится ещё и халвой. В середине лета пробуйте абрикосы и персики, осенью — гранаты и дыни. О самих городах и дороге — в разделе [«Города и регионы»](k05).
+@uz hududiy-oshxonalar
+T: O‘zbekistonning hududiy oshxonalari: Xorazmdan Farg‘onagacha
+H: O‘zbekistonning hududiy oshxonalari
+D: Xorazmning tuxum baragi, Farg‘onaning devzira oshi, Qashqadaryoning tandir go‘shti: O‘zbekistonning hududma-hudud taomlar xaritasi.
+S: Hududiy oshxonalar
+L: Bitta taomni ikki shaharda tatib ko‘rsangiz, xuddi ikki xil taom yegandek bo‘lasiz. Iqlim, suv va qo‘shnilar har hudud qozonini o‘zicha qaynatadi.
+## Hududma-hudud nimani tatish kerak
+| Hudud | Mashhur ta’mi |
+| Xorazm | Tuxum barak, shivit oshi, baliq [^ut-khi] |
+| Qoraqalpog‘iston | Baliq, ot va tuya go‘shti [^ut-nuk] |
+| Buxoro | Oshi so‘fi, halisa [^ut-buk] |
+| Samarqand | Qatlamli palov, non, holva [^ut-sam] |
+| Qashqadaryo | Tandir go‘sht, no‘xat sho‘rva [^ut-kar] |
+| Surxondaryo | Uzoq dimlangan qo‘y go‘shti, qozon kabob [^ut-ter] |
+| Farg‘ona vodiysi | Devzira palovi, meva, patir [^ut-fer][^ut-kok] |
+| Toshkent | To‘y oshi, norin, lag‘mon |
+## Xorazm: suv va cho‘l dasturxoni
+**Tuxum barak** — ichiga xom tuxum solinib, oqib ketmasidan qaynoq suvga tashlanadigan yupqa xamir. Butun mahorat tezlikda. Shivit suvi bilan yashil tus olgan shivit oshi qatiq va sabzavotli go‘sht bilan tortiladi. Amudaryo balig‘i ham bu yer dasturxonining doimiy taomi.[^ut-khi]
+## Qoraqalpog‘iston: dasht izi
+Oshxona qozoq va turkman taomlariga yaqin: ot va tuya go‘shti, baliq, kartoshka, don keng ishlatiladi.[^ut-nuk] Tariq va jo‘xori unidan yopiladigan non va xamirli taomlar qattiq iqlimga moslashuv samarasidir.
+## Buxoro va Samarqand: shahar nafosati
+Buxoroning oshi so‘fisi mis qozonda pishadi va aralashtirilmaydi.[^ut-buk] Ikki shaharda ham tojik va yahudiy jamoalarining ta’siri seziladi: ko‘katli palovlar va sekin dimlanadigan shanbalik taomlar shu merosdan.
+## Janub: olov va qo‘zi go‘shti
+Qashqadaryoda qo‘zi go‘shti zira va archa bilan tandirda pishadi. Surxondaryoda go‘sht juda uzoq dimlanadi, dumba esa alohida izzat bilan tortiladi.[^ut-ter] Qurt va nordon sutli ichimliklar ikkala viloyatda ham issiq kunlarda asqotadi.
+## Farg‘ona vodiysi: to‘kinlik dasturxoni
+Qizg‘ish devzira guruchi, butun sarimsoq va mo‘l meva — vodiyning o‘ziga xos belgisi.[^ut-fer] Qo‘qon holvasi ham alohida mashhur. Yoz o‘rtasida o‘rik va shaftoli, kuzda anor va qovunni tatib ko‘ring. Shaharlar va yo‘l haqida [shaharlar va hududlar](k05) bo‘limida o‘qing.
+#k04-08
+checked: 2026-12-25
+rel: k03-03, k04-06, k03-02
+@tr cay-tatlilar-ve-sofra-kulturu
+T: Özbek Çayı ve Tatlıları: Çayhane, Navat, Helva, Nişalda
+H: Özbekistan’da Çay, Tatlılar ve Sofra Kültürü
+D: Yeşil çay nasıl sunulur, çayhane nedir, navat ve nişalda nasıl yapılır? Özbek çay töreni, tatlıları ve kuruyemiş sofrası rehberi.
+S: Çay, Tatlılar ve Sofra Kültürü
+L: Özbekistan’da çay yemekten önce gelir, yemek boyunca sürer ve ayrılırken bir kez daha içilir. Yeşil çay ülkenin en sevilen içeceğidir.[^ut-tea]
+## Çayın adabı
+Ulusal turizm sitesine göre çay kültürü 19. yüzyılda Çinli tüccarların getirdiği çaylarla yayıldı. Çay, misafire verilmeden önce üç kez kâseye dökülüp demliğe geri konur. Kâseye her seferinde yalnızca bir iki yudumluk çay doldurulur; ne kadar sık tazelenirse misafir o kadar değerlidir.[^ut-tea] Taşkent’te siyah çay da çok içilir, öteki bölgelerde yeşil çay ağır basar.
+Eski bir kış içeceği **şirçoy**, süt, tuz ve baharatla pişen çaydır. Bugün daha çok soğuk günlerde ve aile kutlamalarında yapılır.[^ut-tea]
+## Çayhane
+**Çayhane**, ağaç gölgesinde ya da su kenarında, üzerine oturulan geniş sedirleri olan buluşma yeridir. Erkekler burada pilav pişirir, satranç oynar, haberleşir. Aileler ve turistler de rahatça girebilir.
+## Tatlılar
+| Tatlı | Nedir |
+| Navat | Şeker kristali, çayla yenir |
+| Helva | Un, susam ya da ayçekirdeğinden |
+| Nişalda | Yumurta akı, şeker ve otlardan beyaz köpük; Ramazan’ın tadı |
+| Çak-çak | Ballı küçük hamur parçaları |
+| Paşmak | İnce tel helva |
+| Sümelek | Nevruz’da filiz buğdaydan |
+Bu tatlıların çoğu ulusal turizm sitesinin listesinde de yer alır.[^ut-food] Şerbet ve baklava da sofrada görülür, ancak Türk baklavasından daha az şurupludur.
+## Meyve ve kuruyemiş
+Yazın sofranın yıldızı kavun ve karpuzdur; kavun kurutularak kışa da saklanır. Kuru kayısı, üzüm, ceviz, badem ve küle bulanarak kavrulan kayısı çekirdeği (şorak danak) hep masada durur. Pazardan alırken tatmak olağandır.
+## Hediye olarak
+Navat, helva ve kuru meyve uzun süre dayanır ve bagajda sorunsuz taşınır. Kapalı ambalaj ve etiket isteyin; ülkenize gıda sokma kurallarını yola çıkmadan kontrol edin.
+@en tea-sweets-and-table-culture
+T: Uzbek Tea and Sweets: Chaikhana, Navvot, Halva, Nisholda
+H: Tea, Sweets and Table Culture in Uzbekistan
+D: How is green tea served, what is a chaikhana and how are navvot and nisholda made? A guide to the Uzbek tea ritual, sweets and dried fruit.
+S: Tea and Sweets
+L: In Uzbekistan tea comes before the meal, continues through it and is poured once more at the farewell. Green tea is the country’s favourite drink.[^ut-tea]
+## The manners of tea
+According to the national tourism site, tea culture spread in the 19th century with teas brought by Chinese traders. Before a guest is served, tea is poured into the bowl and returned to the pot three times. Each bowl then holds only a sip or two: the more often it is refilled, the more valued the guest.[^ut-tea] In Tashkent people also drink a lot of black tea, while green tea prevails elsewhere.
+An old winter drink, **shirchoy**, is tea cooked with milk, salt and spices. Today it is made mostly on cold days and for family celebrations.[^ut-tea]
+## The chaikhana
+A **chaikhana** is a meeting place with wide platforms to sit on, often under trees or beside water. Men cook palov there, play chess and exchange news. Families and visitors are welcome too.
+## Sweets
+| Sweet | What it is |
+| Navvot | Sugar crystals taken with tea |
+| Halva | Made from flour, sesame or sunflower seeds |
+| Nisholda | White foam of egg white, sugar and herbs; the taste of Ramadan |
+| Chak-chak | Small pieces of dough in honey |
+| Pashmak | Fine threads of pulled sugar |
+| Sumalak | Sprouted wheat paste for Navruz |
+Most of these appear in the national tourism site’s list as well.[^ut-food] Sherbet and baklava are also found, though the local baklava has less syrup than the Turkish one.
+## Fruit and nuts
+In summer melons and watermelons are the stars, and melon is also dried for winter. Dried apricots, raisins, walnuts, almonds and apricot kernels roasted in ash (sho‘rak danak) are always on the table. Tasting before you buy at the bazaar is normal.
+## As a gift
+Navvot, halva and dried fruit keep well and travel easily. Ask for sealed, labelled packaging and check your own country’s rules on bringing in food before you leave.
+@ru chay-sladosti-i-zastole
+T: Узбекский чай и сладости: чайхана, нават, халва, нишалда
+H: Чай, сладости и культура застолья в Узбекистане
+D: Как подают зелёный чай, что такое чайхана и как делают нават и нишалду? Гид по чайному обычаю, сладостям и сухофруктам Узбекистана.
+S: Чай и сладости
+L: В Узбекистане чай пьют до еды, во время неё и ещё раз на прощание. Самый любимый напиток страны — зелёный чай.[^ut-tea]
+## Чайный этикет
+По данным национального туристического портала, чайная культура распространилась в XIX веке вместе с чаем, который везли китайские купцы. Прежде чем угостить гостя, чай трижды наливают в пиалу и возвращают в чайник. В пиале всегда один-два глотка: чем чаще её наполняют, тем дороже гость.[^ut-tea] В Ташкенте много пьют и чёрный чай, в остальных областях преобладает зелёный.
+Старинный зимний напиток **ширчой** — чай, сваренный с молоком, солью и специями. Сегодня его готовят в основном в холода и на семейные праздники.[^ut-tea]
+## Чайхана
+**Чайхана** — место встреч с широкими топчанами, часто под деревьями или у воды. Мужчины здесь готовят плов, играют в шахматы и обмениваются новостями. Рады и семьям, и туристам.
+## Сладости
+| Сладость | Что это |
+| Нават | Кристаллы сахара к чаю |
+| Халва | Из муки, кунжута или семечек |
+| Нишалда | Белая пена из белка, сахара и трав; вкус Рамадана |
+| Чак-чак | Кусочки теста в меду |
+| Пашмак | Тонкие нити тянутого сахара |
+| Сумаляк | Паста из проросшей пшеницы на Навруз |
+Большинство из них есть и в перечне национального туристического портала.[^ut-food] Встречаются шербет и пахлава, но сиропа в ней меньше, чем в турецкой.
+## Фрукты и орехи
+Летом главные на столе — дыни и арбузы; дыню сушат и на зиму. Курага, изюм, грецкие орехи, миндаль и абрикосовые косточки, прокалённые в золе (шурак-данак), стоят на столе всегда. Пробовать перед покупкой на базаре — обычное дело.
+## В подарок
+Нават, халва и сухофрукты долго хранятся и легко переносят дорогу. Просите закрытую упаковку с этикеткой и заранее проверьте правила ввоза продуктов в вашу страну.
+@uz choy-shirinliklar-va-dasturxon
+T: O‘zbek choyi va shirinliklari: choyxona, novvot, nisholda
+H: O‘zbekistonda choy, shirinliklar va dasturxon madaniyati
+D: Ko‘k choy qanday uzatiladi, choyxona nima, novvot va nisholda qanday tayyorlanadi? O‘zbek choy odobi, shirinliklari va quruq mevalari.
+S: Choy va shirinliklar
+L: O‘zbekistonda choy ovqatdan oldin keladi, ovqat davomida ichiladi va xayrlashuvda yana bir bor quyiladi. Eng sevimli ichimlik — ko‘k choy.[^ut-tea]
+## Choy odobi
+Milliy turizm portaliga ko‘ra, choy madaniyati XIX asrda xitoylik savdogarlar keltirgan choylar bilan yoyilgan. Mehmonga uzatishdan oldin choy uch marta piyolaga quyilib, choynakka qaytariladi. Piyolaga har safar bir-ikki ho‘plam quyiladi: qancha tez-tez yangilansa, mehmon shuncha aziz.[^ut-tea] Toshkentda qora choy ham ko‘p ichiladi, boshqa hududlarda ko‘k choy ustun.
+Qadimgi qishki ichimlik **shirchoy** — sut, tuz va ziravor bilan qaynatilgan choy. Bugun u asosan sovuq kunlarda va oilaviy bayramlarda tayyorlanadi.[^ut-tea]
+## Choyxona
+**Choyxona** — daraxt soyasida yoki suv bo‘yida, keng so‘rilari bor uchrashuv joyi. Erkaklar bu yerda osh damlaydi, shaxmat o‘ynaydi, gurunglashadi. Oilalar va sayyohlar ham bemalol kiraveradi.
+## Shirinliklar
+| Shirinlik | Nima u |
+| Novvot | Choy bilan yeyiladigan qand kristali |
+| Holva | Un, kunjut yoki pistadan |
+| Nisholda | Tuxum oqi, shakar va giyohlardan oq ko‘pik; Ramazon ta’mi |
+| Chak-chak | Asalli mayda xamir |
+| Pashmak | Ingichka tola-tola shirinlik |
+| Sumalak | Navro‘zda undirilgan bug‘doydan |
+Ularning ko‘pi milliy turizm portali ro‘yxatida ham bor.[^ut-food] Sharbat va paxlava ham uchraydi, lekin turk paxlavasidan ko‘ra qiyomi kamroq.
+## Meva va quruq mevalar
+Yozda dasturxon ko‘rki — qovun va tarvuz; qovun qishga quritib ham olinadi. Turshak, mayiz, yong‘oq, bodom va kulda qovurilgan sho‘rak danak doim stolda turadi. Bozorda sotib olishdan oldin tatib ko‘rish odatiy hol.
+## Sovg‘a sifatida
+Novvot, holva va quruq meva uzoq saqlanadi va yo‘lda buzilmaydi. Yopiq, yorliqli qadoq so‘rang va yurtingizga oziq-ovqat olib kirish qoidalarini jo‘nashdan oldin tekshiring. Bojxonada savol tug‘ilmasligi uchun xarid chekini ham saqlab qo‘ying.

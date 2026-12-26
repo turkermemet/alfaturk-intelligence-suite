@@ -1,0 +1,72 @@
+{
+ "guremir": {
+  "h": 649,
+  "alt": {
+   "tr": "Semerkant’taki Gur-i Emir Türbesi’nin dilimli turkuaz kubbesi ve minaresi",
+   "en": "The ribbed turquoise dome and minaret of the Gur-e-Amir mausoleum in Samarkand",
+   "ru": "Ребристый бирюзовый купол и минарет мавзолея Гур-Эмир в Самарканде",
+   "uz": "Samarqanddagi Go‘ri Amir maqbarasining qirrali feruza gumbazi va minorasi"
+  },
+  "author": "Bgag",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Gur-e_Amir_02.jpg",
+  "acquired": "2026-12-25"
+ },
+ "poikalon": {
+  "h": 640,
+  "alt": {
+   "tr": "Buhara’daki Poi Kalon külliyesinin havadan görünümü: Kalon Minaresi, cami ve medrese",
+   "en": "Aerial view of the Poi Kalon complex in Bukhara with the Kalon Minaret, mosque and madrasa",
+   "ru": "Вид сверху на ансамбль Пои-Калян в Бухаре: минарет Калян, мечеть и медресе",
+   "uz": "Buxorodagi Poyi Kalon majmuasining yuqoridan ko‘rinishi: Kalon minorasi, masjid va madrasa"
+  },
+  "author": "Официальный веб-сайт Агентства культурного наследия",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Poi_Kalon.jpg",
+  "acquired": "2026-12-25"
+ },
+ "hive": {
+  "h": 580,
+  "alt": {
+   "tr": "Hive’de İslam Hoca Minaresi ve Pehlivan Mahmud Türbesi’nin kubbesi",
+   "en": "The Islam Khodja minaret and the dome of the Pakhlavan Mahmoud mausoleum in Khiva",
+   "ru": "Минарет Ислам-ходжи и купол мавзолея Пахлавана Махмуда в Хиве",
+   "uz": "Xivadagi Islomxo‘ja minorasi va Pahlavon Mahmud maqbarasining gumbazi"
+  },
+  "author": "Bgag",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Islam_Khodja_Madrasa_01.jpg",
+  "acquired": "2026-12-25"
+ },
+ "bibihanim": {
+  "h": 720,
+  "alt": {
+   "tr": "Semerkant’ta Bibi Hanım Camii’nin anıtsal giriş kapısı ve kubbeleri",
+   "en": "The monumental portal and domes of the Bibi-Khanym Mosque in Samarkand",
+   "ru": "Монументальный портал и купола мечети Биби-Ханым в Самарканде",
+   "uz": "Samarqanddagi Bibixonim masjidining ulkan peshtoqi va gumbazlari"
+  },
+  "author": "David Stanley",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Bibi-Khanym_Mosque_(8145400614).jpg",
+  "acquired": "2026-12-25"
+ },
+ "afrosiyob": {
+  "h": 640,
+  "alt": {
+   "tr": "Buhara tren istasyonunda peronda duran Afrosiyob hızlı treni",
+   "en": "An Afrosiyob high-speed train at the platform of Bukhara railway station",
+   "ru": "Скоростной поезд «Афросиаб» у платформы вокзала Бухары",
+   "uz": "Buxoro temir yo‘l vokzali perronida turgan Afrosiyob tezyurar poyezdi"
+  },
+  "author": "Koshekans",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "page": "https://commons.wikimedia.org/wiki/File:Talgo_250_Afrosiyob_05-06,_Bukhara_station.jpg",
+  "acquired": "2026-12-25"
+ }
+}

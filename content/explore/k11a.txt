@@ -1,0 +1,466 @@
+#k11
+checked: 2026-12-25
+@tr
+T: Özbekistan Devlet Yapısı ve Kamu Hizmetleri Rehberi
+H: Özbekistan’da Devlet ve Kamu Sistemi
+D: Özbekistan nasıl yönetilir: cumhurbaşkanı, parlamento, mahkemeler, bakanlıklar, hokimlikler, elektronik devlet ve yabancılar için başvuru yolları.
+L: Bir belge alacaksanız, bir izin bekliyorsanız ya da yalnızca haberleri anlamak istiyorsanız, önce kimin neye karar verdiğini bilmek gerekir. Bu bölüm devleti tepeden mahalleye kadar sade bir dille anlatır.
+## Kim ne yapar
+| Kurum | Temel görev |
+| Cumhurbaşkanı | Devletin başı, dış politika, bakan atamaları |
+| Oliy Meclis | Yasa yapar, bütçeyi onaylar |
+| Bakanlar Kurulu | Yasaları ve programları uygular |
+| Mahkemeler | Yargılar, anayasaya uygunluğu denetler |
+| Hokim ve Kengaş | Bölge ve ilçeyi yönetir, denetler |
+Bu dağılım 2023’te yenilenen Anayasa’ya dayanır.[^lex-const]
+## Konular
+- [Anayasal çerçeve](k11-01)
+- [Cumhurbaşkanlığı ve yürütme](k11-02)
+- [Parlamento](k11-03)
+- [Yargı](k11-04)
+- [Bakanlıklar](k11-05)
+- [Yerel yönetim](k11-06)
+- [Elektronik devlet](k11-07)
+- [Yabancılar için başvuru yolları](k11-08)
+## Bilginin sınırı
+Kurum adları ve yöneticiler sık değişir. Bu sayfalar kişilere değil kurallara odaklanır, siyasi yorum yapmaz. Bir işlem yapmadan önce ilgili kurumun resmî sitesindeki güncel metne bakın. Günlük işlerin çoğu bakanlığa gitmeden, devlet hizmetleri merkezinde ya da ortak çevrim içi portalda çözülür.
+@en
+T: Government of Uzbekistan and Public Services: A Guide
+H: Government and Public System in Uzbekistan
+D: How Uzbekistan is governed: the president, parliament, courts, ministries, regional governors, online services and where foreigners can apply.
+L: If you need a document, are waiting for a permit or simply want to follow the news, it helps to know who decides what. This section describes the state in plain words, from the top down to the mahalla.
+## Who does what
+| Institution | Main role |
+| President | head of state, foreign policy, appointment of ministers |
+| Oliy Majlis | makes laws, approves the budget |
+| Cabinet of Ministers | carries out laws and programmes |
+| Courts | administer justice, review constitutionality |
+| Khokim and Kengash | run and supervise regions and districts |
+This division rests on the Constitution as renewed in 2023.[^lex-const]
+## Topics
+- [Constitutional framework](k11-01)
+- [Presidency and executive](k11-02)
+- [Parliament](k11-03)
+- [Courts](k11-04)
+- [Ministries](k11-05)
+- [Local government](k11-06)
+- [Electronic government](k11-07)
+- [Where foreigners apply](k11-08)
+## The limits of this information
+Names of institutions and officials change often. These pages focus on rules rather than people and offer no political comment. Before starting any procedure, read the current text on the official website of the institution concerned. Most everyday matters are settled without visiting a ministry, at a public service centre or on the common online portal.
+@ru
+T: Государство и госуслуги Узбекистана: путеводитель
+H: Государство и управление в Узбекистане
+D: Как управляется Узбекистан: президент, парламент, суды, министерства, хокимияты, электронное правительство и куда обращаться иностранцам.
+L: Если вам нужен документ, вы ждёте разрешения или просто хотите понимать новости, полезно знать, кто и что решает. Раздел простыми словами описывает государство — от верхнего уровня до махалли.
+## Кто чем занимается
+| Орган | Главная роль |
+| Президент | глава государства, внешняя политика, назначение министров |
+| Олий Мажлис | принимает законы, утверждает бюджет |
+| Кабинет Министров | исполняет законы и программы |
+| Суды | правосудие, проверка конституционности |
+| Хоким и Кенгаш | управляют областью и районом, контролируют |
+Такое распределение опирается на Конституцию, обновлённую в 2023 году.[^lex-const]
+## Темы
+- [Конституционные основы](k11-01)
+- [Президент и исполнительная власть](k11-02)
+- [Парламент](k11-03)
+- [Суды](k11-04)
+- [Министерства](k11-05)
+- [Местная власть](k11-06)
+- [Электронное правительство](k11-07)
+- [Куда обращаться иностранцам](k11-08)
+## Границы этих сведений
+Названия ведомств и руководители меняются часто. Здесь описаны правила, а не люди, и нет политических оценок. Прежде чем начинать процедуру, прочтите действующий текст на официальном сайте ведомства. Большинство обычных дел решают не в министерстве, а в центре государственных услуг или на едином портале.
+@uz
+T: O‘zbekiston davlat tuzilishi va davlat xizmatlari
+H: O‘zbekistonda davlat va boshqaruv tizimi
+D: O‘zbekiston qanday boshqariladi: prezident, parlament, sudlar, vazirliklar, hokimliklar, elektron hukumat va chet elliklar qayerga murojaat qiladi.
+L: Hujjat kerak bo‘lsa, ruxsatnoma kutayotgan bo‘lsangiz yoki shunchaki yangiliklarni tushunmoqchi bo‘lsangiz, avvalo kim nimani hal qilishini bilish kerak. Bu bo‘lim davlatni yuqoridan mahallagacha sodda tilda tushuntiradi.
+## Kim nima qiladi
+| Organ | Asosiy vazifasi |
+| Prezident | davlat boshlig‘i, tashqi siyosat, vazirlarni tayinlash |
+| Oliy Majlis | qonun qabul qiladi, byudjetni tasdiqlaydi |
+| Vazirlar Mahkamasi | qonun va dasturlarni bajaradi |
+| Sudlar | odil sudlov, konstitutsiyaga muvofiqlik nazorati |
+| Hokim va Kengash | viloyat va tumanni boshqaradi, nazorat qiladi |
+Bu taqsimot 2023-yilda yangilangan Konstitutsiyaga asoslanadi.[^lex-const]
+## Mavzular
+- [Konstitutsiyaviy asoslar](k11-01)
+- [Prezident va ijro hokimiyati](k11-02)
+- [Parlament](k11-03)
+- [Sudlar](k11-04)
+- [Vazirliklar](k11-05)
+- [Mahalliy hokimiyat](k11-06)
+- [Elektron hukumat](k11-07)
+- [Chet elliklar qayerga murojaat qiladi](k11-08)
+## Ma’lumot chegarasi
+Idoralar nomi va rahbarlar tez-tez o‘zgaradi. Bu sahifalar shaxslarni emas, qoidalarni tushuntiradi va siyosiy baho bermaydi. Biror ishni boshlashdan oldin tegishli idoraning rasmiy saytidagi amaldagi matnni o‘qing. Kundalik ishlarning ko‘pi vazirlikka bormasdan, davlat xizmatlari markazida yoki yagona portalda bitadi.
+#k11-01
+checked: 2026-12-25
+rel: k11-02, k11-03, k11-04
+@tr devlet-yapisi-ve-anayasal-cerceve
+T: Özbekistan Anayasası: Devlet Yapısı ve Temel İlkeler
+H: Devlet Yapısı ve Anayasal Çerçeve
+D: Özbekistan nasıl bir devlet, Anayasa hangi ilkeleri koyar, güçler nasıl ayrılır, Karakalpakistan’ın statüsü nedir? Kısa ve kaynaklı anlatım.
+S: Anayasal Çerçeve
+L: Özbekistan Anayasası 1992’de kabul edildi, 30 Nisan 2023 referandumuyla yeni metnine kavuştu. Birinci madde devleti beş sözcükle tanımlar: egemen, demokratik, hukuk devleti, sosyal ve laik.[^lex-const]
+## Temel ilkeler
+- **Güçler ayrılığı:** Yasama, yürütme ve yargı ayrı organlardadır (madde 11).
+- **Anayasa’nın üstünlüğü:** Doğrudan uygulanır ve en yüksek hukuki güce sahiptir (madde 15).
+- **Siyasi çeşitlilik:** Hiçbir ideoloji devlet ideolojisi olamaz (madde 12).
+- **Ölçülülük:** Haklar yalnız yasayla ve gerekli olduğu kadar sınırlanabilir (madde 21).[^lex-const]
+## Ülkenin bölünüşü
+Devlet, Karakalpakistan Cumhuriyeti ile on iki bölgeden ve Taşkent şehrinden oluşur; bölgeler ilçe ve şehirlere ayrılır. Yer adları ve merkezler için [idari yapı](k01-06) sayfasına bakın.
+## Karakalpakistan
+Karakalpakistan’ın kendi Anayasası, parlamentosu ve hükümeti vardır. Anayasası Özbekistan Anayasası’na uygun olmak zorundadır; ülke yasaları orada da bağlayıcıdır. Sınırları, kendi onayı olmadan değiştirilemez.[^lex-const] Devlet dili burada Özbekçe ile Karakalpakçadır.
+## Yabancı için anlamı
+Anayasa bir ders metni gibi görünebilir, ama iş hayatına da dokunur: bir kurumun kararı yasaya aykırıysa mahkemeye gidilebilir, uluslararası anlaşma ile iç hukuk birlikte okunur. Resmî metin mevzuat veri tabanında Özbekçe, Rusça ve İngilizce yayımlanır; uyuşmazlıkta Özbekçe metin esas alınır.
+@en state-structure-and-constitution
+T: The Constitution of Uzbekistan: State and Principles
+H: State Structure and Constitutional Framework
+D: What kind of state Uzbekistan is, which principles its Constitution sets, how powers are divided and what status Karakalpakstan has.
+S: Constitutional Framework
+L: The Constitution of Uzbekistan was adopted in 1992 and received its new text through the referendum of 30 April 2023. Article 1 describes the state in five words: sovereign, democratic, legal, social and secular.[^lex-const]
+## Main principles
+- **Separation of powers:** legislative, executive and judicial authority belong to different bodies (Article 11).
+- **Supremacy of the Constitution:** it applies directly and has the highest legal force (Article 15).
+- **Political diversity:** no ideology may become the ideology of the state (Article 12).
+- **Limits on restrictions:** rights may be restricted only by law and only as far as necessary (Article 21).[^lex-const]
+## How the country is divided
+The state consists of the Republic of Karakalpakstan, twelve regions and the city of Tashkent; regions are divided into districts and cities. For names and centres see [administrative structure](k01-06).
+## Karakalpakstan
+Karakalpakstan has its own Constitution, parliament and government. Its Constitution must agree with that of Uzbekistan, and national laws are binding there too. Its borders cannot be changed without its consent.[^lex-const] The state languages there are Uzbek and Karakalpak.
+## What this means for a foreigner
+A constitution may look like a textbook, yet it touches business life as well: a decision that breaks the law can be challenged in court, and international treaties are read together with national law. The official legislation database publishes the text in Uzbek, Russian and English; in a dispute the Uzbek text prevails.
+@ru konstitutsionnyy-stroy
+T: Конституция Узбекистана: устройство и основные принципы
+H: Государственное устройство и конституционные основы
+D: Какое государство Узбекистан, какие принципы закрепляет Конституция, как разделены власти и каков статус Каракалпакстана.
+S: Конституционные основы
+L: Конституцию Узбекистана приняли в 1992 году, а новую редакцию одобрили на референдуме 30 апреля 2023 года. Первая статья описывает государство пятью словами: суверенное, демократическое, правовое, социальное и светское.[^lex-const]
+## Основные принципы
+- **Разделение властей:** законодательная, исполнительная и судебная власть принадлежат разным органам (статья 11).
+- **Верховенство Конституции:** она действует прямо и имеет высшую юридическую силу (статья 15).
+- **Политическое многообразие:** никакая идеология не может стать государственной (статья 12).
+- **Пределы ограничений:** права ограничивают только законом и только насколько это необходимо (статья 21).[^lex-const]
+## Из чего состоит страна
+В состав государства входят Республика Каракалпакстан, двенадцать областей и город Ташкент; области делятся на районы и города. Названия и центры — на странице [«Административное деление»](k01-06).
+## Каракалпакстан
+У Каракалпакстана есть своя Конституция, парламент и правительство. Его Конституция должна соответствовать Конституции Узбекистана, законы страны обязательны и там. Границы нельзя изменить без его согласия.[^lex-const] Государственные языки здесь — узбекский и каракалпакский.
+## Что это значит для иностранца
+Конституция похожа на учебник, но касается и дел: незаконное решение ведомства можно обжаловать в суде, а международные договоры читают вместе с внутренним правом. Официальная база публикует текст на узбекском, русском и английском; при споре главным считается узбекский текст.
+@uz davlat-tuzilishi-va-konstitutsiya
+T: O‘zbekiston Konstitutsiyasi: davlat tuzilishi va tamoyillar
+H: Davlat tuzilishi va konstitutsiyaviy asoslar
+D: O‘zbekiston qanday davlat, Konstitutsiya qaysi tamoyillarni belgilaydi, hokimiyat qanday bo‘linadi, Qoraqalpog‘iston maqomi qanday?
+S: Konstitutsiyaviy asoslar
+L: O‘zbekiston Konstitutsiyasi 1992-yilda qabul qilingan, yangi tahriri 2023-yil 30-aprel referendumida ma’qullangan. Birinchi modda davlatni besh so‘z bilan ta’riflaydi: suveren, demokratik, huquqiy, ijtimoiy va dunyoviy.[^lex-const]
+## Asosiy tamoyillar
+- **Hokimiyat bo‘linishi:** qonun chiqaruvchi, ijro va sud hokimiyati alohida organlarda (11-modda).
+- **Konstitutsiya ustunligi:** u to‘g‘ridan to‘g‘ri amal qiladi va oliy yuridik kuchga ega (15-modda).
+- **Siyosiy xilma-xillik:** hech qaysi mafkura davlat mafkurasi bo‘la olmaydi (12-modda).
+- **Cheklash chegarasi:** huquqlar faqat qonun bilan va zarur darajadagina cheklanadi (21-modda).[^lex-const]
+## Mamlakat bo‘linishi
+Davlat Qoraqalpog‘iston Respublikasi, o‘n ikki viloyat va Toshkent shahridan iborat; viloyatlar tuman va shaharlarga bo‘linadi. Nomlar va markazlar [ma’muriy tuzilish](k01-06) sahifasida.
+## Qoraqalpog‘iston
+Qoraqalpog‘istonning o‘z Konstitutsiyasi, parlamenti va hukumati bor. Uning Konstitutsiyasi O‘zbekiston Konstitutsiyasiga mos bo‘lishi shart, mamlakat qonunlari u yerda ham majburiy. Chegarasini uning roziligisiz o‘zgartirib bo‘lmaydi.[^lex-const] Bu yerda davlat tili o‘zbek va qoraqalpoq tillaridir.
+## Chet ellik uchun ma’nosi
+Konstitutsiya darslikka o‘xshab ko‘rinsa ham, ishga bevosita tegishli: idoraning noqonuniy qarori ustidan sudga borish mumkin, xalqaro shartnoma esa ichki qonun bilan birga o‘qiladi. Rasmiy baza matnni o‘zbek, rus va ingliz tillarida e’lon qiladi; nizoda o‘zbekcha matn asos bo‘ladi.
+#k11-02
+checked: 2026-12-25
+rel: k11-01, k11-03, k11-05
+@tr cumhurbaskanligi-ve-yurutme
+T: Özbekistan Cumhurbaşkanı ve Hükümeti: Yetkiler, Süre
+H: Cumhurbaşkanlığı ve Yürütme
+D: Özbekistan’da cumhurbaşkanı nasıl seçilir, görev süresi kaç yıl, hangi yetkileri var, başbakan ve Bakanlar Kurulu nasıl göreve gelir?
+S: Cumhurbaşkanlığı ve Yürütme
+L: Özbekistan’da siyasi ağırlık merkezi cumhurbaşkanlığıdır. Önemli reformların çoğu yasa ile değil, cumhurbaşkanı kararnamesiyle başlar; bu nedenle iş dünyası da kararnameleri yakından izler.
+## Seçim ve görev süresi
+| Konu | Kural |
+| Görev süresi | 7 yıl |
+| Üst üste en çok | 2 dönem |
+| En küçük aday yaşı | 35 |
+| İkamet şartı | Seçimden hemen önce en az 10 yıl |
+| Dil | Devlet dilini iyi bilmek |
+| Seçim biçimi | Genel, eşit ve doğrudan oy, gizli oylama |
+Şartlar Anayasa’nın 106. maddesindedir.[^lex-const]
+## Başlıca yetkiler
+Cumhurbaşkanı ülkeyi dışarıda temsil eder, anlaşma imzalar, bakanlık kurar ve kaldırır, Başbakan ile hükümet üyelerini atar. Yasaları imzalar ya da görüşüyle geri gönderir. Olağanüstü bir anlaşmazlıkta, Anayasa Mahkemesi ile görüş birliği içinde meclisi dağıtabilir.
+## Hükümet nasıl kurulur
+1. Cumhurbaşkanı partilerle görüşür ve Başbakan adayını sunar.
+2. Aday, Yasama Meclisi’ne hükümet programını anlatır.
+3. Vekillerin yarısından fazlası kabul ederse aday onaylanmış olur.
+Aday üç kez reddedilirse cumhurbaşkanı Başbakanı kendisi atayabilir ve meclisi dağıtma hakkı doğar. Meclis de üçte iki oyla Başbakana güvensizlik verebilir; bu durumda bütün hükümet çekilir.[^lex-const]
+## Belge türleri
+Kararname (farmon) geniş kapsamlı kuralları, karar (qaror) uygulamayı düzenler. Bakanlar Kurulu da bağlayıcı karar çıkarır. Bir haberde “yeni karar” gördüğünüzde belge türünü ve yürürlük tarihini mevzuat veri tabanından kontrol edin.
+@en presidency-and-executive
+T: President and Government of Uzbekistan: Powers and Term
+H: The Presidency and the Executive
+D: How the president of Uzbekistan is elected, the length of the term, the main powers, and how the prime minister and the Cabinet take office.
+S: Presidency and Executive
+L: The presidency is the centre of political weight in Uzbekistan. Most important reforms begin with a presidential decree rather than a law, which is why businesses follow the decrees closely.
+## Election and term
+| Subject | Rule |
+| Term of office | 7 years |
+| Consecutive terms, at most | 2 |
+| Minimum age of a candidate | 35 |
+| Residence | at least 10 years immediately before the election |
+| Language | full command of the state language |
+| Form of election | universal, equal and direct vote by secret ballot |
+The conditions are set in Article 106 of the Constitution.[^lex-const]
+## Main powers
+The president represents the country abroad, signs treaties, creates and abolishes ministries, and appoints the Prime Minister and members of the government. The president signs laws or returns them with objections. In an extreme deadlock the president may dissolve parliament in agreement with the Constitutional Court.
+## How a government is formed
+1. The president holds talks with the parties and proposes a candidate for Prime Minister.
+2. The candidate presents the government programme to the Legislative Chamber.
+3. The candidate is approved if more than half of all deputies vote in favour.
+After three rejections the president may appoint the Prime Minister directly and gains the right to dissolve the chamber. The chamber, in turn, can pass a vote of no confidence with a two-thirds majority, and the whole government then resigns.[^lex-const]
+## Types of document
+A decree (farmon) sets broad rules, while a resolution (qaror) deals with implementation. The Cabinet of Ministers also issues binding resolutions. When the news mentions a “new decision”, check the type of document and its effective date in the legislation database.
+@ru prezident-i-ispolnitelnaya-vlast
+T: Президент и правительство Узбекистана: полномочия и срок
+H: Президент и исполнительная власть
+D: Как избирают президента Узбекистана, на какой срок, какие у него полномочия и как вступают в должность премьер-министр и правительство.
+S: Президент и правительство
+L: Главный политический вес в Узбекистане принадлежит президенту. Важные реформы чаще начинаются не с закона, а с указа, поэтому бизнес внимательно следит за указами.
+## Выборы и срок
+| Вопрос | Правило |
+| Срок полномочий | 7 лет |
+| Подряд не больше | 2 сроков |
+| Минимальный возраст кандидата | 35 лет |
+| Проживание | не менее 10 лет непосредственно перед выборами |
+| Язык | свободное владение государственным языком |
+| Форма выборов | всеобщее, равное и прямое тайное голосование |
+Условия записаны в статье 106 Конституции.[^lex-const]
+## Основные полномочия
+Президент представляет страну за рубежом, подписывает договоры, создаёт и упраздняет министерства, назначает премьер-министра и членов правительства. Он подписывает законы или возвращает их с возражениями. При неразрешимом споре он может распустить палату по согласованию с Конституционным судом.
+## Как формируют правительство
+1. Президент советуется с партиями и предлагает кандидата в премьер-министры.
+2. Кандидат представляет программу правительства Законодательной палате.
+3. Его утверждают, если «за» больше половины всех депутатов.
+После трёх отказов президент назначает премьера сам и получает право распустить палату. Палата, в свою очередь, двумя третями голосов может выразить недоверие премьеру, и тогда уходит всё правительство.[^lex-const]
+## Виды документов
+Указ (фармон) задаёт общие правила, постановление (карор) — порядок исполнения. Обязательные постановления издаёт и Кабинет Министров. Увидев в новостях «новое решение», проверьте в базе законодательства вид документа и дату вступления в силу.
+@uz prezident-va-ijro-hokimiyati
+T: O‘zbekiston Prezidenti va hukumati: vakolat, muddat
+H: Prezident va ijro hokimiyati
+D: O‘zbekiston Prezidenti qanday saylanadi, muddati necha yil, qanday vakolatlari bor, Bosh vazir va Vazirlar Mahkamasi qanday ish boshlaydi?
+S: Prezident va hukumat
+L: O‘zbekistonda siyosiy og‘irlik markazi — prezidentlik. Muhim islohotlar ko‘pincha qonun bilan emas, prezident farmoni bilan boshlanadi, shuning uchun tadbirkorlar ham farmonlarni diqqat bilan kuzatadi.
+## Saylov va muddat
+| Masala | Qoida |
+| Vakolat muddati | 7 yil |
+| Ketma-ket ko‘pi bilan | 2 muddat |
+| Nomzodning eng kichik yoshi | 35 |
+| Yashash sharti | saylovdan bevosita oldin kamida 10 yil |
+| Til | davlat tilini yaxshi bilish |
+| Saylov shakli | umumiy, teng va to‘g‘ridan to‘g‘ri, yashirin ovoz |
+Shartlar Konstitutsiyaning 106-moddasida.[^lex-const]
+## Asosiy vakolatlar
+Prezident mamlakatni xorijda ifodalaydi, shartnoma imzolaydi, vazirlik tuzadi va tugatadi, Bosh vazir hamda hukumat a’zolarini tayinlaydi. Qonunni imzolaydi yoki e’tirozi bilan qaytaradi. Hal qilib bo‘lmas kelishmovchilikda Konstitutsiyaviy sud bilan kelishib palatani tarqatishi mumkin.
+## Hukumat qanday tuziladi
+1. Prezident partiyalar bilan maslahatlashib, Bosh vazir nomzodini taklif qiladi.
+2. Nomzod Qonunchilik palatasiga hukumat dasturini taqdim etadi.
+3. Deputatlarning yarmidan ko‘pi ovoz bersa, nomzod tasdiqlanadi.
+Nomzod uch marta rad etilsa, prezident Bosh vazirni o‘zi tayinlaydi va palatani tarqatish huquqini oladi. Palata ham uchdan ikki ovoz bilan Bosh vazirga ishonchsizlik bildira oladi, bunda butun hukumat iste’foga chiqadi.[^lex-const]
+## Hujjat turlari
+Farmon umumiy qoidalarni, qaror esa bajarish tartibini belgilaydi. Vazirlar Mahkamasi ham majburiy qaror chiqaradi. Yangilikda “yangi qaror” deyilsa, hujjat turi va kuchga kirish sanasini qonunchilik bazasidan tekshiring.
+#k11-03
+checked: 2026-12-25
+rel: k11-02, k11-04, k11-06
+@tr parlamento-ve-yasama-sureci
+T: Özbekistan Parlamentosu Oliy Meclis: Yasa Nasıl Çıkar
+H: Parlamento ve Yasama Süreci
+D: Oliy Meclis kaç üyeden oluşur, Yasama Meclisi ve Senato ne yapar, bir yasa hangi adımlardan geçer, vatandaş yasa önerebilir mi?
+S: Parlamento
+L: Özbekistan parlamentosunun adı **Oliy Meclis**, yani “Yüksek Meclis”tir. İki kanadı vardır: halkın doğrudan seçtiği Yasama Meclisi ve bölgeleri temsil eden Senato.
+## İki meclis
+| Özellik | Yasama Meclisi | Senato |
+| Üye sayısı | 150 vekil | 65 senatör |
+| Nasıl seçilir | Seçmen oyuyla | Her bölgeden 4 kişi, 9 üyeyi cumhurbaşkanı atar |
+| Süre | 5 yıl | 5 yıl |
+| Ana görevi | Yasa yapmak | Yasayı onaylamak, üst atamalar |
+Senatodaki 56 üye, Karakalpakistan ile on iki bölge ve Taşkent şehrindeki yerel vekillerin kendi aralarından seçilir.[^lex-const]
+## Bir yasanın yolu
+1. Yetkili kişi ya da kurum tasarıyı Yasama Meclisi’ne sunar.
+2. Meclis görüşür ve kabul eder; metin on gün içinde Senato’ya gider.
+3. Senato en çok 60 gün içinde onaylar ya da reddeder.
+4. Cumhurbaşkanı 60 gün içinde imzalar ve yayımlar.
+Senato reddederse Yasama Meclisi yasayı üçte iki çoğunlukla yeniden kabul edebilir. Yasa ancak resmî yayından sonra yürürlüğe girer.[^lex-const]
+## Kim yasa önerebilir
+Cumhurbaşkanı, vekiller, Bakanlar Kurulu ve Karakalpakistan parlamentosu tasarı sunar; yüksek mahkemeler ile başsavcı kendi alanlarında öneri verebilir. En az yüz bin seçmen de birlikte yasa önerisi getirebilir.[^lex-const]
+## Seçim takvimi
+Seçimler, sürenin dolduğu yıl ekim ayının üçüncü on gününün ilk pazarında yapılır. Oy yaşı 18’dir; yabancılar oy kullanamaz ve aday olamaz.[^lex-for]
+@en parliament-and-lawmaking
+T: The Parliament of Uzbekistan: How a Law Is Made
+H: Parliament and the Legislative Process
+D: How many members the Oliy Majlis has, what the Legislative Chamber and the Senate do, the steps of a law and whether citizens can propose one.
+S: Parliament
+L: The parliament of Uzbekistan is called the **Oliy Majlis**, the “Supreme Assembly”. It has two houses: the Legislative Chamber, elected directly by the people, and the Senate, which represents the regions.
+## Two houses
+| Feature | Legislative Chamber | Senate |
+| Members | 150 deputies | 65 senators |
+| How they are chosen | by voters | 4 from each region, 9 appointed by the president |
+| Term | 5 years | 5 years |
+| Main task | making laws | approving laws, senior appointments |
+The 56 elected senators are chosen by local deputies from among themselves in Karakalpakstan, the twelve regions and the city of Tashkent.[^lex-const]
+## The path of a law
+1. An authorised person or body submits a bill to the Legislative Chamber.
+2. The Chamber debates and adopts it; within ten days the text goes to the Senate.
+3. The Senate approves or rejects it within 60 days.
+4. The president signs and publishes it within 60 days.
+If the Senate rejects a law, the Chamber can adopt it again by a two-thirds majority. A law takes effect only after official publication.[^lex-const]
+## Who can propose a law
+The president, deputies, the Cabinet of Ministers and the parliament of Karakalpakstan submit bills; the highest courts and the Prosecutor General may do so within their own fields. A group of at least one hundred thousand voters can also put forward a legislative proposal.[^lex-const]
+## Election calendar
+Elections take place in the year the term ends, on the first Sunday of the last ten days of October. The voting age is 18; foreigners may neither vote nor stand as candidates.[^lex-for]
+@ru parlament-i-zakony
+T: Парламент Узбекистана: как принимают законы
+H: Парламент и законодательный процесс
+D: Сколько депутатов в Олий Мажлисе, чем заняты Законодательная палата и Сенат, какой путь проходит закон и могут ли граждане его предложить.
+S: Парламент
+L: Парламент Узбекистана называется **Олий Мажлис**, то есть «Верховное собрание». В нём две палаты: Законодательная, которую избирает народ, и Сенат, представляющий регионы.
+## Две палаты
+| Признак | Законодательная палата | Сенат |
+| Состав | 150 депутатов | 65 сенаторов |
+| Как формируется | избиратели | по 4 от региона, 9 назначает президент |
+| Срок | 5 лет | 5 лет |
+| Главная задача | принимать законы | одобрять законы, высшие назначения |
+56 сенаторов выбирают из своего числа местные депутаты Каракалпакстана, двенадцати областей и Ташкента.[^lex-const]
+## Путь закона
+1. Уполномоченное лицо или орган вносит проект в Законодательную палату.
+2. Палата обсуждает и принимает его; за десять дней текст передают в Сенат.
+3. Сенат одобряет или отклоняет закон в течение 60 дней.
+4. Президент подписывает и публикует его в течение 60 дней.
+Если Сенат отклонил закон, палата может принять его снова двумя третями голосов. Закон действует только после официального опубликования.[^lex-const]
+## Кто может предложить закон
+Проекты вносят президент, депутаты, Кабинет Министров и парламент Каракалпакстана, а высшие суды и генеральный прокурор — по своим вопросам. Законодательное предложение могут подать и граждане, если их не меньше ста тысяч избирателей.[^lex-const]
+## Календарь выборов
+Голосуют в год окончания срока, в первое воскресенье третьей декады октября. Право голоса — с 18 лет; иностранцы не голосуют и не избираются.[^lex-for]
+@uz parlament-va-qonunchilik
+T: O‘zbekiston parlamenti: qonun qanday qabul qilinadi
+H: Parlament va qonunchilik jarayoni
+D: Oliy Majlisda nechta deputat bor, Qonunchilik palatasi va Senat nima qiladi, qonun qaysi bosqichlardan o‘tadi, fuqaro taklif bera oladimi?
+S: Parlament
+L: O‘zbekiston parlamenti **Oliy Majlis** deb ataladi. U ikki palatadan iborat: xalq saylaydigan Qonunchilik palatasi va hududlarni ifodalaydigan Senat.
+## Ikki palata
+| Belgi | Qonunchilik palatasi | Senat |
+| A’zolar soni | 150 deputat | 65 senator |
+| Qanday tuziladi | saylovchilar ovozi bilan | har hududdan 4 kishi, 9 nafarini prezident tayinlaydi |
+| Muddat | 5 yil | 5 yil |
+| Asosiy vazifa | qonun qabul qilish | qonunni ma’qullash, yuqori lavozimlar |
+56 senatorni Qoraqalpog‘iston, o‘n ikki viloyat va Toshkentdagi mahalliy deputatlar o‘z orasidan saylaydi.[^lex-const]
+## Qonun yo‘li
+1. Vakolatli shaxs yoki organ loyihani Qonunchilik palatasiga kiritadi.
+2. Palata muhokama qilib qabul qiladi, matn o‘n kun ichida Senatga boradi.
+3. Senat uni 60 kun ichida ma’qullaydi yoki rad etadi.
+4. Prezident 60 kun ichida imzolaydi va e’lon qiladi.
+Senat rad etsa, palata qonunni uchdan ikki ovoz bilan qayta qabul qilishi mumkin. Qonun rasmiy e’lon qilingandan keyingina kuchga kiradi.[^lex-const]
+## Kim qonun taklif qiladi
+Loyihani prezident, deputatlar, Vazirlar Mahkamasi va Qoraqalpog‘iston parlamenti kiritadi, oliy sudlar va bosh prokuror o‘z sohasi bo‘yicha. Kamida yuz ming saylovchi ham birgalikda taklif bera oladi.[^lex-const]
+## Saylov taqvimi
+Saylov muddat tugaydigan yili oktabr uchinchi o‘n kunligining birinchi yakshanbasida o‘tadi. Ovoz berish yoshi 18; chet elliklar saylamaydi va saylanmaydi.[^lex-for]
+#k11-04
+checked: 2026-12-25
+rel: k11-01, k11-03, k11-08
+@tr yargi-sistemi-ve-hukuki-kurumlar
+T: Özbekistan Yargı Sistemi: Mahkemeler ve Hukuki Yollar
+H: Yargı Sistemi ve Hukuki Kurumlar
+D: Özbekistan’da hangi mahkeme hangi davaya bakar, Anayasa Mahkemesi ne yapar, yabancı kendi dilinde yargılanabilir mi, avukat ve noter kimdir?
+S: Yargı Sistemi
+L: Mahkemeye gitmek kimsenin planı değildir, ama ticari bir alacakta ya da idari bir kararda hangi kapıyı çalacağınızı bilmek zaman kazandırır. Özbekistan’da mahkemeler konuya göre ayrılır.
+## Hangi mahkeme neye bakar
+| Mahkeme | Konu |
+| Anayasa Mahkemesi | Yasa ve kararların Anayasa’ya uygunluğu |
+| Yüksek Mahkeme | Bütün alanlarda en üst merci |
+| Hukuk mahkemeleri | Aile, miras, konut, kişiler arası borç |
+| Ceza mahkemeleri | Suçlar |
+| Ekonomi mahkemeleri | Şirketler arası uyuşmazlık |
+| İdare mahkemeleri | Devlet kurumlarının kararları |
+| Askerî mahkemeler | Askerî davalar |
+Mahkemelerin yapısı “Mahkemeler Hakkında” yasada sayılır; son değişiklik Ağustos 2026’da yapıldı.[^lex-courts]
+## Anayasa Mahkemesi
+Ekim 2026’da mahkeme için yeni bir anayasal yasa yürürlüğe girdi. Vatandaşın şikâyeti üzerine açılan davada avukat katılabilir; koşullar varsa avukatı devlet karşılar.[^lex-cc] Yargıçlar Senato tarafından on yıllığına ve yalnız bir kez seçilir.[^lex-const]
+## Yargılama dili
+Duruşma Özbekçe, Karakalpakça ya da o yerde çoğunluğun konuştuğu dilde yapılır. Dili bilmeyen kişi tercüman aracılığıyla katılabilir ve kendi dilinde konuşabilir.[^lex-const] Bu hak yabancılar için de önemlidir.
+## Diğer hukuk kurumları
+- **Savcılık:** Yasaların uygulanmasını denetler.
+- **Avukatlık:** Bağımsızdır; görüşmenin gizliliği korunur.
+- **Noter:** Vekâletname, çeviri onayı ve taşınmaz işlemlerinde gerekir.
+Sözleşmeye uyuşmazlık maddesi koyarken mahkeme mi tahkim mi olacağını, dilini ve yerini açıkça yazın.
+@en courts-and-legal-institutions
+T: Courts in Uzbekistan: The Judicial System Explained
+H: The Judicial System and Legal Institutions
+D: Which court hears which case in Uzbekistan, what the Constitutional Court does, whether you may use your own language, and who lawyers and notaries are.
+S: Judicial System
+L: Nobody plans to go to court, but knowing which door to knock on saves time when a customer does not pay or an authority makes a wrong decision. In Uzbekistan courts are divided by subject.
+## Which court hears what
+| Court | Subject |
+| Constitutional Court | whether laws and decisions agree with the Constitution |
+| Supreme Court | highest instance in every field |
+| Civil courts | family, inheritance, housing, debts between people |
+| Criminal courts | crimes |
+| Economic courts | disputes between companies |
+| Administrative courts | decisions of public bodies |
+| Military courts | military cases |
+The list is set out in the Law “On Courts”, last amended in August 2026.[^lex-courts]
+## The Constitutional Court
+In October 2026 a new constitutional law on this court came into force. In a case opened by a citizen’s complaint a lawyer may take part, and under certain conditions the state pays for the lawyer.[^lex-cc] Its judges are elected by the Senate for ten years and only once.[^lex-const]
+## Language of proceedings
+Hearings are held in Uzbek, in Karakalpak or in the language of the local majority. A person who does not know that language may take part through an interpreter and speak in their own.[^lex-const] This right matters to foreigners as well.
+## Other legal institutions
+- **Prosecutor’s office:** supervises how laws are applied.
+- **Advocates:** independent, and their talks with clients are confidential.
+- **Notaries:** needed for powers of attorney, certified translations and property deals.
+When you write a dispute clause into a contract, state clearly whether it is a court or arbitration, in which language and where.
+@ru sudebnaya-sistema
+T: Суды Узбекистана: как устроена судебная система
+H: Судебная система и правовые институты
+D: Какой суд рассматривает какое дело в Узбекистане, что делает Конституционный суд, можно ли говорить на своём языке, зачем адвокат и нотариус.
+S: Судебная система
+L: Никто не собирается в суд заранее, но если покупатель не платит или ведомство ошиблось, полезно знать, в какую дверь стучать. В Узбекистане суды разделены по предмету спора.
+## Какой суд чем занимается
+| Суд | Предмет |
+| Конституционный суд | соответствие законов и решений Конституции |
+| Верховный суд | высшая инстанция во всех областях |
+| Суды по гражданским делам | семья, наследство, жильё, долги между людьми |
+| Суды по уголовным делам | преступления |
+| Экономические суды | споры между компаниями |
+| Административные суды | решения государственных органов |
+| Военные суды | военные дела |
+Перечень закреплён в законе «О судах», последний раз его меняли в августе 2026 года.[^lex-courts]
+## Конституционный суд
+В октябре 2026 года вступил в силу новый конституционный закон об этом суде. По жалобе гражданина в деле может участвовать адвокат, в определённых случаях — за счёт государства.[^lex-cc] Судей избирает Сенат на десять лет и только один раз.[^lex-const]
+## Язык процесса
+Заседания идут на узбекском, каракалпакском или языке большинства местных жителей. Кто этого языка не знает, участвует через переводчика и говорит на родном.[^lex-const] Это право важно и для иностранцев.
+## Другие институты
+- **Прокуратура:** следит за исполнением законов.
+- **Адвокатура:** независима, беседа с клиентом конфиденциальна.
+- **Нотариус:** нужен для доверенности, заверенного перевода и сделок с недвижимостью.
+Включая в договор пункт о спорах, прямо укажите, суд это или арбитраж, на каком языке и где.
+@uz sud-tizimi
+T: O‘zbekiston sud tizimi: qaysi sud nimani ko‘radi
+H: Sud tizimi va huquqiy institutlar
+D: O‘zbekistonda qaysi sud qaysi ishni ko‘radi, Konstitutsiyaviy sud nima qiladi, o‘z tilingizda gapirish mumkinmi, advokat va notarius nega kerak?
+S: Sud tizimi
+L: Hech kim sudga borishni rejalashtirmaydi, lekin xaridor to‘lamasa yoki idora xato qaror qilsa, qaysi eshikni taqillatishni bilish vaqtni tejaydi. O‘zbekistonda sudlar ish mavzusiga qarab ajratilgan.
+## Qaysi sud nimani ko‘radi
+| Sud | Mavzu |
+| Konstitutsiyaviy sud | qonun va qarorlarning Konstitutsiyaga mosligi |
+| Oliy sud | barcha sohada eng yuqori instansiya |
+| Fuqarolik ishlari sudlari | oila, meros, uy-joy, shaxslar qarzi |
+| Jinoyat ishlari sudlari | jinoyatlar |
+| Iqtisodiy sudlar | korxonalar o‘rtasidagi nizo |
+| Ma’muriy sudlar | davlat organlari qarorlari |
+| Harbiy sudlar | harbiy ishlar |
+Ro‘yxat “Sudlar to‘g‘risida”gi Qonunda berilgan, u oxirgi marta 2026-yil avgustda o‘zgartirilgan.[^lex-courts]
+## Konstitutsiyaviy sud
+2026-yil oktabrda bu sud haqidagi yangi konstitutsiyaviy qonun kuchga kirdi. Fuqaro shikoyati bo‘yicha ochilgan ishda advokat qatnashishi mumkin, ayrim hollarda uning haqini davlat to‘laydi.[^lex-cc] Sudyalarni Senat o‘n yilga va faqat bir marta saylaydi.[^lex-const]
+## Sud tili
+Majlis o‘zbek, qoraqalpoq tilida yoki shu joydagi ko‘pchilik tilida o‘tadi. Tilni bilmagan kishi tarjimon orqali qatnashadi va ona tilida so‘zlaydi.[^lex-const] Bu huquq chet elliklar uchun ham muhim.
+## Boshqa institutlar
+- **Prokuratura:** qonunlar ijrosini nazorat qiladi.
+- **Advokatura:** mustaqil, mijoz bilan suhbati maxfiy.
+- **Notarius:** ishonchnoma, tasdiqlangan tarjima va ko‘chmas mulk bitimi uchun kerak.
+Shartnomaga nizo bandini kiritganda, sud yoki arbitraj ekanini, tili va joyini aniq yozing.

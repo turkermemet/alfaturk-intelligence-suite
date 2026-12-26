@@ -1,0 +1,257 @@
+#k03-06
+checked: 2026-12-25
+rel: k03-04, k05-05, k06-06
+@tr el-sanatlari
+T: Özbek El Sanatları: Seramik, Bıçak, Ahşap ve Bakır İşleri
+H: Özbekistan’ın Geleneksel El Sanatları
+D: Riştan seramiği, Çust bıçağı, Buhara bakırı, minyatür ve kâğıt: Özbek el sanatlarının merkezleri, teknikleri ve alışverişte dikkat noktaları.
+S: El Sanatları
+L: Özbekistan’da her zanaatın bir şehri vardır. Mavi seramik için Riştan’a, bıçak için Çust’a, ahşap oyma için Hive’ye gidilir; ustalar çoğunlukla mesleği dedesinden öğrenmiştir.
+## Hangi zanaat nerede
+| Zanaat | Öne çıkan yer | Ayırt edici özellik |
+| Sırlı seramik | Riştan, Gijduvan | Riştan’da mavi-turkuaz, Gijduvan’da toprak tonları |
+| Bıçak | Çust, Şehrihan | Kemik ve boynuz saplar, kıvrık uçlar |
+| Ahşap oyma | Hive | Sütun, kapı ve katlanır rahle |
+| Bakır ve kakma | Buhara | Kalemle işlenmiş tepsi ve ibrikler |
+| İpek dokuma | Margilan | İkat atlas ve adras |
+| El yapımı kâğıt | Semerkant, Konigil | Dut kabuğundan parlak kâğıt |
+| Yurt ve keçe | Karakalpakistan | Sökülüp taşınabilen konut |
+## Seramik: en eski uygulamalı sanat
+UNESCO, 2023’te listeye aldığı Özbek seramiğini ülkenin en eski uygulamalı sanatlarından biri olarak tanımlar. Bilgi eskiden babadan oğula geçerdi; bugün ustaların kızları ve mahalle gençleri de yetişiyor.[^ich-01989] Riştan’ın ünlü sırrı **ışkor**, çöl bitkilerinin külünden hazırlanan doğal bir sırdır ve turkuaz rengin derinliğini verir.
+## Minyatür ve tezhip
+Kâğıt, deri ve papier-mâché üzerine yapılan minyatürde figürlerin boyu önemlerine göre değişir; perspektif gerçekçi değil, anlamsaldır.[^ich-01598] Altınla yapılan tezhip de ortak bir dosyayla UNESCO listesindedir.[^ich-01981] Semerkant ve Buhara’daki atölyelerde ustayı çalışırken izleyebilirsiniz.
+## Bozkırın zanaatı
+Karakalpak yurdu keçeyle kaplanan, sökülebilir ahşap bir iskelettir. İskeleti erkekler, süslemeleri ve dokumaları kadınlar yapar.[^ich-02284]
+## Satın alırken
+Atölyeden almak hem fiyat hem hikâye açısından iyi bir tercihtir. Eserin elde yapıldığını, malzemesini ve ustanın adını sorun. Son 50 yılda yapılmış el işlerinin çoğu için ihracat belgesi istenmez; daha eski parçalar izne bağlıdır.[^exp-cult] Yeni üründe de faturayı saklayın. Kural ayrıntıları değişebildiğinden değerli bir parçada Kültür Bakanlığı’ndan teyit alın.
+@en crafts
+T: Crafts of Uzbekistan: Ceramics, Knives, Wood and Copper
+H: Traditional Crafts of Uzbekistan
+D: Rishtan ceramics, Chust knives, Bukhara copper, miniature and paper: the centres and techniques of Uzbek crafts, with tips for buying.
+S: Crafts
+L: In Uzbekistan every craft has its town. People go to Rishtan for blue ceramics, to Chust for knives and to Khiva for carved wood, and most masters learned the trade from their grandfathers.
+## Which craft, where
+| Craft | Known centre | Distinctive feature |
+| Glazed ceramics | Rishtan, Gijduvan | Blue and turquoise in Rishtan, earth tones in Gijduvan |
+| Knives | Chust, Shahrixon | Bone and horn handles, curved tips |
+| Wood carving | Khiva | Columns, doors and folding book stands |
+| Copper and engraving | Bukhara | Chased trays and jugs |
+| Silk weaving | Margilan | Ikat atlas and adras |
+| Handmade paper | Konigil, Samarkand | Glossy paper from mulberry bark |
+| Yurts and felt | Karakalpakstan | Dwellings that can be taken apart and moved |
+## Ceramics: the oldest applied art
+UNESCO, which listed Uzbek ceramics in 2023, describes them as one of the country’s oldest forms of applied art. Knowledge used to pass from father to son; today daughters and young people from the neighbourhood are trained as well.[^ich-01989] The secret of Rishtan is **ishkor**, a natural glaze made from the ash of desert plants that gives turquoise its depth.
+## Miniature and illumination
+In miniatures on paper, leather and papier-mâché, figures are sized by their importance, so the perspective follows meaning rather than realism.[^ich-01598] Illumination with gold is also on the UNESCO list through a joint file.[^ich-01981] In Samarkand and Bukhara you can watch masters at work in their studios.
+## Crafts of the steppe
+The Karakalpak yurt is a collapsible wooden frame covered with felt. Men make the frame, while women make the decorations and woven parts.[^ich-02284]
+## When you buy
+Buying at the workshop is a good choice for both the price and the story. Ask whether the piece is handmade, what it is made of and who made it. Most handicrafts made within the last 50 years need no export certificate; older pieces require a permit.[^exp-cult] Keep the receipt even for new work. Details of the rules can change, so check with the Ministry of Culture before buying a valuable piece.
+@ru narodnye-remesla
+T: Ремёсла Узбекистана: керамика, ножи, резьба и медь
+H: Традиционные ремёсла Узбекистана
+D: Риштанская керамика, чустские ножи, бухарская медь, миниатюра и бумага: центры и техники узбекских ремёсел и советы покупателю.
+S: Ремёсла
+L: В Узбекистане у каждого ремесла свой город. За голубой керамикой едут в Риштан, за ножами — в Чуст, за резным деревом — в Хиву; мастера чаще всего переняли дело у дедов.
+## Какое ремесло и где
+| Ремесло | Известный центр | Отличительная черта |
+| Поливная керамика | Риштан, Гиждуван | В Риштане голубой и бирюза, в Гиждуване земляные тона |
+| Ножи | Чуст, Шахрихан | Рукояти из кости и рога, загнутые острия |
+| Резьба по дереву | Хива | Колонны, двери, складные подставки для книг |
+| Медь и чеканка | Бухара | Чеканные подносы и кувшины |
+| Шёлкоткачество | Маргилан | Икатные атлас и адрас |
+| Бумага ручной работы | Конигил, Самарканд | Лощёная бумага из коры тутовника |
+| Юрты и войлок | Каракалпакстан | Разборное переносное жилище |
+## Керамика — древнейшее из прикладных искусств
+ЮНЕСКО, включившая узбекскую керамику в список в 2023 году, называет её одним из древнейших видов прикладного искусства страны. Прежде знания переходили от отца к сыну, теперь учатся и дочери, и молодёжь махалли.[^ich-01989] Секрет Риштана — **ишкор**, природная глазурь из золы пустынных растений, придающая бирюзе глубину.
+## Миниатюра и золочение
+В миниатюре на бумаге, коже и папье-маше размер фигур зависит от их значимости: перспектива подчинена смыслу, а не реализму.[^ich-01598] Искусство орнамента с золотом тоже внесено в список ЮНЕСКО по совместной заявке.[^ich-01981] В мастерских Самарканда и Бухары можно увидеть работу мастера.
+## Ремёсла степи
+Каракалпакская юрта — разборный деревянный каркас, покрытый войлоком. Каркас делают мужчины, украшения и тканые части — женщины.[^ich-02284]
+## При покупке
+Покупать лучше в мастерской: и цена честнее, и история известна. Спросите, ручная ли это работа, из чего сделана вещь и кто мастер. Для большинства ремесленных изделий моложе 50 лет сертификат на вывоз не нужен, для более старых вещей требуется разрешение.[^exp-cult] Чек сохраняйте и для новых изделий. Правила меняются, поэтому перед покупкой ценной вещи уточните их в Министерстве культуры.
+@uz hunarmandchilik
+T: O‘zbek hunarmandchiligi: kulolchilik, pichoq, yog‘och, mis
+H: O‘zbekistonning an’anaviy hunarmandchiligi
+D: Rishton kulolchiligi, Chust pichog‘i, Buxoro misgarligi, miniatyura va qog‘oz: hunarlar markazi, usullari va xaridorga maslahatlar.
+S: Hunarmandchilik
+L: O‘zbekistonda har hunarning o‘z shahri bor. Moviy sopol uchun Rishtonga, pichoq uchun Chustga, yog‘och o‘ymakorligi uchun Xivaga borishadi; ustalarning ko‘pi kasbni bobosidan o‘rgangan.
+## Qaysi hunar qayerda
+| Hunar | Mashhur markazi | O‘ziga xos belgisi |
+| Sirli kulolchilik | Rishton, G‘ijduvon | Rishtonda moviy-feruza, G‘ijduvonda tuproq ranglari |
+| Pichoqchilik | Chust, Shahrixon | Suyak va shox dasta, qayrilma uch |
+| Yog‘och o‘ymakorligi | Xiva | Ustun, eshik va lavh |
+| Misgarlik va kandakorlik | Buxoro | Naqshinkor laganlar va ko‘zalar |
+| Ipak to‘qish | Marg‘ilon | Abr atlas va adras |
+| Qo‘lda qog‘oz tayyorlash | Konigil, Samarqand | Tut po‘stlog‘idan silliq qog‘oz |
+| O‘tov va kigiz | Qoraqalpog‘iston | Yig‘ib ko‘chiriladigan uy |
+## Kulolchilik — eng qadimiy amaliy san’at
+O‘zbek kulolchiligini 2023-yilda ro‘yxatga olgan YuNESKO uni mamlakatdagi eng qadimiy amaliy san’at turlaridan biri deb ta’riflaydi. Ilgari bilim otadan o‘g‘ilga o‘tgan, bugun qizlar va mahalla yoshlari ham o‘rganmoqda.[^ich-01989] Rishtonning siri — **ishqor**: cho‘l o‘simliklari kulidan tayyorlanadigan, feruza rangga teranlik beradigan tabiiy sir.
+## Miniatyura va naqqoshlik
+Qog‘oz, charm va papye-mashega ishlangan miniatyurada shakllar kattaligi ularning ahamiyatiga bog‘liq: perspektiva realistik emas, ma’noviy.[^ich-01598] Tilla bilan bezash san’ati ham qo‘shma hujjat asosida YuNESKO ro‘yxatida.[^ich-01981] Samarqand va Buxoro ustaxonalarida ustaning ishini kuzatish mumkin.
+## Dasht hunarlari
+Qoraqalpoq o‘tovi — kigiz bilan yopiladigan yig‘ma yog‘och karkas. Karkasni erkaklar, bezak va to‘qima qismlarini ayollar tayyorlaydi.[^ich-02284]
+## Xarid qilayotganda
+Ustaxonadan olish narx jihatidan ham, buyum tarixini bilish uchun ham ma’qul. Qo‘lda ishlanganmi, nimadan yasalgan, ustasi kim — so‘rang. So‘nggi 50 yilda yasalgan hunarmandchilik buyumlarining ko‘pi uchun olib chiqish guvohnomasi kerak emas, eskiroq buyumlarga ruxsat talab qilinadi.[^exp-cult] Yangi buyum chekini ham saqlang. Qoidalar o‘zgarishi mumkin, shuning uchun qimmatbaho buyum olishdan oldin Madaniyat vazirligidan aniqlang.
+#k03-07
+checked: 2026-12-25
+rel: k03-01, k06-07, k11-06
+@tr aile-hayati-ve-toplumsal-yapi
+T: Özbekistan’da Aile Hayatı, Mahalle ve Toplumsal Yapı
+H: Özbekistan’da Aile Hayatı ve Toplumsal Yapı
+D: Özbek ailesinde kim nasıl yaşar, mahalle ne iş yapar, büyüklere saygı neden önemlidir? Günlük hayatı rakamlar ve örneklerle tanıyın.
+S: Aile ve Toplum
+L: Özbekistan’da kişi kendini önce ailesiyle, sonra mahallesiyle tanıtır. Anayasa da aileyi toplumun temel birimi sayar ve evliliği tarafların özgür rızası ile eşitliğine dayandırır.[^lex-const]
+## Üç kuşak bir arada
+Kırsal kesimde ve eski şehir mahallelerinde üç kuşağın aynı avluda yaşaması yaygındır. Geleneksel ev, **hovli** denen iç avlunun çevresinde kurulur; yazın avludaki sedir, evin asıl oturma odasıdır. En küçük oğlun ana babasıyla kalması ve evi devralması eski bir âdettir. Büyük kentlerde ise çekirdek aileler apartmanlarda yaşar, hafta sonunu büyüklerin evinde geçirir.
+## Mahalle: komşuluktan fazlası
+**Mahalla** hem semt hem de bir topluluk kurumudur. Düğün ve cenazeleri düzenlemeye yardım eder, ihtiyaç sahibi aileleri belirler, küçük anlaşmazlıkları yatıştırır. Başkanına halk arasında **aksakal** denir. Ülkede yasal düzenlemesi olan bu yapının yerel yönetimle ilişkisi [yerel yönetim](k11-06) sayfasında anlatılır.
+Mahallenin gündelik bir aracı da **haşar**dır: komşuların ücret almadan bir evin yapımına, sokağın temizliğine ya da düğün hazırlığına katılması.
+## Yaş ve saygı
+- Bir ortama giren genç, önce yaşlılara selam verir.
+- Otobüste büyüklere yer verilir, sofrada ilk lokma onlarındır.
+- Soyadı yerine ad ve “aka” (ağabey), “opa” (abla) gibi hitaplar kullanılır.
+## Rakamlarla aile hayatı
+Aile hayatını bugün iki veri iyi özetler. Dünya Bankası’na göre 2025’te nüfusun %31,3’ü 0–14 yaşındaydı; yani çocuklar evin merkezindedir.[^wb-age] Resmî kayıtlarda nüfusun %50,9’u kentlerde, %49,1’i kırsal kesimde yaşar, bu yüzden avlulu ev ile apartman hayatı yan yana sürer.[^stat-demo] Alışkanlıklar bölgeye ve aileye göre değişir; tek bir “Özbek ailesi” kalıbı yoktur.
+## Ziyaretçi ve iş ortağı için anlamı
+Tanışmanın başında aile ve sağlık sormak nezakettir; hemen işe geçmek aceleci bulunabilir. Buna karşılık çok özel sorulara cevap vermek zorunda değilsiniz, gülümseyerek konuyu değiştirebilirsiniz. Toplumun öteki yüzleri için [sosyal yaşam](k06-07) sayfası yararlıdır.
+@en family-life-and-social-structure
+T: Family Life in Uzbekistan: Home, Mahalla and Society
+H: Family Life and Social Structure in Uzbekistan
+D: How do Uzbek families live, what does the mahalla do and why does respect for elders matter? Daily life explained with facts and figures.
+S: Family and Society
+L: In Uzbekistan people introduce themselves first through their family and then through their neighbourhood. The Constitution also calls the family the primary unit of society and bases marriage on free consent and equality.[^lex-const]
+## Three generations together
+In rural areas and old city quarters, three generations often share one courtyard. The traditional house is built around an inner yard, the **hovli**, and in summer the raised platform there is the real living room. By custom the youngest son stays with his parents and takes over the house. In large cities nuclear families live in apartments and spend weekends at the grandparents’ home.
+## The mahalla: more than a neighbourhood
+A **mahalla** is both a district and a community institution. It helps to organise weddings and funerals, identifies families in need and calms small disputes. Its head is popularly called the **oqsoqol**, “white beard”. The institution is regulated by law, and its relation to local government is explained under [local administration](k11-06).
+One everyday tool of the mahalla is **hashar**, when neighbours work without pay to build a house, clean a street or prepare a wedding.
+## Age and respect
+- A young person entering a room greets the elders first.
+- Seats are offered to older people on the bus, and they take the first bite at the table.
+- People use first names with “aka” (older brother) or “opa” (older sister) rather than surnames.
+## Family life in figures
+Two figures sum up family life today. According to the World Bank, 31.3% of the population was aged 0–14 in 2025, so children are at the centre of the home.[^wb-age] Official records place 50.9% of residents in urban areas and 49.1% in rural ones, which is why courtyard houses and apartment living exist side by side.[^stat-demo] Habits vary by region and by family; there is no single model of the Uzbek family.
+## What it means for visitors and partners
+Asking about family and health at the start of a conversation is polite, while going straight to business can seem hurried. You are not obliged to answer very personal questions; a smile and a change of subject will do. For other sides of society, see [social life](k06-07).
+@ru semeynaya-zhizn-i-obshchestvo
+T: Семья в Узбекистане: дом, махалля и устройство общества
+H: Семейная жизнь и общественный уклад Узбекистана
+D: Как живёт узбекская семья, чем занимается махалля и почему важно уважение к старшим? Повседневная жизнь в фактах и цифрах.
+S: Семья и общество
+L: В Узбекистане человек представляется сначала через семью, а затем через махаллю. Конституция тоже называет семью основной ячейкой общества, а брак основывает на добровольном согласии и равноправии.[^lex-const]
+## Три поколения вместе
+В сёлах и старых кварталах три поколения нередко живут в одном дворе. Традиционный дом построен вокруг внутреннего двора — **ховли**, и летом топчан во дворе служит настоящей гостиной. По обычаю с родителями остаётся младший сын, он же наследует дом. В больших городах семьи живут в квартирах, а выходные проводят у старших.
+## Махалля — больше чем соседство
+**Махалля** — это и квартал, и общественный институт. Она помогает устроить свадьбу и похороны, выявляет нуждающиеся семьи, гасит мелкие споры. Её главу в народе зовут **аксакалом**. Деятельность махалли регулирует закон, а её отношения с властью описаны на странице [«Местное управление»](k11-06).
+Повседневный инструмент махалли — **хашар**: соседи бесплатно помогают строить дом, убирать улицу или готовить свадьбу.
+## Возраст и уважение
+- Входя в комнату, младший первым здоровается со старшими.
+- В автобусе старшим уступают место, за столом они начинают первыми.
+- К людям обращаются по имени, добавляя «ака» (старший брат) или «опа» (старшая сестра).
+## Семья в цифрах
+Сегодняшнюю семейную жизнь хорошо описывают две цифры. По данным Всемирного банка, в 2025 году 31,3% населения были в возрасте 0–14 лет, поэтому дети — в центре домашней жизни.[^wb-age] По официальному учёту, 50,9% жителей живут в городах и 49,1% — в сельской местности, так что дом с двором и квартира существуют рядом.[^stat-demo] Привычки зависят от региона и семьи: единого образца узбекской семьи нет.
+## Что это значит для гостя и партнёра
+Спросить в начале разговора о семье и здоровье — вежливо, а сразу перейти к делу может показаться поспешным. На слишком личные вопросы отвечать не обязательно: достаточно улыбнуться и сменить тему. О других сторонах общества — на странице [«Социальная жизнь»](k06-07).
+@uz oila-hayoti-va-jamiyat
+T: O‘zbekistonda oila hayoti, mahalla va jamiyat tuzilishi
+H: O‘zbekistonda oila hayoti va ijtimoiy tuzilish
+D: O‘zbek oilasi qanday yashaydi, mahalla nima ish qiladi, kattalarga hurmat nega muhim? Kundalik turmush raqamlar va misollar bilan.
+S: Oila va jamiyat
+L: O‘zbekistonda kishi o‘zini avval oilasi, keyin mahallasi orqali tanishtiradi. Konstitutsiya ham oilani jamiyatning asosiy bo‘g‘ini deb ataydi, nikohni esa tomonlarning ixtiyoriy roziligi va teng huquqliligiga asoslaydi.[^lex-const]
+## Uch avlod bir uyda
+Qishloqlarda va eski shahar mahallalarida uch avlodning bir hovlida yashashi keng tarqalgan. An’anaviy uy ichki **hovli** atrofida quriladi, yozda hovlidagi so‘ri asosiy mehmonxona vazifasini o‘taydi. Odatga ko‘ra kenja o‘g‘il ota-onasi bilan qoladi va uyni meros oladi. Katta shaharlarda oilalar kvartirada yashab, dam olish kunlarini kattalar uyida o‘tkazadi.
+## Mahalla — qo‘shnichilikdan kattaroq
+**Mahalla** ham hudud, ham jamoat institutidir. U to‘y va janozani o‘tkazishda yordam beradi, ko‘makka muhtoj oilalarni aniqlaydi, mayda nizolarni bartaraf etadi. Raisini xalq **oqsoqol** deydi. Mahalla faoliyati qonun bilan tartibga solingan, hokimiyat bilan munosabati [mahalliy boshqaruv](k11-06) sahifasida yoritilgan.
+Mahallaning kundalik kuchi — **hashar**: qo‘shnilar uy qurish, ko‘chani tozalash yoki to‘yga tayyorgarlikda haq olmay yordamlashadi.
+## Yosh va hurmat
+- Davraga kirgan yosh avval kattalarga salom beradi.
+- Avtobusda kattalarga joy beriladi, dasturxonda birinchi luqma ularniki.
+- Familiya o‘rniga ismga “aka” yoki “opa” qo‘shib murojaat qilinadi.
+## Raqamlarda oila hayoti
+Bugungi oila hayotini ikki raqam yaxshi ko‘rsatadi. Jahon banki ma’lumotiga ko‘ra, 2025-yilda aholining 31,3 foizi 0–14 yoshda bo‘lgan, ya’ni bolalar xonadonning markazida turadi.[^wb-age] Rasmiy hisobga ko‘ra, aholining 50,9 foizi shaharda, 49,1 foizi qishloqda yashaydi, shuning uchun hovli-joy bilan kvartira hayoti yonma-yon davom etadi.[^stat-demo] Odatlar hudud va oilaga qarab farq qiladi, yagona “o‘zbek oilasi” qolipi yo‘q.
+## Mehmon va hamkor uchun ahamiyati
+Suhbat boshida oila va sog‘liqni so‘rash odobdan, darrov ishga o‘tish esa shoshqaloqlik bo‘lib ko‘rinishi mumkin. O‘ta shaxsiy savollarga javob berishga majbur emassiz: jilmayib, mavzuni o‘zgartirish kifoya. Jamiyatning boshqa jihatlari [ijtimoiy hayot](k06-07) sahifasida.
+#k03-08
+checked: 2026-12-25
+rel: k02-03, k02-06, k03-05
+@tr edebiyat-ve-kulturel-miras
+T: Özbek Edebiyatı: Nevai’den Modern Romana Bir Okuma Rehberi
+H: Özbekistan’da Edebiyat ve Kültürel Miras
+D: Özbek edebiyatı nereden başlar? Alpamış destanı, Ali Şir Nevai, Babür, Abdulla Kadiri ve bugünün yazarları için kısa ve kaynaklı bir rehber.
+S: Edebiyat ve Kültürel Miras
+L: Özbek edebiyatı iki kaynaktan beslenir: meydanlarda ezberden söylenen destanlar ve saraylarda gelişen divan şiiri. 20. yüzyılda buna roman ve tiyatro eklendi.
+## Sözlü edebiyat
+Destanlar yüzyıllarca bahşilerin belleğinde yaşadı. Yurt sevgisi, sadakat ve dostluk en sık işlenen konulardır; anlatım dombra ya da kobuzla yapılır.[^ich-01706] En bilinen destan **Alpamış**, benzer biçimleriyle Kazak, Karakalpak ve başka Türk topluluklarında da anlatılır.
+Nasreddin Hoca, Özbekistan’da **Afandi** adıyla tanınır. Fıkra anlatma geleneği aralarında Türkiye ve Özbekistan’ın bulunduğu yedi ülkenin ortak dosyasıyla UNESCO listesine girdi.[^ich-01705] Buhara’da, Lebi Havuz’un yanında eşeği üzerinde bir heykeli vardır.
+## Klasik dönem
+| Ad | Dönem | Niçin önemli |
+| Ali Şir Nevai | 1441–1501 | Çağatay Türkçesini klasik edebiyat düzeyine taşıdı; “Hamse” yazarı |
+| Zahirüddin Babür | 1483–1530 | Anıları “Babürname” ile düzyazının öncüsü |
+| Nadire | 1792–1842 | Hokand sarayında yazan kadın şair |
+Nevai’nin “Muhakemetü’l-Lugateyn” adlı eseri, Türkçenin Farsçayla boy ölçüşebilecek bir edebiyat dili olduğunu savunur. Dilin tarihî konumu için Encyclopaedia Iranica’nın Çağatay dili ve edebiyatı maddesi iyi bir başlangıçtır.[^iran-cag]
+## Modern edebiyatın doğuşu
+20. yüzyıl başında **ceditçiler** okul, gazete ve tiyatroyla yenilik aradı. Abdulla Kadiri’nin 1920’lerde yayımlanan “Ötgen Künler” (Geçmiş Günler) romanı ilk Özbek romanı sayılır.[^wiki-qod] Kadiri de şair Çolpan da 1938’de Stalin döneminin baskısında öldürüldü; eserleri uzun süre yasaklı kaldı.
+Sonraki kuşaktan şair Zülfiye, Erkin Vahidov ve Abdulla Aripov öne çıkar. Bağımsızlık marşının sözleri Aripov’a aittir.
+## Edebiyatın izinden gezmek
+Taşkent’te Nevai adını taşıyan Devlet Edebiyat Müzesi, el yazmaları ve minyatürlerle klasik dönemi anlatır. Metro istasyonlarından Alişir Nevai durağında Hamse sahneleri kabartmalarla işlenmiştir. Andican’da Babür Müzesi, Hokand’da Nadire’yle ilgili mekânlar bu yolculuğu tamamlar.
+@en literature-and-cultural-heritage
+T: Uzbek Literature: From Navoi to the Modern Novel
+H: Literature and Cultural Heritage in Uzbekistan
+D: Where to begin with Uzbek literature: the Alpamysh epic, Alisher Navoi, Babur, Abdulla Qodiriy and later writers in a short guide with sources.
+S: Literature and Heritage
+L: Uzbek literature draws on two springs: epics recited from memory in public squares and the divan poetry that grew at court. In the 20th century the novel and the stage joined them.
+## Oral literature
+For centuries the epics lived in the memory of the bakhshis. Love of homeland, loyalty and friendship are frequent themes, and the telling is accompanied by the dombra or kobuz.[^ich-01706] The best-known epic, **Alpamysh**, is also told in related versions by Kazakhs, Karakalpaks and other Turkic peoples.
+Nasreddin Hodja is known in Uzbekistan as **Afandi**. The tradition of telling his anecdotes entered the UNESCO list through a joint file of seven countries, Türkiye and Uzbekistan among them.[^ich-01705] In Bukhara his statue, riding a donkey, stands beside Lyabi-Hauz.
+## The classical period
+| Name | Lifetime | Why it matters |
+| Alisher Navoi | 1441–1501 | Raised Chagatai Turkic to a classical literary language; author of a “Khamsa” |
+| Zahiruddin Babur | 1483–1530 | Pioneer of prose with his memoirs, the “Baburnama” |
+| Nodira | 1792–1842 | Woman poet at the court of Kokand |
+In “Muhakamat al-Lughatayn” Navoi argues that Turkic is a literary language equal to Persian. For the historical standing of the language, the entry on Chagatai language and literature in the Encyclopaedia Iranica is a good start.[^iran-cag]
+## The birth of modern literature
+In the early 20th century the **Jadids** sought reform through schools, newspapers and theatre. Abdulla Qodiriy’s “O‘tkan kunlar” (Bygone Days), published in the 1920s, is regarded as the first Uzbek novel.[^wiki-qod] Both Qodiriy and the poet Cho‘lpon were killed in the Stalinist repression of 1938, and their works were banned for a long time.
+From later generations the poets Zulfiya, Erkin Vohidov and Abdulla Oripov stand out. Oripov wrote the words of the national anthem.
+## Travelling in the footsteps of writers
+The State Museum of Literature named after Navoi in Tashkent presents the classical period through manuscripts and miniatures. The Alisher Navoi metro station shows scenes from the Khamsa in relief. The Babur Museum in Andijan and places linked with Nodira in Kokand complete the journey.
+@ru literatura-i-kulturnoe-nasledie
+T: Узбекская литература: от Навои до современного романа
+H: Литература и культурное наследие Узбекистана
+D: С чего начать знакомство с узбекской литературой: эпос «Алпамыш», Алишер Навои, Бабур, Абдулла Кадыри и авторы XX века.
+S: Литература и наследие
+L: У узбекской литературы два истока: эпосы, которые читали наизусть на площадях, и поэзия диванов, выросшая при дворах. В XX веке к ним добавились роман и театр.
+## Устная словесность
+Веками эпосы жили в памяти бахши. Чаще всего в них говорится о любви к родине, верности и дружбе, а рассказ сопровождают домбра или кобуз.[^ich-01706] Самый известный эпос — **«Алпамыш»**; родственные версии есть у казахов, каракалпаков и других тюркских народов.
+Ходжу Насреддина в Узбекистане зовут **Афанди**. Традиция рассказывать о нём анекдоты вошла в список ЮНЕСКО по общей заявке семи стран, включая Турцию и Узбекистан.[^ich-01705] В Бухаре у Ляби-Хауза стоит его памятник верхом на осле.
+## Классическая эпоха
+| Имя | Годы жизни | Чем важен |
+| Алишер Навои | 1441–1501 | Поднял чагатайский до уровня классического языка; автор «Хамсы» |
+| Захириддин Бабур | 1483–1530 | Мемуары «Бабур-наме», один из истоков прозы |
+| Надира | 1792–1842 | Поэтесса при кокандском дворе |
+В сочинении «Мухакамат ал-лугатайн» Навои доказывает, что тюркский как литературный язык не уступает персидскому. Об историческом месте этого языка хорошо рассказывает статья о чагатайском языке и литературе в Encyclopaedia Iranica.[^iran-cag]
+## Рождение современной литературы
+В начале XX века **джадиды** искали обновления через школу, газету и театр. Роман Абдуллы Кадыри «Минувшие дни», изданный в 1920-х годах, считается первым узбекским романом.[^wiki-qod] И Кадыри, и поэт Чулпан погибли в сталинских репрессиях 1938 года, а их книги долго были под запретом.
+Из следующих поколений выделяются поэты Зульфия, Эркин Вахидов и Абдулла Арипов. Арипов написал слова государственного гимна.
+## Путешествие по следам писателей
+Государственный музей литературы имени Навои в Ташкенте показывает классическую эпоху через рукописи и миниатюры. На станции метро «Алишер Навои» рельефы изображают сцены «Хамсы». Дополнят поездку музей Бабура в Андижане и места Коканда, связанные с Надирой.
+@uz adabiyot-va-madaniy-meros
+T: O‘zbek adabiyoti: Navoiydan zamonaviy romangacha qo‘llanma
+H: O‘zbekistonda adabiyot va madaniy meros
+D: O‘zbek adabiyotini nimadan boshlash kerak? “Alpomish” dostoni, Alisher Navoiy, Bobur, Abdulla Qodiriy va XX asr ijodkorlari haqida.
+S: Adabiyot va madaniy meros
+L: O‘zbek adabiyoti ikki buloqdan suv ichadi: maydonlarda yoddan aytilgan dostonlar va saroylarda kamol topgan devon she’riyati. XX asrda ularga roman va teatr qo‘shildi.
+## Og‘zaki ijod
+Dostonlar asrlar davomida baxshilar xotirasida yashagan. Vatanga muhabbat, sadoqat va do‘stlik eng ko‘p uchraydigan mavzulardir; ijro do‘mbira yoki qo‘biz jo‘rligida bo‘ladi.[^ich-01706] Eng mashhuri — **“Alpomish”**; uning o‘xshash nusxalari qozoq, qoraqalpoq va boshqa turkiy xalqlarda ham bor.
+Xo‘ja Nasriddin O‘zbekistonda **Afandi** nomi bilan tanilgan. Uning latifalarini aytish an’anasi yetti davlat, jumladan Turkiya va O‘zbekistonning qo‘shma hujjati asosida YuNESKO ro‘yxatiga kirgan.[^ich-01705] Buxoroda, Labi Hovuz yonida uning eshakka mingan haykali turadi.
+## Mumtoz davr
+| Ism | Yashagan davri | Nimasi bilan muhim |
+| Alisher Navoiy | 1441–1501 | Chig‘atoy tilini mumtoz adabiyot darajasiga ko‘targan; “Xamsa” muallifi |
+| Zahiriddin Bobur | 1483–1530 | “Boburnoma” bilan nasrga yo‘l ochgan |
+| Nodira | 1792–1842 | Qo‘qon saroyida ijod qilgan shoira |
+“Muhokamat ul-lug‘atayn”da Navoiy turkiy til adabiyotda forsiydan qolishmasligini isbotlaydi. Bu tilning tarixiy o‘rni haqida Encyclopaedia Iranica’ning chig‘atoy tili va adabiyoti maqolasidan boshlash mumkin.[^iran-cag]
+## Zamonaviy adabiyotning tug‘ilishi
+XX asr boshida **jadidlar** maktab, gazeta va teatr orqali yangilanish izladi. Abdulla Qodiriyning 1920-yillarda bosilgan “O‘tkan kunlar” asari birinchi o‘zbek romani hisoblanadi.[^wiki-qod] Qodiriy ham, shoir Cho‘lpon ham 1938-yilgi stalincha qatag‘onda halok bo‘ldi, asarlari uzoq vaqt taqiqlandi.
+Keyingi avloddan Zulfiya, Erkin Vohidov va Abdulla Oripov ajralib turadi. Davlat madhiyasi so‘zlari Oripov qalamiga mansub.
+## Adiblar izidan sayohat
+Toshkentdagi Navoiy nomidagi Davlat adabiyot muzeyi mumtoz davrni qo‘lyozma va miniatyuralar orqali ko‘rsatadi. “Alisher Navoiy” metro bekatida “Xamsa” sahnalari bo‘rtma naqshlarda tasvirlangan. Andijondagi Bobur muzeyi va Qo‘qondagi Nodira bilan bog‘liq joylar sayohatni to‘ldiradi.

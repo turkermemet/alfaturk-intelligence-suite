@@ -1,0 +1,300 @@
+#k07
+checked: 2026-12-25
+@tr
+T: Özbekistan’da Eğitim: Okullar, Üniversiteler ve Denklik
+H: Özbekistan’da Eğitim ve Üniversiteler
+D: Özbekistan’da eğitim sistemi nasıl işler, kaç üniversite var, yabancı öğrenci nasıl başvurur, diploma Türkiye’de geçerli mi? Güncel verilerle.
+L: Özbekistan genç bir ülkedir ve okullar hızla büyüyor. Bu bölüm anaokulundan doktoraya sistemi, yabancı öğrencilerin yolunu ve Türkiye’deki diploma denkliğini açıklar.
+## Rakamlarla eğitim
+| Kademe | 2025/2026 verisi |
+| Okul öncesi kurumlardaki çocuk, 2025 sonu | {n:2533.3} bin[^stat-pre] |
+| Genel ortaöğretim okulu | 11.118[^stat-sch] |
+| Okul öğrencisi | {n:6870.5} bin[^stat-sch] |
+| Yükseköğretim kurumu | 215[^stat-he] |
+| Üniversite öğrencisi | {n:1535.0} bin[^stat-he] |
+## Konular
+- [Eğitim sistemi](k07-01): kademeler ve yaşlar
+- [Okul öncesi, ilk ve ortaöğretim](k07-02): kayıt, okul türleri
+- [Yükseköğretim sistemi](k07-03): lisans, yüksek lisans, doktora
+- [Üniversite türleri](k07-04): devlet, özel, yabancı kampüsler
+- [Uluslararası öğrenciler](k07-05): başvuru ve kayıt
+- [Türkiye ile denklik](k07-06): YÖK süreci
+- [Mesleki eğitim](k07-07): kolej ve teknikumlar
+- [Öğrenci yaşamı](k07-08): dil, yurt, günlük hayat
+## Büyümenin anlamı
+Üniversite öğrencisi sayısı dört yılda neredeyse iki katına çıktı. Kapasite arttı, ama kurumlar arasında kalite farkı da büyüdü. Bu yüzden okul seçerken ada değil, akreditasyona, öğretim diline ve mezunların durumuna bakmak gerekir. Yabancılar için iki belge erken hazırlanmalıdır: apostilli diploma ve yeminli çeviri. Çocuklu aileler ise önce okulu, sonra evi seçerse günlük yolu kısaltır. Aşağıdaki sayfalarda her kademenin kuralı, güncel sayıları ve sorulacak sorular ayrı ayrı yer alır; yasal bilgi Eğitim Yasası’na dayanır.[^lex-edu] Ekim 2026’da okul ve üniversite bakanlıkları Eğitim ve Bilim Bakanlığı adıyla birleştirildi; eski kurum adlarıyla karşılaşabilirsiniz.[^lex-minedu]
+@en
+T: Education in Uzbekistan: Schools, Universities, Recognition
+H: Education and Universities in Uzbekistan
+D: How education works in Uzbekistan, how many universities there are, how foreign students apply and whether the degree is recognised in Türkiye.
+L: Uzbekistan is a young country and its schools are growing fast. This section explains the system from kindergarten to doctorate, the path for foreign students and diploma recognition in Türkiye.
+## Education in figures
+| Level | Data for 2025/2026 |
+| Children in preschools, end of 2025 | {n:2533.3} thousand[^stat-pre] |
+| General secondary schools | 11,118[^stat-sch] |
+| School pupils | {n:6870.5} thousand[^stat-sch] |
+| Higher education institutions | 215[^stat-he] |
+| University students | {n:1535.0} thousand[^stat-he] |
+## Topics
+- [Education system](k07-01): stages and ages
+- [Preschool, primary and secondary](k07-02): enrolment and types of school
+- [Higher education system](k07-03): bachelor’s, master’s, doctorate
+- [Types of university](k07-04): state, private, foreign campuses
+- [International students](k07-05): application and registration
+- [Recognition in Türkiye](k07-06): the YÖK procedure
+- [Vocational education](k07-07): colleges and technicums
+- [Student life](k07-08): language, housing, daily life
+## What the growth means
+The number of university students almost doubled in four years. Capacity has grown, and so has the difference in quality between institutions. When choosing one, look at accreditation, the language of teaching and what graduates do rather than at the name alone. Foreigners should prepare two papers early: a diploma with an apostille and a certified translation. The legal information here rests on the Law “On Education”.[^lex-edu] In October 2026 the ministries for schools and universities were merged into the Ministry of Education and Science, so you may still meet the old names.[^lex-minedu]
+@ru
+T: Образование в Узбекистане: школы, вузы, признание дипломов
+H: Образование и университеты Узбекистана
+D: Как устроена система образования в Узбекистане, сколько в стране вузов, как поступают иностранцы и признаётся ли диплом в Турции.
+L: Узбекистан — молодая страна, и её школы быстро растут. Раздел объясняет систему от детского сада до докторантуры, путь иностранных студентов и признание дипломов в Турции.
+## Образование в цифрах
+| Ступень | Данные 2025/2026 |
+| Дети в дошкольных организациях, конец 2025 г. | {n:2533.3} тыс.[^stat-pre] |
+| Общеобразовательные школы | 11 118[^stat-sch] |
+| Школьники | {n:6870.5} тыс.[^stat-sch] |
+| Вузы | 215[^stat-he] |
+| Студенты | {n:1535.0} тыс.[^stat-he] |
+## Темы
+- [Система образования](k07-01): ступени и возраст
+- [Детский сад и школа](k07-02): приём и виды школ
+- [Высшее образование](k07-03): бакалавриат, магистратура, докторантура
+- [Виды вузов](k07-04): государственные, частные, зарубежные филиалы
+- [Иностранным студентам](k07-05): поступление и регистрация
+- [Признание дипломов в Турции](k07-06): процедура YÖK
+- [Профессиональное образование](k07-07): колледжи и техникумы
+- [Студенческая жизнь](k07-08): язык, жильё, быт
+## Что означает рост
+Число студентов за четыре года выросло почти вдвое. Мест стало больше, но увеличилась и разница в качестве. Выбирая вуз, смотрите не на название, а на аккредитацию, язык обучения и судьбу выпускников. Иностранцам стоит заранее подготовить два документа: диплом с апостилем и заверенный перевод. Семьям с детьми удобнее сначала выбрать школу, а потом жильё: так дорога короче. На следующих страницах отдельно описаны правила каждой ступени, свежие цифры и вопросы, которые нужно задать. Правовые сведения взяты из закона «Об образовании».[^lex-edu] В октябре 2026 года министерства школ и вузов объединили в Министерство образования и науки; старые названия ещё встречаются.[^lex-minedu]
+@uz
+T: O‘zbekistonda ta’lim: maktab, universitet, diplom tan olinishi
+H: O‘zbekistonda ta’lim va universitetlar
+D: O‘zbekistonda ta’lim tizimi qanday ishlaydi, nechta universitet bor, chet ellik talaba qanday kiradi, diplom Turkiyada tan olinadimi?
+L: O‘zbekiston yosh mamlakat, maktablari tez ko‘paymoqda. Bu bo‘lim bog‘chadan doktoranturagacha bo‘lgan tizimni, chet ellik talabalar yo‘lini va Turkiyada diplom tan olinishini tushuntiradi.
+## Raqamlarda ta’lim
+| Bosqich | 2025/2026 ma’lumoti |
+| Bog‘chadagi bolalar, 2025-yil oxiri | {n:2533.3} ming[^stat-pre] |
+| Umumta’lim maktablari | 11 118[^stat-sch] |
+| Maktab o‘quvchilari | {n:6870.5} ming[^stat-sch] |
+| Oliy ta’lim tashkilotlari | 215[^stat-he] |
+| Talabalar | {n:1535.0} ming[^stat-he] |
+## Mavzular
+- [Ta’lim tizimi](k07-01): bosqichlar va yosh
+- [Bog‘cha va maktab](k07-02): qabul va maktab turlari
+- [Oliy ta’lim tizimi](k07-03): bakalavr, magistr, doktorantura
+- [Universitet turlari](k07-04): davlat, xususiy, xorijiy filiallar
+- [Xalqaro talabalar](k07-05): hujjat topshirish va ro‘yxat
+- [Turkiyada diplom tan olinishi](k07-06): murojaat tartibi va shartlar
+- [Kasbiy ta’lim](k07-07): kollej va texnikumlar
+- [Talabalar hayoti](k07-08): til, yotoqxona, kundalik turmush
+## O‘sish nimani anglatadi
+Talabalar soni to‘rt yilda qariyb ikki baravar ko‘paydi. O‘rinlar oshdi, shu bilan birga ta’lim muassasalari orasidagi sifat farqi ham kattalashdi. Universitet tanlashda nomiga emas, akkreditatsiyasi, o‘qitish tili va bitiruvchilarining taqdiriga qarang. Chet elliklar ikki hujjatni oldindan tayyorlagani ma’qul: apostilli diplom va tasdiqlangan tarjima. Bolali oilalar avval maktabni, keyin uyni tanlasa, kundalik yo‘l qisqaradi. Keyingi sahifalarda har bir bosqich qoidasi, yangi raqamlar va beriladigan savollar alohida yozilgan. Huquqiy ma’lumot “Ta’lim to‘g‘risida”gi Qonunga asoslanadi.[^lex-edu] 2026-yil oktabrda maktab va oliy ta’lim vazirliklari Ta’lim va fan vazirligiga birlashtirildi, eski nomlar hali uchraydi.[^lex-minedu]
+#k07-01
+checked: 2026-12-25
+rel: k07-02, k07-03, k07-07
+@tr egitim-sistemi
+T: Özbekistan Eğitim Sistemi: Kademeler, Yaşlar ve Diplomalar
+H: Özbekistan’da Eğitim Sistemi
+D: Özbekistan’da zorunlu eğitim kaç yıl, okula kaç yaşında başlanır, lise ve kolej nasıl ayrılır? Eğitim Yasası’na göre kademeler tablosu.
+S: Eğitim Sistemi
+L: Özbekistan’da eğitim laik, kesintisiz ve on bir yıl zorunludur. Çocuk yedi yaşında okula başlar, dokuzuncu sınıftan sonra ise yolu akademik ya da mesleki eğitime ayrılabilir.
+## Yasal çerçeve
+2020’de kabul edilen ZRU-637 sayılı Eğitim Yasası sistemin temelidir. Yasa eğitimde ayrımcılığı yasaklar, laikliği ve herkese erişimi ilke olarak sayar. Genel ortaöğretim, ortaöğretim düzeyindeki akademik lise ve başlangıç mesleki eğitimi ücretsizdir.[^lex-edu]
+## Kademeler
+| Kademe | Süre veya sınıf | Notlar |
+| Okul öncesi | 6–7 yaş arası bir yıl zorunlu hazırlık | Öncesi isteğe bağlı |
+| İlköğretim | 1–4. sınıf | Yedi yaşında başlar |
+| Temel ortaöğretim | 5–9. sınıf | Dokuz yıl sonunda yol ayrımı |
+| Ortaöğretim | 10–11. sınıf | On bir yıllık zorunlu eğitim tamamlanır |
+| Akademik lise | 2 yıl | 9. sınıftan sonra |
+| Başlangıç mesleki eğitimi | 2 yıl | 9. sınıftan sonra, ücretsiz |
+| Lisans | en az 3 yıl | |
+| Yüksek lisans | en az 1 yıl | |
+Süreler Eğitim Yasası’ndaki alt sınırlardır.[^lex-edu] Programların çoğu bunun üzerindedir; örneğin tıp eğitimi daha uzundur.
+## Dokuzuncu sınıf neden önemli
+Dokuz yıllık temel eğitimi bitiren öğrenci üç yol arasından seçer: aynı okulda 10. ve 11. sınıfa devam etmek, akademik liseye geçmek ya da başlangıç mesleki eğitimini seçmek. Üçü de üniversiteye başvuru hakkı verir. Yasa sınıf mevcudunun otuz beşi aşmamasını öngörür.[^lex-edu]
+## Harcama ve öncelikler
+Kamu eğitim harcaması 2025’te gayrisafi yurt içi hasılanın %{n:4.3}’üydü.[^wb-edu] Son yıllarda yeni okul binaları, yabancı dil öğretimi ve bilişim dersleri öne çıktı. Üstün yetenekli çocuklar için Cumhurbaşkanlığı okulları ve sanat okulları gibi uzmanlaşmış kurumlar vardır.
+## Yabancı aileler için
+Yabancı çocuklar yasalara ve uluslararası anlaşmalara göre okula kabul edilir. Yurt dışından gelen karne ve diplomaların tanınması için yetkili kuruma başvurulur; belgeleri apostilli ve çevrilmiş olarak hazırlayın.
+@en education-system
+T: Education System of Uzbekistan: Stages, Ages and Diplomas
+H: The Education System of Uzbekistan
+D: How many years of school are compulsory in Uzbekistan, at what age children start and how the path divides after grade nine: stages by law.
+S: Education System
+L: Education in Uzbekistan is secular, continuous and compulsory for eleven years. Children start school at seven, and after grade nine their path can turn towards academic or vocational education.
+## Legal framework
+The Law “On Education” (ZRU-637), adopted in 2020, is the basis of the system. It prohibits discrimination in education and names secularity and universal access among its principles. General secondary education, academic lyceums and initial vocational education are free.[^lex-edu]
+## Stages
+| Stage | Length or grades | Notes |
+| Preschool | one compulsory year between 6 and 7 | earlier years optional |
+| Primary | grades 1–4 | starts at seven |
+| Basic secondary | grades 5–9 | the path divides after grade nine |
+| Secondary | grades 10–11 | completes eleven compulsory years |
+| Academic lyceum | 2 years | after grade 9 |
+| Initial vocational education | 2 years | after grade 9, free |
+| Bachelor’s degree | at least 3 years | |
+| Master’s degree | at least 1 year | |
+These are the minimum lengths set by the law.[^lex-edu] Many programmes take longer; medicine is one example.
+## Why grade nine matters
+After nine years of basic education a pupil chooses between three routes: staying at school for grades 10 and 11, moving to an academic lyceum or choosing initial vocational education. All three give the right to apply to university. The law says that a class should not have more than thirty-five pupils.[^lex-edu]
+## Spending and priorities
+Public spending on education was {n:4.3}% of GDP in 2025.[^wb-edu] New school buildings, foreign languages and computing have been priorities in recent years. Gifted children have specialised institutions such as Presidential schools and creative schools.
+## For foreign families
+Foreign children are admitted under national law and international agreements. School reports and diplomas from abroad go through a recognition procedure at the authorised body, so prepare them with an apostille and a translation. If your child arrives in the middle of the year, bring the current timetable and textbooks too; they help the school decide on the right grade.
+@ru sistema-obrazovaniya
+T: Система образования в Узбекистане: ступени, возраст, дипломы
+H: Как устроена система образования в Узбекистане
+D: Сколько лет обязательного обучения в Узбекистане, со скольких лет идут в школу и что выбирают после девятого класса: ступени по закону.
+S: Система образования
+L: Образование в Узбекистане светское, непрерывное и обязательное в течение одиннадцати лет. Дети идут в школу в семь лет, а после девятого класса выбирают академический или профессиональный путь.
+## Правовая основа
+Основа системы — закон «Об образовании» (ЗРУ-637), принятый в 2020 году. Он запрещает дискриминацию и называет среди принципов светский характер и доступность. Общее среднее образование, академические лицеи и начальное профессиональное обучение бесплатны.[^lex-edu]
+## Ступени
+| Ступень | Срок или классы | Примечание |
+| Дошкольная | обязательный год с 6 до 7 лет | раньше — по желанию |
+| Начальная | 1–4 классы | с семи лет |
+| Базовая средняя | 5–9 классы | после девятого — выбор пути |
+| Средняя | 10–11 классы | завершает одиннадцать лет |
+| Академический лицей | 2 года | после 9 класса |
+| Начальное профессиональное образование | 2 года | после 9 класса, бесплатно |
+| Бакалавриат | не менее 3 лет | |
+| Магистратура | не менее 1 года | |
+Это минимальные сроки по закону.[^lex-edu] Многие программы длиннее, например медицинские.
+## Почему важен девятый класс
+После девяти лет базовой школы ученик выбирает один из трёх путей: остаться в школе на 10–11 классы, перейти в академический лицей или выбрать начальное профессиональное образование. Все три дают право поступать в вуз. По закону в классе должно быть не более тридцати пяти учеников.[^lex-edu]
+## Расходы и приоритеты
+Государственные расходы на образование в 2025 году составили {n:4.3}% ВВП.[^wb-edu] В последние годы главное внимание уделяют новым школам, иностранным языкам и информатике. Для одарённых детей работают президентские, творческие и другие специализированные школы.
+## Семьям из-за рубежа
+Детей иностранцев принимают по законодательству и международным договорам. Зарубежные табели и дипломы проходят признание в уполномоченном органе, поэтому заранее подготовьте апостиль и перевод.
+@uz talim-tizimi
+T: O‘zbekiston ta’lim tizimi: bosqichlar, yosh va diplomlar
+H: O‘zbekistonning ta’lim tizimi
+D: O‘zbekistonda majburiy ta’lim necha yil, bola maktabga necha yoshda boradi, to‘qqizinchi sinfdan keyin qanday yo‘llar bor? Qonun bo‘yicha.
+S: Ta’lim tizimi
+L: O‘zbekistonda ta’lim dunyoviy, uzluksiz va o‘n bir yil majburiy. Bola yetti yoshda maktabga boradi, to‘qqizinchi sinfdan keyin esa yo‘li akademik yoki kasbiy ta’limga ajralishi mumkin.
+## Huquqiy asos
+2020-yilda qabul qilingan O‘RQ-637-son “Ta’lim to‘g‘risida”gi Qonun tizimning asosidir. Qonun ta’limda kamsitishni taqiqlaydi, dunyoviylik va hamma uchun ochiqlikni tamoyil sifatida belgilaydi. Umumiy o‘rta ta’lim, akademik litsey va boshlang‘ich kasbiy ta’lim bepul.[^lex-edu]
+## Bosqichlar
+| Bosqich | Muddat yoki sinflar | Izoh |
+| Maktabgacha | 6–7 yosh orasida bir yil majburiy tayyorlov | undan oldin ixtiyoriy |
+| Boshlang‘ich | 1–4-sinflar | yetti yoshdan |
+| Tayanch o‘rta | 5–9-sinflar | to‘qqizinchidan keyin yo‘l tanlanadi |
+| O‘rta | 10–11-sinflar | o‘n bir yillik ta’lim yakunlanadi |
+| Akademik litsey | 2 yil | 9-sinfdan keyin |
+| Boshlang‘ich kasbiy ta’lim | 2 yil | 9-sinfdan keyin, bepul |
+| Bakalavriat | kamida 3 yil | |
+| Magistratura | kamida 1 yil | |
+Bular qonundagi eng kam muddatlar.[^lex-edu] Ko‘p dasturlar uzoqroq davom etadi, masalan, tibbiyot.
+## To‘qqizinchi sinf nega muhim
+To‘qqiz yillik tayanch ta’limdan so‘ng o‘quvchi uch yo‘ldan birini tanlaydi: maktabda 10–11-sinfni davom ettirish, akademik litseyga o‘tish yoki boshlang‘ich kasbiy ta’limni tanlash. Uchalasi ham universitetga hujjat topshirish huquqini beradi. Qonunga ko‘ra, sinfda o‘ttiz beshdan ortiq o‘quvchi bo‘lmasligi kerak.[^lex-edu]
+## Xarajat va ustuvor yo‘nalishlar
+2025-yilda davlatning ta’limga xarajati YaIMning {n:4.3} foizini tashkil etdi.[^wb-edu] So‘nggi yillarda yangi maktablar, chet tillari va informatikaga e’tibor kuchaydi. Iqtidorli bolalar uchun Prezident maktablari, ijod maktablari va boshqa ixtisoslashgan muassasalar bor.
+## Chet ellik oilalar uchun
+Chet ellik bolalar qonunchilik va xalqaro shartnomalar asosida maktabga qabul qilinadi. Xorijda olingan tabel va diplomlar vakolatli organda tan olish tartibidan o‘tadi, ularni apostil va tarjima bilan tayyorlang.
+#k07-02
+checked: 2026-12-25
+rel: k07-01, k06-08, k07-08
+@tr okul-oncesi-ilk-ve-ortaogretim
+T: Özbekistan’da Anaokulu, İlkokul ve Lise: Kayıt Rehberi
+H: Okul Öncesi, İlk ve Ortaöğretim
+D: Özbekistan’da kaç okul var, özel okullar hangi şehirlerde, hangi dilde eğitim verilir? Anaokulu ve okul seçecek aileler için güncel veriler.
+S: Okul Öncesi ve Okullar
+L: Bir aile Özbekistan’a taşındığında ilk soru genellikle okuldur. Ülkede okul bulmak kolay, doğru dilde ve doğru programda okul bulmak ise biraz araştırma ister.
+## Anaokulu: hızla yayılan bir hizmet
+2025 sonunda 39.283 okul öncesi kurum vardı; bunların 29.196’sı evde açılan aile tipi özel anaokullarıdır. 3–6 yaş çocukların %{n:74.0}’ü bir kuruma gidiyordu.[^stat-pre] Taşkent’te bu oranın dağılımı farklıdır: aile tipi kurum az, büyük bahçeli anaokulu çoktur. Yemek, uyku ve dil düzenini görmek için kuruma gündüz habersiz uğramak iyi bir yöntemdir.
+## Okulların büyüklüğü
+| Gösterge | Değer |
+| Okul sayısı | 11.118 |
+| Özel okul sayısı | 551 |
+| Öğrenci | {n:6870.5} bin |
+| Taşkent’teki özel okul | 145 |
+| Fergana’daki özel okul | 121 |
+Veriler 2025/2026 öğretim yılı başına aittir. Özel okulların sayısı bir yılda %{n:21.1} arttı.[^stat-sch]
+## Öğretim dili
+Özbekçe esas dildir. Rusça sınıflar özellikle Taşkent’te yaygındır; bölgesine göre Karakalpakça, Tacikçe, Kazakça, Kırgızca ve Türkmence eğitim de verilir. Uluslararası okullar İngilizce programla çalışır ve ücretlidir. Dil yasası öğretim dilini seçme hakkını tanır.[^lex-lang]
+## Kayıt için hazırlık
+- Kimlik ve doğum belgesi, apostil ve çeviri
+- Önceki okuldan karne ve nakil belgesi
+- Sağlık ve aşı kayıtları
+- İkamet kaydı: devlet okulu, oturulan bölgeye göre öğrenci alır
+## Okul seçerken sorulacaklar
+Sınıf mevcudu kaç? Not sistemi nedir; yerel sistem beşli ölçeği kullanır. Diploma hangi ülkede tanınıyor? Özel okulun lisansı var mı? Yabancı bir çocuk için dil desteği sunuluyor mu? Yanıtları yazılı istemek, bir yıl sonra okul değiştirmekten daha kolaydır. Çocuğunuz varsa önce okulu, sonra evi seçin: sabah trafiğinde kısa bir yol, büyük bir daireden daha değerli olabilir. Deneme günü isteyip çocuğun sınıfta kendini nasıl hissettiğine bakın.
+@en preschool-primary-and-secondary
+T: Schools in Uzbekistan: Kindergarten, Primary, Secondary
+H: Preschool, Primary and Secondary Education
+D: How many schools does Uzbekistan have, where are private schools and in which languages do they teach? Current data for families choosing a school.
+S: Preschool and Schools
+L: When a family moves to Uzbekistan, the first question is usually school. Finding one is easy; finding the right language and the right programme takes a little research.
+## Kindergarten: a fast-growing service
+At the end of 2025 there were 39,283 preschools, of which 29,196 were family-type private kindergartens run at home. Some {n:74.0}% of children aged 3–6 attended one.[^stat-pre] Tashkent differs: it has few family kindergartens and many larger ones with a garden. Dropping in during the day is a good way to see meals, rest and language for yourself.
+## The scale of schools
+| Indicator | Value |
+| Schools | 11,118 |
+| Private schools | 551 |
+| Pupils | {n:6870.5} thousand |
+| Private schools in Tashkent | 145 |
+| Private schools in Fergana region | 121 |
+The data refer to the start of the 2025/2026 school year. The number of private schools rose by {n:21.1}% in one year.[^stat-sch]
+## Language of teaching
+Uzbek is the main language. Russian classes are common, especially in Tashkent, and depending on the area schools also teach in Karakalpak, Tajik, Kazakh, Kyrgyz and Turkmen. International schools follow English programmes and charge fees. The language law gives the right to choose the language of education.[^lex-lang]
+## Preparing to enrol
+- identity document and birth certificate with apostille and translation
+- reports and transfer papers from the previous school
+- medical and vaccination records
+- residence registration, because state schools admit pupils by area
+## Questions to ask
+How many children are in a class? What grading is used, since the local system has a five-point scale? In which countries is the diploma recognised? Does a private school have a licence? Is there language support for a foreign child? Getting written answers is easier than changing school a year later. Choose the school first and the flat second: a short journey in the morning traffic can be worth more than an extra room. Ask for a trial day as well.
+@ru detskiy-sad-i-shkola
+T: Школы Узбекистана: детский сад, начальная и средняя школа
+H: Дошкольное, начальное и среднее образование
+D: Сколько школ в Узбекистане, где есть частные и на каких языках учат? Свежие данные для семей, которые выбирают детский сад и школу.
+S: Детский сад и школа
+L: Когда семья переезжает в Узбекистан, первый вопрос обычно о школе. Найти её легко, а вот подходящий язык и программу придётся поискать.
+## Детский сад: услуга, которая быстро растёт
+В конце 2025 года работало 39 283 дошкольные организации, из них 29 196 — семейные частные сады на дому. Их посещали {n:74.0}% детей 3–6 лет.[^stat-pre] В Ташкенте иначе: семейных садов мало, зато много крупных с собственным двором. Хороший способ проверить питание, сон и язык — зайти днём без предупреждения.
+## Масштаб школ
+| Показатель | Значение |
+| Школы | 11 118 |
+| Частные школы | 551 |
+| Ученики | {n:6870.5} тыс. |
+| Частные школы в Ташкенте | 145 |
+| Частные школы в Ферганской области | 121 |
+Данные на начало 2025/2026 учебного года. Число частных школ за год выросло на {n:21.1}%.[^stat-sch]
+## Язык обучения
+Основной язык — узбекский. Русские классы распространены, особенно в Ташкенте; в зависимости от региона учат также на каракалпакском, таджикском, казахском, киргизском и туркменском. Международные школы платные и работают по английским программам. Закон о языке даёт право выбирать язык обучения.[^lex-lang]
+## Подготовка к зачислению
+- удостоверение личности и свидетельство о рождении с апостилем и переводом
+- табели и документы о переводе из прежней школы
+- медицинская карта и сведения о прививках
+- регистрация: государственная школа принимает по месту жительства
+## Что спросить
+Сколько детей в классе? Какая система оценок (местная — пятибалльная)? В каких странах признают аттестат? Есть ли у частной школы лицензия? Помогают ли иностранному ребёнку с языком? Получить письменные ответы проще, чем через год менять школу. Сначала выбирайте школу, потом квартиру: короткая дорога в утренних пробках бывает ценнее лишней комнаты. Попросите о пробном дне.
+@uz bogcha-va-maktab
+T: O‘zbekiston maktablari: bog‘cha, boshlang‘ich va o‘rta ta’lim
+H: Maktabgacha, boshlang‘ich va o‘rta ta’lim
+D: O‘zbekistonda nechta maktab bor, xususiy maktablar qayerda, qaysi tilda o‘qitiladi? Bog‘cha va maktab tanlayotgan oilalar uchun yangi ma’lumot.
+S: Bog‘cha va maktab
+L: Oila O‘zbekistonga ko‘chib kelganda birinchi savol odatda maktab haqida bo‘ladi. Maktab topish oson, to‘g‘ri til va dasturni topish uchun esa biroz izlanish kerak.
+## Bog‘cha: tez kengayayotgan xizmat
+2025-yil oxirida 39 283 ta maktabgacha ta’lim tashkiloti bor edi, shundan 29 196 tasi uyda ochilgan oilaviy xususiy bog‘chalar. 3–6 yoshli bolalarning {n:74.0} foizi bog‘chaga qatnagan.[^stat-pre] Toshkentda manzara boshqacha: oilaviy bog‘cha kam, o‘z hovlisiga ega yirik bog‘cha ko‘p. Ovqat, uyqu va til tartibini ko‘rish uchun kunduzi oldindan aytmasdan kirib borish yaxshi usul.
+## Maktablar ko‘lami
+| Ko‘rsatkich | Qiymati |
+| Maktablar | 11 118 |
+| Xususiy maktablar | 551 |
+| O‘quvchilar | {n:6870.5} ming |
+| Toshkentdagi xususiy maktablar | 145 |
+| Farg‘ona viloyatidagi xususiy maktablar | 121 |
+Ma’lumot 2025/2026 o‘quv yili boshiga tegishli. Xususiy maktablar soni bir yilda {n:21.1} foiz oshdi.[^stat-sch]
+## O‘qitish tili
+Asosiy til — o‘zbek tili. Rus sinflari ayniqsa Toshkentda ko‘p; hududga qarab qoraqalpoq, tojik, qozoq, qirg‘iz va turkman tillarida ham o‘qitiladi. Xalqaro maktablar ingliz tilidagi dastur bilan ishlaydi va pullik. Til to‘g‘risidagi qonun ta’lim tilini tanlash huquqini beradi.[^lex-lang]
+## Qabulga tayyorgarlik
+- apostil va tarjima bilan shaxsni tasdiqlovchi hujjat va tug‘ilganlik guvohnomasi
+- oldingi maktabdan tabel va ko‘chirish hujjati
+- tibbiy karta va emlash ma’lumoti
+- turar joy ro‘yxati: davlat maktabi hudud bo‘yicha qabul qiladi
+## Nimalarni so‘rash kerak
+Sinfda nechta bola bor? Baholash qanday (mahalliy tizim besh ballik)? Attestat qaysi davlatlarda tan olinadi? Xususiy maktabning litsenziyasi bormi? Chet ellik bolaga til bo‘yicha yordam beriladimi? Yozma javob olish bir yildan keyin maktab almashtirishdan osonroq. Avval maktabni, keyin uyni tanlang: ertalabki tirbandlikda qisqa yo‘l ortiqcha xonadan qimmatroq bo‘lishi mumkin. Sinov kunini ham so‘rang.

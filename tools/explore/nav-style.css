@@ -1,0 +1,9 @@
+
+/* Özbekistan’ı Keşfedin ve sade üst menü (26.12.2026): 8 başlık, oksuz; alt menü üzerine gelince açılır */
+@media(min-width:1101px){
+ .bar:has(.sub-explore) .brand{flex:none;min-width:max-content}
+ .bar:has(.sub-explore) .tools{min-width:max-content}
+ html[lang] body nav.main:has(.sub-explore)>ul{gap:.1rem clamp(.4rem,calc(2.4vw - 1.2rem),1.1rem)!important}
+ html[lang] body nav.main:has(.sub-explore)>ul>li>a{font-size:.75rem!important;letter-spacing:.012em}
+ html[lang] body nav.main .sub-tog.sub-tog{display:none!important}
+}

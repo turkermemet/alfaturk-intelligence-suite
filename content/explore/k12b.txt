@@ -1,0 +1,389 @@
+#k12-05
+checked: 2026-12-25
+rel: k07-06, k07-07, k12-04
+@tr egitim-ve-akademik-is-birligi
+T: Türkiye–Özbekistan Eğitim İş Birliği ve Öğrenciler
+H: Eğitim ve Akademik İş Birliği
+D: Özbekistan ile Türkiye arasında öğrenci hareketliliği ne kadar, diploma nasıl tanınır, ortak programa kayıttan önce hangi belgeler kontrol edilir?
+S: Eğitim İş Birliği
+L: Bir diploma iki ülkede de geçerli olsun istiyorsanız, soruyu mezun olduktan sonra değil kayıttan önce sormalısınız. Bu sayfa hareketliliği, tanıma yollarını ve ortak programlarda bakılacak noktaları özetler.
+## Öğrenci hareketi
+Ocak–Ekim 2026’da 1.966 Özbekistan vatandaşı eğitim amacıyla Türkiye’ye gitti.[^stat-tr257] Bu sayı sınır geçişlerini gösterir; Türkiye’deki toplam Özbek öğrenci sayısı değildir.
+Özbekistan’da ise 2025/2026 yılının başında 30 yabancı yükseköğretim kurumu çalışıyordu. On yıl önce bu sayı yediydi.[^stat-for]
+## Diploma iki yönde nasıl tanınır
+| Yön | Kurum | Ne yapılır |
+| Özbekistan diploması, Türkiye’de | Yükseköğretim Kurulu (YÖK) | Tanıma ve denklik başvurusu [^yok-den] |
+| Türkiye diploması, Özbekistan’da | Yetkili devlet kurumu | Tanıma başvurusu [^lex-edu] |
+Tanıma ile denklik aynı şey değildir. Mesleğe başlamak için çoğu zaman yalnız tanıma yetmez. Ayrıntı [diploma tanıma](k07-06) sayfasındadır.
+## Ortak programa kayıt olmadan önce
+1. Diplomayı hangi üniversite veriyor, belgede kimin adı yazıyor?
+2. Program iki ülkenin yetkili kurumunca onaylı mı?
+3. Öğretim dili nedir, hazırlık sınıfı var mı?
+4. Üniversite değişirse krediler sayılıyor mu?
+Yanıtları yazılı alın. “Uluslararası diploma” ifadesi tek başına bir hak doğurmaz.
+## Akademisyenler için
+Ortak araştırmada veri paylaşımı, yayın sırası ve fikrî haklar baştan yazılmalıdır. Özbekistan’da Ekim 2026’dan beri üniversiteler ve bilim, [Eğitim ve Bilim Bakanlığı](k11-05)’nın alanındadır.[^lex-minedu]
+@en education-and-academic-cooperation
+T: Türkiye–Uzbekistan Education Cooperation and Students
+H: Education and Academic Cooperation
+D: How many students move between Uzbekistan and Türkiye, how a diploma is recognised and what to check before enrolling in a joint programme.
+S: Education Cooperation
+L: If you want a diploma to be valid in both countries, ask before you enrol, not after you graduate. This page sums up student movement, the routes to recognition and the points to check in joint programmes.
+## Student movement
+In January–October 2026, 1,966 citizens of Uzbekistan travelled to Türkiye for education.[^stat-tr257] The figure shows border crossings; it is not the total number of Uzbek students in Türkiye.
+In Uzbekistan 30 foreign higher education institutions were working at the start of the 2025/2026 academic year. Ten years earlier there were seven.[^stat-for]
+## Recognition in both directions
+| Direction | Institution | What to do |
+| Diploma of Uzbekistan, in Türkiye | Council of Higher Education (YÖK) | apply for recognition and equivalence [^yok-den] |
+| Turkish diploma, in Uzbekistan | authorised state body | apply for recognition [^lex-edu] |
+Recognition and equivalence are not the same. Recognition alone is often not enough to begin practising a profession. Details are under [diploma recognition](k07-06).
+## Before enrolling in a joint programme
+1. Which university awards the diploma, and whose name is on it?
+2. Has the programme been approved by the responsible body in both countries?
+3. What is the language of teaching, and is there a preparatory year?
+4. Do your credits count if you change university?
+Get the answers in writing. The words “international diploma” create no right by themselves.
+## For academics
+In joint research, agree on data sharing, order of authors and intellectual property at the start. Since October 2026 universities and science in Uzbekistan have belonged to the [Ministry of Education and Science](k11-05).[^lex-minedu]
+@ru obrazovanie-i-nauka
+T: Образование Турции и Узбекистана: студенты и дипломы
+H: Сотрудничество в образовании и науке
+D: Сколько студентов ездит между Узбекистаном и Турцией, как признают диплом и что проверить до поступления на совместную программу.
+S: Образование и наука
+L: Если диплом должен действовать в обеих странах, спрашивайте об этом до поступления, а не после выпуска. Здесь коротко о поездках студентов, путях признания и о том, что смотреть в совместных программах.
+## Поездки на учёбу
+В январе–октябре 2026 года 1966 граждан Узбекистана поехали в Турцию учиться.[^stat-tr257] Это число пересечений границы, а не общее количество узбекских студентов в Турции.
+В Узбекистане в начале 2025/2026 учебного года работали 30 зарубежных вузов. Десятью годами раньше их было семь.[^stat-for]
+## Признание в обе стороны
+| Направление | Ведомство | Что делать |
+| Диплом Узбекистана в Турции | Совет высшего образования (YÖK) | заявление о признании и эквивалентности [^yok-den] |
+| Турецкий диплом в Узбекистане | уполномоченный государственный орган | заявление о признании [^lex-edu] |
+Признание и эквивалентность — разные вещи. Чтобы работать по профессии, одного признания часто мало. Подробнее — [«Признание диплома»](k07-06).
+## До поступления на совместную программу
+1. Какой вуз выдаёт диплом и чьё название в нём стоит?
+2. Одобрена ли программа ведомствами обеих стран?
+3. На каком языке учат, есть ли подготовительный год?
+4. Зачтут ли кредиты при переводе в другой вуз?
+Ответы получайте письменно. Слова «международный диплом» сами по себе прав не дают.
+## Учёным
+В совместном исследовании сразу договоритесь об обмене данными, порядке авторов и правах на результат. С октября 2026 года вузы и наука Узбекистана относятся к [Министерству образования и науки](k11-05).[^lex-minedu]
+@uz talim-va-ilm-fan
+T: Turkiya–O‘zbekiston ta’lim hamkorligi va talabalar
+H: Ta’lim va ilmiy hamkorlik
+D: O‘zbekiston va Turkiya o‘rtasida qancha talaba harakatlanadi, diplom qanday tan olinadi, qo‘shma dasturga kirishdan oldin nima tekshiriladi?
+S: Ta’lim hamkorligi
+L: Diplom ikki mamlakatda ham amal qilsin desangiz, bu haqda bitirgandan keyin emas, o‘qishga kirishdan oldin so‘rang. Sahifada talabalar harakati, tan olish yo‘llari va qo‘shma dasturda qaraladigan jihatlar qisqacha berilgan.
+## Talabalar harakati
+2026-yil yanvar–oktabrda O‘zbekistonning 1966 nafar fuqarosi o‘qish maqsadida Turkiyaga bordi.[^stat-tr257] Bu chegara kesib o‘tishlar soni, Turkiyadagi jami o‘zbekistonlik talabalar soni emas.
+O‘zbekistonda 2025/2026 o‘quv yili boshida 30 ta xorijiy oliy ta’lim muassasasi ishlagan. O‘n yil oldin ular yettita edi.[^stat-for]
+## Ikki yo‘nalishda tan olish
+| Yo‘nalish | Idora | Nima qilinadi |
+| O‘zbekiston diplomi Turkiyada | Oliy ta’lim kengashi (YÖK) | tan olish va ekvivalentlik arizasi [^yok-den] |
+| Turkiya diplomi O‘zbekistonda | vakolatli davlat organi | tan olish arizasi [^lex-edu] |
+Tan olish va ekvivalentlik bir narsa emas. Kasb bo‘yicha ishlash uchun faqat tan olish ko‘pincha yetmaydi. Batafsil [diplomni tan olish](k07-06) sahifasida.
+## Qo‘shma dasturga kirishdan oldin
+1. Diplomni qaysi universitet beradi, unda kimning nomi turadi?
+2. Dastur ikki mamlakat idorasi tomonidan tasdiqlanganmi?
+3. O‘qitish tili qaysi, tayyorlov yili bormi?
+4. Boshqa universitetga o‘tsangiz, kreditlar hisobga olinadimi?
+Javobni yozma oling. “Xalqaro diplom” degan so‘zning o‘zi huquq bermaydi.
+## Olimlar uchun
+Qo‘shma tadqiqotda ma’lumot almashish, mualliflar tartibi va natijaga huquqni boshidan kelishib oling. 2026-yil oktabrdan O‘zbekistonda universitetlar va ilm-fan [Ta’lim va fan vazirligi](k11-05) sohasiga kiradi.[^lex-minedu]
+#k12-06
+checked: 2026-12-25
+rel: k09-01, k09-02, k10-08
+@tr turizm-ve-ulasim
+T: Türkiye–Özbekistan Uçuş, Vize ve Turizm Bilgileri
+H: Turizm ve Ulaşım
+D: Türkiye’den Özbekistan’a nasıl gidilir, vize gerekir mi, iki ülke arasında kaç kişi seyahat ediyor, yük taşımada hangi güzergâhlar kullanılır?
+S: Turizm ve Ulaşım
+L: İstanbul’dan akşam binip Taşkent’te sabah çayı içmek mümkün. İki ülke arasında trafik canlıdır, ama yönler eşit değildir: Özbekistan’dan Türkiye’ye giden sayısı, gelenden fazladır.
+## Kaç kişi, hangi amaçla
+Ocak–Ekim 2026’da Türkiye’den Özbekistan’a 169.553 turist geldi.[^stat-tour] Aynı dönemde 257.904 Özbekistan vatandaşı Türkiye’ye gitti:
+| Amaç | Kişi |
+| Tatil | 212.774 |
+| Akraba ziyareti | 38.293 |
+| Tedavi | 3.162 |
+| Eğitim | 1.966 |
+| İş | 1.709 |
+Toplam, bir önceki yıla göre %{n:1.4} arttı.[^stat-tr257]
+## Uçuşlar
+Özbekistan Havayolları İstanbul’a uçar; Türk Hava Yolları Taşkent’i İstanbul ve Ankara’ya doğrudan bağlar.[^ita-bus] Tarifeler mevsime göre değişir. Gün, bagaj hakkı ve aktarma süresini bileti almadan önce havayolunun kendi sitesinden kontrol edin. Diğer hatlar [uçuşlar ve havalimanları](k09-02) sayfasındadır.
+## Vize ve kayıt
+Umuma mahsus, hususi ve hizmet pasaportu taşıyan Türk vatandaşları 30 güne kadar vizesiz kalabilir.[^mfa-visa] Vizesiz giriş kaydı ortadan kaldırmaz: üç iş günü içinde konaklama kaydı yapılmalıdır.[^lex-reg] Ayrıntılar [giriş kuralları](k09-01) sayfasındadır.
+## Yük taşımacılığı
+Özbekistan’ın denize kıyısı yoktur, komşularının da açık denize çıkışı sınırlıdır; bu yüzden kara ve demiryolu yükü birden çok sınırdan geçer. Teklif isterken güzergâhı, geçiş belgelerini, aktarma yerini ve gecikme sorumluluğunu yazılı isteyin.
+@en tourism-and-transport
+T: Türkiye–Uzbekistan Flights, Visas and Tourism
+H: Tourism and Transport
+D: How to travel between Türkiye and Uzbekistan, whether a visa is needed, how many people make the journey and which routes freight takes.
+S: Tourism and Transport
+L: You can board a plane in Istanbul in the evening and drink your morning tea in Tashkent. Traffic between the two countries is lively but uneven: more people travel from Uzbekistan to Türkiye than the other way.
+## How many people, and why
+In January–October 2026, 169,553 tourists came to Uzbekistan from Türkiye.[^stat-tour] In the same period 257,904 citizens of Uzbekistan went to Türkiye:
+| Purpose | People |
+| Holiday | 212,774 |
+| Visiting relatives | 38,293 |
+| Medical treatment | 3,162 |
+| Education | 1,966 |
+| Business | 1,709 |
+The total was {n:1.4}% higher than a year earlier.[^stat-tr257]
+## Flights
+Uzbekistan Airways flies to Istanbul, and Turkish Airlines links Tashkent directly with Istanbul and Ankara.[^ita-bus] Timetables change with the season. Before you buy a ticket, check the day, the baggage allowance and the connection time on the airline’s own website.
+## Visa and registration
+Turkish citizens with ordinary, special or service passports may stay for up to 30 days without a visa.[^mfa-visa] Entry without a visa does not remove the duty to register: your place of stay must be recorded within three working days.[^lex-reg] See [entry rules](k09-01).
+## Freight
+Uzbekistan has no coast, and the access of its neighbours to the open sea is limited, so road and rail freight crosses several borders. When you ask for a quotation, request the route, the transit documents, the place of transshipment and liability for delay in writing.
+@ru turizm-i-transport
+T: Турция – Узбекистан: рейсы, визы и туризм
+H: Туризм и транспорт
+D: Как добраться из Турции в Узбекистан и обратно, нужна ли виза, сколько людей ездит между странами и какими путями везут грузы.
+S: Туризм и транспорт
+L: Можно вечером сесть в самолёт в Стамбуле, а утренний чай пить уже в Ташкенте. Поток между странами оживлённый, но неравный: из Узбекистана в Турцию ездит больше людей, чем обратно.
+## Сколько людей и зачем
+В январе–октябре 2026 года из Турции в Узбекистан приехали 169 553 туриста.[^stat-tour] За то же время в Турцию отправились 257 904 гражданина Узбекистана:
+| Цель | Человек |
+| Отдых | 212 774 |
+| Поездка к родным | 38 293 |
+| Лечение | 3162 |
+| Учёба | 1966 |
+| Дела | 1709 |
+Всего на {n:1.4}% больше, чем годом ранее.[^stat-tr257]
+## Рейсы
+Uzbekistan Airways летает в Стамбул, а Turkish Airlines связывает Ташкент напрямую со Стамбулом и Анкарой.[^ita-bus] Расписание меняется по сезонам. До покупки билета проверьте на сайте самой авиакомпании день, норму багажа и время пересадки.
+## Виза и регистрация
+Граждане Турции с обычным, особым и служебным паспортом могут находиться в стране до 30 дней без визы.[^mfa-visa] Безвизовый въезд не отменяет регистрацию: место проживания нужно оформить за три рабочих дня.[^lex-reg] Подробнее — [«Правила въезда»](k09-01).
+## Грузы
+У Узбекистана нет выхода к морю, а у соседей он ограничен, поэтому автомобильный и железнодорожный груз пересекает несколько границ. Запрашивая цену, просите письменно указать маршрут, транзитные документы, место перегрузки и ответственность за задержку.
+@uz turizm-va-transport
+T: Turkiya–O‘zbekiston: reyslar, viza va turizm
+H: Turizm va transport
+D: Turkiyadan O‘zbekistonga qanday boriladi, viza kerakmi, ikki mamlakat o‘rtasida qancha odam qatnaydi, yuk qaysi yo‘ldan tashiladi?
+S: Turizm va transport
+L: Kechqurun Istanbulda samolyotga chiqib, ertalabki choyni Toshkentda ichish mumkin. Ikki mamlakat o‘rtasida qatnov jonli, lekin teng emas: O‘zbekistondan Turkiyaga boradiganlar u yoqdan keladigan sayyohlardan ko‘p.
+## Qancha odam, nima maqsadda
+2026-yil yanvar–oktabrda Turkiyadan O‘zbekistonga 169 553 sayyoh keldi.[^stat-tour] Shu davrda 257 904 nafar O‘zbekiston fuqarosi Turkiyaga bordi:
+| Maqsad | Kishi |
+| Dam olish | 212 774 |
+| Qarindoshlarni ko‘rish | 38 293 |
+| Davolanish | 3162 |
+| O‘qish | 1966 |
+| Ish | 1709 |
+Jami o‘tgan yildan {n:1.4} foiz ko‘p.[^stat-tr257]
+## Reyslar
+Uzbekistan Airways Istanbulga uchadi, Turkish Airlines esa Toshkentni Istanbul va Anqara bilan to‘g‘ridan to‘g‘ri bog‘laydi.[^ita-bus] Jadval mavsumga qarab o‘zgaradi. Chipta olishdan oldin kun, yuk me’yori va ulanish vaqtini aviakompaniyaning o‘z saytidan tekshiring.
+## Viza va ro‘yxat
+Oddiy, maxsus va xizmat pasporti bor Turkiya fuqarolari 30 kungacha vizasiz bo‘lishi mumkin.[^mfa-visa] Vizasiz kirish ro‘yxatdan ozod qilmaydi: turar joy uch ish kuni ichida ro‘yxatga olinadi.[^lex-reg] Batafsil [kirish qoidalari](k09-01) sahifasida.
+## Yuk tashish
+O‘zbekiston dengizga chiqmaydi, qo‘shnilarining ochiq dengizga yo‘li ham cheklangan, shuning uchun avtomobil va temir yo‘l yuki bir necha chegaradan o‘tadi. Narx so‘raganda yo‘nalish, tranzit hujjatlari, yuk almashtirish joyi va kechikish javobgarligini yozma talab qiling.
+#k12-07
+checked: 2026-12-25
+rel: k12-01, k12-02, k12-08
+@tr kurumsal-is-birligi-mekanizmalari
+T: Türkiye–Özbekistan İş Birliği Mekanizmaları Rehberi
+H: Kurumsal İş Birliği Mekanizmaları
+D: YDSK, Karma Ekonomik Komisyon, OSPG, İş Konseyi ve 2026’da kurulan yeni konsey nedir, hangisi ne işe yarar, şirketler bunlardan nasıl yararlanır?
+S: Kurumsal Mekanizmalar
+L: İki ülke arasında birkaç “konsey” ve “komisyon” var; adları benzediği için sık karışır. Bu sayfa her birinin kim tarafından yürütüldüğünü ve bir şirketin hangisine sesini duyurabileceğini anlatır.
+## Kim, neyi yürütür
+| Mekanizma | Düzey | Konu |
+| Yüksek Düzeyli Stratejik İşbirliği Konseyi | Cumhurbaşkanları | Bütün ilişkinin yönü |
+| İş Dünyası için Yüksek Düzeyli Konsey | Cumhurbaşkanı Yardımcısı ve Cumhurbaşkanı İdaresi Başkanı | Ticaret ve yatırım |
+| Karma Ekonomik Komisyon | Hükûmetler | Ekonomik iş birliği |
+| Ortak Stratejik Planlama Grubu | Dışişleri | Siyasi eşgüdüm |
+| Parlamento iş birliği grubu | Milletvekilleri | Parlamentolar arası ilişki |
+| İş Konseyi | Özel sektör, DEİK eşgüdümünde | Şirketler arası ilişki |
+Kaynaklar: iki ülkenin bakanlıkları ve Oliy Meclis kararı.[^mfa-siy][^tic-kons][^tic-ulk][^lex-grp]
+## 2026’daki yenilik
+29 Ekim 2026’da imzalanan anlaşma, iş dünyası için ayrı bir üst düzey konsey kurdu. Türkiye tarafında Cumhurbaşkanı Yardımcısı, Özbekistan tarafında Cumhurbaşkanı İdaresi Başkanı eş başkandır. Konsey düzenli aralıklarla toplanacak, ortak ticaret ve yatırım projelerini hızlandıracak.[^tic-kons]
+## Bir şirket sorununu nasıl taşır
+Üst düzey toplantıda tek bir faturanız konuşulmaz; ama birçok şirketi etkileyen bir engel gündeme girebilir. Bunun için:
+1. Sorunu belge, tarih ve gümrük koduyla yazın.
+2. Önce ilgili kurumun resmî yanıtını alın.
+3. Dosyayı ticaret müşavirliğine, odanıza ya da iş konseyine iletin.
+4. Aynı sorunu yaşayan şirketlerle ortak başvuru yapın.
+Somut ve kısa bir dosya, uzun bir şikâyet mektubundan daha kolay ilerler.
+@en institutional-mechanisms
+T: Türkiye–Uzbekistan Cooperation Mechanisms Explained
+H: Institutional Cooperation Mechanisms
+D: What the strategic council, the joint economic commission, the business council and the new council of 2026 are, and how a company can use them.
+S: Institutional Mechanisms
+L: Several “councils” and “commissions” link the two countries, and their similar names are easily confused. This page explains who runs each one and where a company can make its voice heard.
+## Who runs what
+| Mechanism | Level | Subject |
+| High-Level Strategic Cooperation Council | presidents | direction of the whole relationship |
+| High-Level Council for business | Vice President and Head of the Presidential Administration | trade and investment |
+| Joint Economic Commission | governments | economic cooperation |
+| Joint Strategic Planning Group | foreign ministries | political coordination |
+| Parliamentary cooperation group | deputies | relations between parliaments |
+| Business Council | private sector, coordinated by DEIK | company-to-company relations |
+Sources: ministries of the two countries and a resolution of the Oliy Majlis.[^mfa-siy][^tic-kons][^tic-ulk][^lex-grp]
+## What is new in 2026
+The agreement signed on 29 October 2026 created a separate high-level council for business. The Vice President of Türkiye and the Head of the Presidential Administration of Uzbekistan are its co-chairs. The council will meet at regular intervals and speed up joint trade and investment projects.[^tic-kons]
+## How a company can raise a problem
+A top-level meeting will not discuss your single invoice, but an obstacle that affects many companies can reach the agenda. To get there:
+1. Describe the problem with documents, dates and the customs code.
+2. First obtain the official reply of the institution concerned.
+3. Pass the file to the trade counsellor, your chamber or the business council.
+4. Apply together with companies that face the same problem.
+A short and concrete file moves more easily than a long letter of complaint.
+@ru mekhanizmy-sotrudnichestva
+T: Механизмы сотрудничества Турции и Узбекистана
+H: Институты и механизмы сотрудничества
+D: Что такое стратегический совет, межправительственная комиссия, деловой совет и новый совет 2026 года и как ими может пользоваться компания.
+S: Механизмы сотрудничества
+L: Между странами действует несколько «советов» и «комиссий», и из-за похожих названий их легко спутать. Здесь объясняется, кто ведёт каждый из них и где компания может быть услышана.
+## Кто что ведёт
+| Механизм | Уровень | Предмет |
+| Совет стратегического сотрудничества высокого уровня | президенты | направление всех отношений |
+| Совет высокого уровня для бизнеса | вице-президент и глава Администрации президента | торговля и инвестиции |
+| Смешанная экономическая комиссия | правительства | экономическое сотрудничество |
+| Группа совместного стратегического планирования | министерства иностранных дел | политическая координация |
+| Группа парламентского сотрудничества | депутаты | связи парламентов |
+| Деловой совет | частный сектор, координатор — DEİK | связи между компаниями |
+Источники: министерства двух стран и постановление Олий Мажлиса.[^mfa-siy][^tic-kons][^tic-ulk][^lex-grp]
+## Что нового в 2026 году
+Соглашение от 29 октября 2026 года создало отдельный совет высокого уровня для бизнеса. Его сопредседатели — вице-президент Турции и глава Администрации президента Узбекистана. Совет будет собираться регулярно и ускорять совместные торговые и инвестиционные проекты.[^tic-kons]
+## Как компании поднять проблему
+На встрече высокого уровня не обсудят ваш отдельный счёт, но препятствие, которое мешает многим, может попасть в повестку. Для этого:
+1. Опишите проблему с документами, датами и таможенным кодом.
+2. Сначала получите официальный ответ ведомства.
+3. Передайте досье торговому советнику, своей палате или деловому совету.
+4. Обратитесь вместе с компаниями, у которых та же трудность.
+Короткое и конкретное досье движется легче, чем длинная жалоба.
+@uz hamkorlik-mexanizmlari
+T: Turkiya–O‘zbekiston hamkorlik mexanizmlari
+H: Institutsional hamkorlik mexanizmlari
+D: Strategik kengash, qo‘shma iqtisodiy komissiya, ishbilarmonlar kengashi va 2026-yilgi yangi kengash nima, korxona ulardan qanday foydalanadi?
+S: Hamkorlik mexanizmlari
+L: Ikki mamlakat o‘rtasida bir nechta “kengash” va “komissiya” bor, nomi o‘xshagani uchun tez adashtiriladi. Bu sahifa har birini kim yuritishini va korxona ovozini qayerda eshittira olishini tushuntiradi.
+## Kim nimani yuritadi
+| Mexanizm | Daraja | Mavzu |
+| Yuqori darajali strategik hamkorlik kengashi | prezidentlar | butun munosabat yo‘nalishi |
+| Ish dunyosi uchun Yuqori darajali kengash | vitse-prezident va Prezident Administratsiyasi rahbari | savdo va investitsiya |
+| Qo‘shma iqtisodiy komissiya | hukumatlar | iqtisodiy hamkorlik |
+| Qo‘shma strategik rejalashtirish guruhi | tashqi ishlar vazirliklari | siyosiy muvofiqlashtirish |
+| Parlament hamkorlik guruhi | deputatlar | parlamentlararo aloqa |
+| Ishbilarmonlar kengashi | xususiy sektor, DEİK muvofiqlashtiradi | korxonalararo aloqa |
+Manbalar: ikki mamlakat vazirliklari va Oliy Majlis qarori.[^mfa-siy][^tic-kons][^tic-ulk][^lex-grp]
+## 2026-yildagi yangilik
+2026-yil 29-oktabrda imzolangan bitim ish dunyosi uchun alohida yuqori darajali kengash tuzdi. Unga Turkiya vitse-prezidenti va O‘zbekiston Prezidenti Administratsiyasi rahbari hamraislik qiladi. Kengash muntazam yig‘ilib, qo‘shma savdo va investitsiya loyihalarini tezlashtiradi.[^tic-kons]
+## Korxona muammoni qanday ko‘taradi
+Yuqori darajali uchrashuvda bitta hisob-fakturangiz muhokama qilinmaydi, lekin ko‘p korxonaga xalal beradigan to‘siq kun tartibiga tushishi mumkin. Buning uchun:
+1. Muammoni hujjat, sana va bojxona kodi bilan yozing.
+2. Avval tegishli idoraning rasmiy javobini oling.
+3. Hujjatlarni savdo vakolatxonasi, palatangiz yoki ishbilarmonlar kengashiga bering.
+4. Xuddi shu muammosi bor korxonalar bilan birga murojaat qiling.
+Qisqa va aniq hujjat uzun shikoyat xatidan osonroq yuradi.
+#k12-08
+checked: 2026-12-25
+svc: local, missions
+rel: k12-02, k10-07, k10-08
+@tr is-dunyasi-baglantilari
+T: Özbekistan’da İş Bağlantısı Kurmak: Türk Firmalar
+H: Türkiye Merkezli Firmalar İçin İş Dünyası Bağlantıları
+D: Türk firması Özbekistan’da alıcı, distribütör ya da ortak nasıl bulur, hangi resmî kanallara başvurur, ilk görüşmeden sözleşmeye hangi adımlar vardır?
+S: İş Dünyası Bağlantıları
+L: Özbekistan’da iyi bir bağlantı çoğu zaman tanıdık birinin tanıştırmasıyla başlar; fakat güven, belge kontrolünün yerini tutmaz. Bu sayfa resmî kanalları ve ilk altı haftada atılacak adımları sıralar.
+## Resmî kanallar
+| Kanal | Ne sağlar |
+| Ticaret Bakanlığı ülke sayfası | Pazar bilgisi, “Müşavire Danışın” hizmeti |
+| DEİK iş konseyi | Özel sektör temasları |
+| Oda ve ihracatçı birlikleri | Heyet, fuar, üye ağı |
+| Özbekistan yatırım makamları | Proje ve bölge bilgisi |
+Bakanlık sayfası, ülkedeki temsilciliğe doğrudan soru gönderme olanağı verir; iş konseyini Türkiye adına DEİK yürütür.[^tic-ulk]
+## İlk altı hafta
+1. **Hazırlık:** Ürün, fiyat aralığı ve gümrük kodunu bir sayfaya indirin.
+2. **Liste:** Alıcı, distribütör ve rakipleri ayrı ayrı yazın.
+3. **İlk temas:** Rusça veya Özbekçe kısa bir mesaj gönderin, ardından arayın.
+4. **Doğrulama:** Şirket kaydını, yetkiliyi ve referansı kontrol edin.
+5. **Ziyaret:** Aynı şehirde günde en çok üç görüşme planlayın.
+6. **Takip:** Görüşmeden sonra bir hafta içinde yazılı özet gönderin.
+## Görüşmede fark yaratan ayrıntılar
+Karar çoğu zaman şirket sahibinindir; satın alma çalışanı ile konuşurken asıl karar vereni nazikçe sorun. Numuneyi ve fiyatı bir arada götürün. Ödeme koşulunu, teslim şeklini ve garanti süresini ilk teklifte yazın. Çay ikramını geri çevirmeyin.
+## Uyarı işaretleri
+- Ön ödemenin kişisel karta istenmesi
+- Şirket belgesinin gönderilmemesi
+- “Bütün izinler bende” diyen ama yazılı kanıt vermeyen aracı
+Dağıtım anlaşması ve temsilcilik seçenekleri için [distribütörlük sayfasına](kb:dist) bakın.
+@en business-links-for-turkish-companies
+T: Business Contacts in Uzbekistan for Turkish Companies
+H: Business Links for Companies Based in Türkiye
+D: How a Turkish company finds a buyer, distributor or partner in Uzbekistan, which official channels help, and the steps from first contact to contract.
+S: Business Links
+L: In Uzbekistan a good contact often begins with an introduction by someone both sides know, but trust does not replace a check of documents. This page lists the official channels and the steps for the first six weeks.
+## Official channels
+| Channel | What it offers |
+| Country page of the Turkish Ministry of Trade | market information and the “ask the counsellor” service |
+| DEIK business council | private sector contacts |
+| Chambers and exporters’ associations | delegations, fairs, member networks |
+| Investment authorities of Uzbekistan | information on projects and zones |
+Through the ministry’s page you can send a question directly to the office in the country; the business council is run on the Turkish side by DEIK.[^tic-ulk]
+## The first six weeks
+1. **Preparation:** put the product, price range and customs code on one page.
+2. **List:** write down buyers, distributors and competitors separately.
+3. **First contact:** send a short message in Russian or Uzbek, then call.
+4. **Verification:** check the company register, the signatory and references.
+5. **Visit:** plan at most three meetings a day in one city.
+6. **Follow-up:** send a written summary within a week of the meeting.
+## Details that make a difference
+The decision often rests with the owner; when you talk to a purchasing employee, politely ask who decides. Bring the sample and the price together. State payment terms, delivery terms and the warranty in your first offer. Do not refuse the tea.
+## Warning signs
+- an advance payment requested to a personal card
+- company documents that never arrive
+- a middleman who says “I have all the permits” but shows nothing in writing
+For distribution agreements and representation options see the [distributorship page](kb:dist).
+@ru delovye-svyazi-dlya-turetskikh-kompaniy
+T: Деловые связи в Узбекистане для турецких компаний
+H: Деловые связи для компаний из Турции
+D: Как турецкой компании найти в Узбекистане покупателя, дистрибьютора или партнёра, какие официальные каналы помогут и как дойти до договора.
+S: Деловые связи
+L: Хороший контакт в Узбекистане часто начинается с рекомендации общего знакомого, но доверие не заменяет проверки документов. Здесь перечислены официальные каналы и шаги на первые шесть недель.
+## Официальные каналы
+| Канал | Что даёт |
+| Страница страны на сайте Минторга Турции | сведения о рынке и служба «Спросите советника» |
+| Деловой совет DEİK | контакты в частном секторе |
+| Палаты и союзы экспортёров | делегации, выставки, сеть участников |
+| Инвестиционные ведомства Узбекистана | сведения о проектах и зонах |
+Через страницу министерства можно прямо задать вопрос представительству в стране; деловой совет с турецкой стороны ведёт DEİK.[^tic-ulk]
+## Первые шесть недель
+1. **Подготовка:** уместите товар, цены и таможенный код на одной странице.
+2. **Список:** отдельно запишите покупателей, дистрибьюторов и конкурентов.
+3. **Первый контакт:** отправьте короткое сообщение на русском или узбекском, затем позвоните.
+4. **Проверка:** посмотрите реестр, полномочия подписанта и рекомендации.
+5. **Поездка:** планируйте не больше трёх встреч в день в одном городе.
+6. **Продолжение:** за неделю после встречи пришлите письменный итог.
+## Детали, которые решают
+Решение часто принимает владелец; говоря с сотрудником закупок, вежливо спросите, кто решает. Привозите образец вместе с ценой. Условия оплаты, поставки и гарантию укажите уже в первом предложении. От чая не отказывайтесь.
+## Тревожные признаки
+- аванс просят перевести на личную карту
+- документы компании так и не присылают
+- посредник говорит «все разрешения у меня», но письменно ничего не показывает
+О дистрибьюторском договоре и представительстве — на [странице о дистрибуции](kb:dist).
+@uz turk-kompaniyalari-uchun-aloqalar
+T: Turk kompaniyalari uchun O‘zbekistonda ish aloqalari
+H: Turkiyadagi kompaniyalar uchun ish dunyosi aloqalari
+D: Turk kompaniyasi O‘zbekistonda xaridor, distribyutor yoki hamkorni qanday topadi, qaysi rasmiy kanal yordam beradi, shartnomagacha qanday qadamlar bor?
+S: Ish dunyosi aloqalari
+L: O‘zbekistonda yaxshi aloqa ko‘pincha umumiy tanishning tavsiyasidan boshlanadi, lekin ishonch hujjat tekshiruvi o‘rnini bosmaydi. Bu yerda rasmiy kanallar va dastlabki olti haftalik qadamlar sanab o‘tilgan.
+## Rasmiy kanallar
+| Kanal | Nima beradi |
+| Turkiya Savdo vazirligining mamlakat sahifasi | bozor ma’lumoti va vakolatxonaga savol berish xizmati |
+| DEİK ishbilarmonlar kengashi | xususiy sektor aloqalari |
+| Palata va eksportchilar uyushmalari | delegatsiya, yarmarka, a’zolar tarmog‘i |
+| O‘zbekiston investitsiya idoralari | loyiha va zonalar haqida ma’lumot |
+Vazirlik sahifasi orqali mamlakatdagi vakolatxonaga bevosita savol yuborish mumkin; kengashni Turkiya tomonidan DEİK yuritadi.[^tic-ulk]
+## Dastlabki olti hafta
+1. **Tayyorgarlik:** mahsulot, narx oralig‘i va bojxona kodini bir sahifaga joylang.
+2. **Ro‘yxat:** xaridor, distribyutor va raqobatchilarni alohida yozing.
+3. **Birinchi aloqa:** rus yoki o‘zbek tilida qisqa xabar yuboring, keyin qo‘ng‘iroq qiling.
+4. **Tekshiruv:** reyestr yozuvi, imzo vakolati va tavsiyalarni ko‘ring.
+5. **Tashrif:** bir shaharda kuniga ko‘pi bilan uchta uchrashuv rejalang.
+6. **Davomi:** uchrashuvdan keyin bir hafta ichida yozma xulosa yuboring.
+## Farq qiladigan tafsilotlar
+Qarorni ko‘pincha korxona egasi qabul qiladi; xarid xodimi bilan gaplashganda kim hal qilishini muloyim so‘rang. Namunani narxi bilan birga olib boring. To‘lov, yetkazish sharti va kafolatni birinchi taklifdayoq yozing. Choydan bosh tortmang.
+## Ogohlantiruvchi belgilar
+- oldindan to‘lovni shaxsiy kartaga so‘rash
+- korxona hujjatini yubormaslik
+- “barcha ruxsatnoma menda” deb, yozma dalil ko‘rsatmaydigan vositachi
+Distribyutorlik shartnomasi va vakillik haqida [distribyutorlik sahifasini](kb:dist) ko‘ring.

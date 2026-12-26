@@ -1,0 +1,240 @@
+#k02
+checked: 2026-12-25
+@tr
+T: Özbekistan Tarihi ve Medeniyeti: Antik Çağdan Bugüne
+H: Özbekistan’da Tarih ve Medeniyet
+D: Soğd kentlerinden Timurlulara, hanlıklardan bağımsızlığa Özbekistan tarihi: dönemler, şehirler, bilginler ve mimari miras için rehber.
+L: Bugünkü Özbekistan toprakları, iki nehir arasında kurulan şehirler, kervan yolları ve art arda gelen devletlerle biçimlendi. Bu bölüm, o uzun geçmişi dönem dönem ve sade bir dille anlatır.
+## Neden bu kadar katmanlı bir tarih
+Amuderya ile Sirderya arasındaki bölge, Arapça kaynaklarda Maveraünnehir, yani “nehrin ötesi” diye geçer. Sulanabilen vadiler yerleşik hayatı, bozkır ise göçebe toplulukları besledi. Şehirli Soğd ve Harezm kültürü, Türk hanedanları, İslam medeniyeti, Moğol ve Timurlu dönemleri aynı şehirlerde üst üste yaşandı. Semerkant için UNESCO’nun kullandığı “kültürlerin kavşağı” ifadesi bu durumu özetler.[^whc-samarkand]
+## Zaman çizelgesi
+| Dönem | Öne çıkan gelişme |
+| MÖ 1. binyıl | Semerkant’ın ilk çekirdeği Afrasiyab kurulur [^whc-samarkand] |
+| 5–8. yüzyıl | Soğd tüccarları İpek Yolu ticaretinin merkezindedir [^whc-silk] |
+| 9–10. yüzyıl | Buhara önemli bir İslam kültürü merkezi olur [^whc-bukhara] |
+| 1370–1500 | Timurlular, başkent Semerkant [^iran-buk] |
+| 16. yüzyıl | Şeybaniler Buhara’yı yeniden biçimlendirir [^whc-bukhara] |
+| 1991 | Bağımsızlık [^mfa-siy] |
+## Nereden başlamalı
+Tarihe yeni giriyorsanız [antik dönem](k02-01) ve [tarihî devletler](k02-04) sayfaları iyi bir çerçeve sunar. Gezi hazırlığındaysanız [mimari miras](k02-08) sayfası hangi şehirde hangi dönemin eserlerini göreceğinizi gösterir. Türkiye’den okuyanlar için [Türk dünyasıyla bağlar](k02-03) ayrıca ilgi çekicidir.
+## Tarihleri nasıl veriyoruz
+Eski dönemlerde kaynaklar aynı olay için farklı yıllar verebilir. Bu bölümde tartışmalı tarihleri kesinmiş gibi yazmıyor, yaklaşık olanları açıkça belirtiyoruz. Bugünkü devlet sınırlarını eski dönemlere taşımaktan da kaçınıyoruz: Soğd, Harezm ya da Timurlu toprakları bugünkü Özbekistan’la bire bir örtüşmez.
+@en
+T: History and Civilisation of Uzbekistan: From Antiquity to Today
+H: History and Civilisation in Uzbekistan
+D: The history of Uzbekistan from Sogdian cities to the Timurids, the khanates and independence: periods, cities, scholars and architecture.
+L: The land of today’s Uzbekistan was shaped by cities between two rivers, caravan routes and a succession of states. This section tells that long story period by period, in plain language.
+## Why the history has so many layers
+Arabic sources call the region between the Amu Darya and the Syr Darya Mawarannahr, “what lies beyond the river”. Its irrigated valleys supported settled life, while the steppe sustained nomadic peoples. Urban Sogdian and Khorezmian culture, Turkic dynasties, Islamic civilisation, and the Mongol and Timurid periods followed one another in the same cities. UNESCO’s phrase for Samarkand, a crossroads of cultures, sums it up well.[^whc-samarkand]
+## Timeline
+| Period | Key development |
+| 1st millennium BC | Afrosiab, the first core of Samarkand, is founded [^whc-samarkand] |
+| 5th–8th centuries | Sogdian merchants are at the centre of Silk Road trade [^whc-silk] |
+| 9th–10th centuries | Bukhara becomes a major centre of Islamic culture [^whc-bukhara] |
+| 1370–1500 | The Timurids rule from Samarkand [^iran-buk] |
+| 16th century | The Shaybanids reshape Bukhara [^whc-bukhara] |
+| 1991 | Independence [^mfa-siy] |
+## Where to start
+If the subject is new to you, the pages on [ancient history](k02-01) and [historical states](k02-04) offer a good framework. If you are preparing a trip, [architectural heritage](k02-08) shows which period you will meet in which city. Readers interested in wider Turkic history can turn to [ties with the Turkic world](k02-03).
+## How we handle dates
+For early periods, sources may give different years for the same event. We do not present disputed dates as certain, and we say when a date is approximate. We also avoid projecting modern borders into the past: Sogdian, Khorezmian or Timurid lands do not match today’s Uzbekistan exactly.
+@ru
+T: История и цивилизация Узбекистана: от древности до наших дней
+H: История и цивилизация Узбекистана
+D: История Узбекистана от согдийских городов до Темуридов, ханств и независимости: эпохи, города, учёные и архитектурное наследие.
+L: Земли современного Узбекистана складывались вокруг городов двух рек, караванных путей и сменявших друг друга государств. Этот раздел рассказывает долгую историю по эпохам и простым языком.
+## Почему в этой истории столько слоёв
+Арабские источники называли область между Амударьёй и Сырдарьёй Мавераннахром — «тем, что за рекой». Орошаемые долины кормили оседлое население, степь — кочевников. В одних и тех же городах сменяли друг друга городская культура Согда и Хорезма, тюркские династии, исламская цивилизация, монгольская и темуридская эпохи. Формула ЮНЕСКО для Самарканда — «перекрёсток культур» — точно передаёт суть.[^whc-samarkand]
+## Хронология
+| Период | Главное событие |
+| I тыс. до н. э. | Основан Афрасиаб, первое ядро Самарканда [^whc-samarkand] |
+| V–VIII века | Согдийские купцы — в центре торговли на Шёлковом пути [^whc-silk] |
+| IX–X века | Бухара становится крупным центром исламской культуры [^whc-bukhara] |
+| 1370–1500 | Темуриды, столица — Самарканд [^iran-buk] |
+| XVI век | Шейбаниды перестраивают Бухару [^whc-bukhara] |
+| 1991 | Независимость [^mfa-siy] |
+## С чего начать
+Если тема для вас новая, хорошую основу дадут страницы [«Древняя история»](k02-01) и [«Исторические государства»](k02-04). Тем, кто готовится к поездке, пригодится [«Архитектурное наследие»](k02-08): там видно, памятники какой эпохи ждут в каждом городе. Интересующимся тюркской историей — страница [«Связи с тюркским миром»](k02-03).
+## Как мы указываем даты
+Для ранних эпох источники нередко называют разные годы одного события. Спорные даты мы не выдаём за точные, а о приблизительных говорим прямо. Мы также не переносим нынешние границы в прошлое: земли Согда, Хорезма или Темуридов не совпадают с территорией современного Узбекистана.
+@uz
+T: O‘zbekiston tarixi va sivilizatsiyasi: qadimdan bugungacha
+H: O‘zbekiston tarixi va sivilizatsiyasi
+D: So‘g‘d shaharlaridan Temuriylargacha, xonliklardan mustaqillikkacha O‘zbekiston tarixi: davrlar, shaharlar, allomalar va me’moriy meros.
+L: Bugungi O‘zbekiston hududi ikki daryo oralig‘idagi shaharlar, karvon yo‘llari va ketma-ket kelgan davlatlar bilan shakllangan. Ushbu bo‘lim ana shu uzoq o‘tmishni davrma-davr, sodda tilda hikoya qiladi.
+## Tarix nega bunchalik ko‘p qatlamli
+Amudaryo bilan Sirdaryo oralig‘i arab manbalarida Movarounnahr, ya’ni “daryoning narigi tomoni” deb atalgan. Sug‘oriladigan vodiylar o‘troq hayotni, dasht esa ko‘chmanchi xalqlarni boqqan. Bir xil shaharlarda So‘g‘d va Xorazmning shahar madaniyati, turkiy sulolalar, islom sivilizatsiyasi, mo‘g‘ul va temuriylar davri birin-ketin kechgan. YuNESKOning Samarqandga bergan “madaniyatlar chorrahasi” ta’rifi buni yaxshi ifodalaydi.[^whc-samarkand]
+## Davrlar jadvali
+| Davr | Asosiy voqea |
+| Mil. avv. I ming yillik | Samarqandning ilk o‘zagi — Afrosiyob bunyod etiladi [^whc-samarkand] |
+| V–VIII asrlar | So‘g‘d savdogarlari Ipak yo‘li savdosining markazida [^whc-silk] |
+| IX–X asrlar | Buxoro islom madaniyatining yirik markaziga aylanadi [^whc-bukhara] |
+| 1370–1500 | Temuriylar, poytaxti Samarqand [^iran-buk] |
+| XVI asr | Shayboniylar Buxoroni qayta quradi [^whc-bukhara] |
+| 1991 | Mustaqillik [^mfa-siy] |
+## Nimadan boshlash kerak
+Mavzu siz uchun yangi bo‘lsa, [qadimgi tarix](k02-01) va [tarixiy davlatlar](k02-04) sahifalari yaxshi asos beradi. Safarga tayyorlanayotganlar [me’moriy meros](k02-08) sahifasidan qaysi shaharda qaysi davr obidalarini ko‘rishini bilib oladi. Turkiy xalqlar tarixiga qiziquvchilar uchun [turkiy dunyo bilan aloqalar](k02-03) sahifasi bor.
+## Sanalarni qanday beramiz
+Qadimgi davrlar haqida manbalar bir voqeaga turlicha yil ko‘rsatishi mumkin. Bahsli sanalarni aniq deb yozmaymiz, taxminiylarini ochiq aytamiz. Hozirgi chegaralarni o‘tmishga ko‘chirmaslikka ham harakat qilamiz: So‘g‘d, Xorazm yoki Temuriylar yerlari bugungi O‘zbekiston bilan to‘liq mos kelmaydi.
+#k02-01
+checked: 2026-12-25
+rel: k02-02, k02-08, k05-06
+@tr antik-tarih
+T: Özbekistan’ın Antik Tarihi: Soğd, Harezm ve Baktriya
+H: Özbekistan’ın Antik Tarihi
+D: Teşiktaş’taki Neandertal çocuktan Soğd kentlerine ve Kuşan dönemine, Özbekistan topraklarının İslam öncesi tarihi ve önemli kazı yerleri.
+S: Antik Tarih
+L: Özbekistan topraklarında insan izleri Orta Paleolitik’e kadar iner. Yazılı tarih başladığında bölgede üç kültür alanı belirginleşmişti: Zerefşan boyunca Soğd, aşağı Amuderya’da Harezm ve güneyde Baktriya.
+## Tarih öncesi: Teşiktaş
+Arkeolog A. P. Okladnikov, 1938’de Surhanderya’daki Teşiktaş Mağarası’nda neredeyse eksiksiz bir çocuk kafatası buldu. Sonraki biçimsel ve moleküler incelemeler çocuğun Neandertal olduğunu gösterdi. Buluntu, Neandertallerin yayıldığı alanın en doğudaki önemli kayıtlarından biridir.[^harv-tesh] Yaşı konusunda kaynaklar farklı değerler verdiği için burada tek bir yıl belirtmiyoruz.
+## İlk şehirler
+Semerkant çevresinde yerleşim izleri MÖ 1500’lere uzanır. Şehrin en eski çekirdeği Afrasiyab, UNESCO dosyasına göre MÖ 7. yüzyılda kurulmuştur.[^whc-samarkand] Bologna Üniversitesi’nin kazı projesi ise kuruluşu Ahameniş dönemine, MÖ 6–4. yüzyıla yerleştirir.[^unibo-afr] Aradaki fark, kazıların sürmesinden ve “şehir” sayılan aşamanın farklı yorumlanmasından kaynaklanır.
+Yunan kaynakları şehri Marakanda adıyla anar.[^unibo-afr] Büyük İskender MÖ 4. yüzyılda bölgeye geldiğinde Soğd soylusu Spitamenes’in direnişiyle karşılaştı; bu olay bugün de yerel tarih anlatısının bir parçasıdır.
+## Üç kültür alanı
+- **Soğd:** Semerkant ve Buhara çevresi. Halkı tüccarlığıyla tanındı, dilleri İpek Yolu’nda ortak iletişim dili oldu.
+- **Harezm:** Amuderya deltası. Çöl kenarındaki kaleleri ve gelişmiş sulama düzeniyle öne çıktı.
+- **Baktriya:** bugünkü Surhanderya’yı da kapsayan güney. Kuşan döneminde Budizm burada güçlendi; Tirmiz çevresindeki manastır kalıntıları bu dönemden kalmadır.
+## İslam öncesinin sonu
+Afrasiyab’daki 7. yüzyıla ait hükümdar sarayının duvar resimleri, elçileri ve törenleri gösterir; Soğd dünyasının dış ilişkilerinin en canlı belgesidir.[^whc-samarkand] 8. yüzyılda Arap orduları bölgeye egemen oldu ve İslam giderek yayıldı. Afrasiyab’daki kent hayatı ise 1220’deki Moğol yıkımıyla sona erdi.[^unibo-afr]
+## Bugün nerede görülür
+Semerkant’taki Afrasiyab Müzesi, Tirmiz Arkeoloji Müzesi ve Karakalpakistan’daki çöl kaleleri başlangıç noktalarıdır. Rotalar için [müzeler ve kültürel rotalar](k09-07) sayfasına bakın.
+@en ancient-history
+T: Ancient History of Uzbekistan: Sogdiana, Khorezm, Bactria
+H: The Ancient History of Uzbekistan
+D: From the Neanderthal child of Teshik-Tash to Sogdian cities and the Kushan period: the pre-Islamic past of Uzbekistan and its main sites.
+S: Ancient History
+L: Human traces in Uzbekistan go back to the Middle Palaeolithic. By the time written history begins, three cultural areas had taken shape: Sogdiana along the Zarafshan, Khorezm on the lower Amu Darya and Bactria in the south.
+## Prehistory: Teshik-Tash
+In 1938 the archaeologist A. P. Okladnikov found an almost complete child’s skull in Teshik-Tash Cave in Surkhandarya. Later morphological and molecular studies showed that the child was a Neanderthal. The find is one of the easternmost important records of Neanderthal presence.[^harv-tesh] Sources disagree about its age, so we do not give a single year here.
+## The first cities
+Traces of settlement around Samarkand reach back to about 1500 BC. According to the UNESCO file, the oldest core of the city, Afrosiab, was founded in the 7th century BC.[^whc-samarkand] The University of Bologna’s excavation project places its foundation in the Achaemenid period, in the 6th to 4th centuries BC.[^unibo-afr] The gap reflects ongoing excavation and different views of when a settlement counts as a city.
+Greek sources call the city Maracanda.[^unibo-afr] When Alexander the Great arrived in the 4th century BC, he met resistance led by the Sogdian noble Spitamenes, an episode still present in local historical memory.
+## Three cultural areas
+- **Sogdiana:** the lands around Samarkand and Bukhara. Its people were known as merchants, and their language became a common tongue on the Silk Road.
+- **Khorezm:** the Amu Darya delta, notable for its desert-edge fortresses and advanced irrigation.
+- **Bactria:** the south, including today’s Surkhandarya. Buddhism grew strong here in the Kushan period, and the monastery remains around Termez date from that time.
+## The end of the pre-Islamic era
+Wall paintings from a 7th-century ruler’s palace at Afrosiab show envoys and ceremonies and are the most vivid record of Sogdian foreign relations.[^whc-samarkand] In the 8th century Arab armies took control and Islam gradually spread. Urban life at Afrosiab ended with the Mongol destruction of 1220.[^unibo-afr]
+## Where to see it today
+Good starting points are the Afrosiab Museum in Samarkand, the Archaeological Museum in Termez and the desert fortresses of Karakalpakstan. For routes, see [museums and cultural routes](k09-07).
+@ru drevnyaya-istoriya
+T: Древняя история Узбекистана: Согд, Хорезм и Бактрия
+H: Древняя история Узбекистана
+D: От неандертальского ребёнка из Тешик-Таша до согдийских городов и кушан: доисламское прошлое Узбекистана и главные археологические памятники.
+S: Древняя история
+L: Следы человека на территории Узбекистана восходят к среднему палеолиту. К началу письменной истории здесь сложились три культурные области: Согд вдоль Зарафшана, Хорезм в низовьях Амударьи и Бактрия на юге.
+## До истории: Тешик-Таш
+В 1938 году археолог А. П. Окладников нашёл в пещере Тешик-Таш в Сурхандарье почти целый детский череп. Позднейшие морфологические и молекулярные исследования показали, что ребёнок был неандертальцем. Это одна из самых восточных важных находок, подтверждающих присутствие неандертальцев.[^harv-tesh] Возраст находки источники оценивают по-разному, поэтому точной цифры мы не приводим.
+## Первые города
+Следы поселений в районе Самарканда относятся примерно к 1500 году до н. э. По материалам ЮНЕСКО, древнейшее ядро города, Афрасиаб, основано в VII веке до н. э.[^whc-samarkand] Проект Болонского университета относит основание к ахеменидскому времени, VI–IV векам до н. э.[^unibo-afr] Расхождение объясняется тем, что раскопки продолжаются, а исследователи по-разному определяют момент, когда поселение становится городом.
+Греческие авторы называли город Маракандой.[^unibo-afr] Когда в IV веке до н. э. сюда пришёл Александр Македонский, сопротивление возглавил согдийский аристократ Спитамен; этот эпизод до сих пор жив в местной исторической памяти.
+## Три культурные области
+- **Согд:** окрестности Самарканда и Бухары. Согдийцы славились как купцы, их язык служил общим языком на Шёлковом пути.
+- **Хорезм:** дельта Амударьи, известная крепостями на краю пустыни и развитой ирригацией.
+- **Бактрия:** юг, включая нынешнюю Сурхандарью. В кушанское время здесь окреп буддизм; к этой эпохе относятся остатки монастырей у Термеза.
+## Конец доисламской эпохи
+Росписи дворца правителя VII века на Афрасиабе изображают послов и церемонии — это самое яркое свидетельство внешних связей Согда.[^whc-samarkand] В VIII веке область подчинили арабские войска, и ислам постепенно распространился. Городская жизнь на Афрасиабе прервалась после монгольского разгрома 1220 года.[^unibo-afr]
+## Где это увидеть
+Начать стоит с музея Афрасиаба в Самарканде, Археологического музея в Термезе и пустынных крепостей Каракалпакстана. Маршруты — на странице [«Музеи и культурные маршруты»](k09-07).
+@uz qadimgi-tarix
+T: O‘zbekistonning qadimgi tarixi: So‘g‘d, Xorazm, Baqtriya
+H: O‘zbekistonning qadimgi tarixi
+D: Teshiktoshdagi neandertal bolasidan So‘g‘d shaharlari va Kushon davrigacha: O‘zbekistonning islomgacha bo‘lgan tarixi va muhim yodgorliklari.
+S: Qadimgi tarix
+L: O‘zbekiston hududida inson izlari o‘rta paleolitga borib taqaladi. Yozma tarix boshlanganda bu yerda uchta madaniy o‘lka shakllangan edi: Zarafshon bo‘ylab So‘g‘d, Amudaryoning quyi oqimida Xorazm va janubda Baqtriya.
+## Tarixdan avval: Teshiktosh
+1938-yilda arxeolog A. P. Okladnikov Surxondaryodagi Teshiktosh g‘oridan deyarli butun saqlangan bola bosh chanog‘ini topgan. Keyingi morfologik va molekulyar tadqiqotlar bolaning neandertal ekanini ko‘rsatdi. Bu topilma neandertallar yashagan hududning eng sharqdagi muhim dalillaridan biridir.[^harv-tesh] Uning yoshi haqida manbalar turlicha fikrda, shu sabab aniq raqam keltirmaymiz.
+## Ilk shaharlar
+Samarqand atrofidagi manzilgohlar izlari miloddan avvalgi 1500-yillarga boradi. YuNESKO hujjatiga ko‘ra, shaharning eng qadimgi o‘zagi — Afrosiyob miloddan avvalgi VII asrda bunyod etilgan.[^whc-samarkand] Bolonya universitetining qazishma loyihasi esa uni Ahamoniylar davriga, miloddan avvalgi VI–IV asrlarga kiritadi.[^unibo-afr] Farq qazishmalar davom etayotgani va “shahar” tushunchasi turlicha talqin qilinishidan kelib chiqadi.
+Yunon manbalarida shahar Maroqanda deb ataladi.[^unibo-afr] Miloddan avvalgi IV asrda Iskandar Zulqarnayn bu yerga kelganda so‘g‘d zodagoni Spitamen boshchiligidagi qarshilikka duch kelgan; bu voqea hozir ham xalq xotirasida yashaydi.
+## Uchta madaniy o‘lka
+- **So‘g‘d:** Samarqand va Buxoro atrofi. So‘g‘dlar savdogarlik bilan tanilgan, ularning tili Ipak yo‘lida umumiy muloqot tili bo‘lgan.
+- **Xorazm:** Amudaryo deltasi; cho‘l chetidagi qal’alari va rivojlangan sug‘orish tizimi bilan ajralib turgan.
+- **Baqtriya:** hozirgi Surxondaryoni ham qamragan janubiy o‘lka. Kushonlar davrida bu yerda buddizm kuchaygan, Termiz atrofidagi monastir qoldiqlari o‘sha davrga oid.
+## Islomgacha davrning yakuni
+Afrosiyobdagi VII asrga oid hukmdor saroyining devoriy rasmlarida elchilar va marosimlar tasvirlangan; bu So‘g‘dning tashqi aloqalari haqidagi eng yorqin guvohlikdir.[^whc-samarkand] VIII asrda o‘lka arab qo‘shinlari qo‘liga o‘tdi va islom asta-sekin yoyildi. Afrosiyobdagi shahar hayoti 1220-yilgi mo‘g‘ul bosqini bilan to‘xtadi.[^unibo-afr]
+## Bugun qayerda ko‘rish mumkin
+Samarqanddagi Afrosiyob muzeyi, Termiz arxeologiya muzeyi va Qoraqalpog‘istondagi cho‘l qal’alari yaxshi boshlanish nuqtasidir. Yo‘nalishlar uchun [muzeylar va madaniy marshrutlar](k09-07) sahifasiga qarang.
+#k02-02
+checked: 2026-12-25
+rel: k09-05, k02-01, k05-03
+@tr ipek-yolu-ve-ticaret-merkezleri
+T: Özbekistan’da İpek Yolu: Semerkant, Buhara ve Hive
+H: İpek Yolu ve Özbekistan’daki Ticaret Merkezleri
+D: İpek Yolu Özbekistan’dan nasıl geçiyordu, Soğd tüccarları neden önemliydi? Zerefşan–Karakum Koridoru, kervansaraylar ve ticaret kubbeleri.
+S: İpek Yolu ve Ticaret Merkezleri
+L: İpek Yolu tek bir yol değil, Çin’den Akdeniz’e uzanan yollar ağıydı. Özbekistan’ın vaha şehirleri bu ağda malların, haberlerin ve fikirlerin el değiştirdiği duraklardı.
+## Zerefşan–Karakum Koridoru
+UNESCO, 2023’te Özbekistan, Tacikistan ve Türkmenistan’ın ortak başvurusu olan “İpek Yolları: Zerefşan–Karakum Koridoru”nu Dünya Mirası Listesi’ne aldı. Koridor 866 km uzunluğundadır; dağları, nehir vadilerini ve çölü birbirine bağlayan 34 bileşenden oluşur. Batı ucu Merv Vahası’dır.[^whc-silk]
+UNESCO dosyası koridorun MÖ 2. yüzyıl ile MS 16. yüzyıl arasında üç parlak dönem yaşadığını yazar: 5–8. yüzyılda Soğd tüccarlarının yükselişi, 10–12. yüzyılda İslam dünyasıyla canlı ticaret ve 13. yüzyıldan sonra Moğol yönetimi altındaki gelişme.[^whc-silk]
+## Soğdlar: aracıların ustası
+Semerkant ve çevresinden çıkan Soğdlar, Çin içlerine kadar ticaret kolonileri kurdu. Güçleri yalnızca mal taşımaktan gelmiyordu. Dil biliyor, kredi veriyor, farklı hukuk düzenleri arasında güven kuruyorlardı. Bu yönleriyle bugünün uluslararası ticaret temsilcilerine benzetilebilirler.
+## Şehirler ve üstlendikleri roller
+| Şehir | İpek Yolu’ndaki rolü |
+| Semerkant | Zerefşan Vadisi’nde doğu–batı yollarının kavşağı |
+| Buhara | Pazar, zanaat ve ilim merkezi; ticaret kubbeleriyle ünlü |
+| Hive | Çöl geçişinden önce kervanların son dinlenme yeri |
+| Tirmiz | Amuderya geçidi, Hindistan ve Afganistan yönü |
+Hive’nin İçankale’si için UNESCO “kervanların İran’a giden çölü geçmeden önceki son durağı” ifadesini kullanır.[^whc-khiva] Buhara’da kavşaklara kurulan kubbeli çarşılar belirli mesleklere ayrılmıştı: Taki Sarrafan para bozanların, Taki Telpak Furuşan başlık satıcılarının yeriydi.[^whc-bukhara]
+## Ticaret nasıl zayıfladı
+16. yüzyıldan sonra deniz yollarının gelişmesi, kara kervanlarının payını azalttı. Bölge içi ticaret sürdü, ancak şehirler kıtalararası rolünü büyük ölçüde yitirdi. Günümüzde demiryolu koridorları bu coğrafi avantajı farklı bir biçimde yeniden gündeme getirir. Güzergâhı gezmek isteyenler [İpek Yolu kültür turizmi](k09-05) sayfasından yararlanabilir.
+@en silk-road-and-trading-centres
+T: The Silk Road in Uzbekistan: Samarkand, Bukhara, Khiva
+H: The Silk Road and Trading Centres in Uzbekistan
+D: How the Silk Road crossed Uzbekistan and why Sogdian merchants mattered: the Zarafshan-Karakum Corridor, caravanserais and trading domes.
+S: Silk Road and Trading Centres
+L: The Silk Road was not one road but a network stretching from China to the Mediterranean. The oasis cities of Uzbekistan were the stops where goods, news and ideas changed hands.
+## The Zarafshan-Karakum Corridor
+In 2023 UNESCO added the Silk Roads: Zarafshan-Karakum Corridor, a joint nomination by Tajikistan, Turkmenistan and Uzbekistan, to the World Heritage List. The corridor is 866 km long and has 34 component parts that link mountains, river valleys and desert. Its western end is the Merv Oasis.[^whc-silk]
+The UNESCO file describes three prosperous periods between the 2nd century BC and the 16th century AD: the rise of Sogdian merchants in the 5th to 8th centuries, lively trade with the Muslim world in the 10th to 12th, and growth under Mongol rule from the 13th century on.[^whc-silk]
+## The Sogdians: masters of mediation
+Sogdians from Samarkand and its surroundings set up trading colonies deep inside China. Their strength was not only in moving goods. They knew languages, extended credit and built trust between different legal systems, much as international trade representatives do today.
+## Cities and their roles
+| City | Role on the Silk Road |
+| Samarkand | Junction of east–west routes in the Zarafshan Valley |
+| Bukhara | Centre of markets, crafts and learning, famous for its trading domes |
+| Khiva | Last resting place for caravans before the desert crossing |
+| Termez | Amu Darya crossing towards India and Afghanistan |
+UNESCO calls Khiva’s Itchan Kala the last resting place of caravans before the desert on the way to Persia.[^whc-khiva] In Bukhara, domed bazaars at the crossroads were reserved for particular trades: Taki Sarrafon for money changers and Taki Telpak Furushon for cap sellers.[^whc-bukhara]
+## How the trade declined
+After the 16th century the growth of sea routes reduced the share of overland caravans. Regional trade continued, but the cities largely lost their intercontinental role. Today rail corridors bring that geographical advantage back in a different form. To travel the route, see [Silk Road cultural tourism](k09-05).
+@ru shelkovyy-put-i-torgovye-tsentry
+T: Шёлковый путь в Узбекистане: Самарканд, Бухара и Хива
+H: Шёлковый путь и торговые центры Узбекистана
+D: Как Шёлковый путь проходил через Узбекистан и чем важны согдийские купцы: Зарафшан-Каракумский коридор, караван-сараи и торговые купола.
+S: Шёлковый путь
+L: Шёлковый путь был не одной дорогой, а сетью маршрутов от Китая до Средиземноморья. Города-оазисы Узбекистана служили в ней остановками, где товары, новости и идеи переходили из рук в руки.
+## Зарафшан-Каракумский коридор
+В 2023 году ЮНЕСКО включила в список Всемирного наследия объект «Шёлковый путь: Зарафшан-Каракумский коридор» — совместную заявку Таджикистана, Туркменистана и Узбекистана. Его длина — 866 км, он состоит из 34 частей и соединяет горы, речные долины и пустыню. На западе коридор заканчивается Мервским оазисом.[^whc-silk]
+В материалах ЮНЕСКО названы три периода расцвета между II веком до н. э. и XVI веком н. э.: подъём согдийских купцов в V–VIII веках, оживлённая торговля с мусульманским миром в X–XII веках и развитие под властью монголов с XIII века.[^whc-silk]
+## Согдийцы — мастера посредничества
+Согдийцы из Самарканда и его окрестностей основывали торговые колонии даже в глубине Китая. Их сила была не только в перевозке товаров. Они знали языки, давали кредит и создавали доверие между разными правовыми системами — примерно как современные представители в международной торговле.
+## Города и их роль
+| Город | Роль на Шёлковом пути |
+| Самарканд | Узел дорог с востока на запад в долине Зарафшана |
+| Бухара | Центр рынков, ремёсел и учёности, известный торговыми куполами |
+| Хива | Последняя стоянка караванов перед пустыней |
+| Термез | Переправа через Амударью в сторону Индии и Афганистана |
+Хивинскую Ичан-Калу ЮНЕСКО называет последним местом отдыха караванов перед пустыней на пути в Персию.[^whc-khiva] В Бухаре купольные базары на перекрёстках закреплялись за отдельными занятиями: Таки-Саррафон — за менялами, Таки-Тельпак-Фурушон — за продавцами головных уборов.[^whc-bukhara]
+## Как торговля угасла
+После XVI века морские пути потеснили сухопутные караваны. Региональная торговля сохранилась, но межконтинентальную роль города в основном утратили. Сегодня железнодорожные коридоры возвращают это географическое преимущество в новом виде. Тем, кто хочет проехать по маршруту, поможет страница [«Культурный туризм по Шёлковому пути»](k09-05).
+@uz ipak-yoli-va-savdo-markazlari
+T: O‘zbekistonda Ipak yo‘li: Samarqand, Buxoro va Xiva
+H: Ipak yo‘li va O‘zbekistondagi savdo markazlari
+D: Ipak yo‘li O‘zbekistondan qanday o‘tgan, so‘g‘d savdogarlari nega muhim bo‘lgan? Zarafshon–Qoraqum yo‘lagi, karvonsaroy va savdo toqlari.
+S: Ipak yo‘li va savdo markazlari
+L: Ipak yo‘li bitta yo‘l emas, Xitoydan O‘rta yer dengizigacha cho‘zilgan yo‘llar tarmog‘i edi. O‘zbekistonning voha shaharlari bu tarmoqda mol, xabar va g‘oyalar almashadigan bekatlar bo‘lgan.
+## Zarafshon–Qoraqum yo‘lagi
+2023-yilda YuNESKO Tojikiston, Turkmaniston va O‘zbekistonning qo‘shma nomzodi — “Ipak yo‘llari: Zarafshon–Qoraqum yo‘lagi”ni Butunjahon merosi ro‘yxatiga kiritdi. Yo‘lak uzunligi 866 km, u tog‘lar, daryo vodiylari va cho‘lni bog‘lovchi 34 qismdan iborat. G‘arbiy chekkasi Marv vohasidir.[^whc-silk]
+YuNESKO hujjatida miloddan avvalgi II asrdan milodiy XVI asrgacha uchta yuksalish davri qayd etilgan: V–VIII asrlarda so‘g‘d savdogarlarining ko‘tarilishi, X–XII asrlarda musulmon dunyosi bilan jonli savdo va XIII asrdan keyin mo‘g‘ullar hukmronligi davridagi rivojlanish.[^whc-silk]
+## So‘g‘dlar — vositachilik ustalari
+Samarqand va uning atrofidan chiqqan so‘g‘dlar Xitoy ichkarisigacha savdo koloniyalari barpo etgan. Ularning kuchi faqat yuk tashishda emas edi. Ular til bilgan, nasiya bergan, turli huquqiy tartiblar o‘rtasida ishonch o‘rnatgan — bugungi xalqaro savdo vakillariga o‘xshab.
+## Shaharlar va ularning o‘rni
+| Shahar | Ipak yo‘lidagi o‘rni |
+| Samarqand | Zarafshon vodiysida sharq–g‘arb yo‘llari chorrahasi |
+| Buxoro | Bozor, hunarmandchilik va ilm markazi, savdo toqlari bilan mashhur |
+| Xiva | Cho‘lga chiqishdan oldin karvonlarning so‘nggi qo‘nalg‘asi |
+| Termiz | Amudaryodan Hindiston va Afg‘oniston tomon o‘tish joyi |
+YuNESKO Xivadagi Ichan qal’ani karvonlar Eronga olib boradigan cho‘lga chiqishdan oldingi so‘nggi dam olish joyi deb ta’riflaydi.[^whc-khiva] Buxoroda chorrahalarga qurilgan gumbazli bozorlar alohida kasblarga ajratilgan: Toqi Sarrofon — pul almashtiruvchilarga, Toqi Telpakfurushon — bosh kiyim sotuvchilarga.[^whc-bukhara]
+## Savdo qanday susaydi
+XVI asrdan keyin dengiz yo‘llarining rivojlanishi quruqlikdagi karvonlar ulushini kamaytirdi. Mintaqa ichidagi savdo davom etdi, ammo shaharlar qit’alararo ahamiyatini ko‘p jihatdan yo‘qotdi. Bugun temir yo‘l yo‘laklari bu geografik afzallikni boshqa ko‘rinishda qaytarmoqda. Yo‘nalish bo‘ylab sayohat uchun [Ipak yo‘li madaniy turizmi](k09-05) sahifasini o‘qing.

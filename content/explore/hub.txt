@@ -1,0 +1,74 @@
+#hub
+checked: 2026-12-25
+@tr
+T: Özbekistan’ı Keşfedin: Tarih, Yaşam, Eğitim, İş Rehberi
+H: Özbekistan’ı Keşfedin
+D: Özbekistan rehberi: tarih, kültür, mutfak, şehirler, günlük yaşam, eğitim, sağlık, seyahat, ekonomi ve devlet sistemi; kaynaklı ve dört dilde.
+L: Semerkant’ın çinilerini mi merak ediyorsunuz, Taşkent’te ev mi arıyorsunuz, yoksa ilk ihracatınızı mı planlıyorsunuz? Bu rehber ülkeyi on iki başlıkta, sade bir dille ve kaynaklarını göstererek anlatır.
+## Ülke bir bakışta
+Özbekistan, Orta Asya’nın ortasında, denize kıyısı olmayan bir ülkedir. Başkenti Taşkent, para birimi som, devlet dili Özbekçedir. Nüfusu 1 Ocak 2026’da {n:38.2} milyonu aşmıştı.[^stat-pop] Tarihî şehirlerinden Hive, Buhara, Şehrisebz ve Semerkant UNESCO Dünya Mirası listesindedir.[^whc-uz]
+## Nereden başlamalı
+- **Gezi planlıyorsanız:** [giriş kuralları](k09-01), ardından [Semerkant ve Cizzak](k05-02)
+- **Taşınıyorsanız:** [yaşam maliyeti](k06-01) ve [konut](k06-02)
+- **Okumak istiyorsanız:** [yükseköğretim sistemi](k07-03) ve [diploma denkliği](k07-06)
+- **İş kuracaksanız:** [şirket kurma](k10-06) ve [yatırım ortamı](k10-04)
+- **Yalnızca meraktan geldiyseniz:** [pilav kültürü](k04-01) ya da [millî bayramlar](k03-02)
+## Arama ve diller
+Aradığınızı bulmanın en kısa yolu yukarıdaki arama kutusudur: “ev kirası” ya da “diploma” gibi günlük bir ifade yazmanız yeterlidir. Sayfalar Türkçe, İngilizce, Rusça ve Özbekçe okunabilir; dil düğmesi sizi aynı konunun öteki diline götürür.
+## Bilgiler nasıl hazırlanır
+Rakamların yanında kaynağı, sayfanın sonunda son kontrol tarihi yazar. Önce yasa metinlerine, istatistik kurumuna ve UNESCO gibi kuruluşlara bakarız. Emin olamadığımız bir bilgiyi yazmayız ya da belirsiz olduğunu açıkça söyleriz.
+> Vize, sağlık, vergi ve hukuk sayfaları genel bilgi verir, kişisel karar yerine geçmez. İşlem yapmadan önce yetkili kurumun güncel duyurusunu okuyun.
+@en
+T: Discover Uzbekistan: History, Life, Study and Business
+H: Discover Uzbekistan
+D: A guide to Uzbekistan: history, culture, food, cities, daily life, education, health, travel, economy and government, with sources, in four languages.
+L: Are you curious about the tiles of Samarkand, looking for a flat in Tashkent or planning your first export? This guide explains the country under twelve headings, in plain words and with its sources shown.
+## The country at a glance
+Uzbekistan is a landlocked country in the middle of Central Asia. Its capital is Tashkent, its currency the soum and its state language Uzbek. On 1 January 2026 its population was over {n:38.2} million.[^stat-pop] Among its historic cities Khiva, Bukhara, Shakhrisabz and Samarkand are on the UNESCO World Heritage List.[^whc-uz]
+## Where to start
+- **Planning a trip:** [entry rules](k09-01), then [Samarkand and Jizzakh](k05-02)
+- **Moving there:** [cost of living](k06-01) and [housing](k06-02)
+- **Going to study:** [higher education](k07-03) and [diploma equivalence](k07-06)
+- **Starting a business:** [setting up a company](k10-06) and [investment climate](k10-04)
+- **Simply curious:** [the culture of palov](k04-01) or [national holidays](k03-02)
+## Search and languages
+The shortest way to an answer is the search box above: an everyday phrase such as “flat rent” or “diploma” is enough. Pages can be read in Turkish, English, Russian and Uzbek; the language button takes you to the same topic in the other language.
+## How the information is prepared
+Figures are followed by their source, and the date of the last check stands at the end of the page. We look first at the text of laws, the statistics committee and bodies such as UNESCO. When we are not sure of something, we leave it out or say openly that it is uncertain.
+> The pages on visas, health, tax and law give general information and do not replace a decision for your own case. Before you act, read the current notice of the responsible authority.
+@ru
+T: Откройте Узбекистан: история, жизнь, учёба, бизнес
+H: Откройте для себя Узбекистан
+D: Путеводитель по Узбекистану: история, культура, кухня, города, быт, образование, медицина, поездки, экономика и государство — с источниками.
+L: Вас манят изразцы Самарканда, вы ищете квартиру в Ташкенте или готовите первый экспорт? Этот путеводитель рассказывает о стране в двенадцати разделах — простыми словами и с указанием источников.
+## Страна в двух словах
+Узбекистан — страна в центре Центральной Азии без выхода к морю. Столица — Ташкент, валюта — сум, государственный язык — узбекский. На 1 января 2026 года население превышало {n:38.2} млн человек.[^stat-pop] Исторические города Хива, Бухара, Шахрисабз и Самарканд входят в Список всемирного наследия ЮНЕСКО.[^whc-uz]
+## С чего начать
+- **Собираетесь в поездку:** [правила въезда](k09-01), затем [Самарканд и Джизак](k05-02)
+- **Переезжаете:** [стоимость жизни](k06-01) и [жильё](k06-02)
+- **Хотите учиться:** [высшее образование](k07-03) и [эквивалентность диплома](k07-06)
+- **Открываете дело:** [создание компании](k10-06) и [инвестиционный климат](k10-04)
+- **Просто любопытно:** [культура плова](k04-01) или [национальные праздники](k03-02)
+## Поиск и языки
+Быстрее всего найти ответ через строку поиска вверху: достаточно обычных слов, например «аренда квартиры» или «диплом». Страницы есть на турецком, английском, русском и узбекском; кнопка языка открывает ту же тему на другом языке.
+## Как мы готовим сведения
+Рядом с цифрами указан источник, а в конце страницы — дата последней проверки. Сначала мы смотрим тексты законов, данные комитета по статистике и таких организаций, как ЮНЕСКО. Если в чём-то не уверены, не пишем об этом или прямо говорим, что вопрос неясен.
+> Страницы о визах, здоровье, налогах и праве дают общие сведения и не заменяют решения по вашему случаю. До любых действий прочтите свежее объявление уполномоченного органа.
+@uz
+T: O‘zbekistonni kashf eting: tarix, hayot, ta’lim, biznes
+H: O‘zbekistonni kashf eting
+D: O‘zbekiston bo‘yicha qo‘llanma: tarix, madaniyat, taomlar, shaharlar, kundalik hayot, ta’lim, sog‘liq, sayohat, iqtisodiyot va davlat, manbalari bilan.
+L: Samarqand koshinlari qiziqtiradimi, Toshkentda uy qidiryapsizmi yoki birinchi eksportni rejalayapsizmi? Bu qo‘llanma mamlakatni o‘n ikki bo‘limda, sodda tilda va manbalarini ko‘rsatib tushuntiradi.
+## Mamlakat bir qarashda
+O‘zbekiston — Markaziy Osiyo o‘rtasida joylashgan, dengizga chiqmaydigan mamlakat. Poytaxti Toshkent, puli so‘m, davlat tili o‘zbek tili. 2026-yil 1-yanvarda aholisi {n:38.2} milliondan oshgan edi.[^stat-pop] Tarixiy shaharlaridan Xiva, Buxoro, Shahrisabz va Samarqand YuNESKO Jahon merosi ro‘yxatida.[^whc-uz]
+## Qayerdan boshlash kerak
+- **Sayohatga tayyorlanayotgan bo‘lsangiz:** [kirish qoidalari](k09-01), keyin [Samarqand va Jizzax](k05-02)
+- **Ko‘chib kelayotgan bo‘lsangiz:** [yashash xarajatlari](k06-01) va [uy-joy](k06-02)
+- **O‘qimoqchi bo‘lsangiz:** [oliy ta’lim tizimi](k07-03) va [diplom ekvivalentligi](k07-06)
+- **Ish ochmoqchi bo‘lsangiz:** [korxona ochish](k10-06) va [investitsiya muhiti](k10-04)
+- **Shunchaki qiziqsangiz:** [palov madaniyati](k04-01) yoki [milliy bayramlar](k03-02)
+## Qidiruv va tillar
+Javob topishning eng qisqa yo‘li yuqoridagi qidiruv oynasi: “uy ijarasi” yoki “diplom” kabi oddiy so‘z yozish kifoya. Sahifalarni turk, ingliz, rus va o‘zbek tillarida o‘qish mumkin; til tugmasi o‘sha mavzuni boshqa tilda ochadi.
+## Ma’lumot qanday tayyorlanadi
+Raqam yonida manbasi, sahifa oxirida oxirgi tekshiruv sanasi yoziladi. Avval qonun matnlari, statistika qo‘mitasi va YuNESKO kabi tashkilotlarga qaraymiz. Biror narsaga ishonchimiz komil bo‘lmasa, uni yozmaymiz yoki noaniq ekanini ochiq aytamiz.
+> Viza, sog‘liq, soliq va huquq sahifalari umumiy ma’lumot beradi, shaxsiy qaror o‘rnini bosmaydi. Ish boshlashdan oldin vakolatli idoraning amaldagi e’lonini o‘qing.
