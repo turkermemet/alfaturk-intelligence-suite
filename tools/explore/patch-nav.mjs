@@ -30,7 +30,9 @@ export const ana = (h, l) => h.includes('class="nav-home"') ? h : h.replace(/(<n
 // 26.12.2026: sag ustteki buton is gezisi basvurusu; gezi sayfasi ve formu yalniz Turkce, oteki dillerde B2B programi formu
 const GEZI = { tr: ['İş Gezisi Başvurusu', '/tr/missions/ozbekistan-is-gezisi-2027/#basvuru'], en: ['Business Trip Application', '/en/apply/#b2b'], ru: ['Заявка на деловую поездку', '/ru/apply/#b2b'], uz: ['Biznes safariga ariza', '/uz/apply/#b2b'] };
 const UCAK = '<svg class="gz-u" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M21.5 15.5v-1.8l-8-5V3.2a1.5 1.5 0 0 0-3 0v5.5l-8 5v1.8l8-2.5v5.3l-2 1.5v1.5l3.5-1 3.5 1v-1.5l-2-1.5V13z"/></svg>';
-export const gezi = (h, l) => h.replace(new RegExp(`<a class="(btn btn-gold sm|hx-btn hx-btn-a)" href="/${l}/apply/">[^<]*</a>|<a class="btn sm trip-navbtn trip-navtop"[^>]*>.*?</a>`), (_, c = 'btn btn-gold sm') => `<a class="${c} btn-gezi" href="${GEZI[l][1]}">${UCAK}${GEZI[l][0]}</a>`);
+// Gezi sayfasinin kendi basvuru dugmesi var: orada ikinci dugme konmaz
+const KENDI = 'trip-navtop';
+export const gezi = (h, l) => h.includes(KENDI) ? h.replace(/<a class="btn btn-gold sm(?: btn-gezi)?"[^>]*>.*?<\/a>/, '') : h.replace(new RegExp(`<a class="(btn btn-gold sm|hx-btn hx-btn-a)" href="/${l}/apply/">[^<]*</a>`), (_, c) => `<a class="${c} btn-gezi" href="${GEZI[l][1]}">${UCAK}${GEZI[l][0]}</a>`);
 export const sade = (s, l) => s.replace(/<header[\s\S]*?<\/header>/, (h) => gezi(ana(partner(h.replace(KALKAN(l), ''), l), l), l));
 const RX = /<li class="has-sub sub-explore">.*?<\/ul><\/li>|<li class="hx-has"><a href="[^"]*">[^<]*<\/a><button[^>]*aria-controls="hx-sub-explore".*?<\/ul><\/li>/s;
 export function patch(s, l, remove = false) {
